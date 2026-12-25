@@ -1,0 +1,6133 @@
+{
+ "image": "town.png",
+ "frame_size": [
+  24,
+  24
+ ],
+ "anchor": "bottom-center",
+ "anchor_note": "Feet stand on row 22 of each 24x24 frame (outline on row 23). Put the frame's bottom-centre (x 12, y 23) on the floor spot. Draw the floor shadow yourself (it is not in the frames).",
+ "sets": {
+  "bob": "Budget Bob",
+  "steve": "Standard Steve",
+  "pete": "Premier Pete",
+  "hal": "Hal Oduya",
+  "inez": "Inez Paredes",
+  "hyunwoo": "Hyun-woo Baek",
+  "vinny": "Cousin Vinny",
+  "rosa": "Rosa Kline",
+  "earlene": "Earlene Dwyer",
+  "darius": "Darius Haddad",
+  "bettina": "Bettina Fogarty",
+  "marge": "Marge Isley",
+  "wendell": "Wendell Isley",
+  "lolly": "Lolly Pruszynski",
+  "santiago": "Santiago Quintero",
+  "doyle": "Doyle Pickett",
+  "grandma": "Grandma",
+  "walker_1": "Jogger (passer-by)",
+  "walker_2": "Little-dog walker (passer-by)",
+  "walker_3": "Big guy (passer-by)",
+  "walker_4": "Sandwich guy (passer-by)",
+  "walker_5": "Old man with a cane (passer-by)",
+  "walker_6": "Pool-float lady (passer-by)",
+  "walker_7": "Businesswoman (passer-by)",
+  "walker_8": "Big-dog walker (passer-by)",
+  "dremo": "Dremo",
+  "vernon": "Vernon",
+  "joy": "Joy",
+  "linda": "Linda",
+  "lowell": "Lowell Pettibone"
+ },
+ "frames": {
+  "bob_idle_0": [
+   0,
+   0,
+   24,
+   24
+  ],
+  "bob_idle_1": [
+   24,
+   0,
+   24,
+   24
+  ],
+  "bob_blink_0": [
+   48,
+   0,
+   24,
+   24
+  ],
+  "bob_talk_0": [
+   72,
+   0,
+   24,
+   24
+  ],
+  "bob_talk_1": [
+   96,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_down_0": [
+   120,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_down_1": [
+   144,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_down_2": [
+   168,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_down_3": [
+   192,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_up_0": [
+   216,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_up_1": [
+   240,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_up_2": [
+   264,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_up_3": [
+   288,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_right_0": [
+   312,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_right_1": [
+   336,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_right_2": [
+   360,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_right_3": [
+   384,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_left_0": [
+   408,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_left_1": [
+   432,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_left_2": [
+   456,
+   0,
+   24,
+   24
+  ],
+  "bob_walk_left_3": [
+   480,
+   0,
+   24,
+   24
+  ],
+  "bob_scratch_0": [
+   504,
+   0,
+   24,
+   24
+  ],
+  "bob_scratch_1": [
+   528,
+   0,
+   24,
+   24
+  ],
+  "bob_scratch_2": [
+   552,
+   0,
+   24,
+   24
+  ],
+  "steve_idle_0": [
+   0,
+   24,
+   24,
+   24
+  ],
+  "steve_idle_1": [
+   24,
+   24,
+   24,
+   24
+  ],
+  "steve_blink_0": [
+   48,
+   24,
+   24,
+   24
+  ],
+  "steve_talk_0": [
+   72,
+   24,
+   24,
+   24
+  ],
+  "steve_talk_1": [
+   96,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_down_0": [
+   120,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_down_1": [
+   144,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_down_2": [
+   168,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_down_3": [
+   192,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_up_0": [
+   216,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_up_1": [
+   240,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_up_2": [
+   264,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_up_3": [
+   288,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_right_0": [
+   312,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_right_1": [
+   336,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_right_2": [
+   360,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_right_3": [
+   384,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_left_0": [
+   408,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_left_1": [
+   432,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_left_2": [
+   456,
+   24,
+   24,
+   24
+  ],
+  "steve_walk_left_3": [
+   480,
+   24,
+   24,
+   24
+  ],
+  "steve_towel_0": [
+   504,
+   24,
+   24,
+   24
+  ],
+  "steve_towel_1": [
+   528,
+   24,
+   24,
+   24
+  ],
+  "steve_towel_2": [
+   552,
+   24,
+   24,
+   24
+  ],
+  "pete_idle_0": [
+   0,
+   48,
+   24,
+   24
+  ],
+  "pete_idle_1": [
+   24,
+   48,
+   24,
+   24
+  ],
+  "pete_blink_0": [
+   48,
+   48,
+   24,
+   24
+  ],
+  "pete_talk_0": [
+   72,
+   48,
+   24,
+   24
+  ],
+  "pete_talk_1": [
+   96,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_down_0": [
+   120,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_down_1": [
+   144,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_down_2": [
+   168,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_down_3": [
+   192,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_up_0": [
+   216,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_up_1": [
+   240,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_up_2": [
+   264,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_up_3": [
+   288,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_right_0": [
+   312,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_right_1": [
+   336,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_right_2": [
+   360,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_right_3": [
+   384,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_left_0": [
+   408,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_left_1": [
+   432,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_left_2": [
+   456,
+   48,
+   24,
+   24
+  ],
+  "pete_walk_left_3": [
+   480,
+   48,
+   24,
+   24
+  ],
+  "pete_clipboard_0": [
+   504,
+   48,
+   24,
+   24
+  ],
+  "pete_clipboard_1": [
+   528,
+   48,
+   24,
+   24
+  ],
+  "hal_idle_0": [
+   0,
+   72,
+   24,
+   24
+  ],
+  "hal_idle_1": [
+   24,
+   72,
+   24,
+   24
+  ],
+  "hal_blink_0": [
+   48,
+   72,
+   24,
+   24
+  ],
+  "hal_talk_0": [
+   72,
+   72,
+   24,
+   24
+  ],
+  "hal_talk_1": [
+   96,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_down_0": [
+   120,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_down_1": [
+   144,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_down_2": [
+   168,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_down_3": [
+   192,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_up_0": [
+   216,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_up_1": [
+   240,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_up_2": [
+   264,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_up_3": [
+   288,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_right_0": [
+   312,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_right_1": [
+   336,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_right_2": [
+   360,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_right_3": [
+   384,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_left_0": [
+   408,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_left_1": [
+   432,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_left_2": [
+   456,
+   72,
+   24,
+   24
+  ],
+  "hal_walk_left_3": [
+   480,
+   72,
+   24,
+   24
+  ],
+  "hal_flip_0": [
+   504,
+   72,
+   24,
+   24
+  ],
+  "hal_flip_1": [
+   528,
+   72,
+   24,
+   24
+  ],
+  "hal_flip_2": [
+   552,
+   72,
+   24,
+   24
+  ],
+  "inez_idle_0": [
+   0,
+   96,
+   24,
+   24
+  ],
+  "inez_idle_1": [
+   24,
+   96,
+   24,
+   24
+  ],
+  "inez_blink_0": [
+   48,
+   96,
+   24,
+   24
+  ],
+  "inez_talk_0": [
+   72,
+   96,
+   24,
+   24
+  ],
+  "inez_talk_1": [
+   96,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_down_0": [
+   120,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_down_1": [
+   144,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_down_2": [
+   168,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_down_3": [
+   192,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_up_0": [
+   216,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_up_1": [
+   240,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_up_2": [
+   264,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_up_3": [
+   288,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_right_0": [
+   312,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_right_1": [
+   336,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_right_2": [
+   360,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_right_3": [
+   384,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_left_0": [
+   408,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_left_1": [
+   432,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_left_2": [
+   456,
+   96,
+   24,
+   24
+  ],
+  "inez_walk_left_3": [
+   480,
+   96,
+   24,
+   24
+  ],
+  "inez_voice_note_0": [
+   504,
+   96,
+   24,
+   24
+  ],
+  "inez_voice_note_1": [
+   528,
+   96,
+   24,
+   24
+  ],
+  "hyunwoo_idle_0": [
+   0,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_idle_1": [
+   24,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_blink_0": [
+   48,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_talk_0": [
+   72,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_talk_1": [
+   96,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_down_0": [
+   120,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_down_1": [
+   144,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_down_2": [
+   168,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_down_3": [
+   192,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_up_0": [
+   216,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_up_1": [
+   240,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_up_2": [
+   264,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_up_3": [
+   288,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_right_0": [
+   312,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_right_1": [
+   336,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_right_2": [
+   360,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_right_3": [
+   384,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_left_0": [
+   408,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_left_1": [
+   432,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_left_2": [
+   456,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_walk_left_3": [
+   480,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_mug_0": [
+   504,
+   120,
+   24,
+   24
+  ],
+  "hyunwoo_mug_1": [
+   528,
+   120,
+   24,
+   24
+  ],
+  "vinny_idle_0": [
+   0,
+   144,
+   24,
+   24
+  ],
+  "vinny_idle_1": [
+   24,
+   144,
+   24,
+   24
+  ],
+  "vinny_blink_0": [
+   48,
+   144,
+   24,
+   24
+  ],
+  "vinny_talk_0": [
+   72,
+   144,
+   24,
+   24
+  ],
+  "vinny_talk_1": [
+   96,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_down_0": [
+   120,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_down_1": [
+   144,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_down_2": [
+   168,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_down_3": [
+   192,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_up_0": [
+   216,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_up_1": [
+   240,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_up_2": [
+   264,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_up_3": [
+   288,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_right_0": [
+   312,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_right_1": [
+   336,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_right_2": [
+   360,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_right_3": [
+   384,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_left_0": [
+   408,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_left_1": [
+   432,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_left_2": [
+   456,
+   144,
+   24,
+   24
+  ],
+  "vinny_walk_left_3": [
+   480,
+   144,
+   24,
+   24
+  ],
+  "vinny_loupe_0": [
+   504,
+   144,
+   24,
+   24
+  ],
+  "vinny_loupe_1": [
+   528,
+   144,
+   24,
+   24
+  ],
+  "rosa_idle_0": [
+   0,
+   168,
+   24,
+   24
+  ],
+  "rosa_idle_1": [
+   24,
+   168,
+   24,
+   24
+  ],
+  "rosa_blink_0": [
+   48,
+   168,
+   24,
+   24
+  ],
+  "rosa_talk_0": [
+   72,
+   168,
+   24,
+   24
+  ],
+  "rosa_talk_1": [
+   96,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_down_0": [
+   120,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_down_1": [
+   144,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_down_2": [
+   168,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_down_3": [
+   192,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_up_0": [
+   216,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_up_1": [
+   240,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_up_2": [
+   264,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_up_3": [
+   288,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_right_0": [
+   312,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_right_1": [
+   336,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_right_2": [
+   360,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_right_3": [
+   384,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_left_0": [
+   408,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_left_1": [
+   432,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_left_2": [
+   456,
+   168,
+   24,
+   24
+  ],
+  "rosa_walk_left_3": [
+   480,
+   168,
+   24,
+   24
+  ],
+  "rosa_polish_glass_0": [
+   504,
+   168,
+   24,
+   24
+  ],
+  "rosa_polish_glass_1": [
+   528,
+   168,
+   24,
+   24
+  ],
+  "earlene_idle_0": [
+   0,
+   192,
+   24,
+   24
+  ],
+  "earlene_idle_1": [
+   24,
+   192,
+   24,
+   24
+  ],
+  "earlene_blink_0": [
+   48,
+   192,
+   24,
+   24
+  ],
+  "earlene_talk_0": [
+   72,
+   192,
+   24,
+   24
+  ],
+  "earlene_talk_1": [
+   96,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_down_0": [
+   120,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_down_1": [
+   144,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_down_2": [
+   168,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_down_3": [
+   192,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_up_0": [
+   216,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_up_1": [
+   240,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_up_2": [
+   264,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_up_3": [
+   288,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_right_0": [
+   312,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_right_1": [
+   336,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_right_2": [
+   360,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_right_3": [
+   384,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_left_0": [
+   408,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_left_1": [
+   432,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_left_2": [
+   456,
+   192,
+   24,
+   24
+  ],
+  "earlene_walk_left_3": [
+   480,
+   192,
+   24,
+   24
+  ],
+  "earlene_cb_radio_0": [
+   504,
+   192,
+   24,
+   24
+  ],
+  "earlene_cb_radio_1": [
+   528,
+   192,
+   24,
+   24
+  ],
+  "darius_idle_0": [
+   0,
+   216,
+   24,
+   24
+  ],
+  "darius_idle_1": [
+   24,
+   216,
+   24,
+   24
+  ],
+  "darius_blink_0": [
+   48,
+   216,
+   24,
+   24
+  ],
+  "darius_talk_0": [
+   72,
+   216,
+   24,
+   24
+  ],
+  "darius_talk_1": [
+   96,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_down_0": [
+   120,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_down_1": [
+   144,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_down_2": [
+   168,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_down_3": [
+   192,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_up_0": [
+   216,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_up_1": [
+   240,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_up_2": [
+   264,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_up_3": [
+   288,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_right_0": [
+   312,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_right_1": [
+   336,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_right_2": [
+   360,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_right_3": [
+   384,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_left_0": [
+   408,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_left_1": [
+   432,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_left_2": [
+   456,
+   216,
+   24,
+   24
+  ],
+  "darius_walk_left_3": [
+   480,
+   216,
+   24,
+   24
+  ],
+  "darius_snip_0": [
+   504,
+   216,
+   24,
+   24
+  ],
+  "darius_snip_1": [
+   528,
+   216,
+   24,
+   24
+  ],
+  "bettina_idle_0": [
+   0,
+   240,
+   24,
+   24
+  ],
+  "bettina_idle_1": [
+   24,
+   240,
+   24,
+   24
+  ],
+  "bettina_blink_0": [
+   48,
+   240,
+   24,
+   24
+  ],
+  "bettina_talk_0": [
+   72,
+   240,
+   24,
+   24
+  ],
+  "bettina_talk_1": [
+   96,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_down_0": [
+   120,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_down_1": [
+   144,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_down_2": [
+   168,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_down_3": [
+   192,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_up_0": [
+   216,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_up_1": [
+   240,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_up_2": [
+   264,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_up_3": [
+   288,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_right_0": [
+   312,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_right_1": [
+   336,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_right_2": [
+   360,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_right_3": [
+   384,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_left_0": [
+   408,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_left_1": [
+   432,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_left_2": [
+   456,
+   240,
+   24,
+   24
+  ],
+  "bettina_walk_left_3": [
+   480,
+   240,
+   24,
+   24
+  ],
+  "bettina_loaf_0": [
+   504,
+   240,
+   24,
+   24
+  ],
+  "bettina_loaf_1": [
+   528,
+   240,
+   24,
+   24
+  ],
+  "marge_idle_0": [
+   0,
+   264,
+   24,
+   24
+  ],
+  "marge_idle_1": [
+   24,
+   264,
+   24,
+   24
+  ],
+  "marge_blink_0": [
+   48,
+   264,
+   24,
+   24
+  ],
+  "marge_talk_0": [
+   72,
+   264,
+   24,
+   24
+  ],
+  "marge_talk_1": [
+   96,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_down_0": [
+   120,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_down_1": [
+   144,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_down_2": [
+   168,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_down_3": [
+   192,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_up_0": [
+   216,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_up_1": [
+   240,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_up_2": [
+   264,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_up_3": [
+   288,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_right_0": [
+   312,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_right_1": [
+   336,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_right_2": [
+   360,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_right_3": [
+   384,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_left_0": [
+   408,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_left_1": [
+   432,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_left_2": [
+   456,
+   264,
+   24,
+   24
+  ],
+  "marge_walk_left_3": [
+   480,
+   264,
+   24,
+   24
+  ],
+  "marge_ledger_0": [
+   504,
+   264,
+   24,
+   24
+  ],
+  "marge_ledger_1": [
+   528,
+   264,
+   24,
+   24
+  ],
+  "wendell_idle_0": [
+   0,
+   288,
+   24,
+   24
+  ],
+  "wendell_idle_1": [
+   24,
+   288,
+   24,
+   24
+  ],
+  "wendell_blink_0": [
+   48,
+   288,
+   24,
+   24
+  ],
+  "wendell_talk_0": [
+   72,
+   288,
+   24,
+   24
+  ],
+  "wendell_talk_1": [
+   96,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_down_0": [
+   120,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_down_1": [
+   144,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_down_2": [
+   168,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_down_3": [
+   192,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_up_0": [
+   216,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_up_1": [
+   240,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_up_2": [
+   264,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_up_3": [
+   288,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_right_0": [
+   312,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_right_1": [
+   336,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_right_2": [
+   360,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_right_3": [
+   384,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_left_0": [
+   408,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_left_1": [
+   432,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_left_2": [
+   456,
+   288,
+   24,
+   24
+  ],
+  "wendell_walk_left_3": [
+   480,
+   288,
+   24,
+   24
+  ],
+  "wendell_shrug_0": [
+   504,
+   288,
+   24,
+   24
+  ],
+  "wendell_shrug_1": [
+   528,
+   288,
+   24,
+   24
+  ],
+  "lolly_idle_0": [
+   0,
+   312,
+   24,
+   24
+  ],
+  "lolly_idle_1": [
+   24,
+   312,
+   24,
+   24
+  ],
+  "lolly_blink_0": [
+   48,
+   312,
+   24,
+   24
+  ],
+  "lolly_talk_0": [
+   72,
+   312,
+   24,
+   24
+  ],
+  "lolly_talk_1": [
+   96,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_down_0": [
+   120,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_down_1": [
+   144,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_down_2": [
+   168,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_down_3": [
+   192,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_up_0": [
+   216,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_up_1": [
+   240,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_up_2": [
+   264,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_up_3": [
+   288,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_right_0": [
+   312,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_right_1": [
+   336,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_right_2": [
+   360,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_right_3": [
+   384,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_left_0": [
+   408,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_left_1": [
+   432,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_left_2": [
+   456,
+   312,
+   24,
+   24
+  ],
+  "lolly_walk_left_3": [
+   480,
+   312,
+   24,
+   24
+  ],
+  "lolly_toaster_0": [
+   504,
+   312,
+   24,
+   24
+  ],
+  "lolly_toaster_1": [
+   528,
+   312,
+   24,
+   24
+  ],
+  "santiago_idle_0": [
+   0,
+   336,
+   24,
+   24
+  ],
+  "santiago_idle_1": [
+   24,
+   336,
+   24,
+   24
+  ],
+  "santiago_blink_0": [
+   48,
+   336,
+   24,
+   24
+  ],
+  "santiago_talk_0": [
+   72,
+   336,
+   24,
+   24
+  ],
+  "santiago_talk_1": [
+   96,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_down_0": [
+   120,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_down_1": [
+   144,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_down_2": [
+   168,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_down_3": [
+   192,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_up_0": [
+   216,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_up_1": [
+   240,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_up_2": [
+   264,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_up_3": [
+   288,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_right_0": [
+   312,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_right_1": [
+   336,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_right_2": [
+   360,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_right_3": [
+   384,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_left_0": [
+   408,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_left_1": [
+   432,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_left_2": [
+   456,
+   336,
+   24,
+   24
+  ],
+  "santiago_walk_left_3": [
+   480,
+   336,
+   24,
+   24
+  ],
+  "santiago_tongs_0": [
+   504,
+   336,
+   24,
+   24
+  ],
+  "santiago_tongs_1": [
+   528,
+   336,
+   24,
+   24
+  ],
+  "doyle_idle_0": [
+   0,
+   360,
+   24,
+   24
+  ],
+  "doyle_idle_1": [
+   24,
+   360,
+   24,
+   24
+  ],
+  "doyle_blink_0": [
+   48,
+   360,
+   24,
+   24
+  ],
+  "doyle_talk_0": [
+   72,
+   360,
+   24,
+   24
+  ],
+  "doyle_talk_1": [
+   96,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_down_0": [
+   120,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_down_1": [
+   144,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_down_2": [
+   168,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_down_3": [
+   192,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_up_0": [
+   216,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_up_1": [
+   240,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_up_2": [
+   264,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_up_3": [
+   288,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_right_0": [
+   312,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_right_1": [
+   336,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_right_2": [
+   360,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_right_3": [
+   384,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_left_0": [
+   408,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_left_1": [
+   432,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_left_2": [
+   456,
+   360,
+   24,
+   24
+  ],
+  "doyle_walk_left_3": [
+   480,
+   360,
+   24,
+   24
+  ],
+  "doyle_sip_0": [
+   504,
+   360,
+   24,
+   24
+  ],
+  "doyle_sip_1": [
+   528,
+   360,
+   24,
+   24
+  ],
+  "grandma_idle_0": [
+   0,
+   384,
+   24,
+   24
+  ],
+  "grandma_idle_1": [
+   24,
+   384,
+   24,
+   24
+  ],
+  "grandma_blink_0": [
+   48,
+   384,
+   24,
+   24
+  ],
+  "grandma_talk_0": [
+   72,
+   384,
+   24,
+   24
+  ],
+  "grandma_talk_1": [
+   96,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_down_0": [
+   120,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_down_1": [
+   144,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_down_2": [
+   168,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_down_3": [
+   192,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_up_0": [
+   216,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_up_1": [
+   240,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_up_2": [
+   264,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_up_3": [
+   288,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_right_0": [
+   312,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_right_1": [
+   336,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_right_2": [
+   360,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_right_3": [
+   384,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_left_0": [
+   408,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_left_1": [
+   432,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_left_2": [
+   456,
+   384,
+   24,
+   24
+  ],
+  "grandma_walk_left_3": [
+   480,
+   384,
+   24,
+   24
+  ],
+  "grandma_texting_0": [
+   504,
+   384,
+   24,
+   24
+  ],
+  "grandma_texting_1": [
+   528,
+   384,
+   24,
+   24
+  ],
+  "walker_1_idle_0": [
+   0,
+   408,
+   24,
+   24
+  ],
+  "walker_1_idle_1": [
+   24,
+   408,
+   24,
+   24
+  ],
+  "walker_1_talk_0": [
+   48,
+   408,
+   24,
+   24
+  ],
+  "walker_1_talk_1": [
+   72,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_down_0": [
+   96,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_down_1": [
+   120,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_down_2": [
+   144,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_down_3": [
+   168,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_up_0": [
+   192,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_up_1": [
+   216,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_up_2": [
+   240,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_up_3": [
+   264,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_right_0": [
+   288,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_right_1": [
+   312,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_right_2": [
+   336,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_right_3": [
+   360,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_left_0": [
+   384,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_left_1": [
+   408,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_left_2": [
+   432,
+   408,
+   24,
+   24
+  ],
+  "walker_1_walk_left_3": [
+   456,
+   408,
+   24,
+   24
+  ],
+  "walker_2_idle_0": [
+   0,
+   432,
+   24,
+   24
+  ],
+  "walker_2_idle_1": [
+   24,
+   432,
+   24,
+   24
+  ],
+  "walker_2_talk_0": [
+   48,
+   432,
+   24,
+   24
+  ],
+  "walker_2_talk_1": [
+   72,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_down_0": [
+   96,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_down_1": [
+   120,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_down_2": [
+   144,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_down_3": [
+   168,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_up_0": [
+   192,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_up_1": [
+   216,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_up_2": [
+   240,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_up_3": [
+   264,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_right_0": [
+   288,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_right_1": [
+   312,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_right_2": [
+   336,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_right_3": [
+   360,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_left_0": [
+   384,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_left_1": [
+   408,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_left_2": [
+   432,
+   432,
+   24,
+   24
+  ],
+  "walker_2_walk_left_3": [
+   456,
+   432,
+   24,
+   24
+  ],
+  "walker_3_idle_0": [
+   0,
+   456,
+   24,
+   24
+  ],
+  "walker_3_idle_1": [
+   24,
+   456,
+   24,
+   24
+  ],
+  "walker_3_talk_0": [
+   48,
+   456,
+   24,
+   24
+  ],
+  "walker_3_talk_1": [
+   72,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_down_0": [
+   96,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_down_1": [
+   120,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_down_2": [
+   144,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_down_3": [
+   168,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_up_0": [
+   192,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_up_1": [
+   216,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_up_2": [
+   240,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_up_3": [
+   264,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_right_0": [
+   288,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_right_1": [
+   312,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_right_2": [
+   336,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_right_3": [
+   360,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_left_0": [
+   384,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_left_1": [
+   408,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_left_2": [
+   432,
+   456,
+   24,
+   24
+  ],
+  "walker_3_walk_left_3": [
+   456,
+   456,
+   24,
+   24
+  ],
+  "walker_4_idle_0": [
+   0,
+   480,
+   24,
+   24
+  ],
+  "walker_4_idle_1": [
+   24,
+   480,
+   24,
+   24
+  ],
+  "walker_4_talk_0": [
+   48,
+   480,
+   24,
+   24
+  ],
+  "walker_4_talk_1": [
+   72,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_down_0": [
+   96,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_down_1": [
+   120,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_down_2": [
+   144,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_down_3": [
+   168,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_up_0": [
+   192,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_up_1": [
+   216,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_up_2": [
+   240,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_up_3": [
+   264,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_right_0": [
+   288,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_right_1": [
+   312,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_right_2": [
+   336,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_right_3": [
+   360,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_left_0": [
+   384,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_left_1": [
+   408,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_left_2": [
+   432,
+   480,
+   24,
+   24
+  ],
+  "walker_4_walk_left_3": [
+   456,
+   480,
+   24,
+   24
+  ],
+  "walker_5_idle_0": [
+   0,
+   504,
+   24,
+   24
+  ],
+  "walker_5_idle_1": [
+   24,
+   504,
+   24,
+   24
+  ],
+  "walker_5_talk_0": [
+   48,
+   504,
+   24,
+   24
+  ],
+  "walker_5_talk_1": [
+   72,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_down_0": [
+   96,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_down_1": [
+   120,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_down_2": [
+   144,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_down_3": [
+   168,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_up_0": [
+   192,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_up_1": [
+   216,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_up_2": [
+   240,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_up_3": [
+   264,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_right_0": [
+   288,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_right_1": [
+   312,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_right_2": [
+   336,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_right_3": [
+   360,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_left_0": [
+   384,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_left_1": [
+   408,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_left_2": [
+   432,
+   504,
+   24,
+   24
+  ],
+  "walker_5_walk_left_3": [
+   456,
+   504,
+   24,
+   24
+  ],
+  "walker_6_idle_0": [
+   0,
+   528,
+   24,
+   24
+  ],
+  "walker_6_idle_1": [
+   24,
+   528,
+   24,
+   24
+  ],
+  "walker_6_talk_0": [
+   48,
+   528,
+   24,
+   24
+  ],
+  "walker_6_talk_1": [
+   72,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_down_0": [
+   96,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_down_1": [
+   120,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_down_2": [
+   144,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_down_3": [
+   168,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_up_0": [
+   192,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_up_1": [
+   216,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_up_2": [
+   240,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_up_3": [
+   264,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_right_0": [
+   288,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_right_1": [
+   312,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_right_2": [
+   336,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_right_3": [
+   360,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_left_0": [
+   384,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_left_1": [
+   408,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_left_2": [
+   432,
+   528,
+   24,
+   24
+  ],
+  "walker_6_walk_left_3": [
+   456,
+   528,
+   24,
+   24
+  ],
+  "walker_7_idle_0": [
+   0,
+   552,
+   24,
+   24
+  ],
+  "walker_7_idle_1": [
+   24,
+   552,
+   24,
+   24
+  ],
+  "walker_7_talk_0": [
+   48,
+   552,
+   24,
+   24
+  ],
+  "walker_7_talk_1": [
+   72,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_down_0": [
+   96,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_down_1": [
+   120,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_down_2": [
+   144,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_down_3": [
+   168,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_up_0": [
+   192,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_up_1": [
+   216,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_up_2": [
+   240,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_up_3": [
+   264,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_right_0": [
+   288,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_right_1": [
+   312,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_right_2": [
+   336,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_right_3": [
+   360,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_left_0": [
+   384,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_left_1": [
+   408,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_left_2": [
+   432,
+   552,
+   24,
+   24
+  ],
+  "walker_7_walk_left_3": [
+   456,
+   552,
+   24,
+   24
+  ],
+  "walker_8_idle_0": [
+   0,
+   576,
+   24,
+   24
+  ],
+  "walker_8_idle_1": [
+   24,
+   576,
+   24,
+   24
+  ],
+  "walker_8_talk_0": [
+   48,
+   576,
+   24,
+   24
+  ],
+  "walker_8_talk_1": [
+   72,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_down_0": [
+   96,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_down_1": [
+   120,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_down_2": [
+   144,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_down_3": [
+   168,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_up_0": [
+   192,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_up_1": [
+   216,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_up_2": [
+   240,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_up_3": [
+   264,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_right_0": [
+   288,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_right_1": [
+   312,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_right_2": [
+   336,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_right_3": [
+   360,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_left_0": [
+   384,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_left_1": [
+   408,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_left_2": [
+   432,
+   576,
+   24,
+   24
+  ],
+  "walker_8_walk_left_3": [
+   456,
+   576,
+   24,
+   24
+  ],
+  "dremo_idle_0": [
+   0,
+   600,
+   24,
+   24
+  ],
+  "dremo_idle_1": [
+   24,
+   600,
+   24,
+   24
+  ],
+  "dremo_blink_0": [
+   48,
+   600,
+   24,
+   24
+  ],
+  "dremo_talk_0": [
+   72,
+   600,
+   24,
+   24
+  ],
+  "dremo_talk_1": [
+   96,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_down_0": [
+   120,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_down_1": [
+   144,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_down_2": [
+   168,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_down_3": [
+   192,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_up_0": [
+   216,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_up_1": [
+   240,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_up_2": [
+   264,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_up_3": [
+   288,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_right_0": [
+   312,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_right_1": [
+   336,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_right_2": [
+   360,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_right_3": [
+   384,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_left_0": [
+   408,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_left_1": [
+   432,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_left_2": [
+   456,
+   600,
+   24,
+   24
+  ],
+  "dremo_walk_left_3": [
+   480,
+   600,
+   24,
+   24
+  ],
+  "dremo_shrug_0": [
+   504,
+   600,
+   24,
+   24
+  ],
+  "dremo_shrug_1": [
+   528,
+   600,
+   24,
+   24
+  ],
+  "vernon_idle_0": [
+   0,
+   624,
+   24,
+   24
+  ],
+  "vernon_idle_1": [
+   24,
+   624,
+   24,
+   24
+  ],
+  "vernon_blink_0": [
+   48,
+   624,
+   24,
+   24
+  ],
+  "vernon_talk_0": [
+   72,
+   624,
+   24,
+   24
+  ],
+  "vernon_talk_1": [
+   96,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_down_0": [
+   120,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_down_1": [
+   144,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_down_2": [
+   168,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_down_3": [
+   192,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_up_0": [
+   216,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_up_1": [
+   240,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_up_2": [
+   264,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_up_3": [
+   288,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_right_0": [
+   312,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_right_1": [
+   336,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_right_2": [
+   360,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_right_3": [
+   384,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_left_0": [
+   408,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_left_1": [
+   432,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_left_2": [
+   456,
+   624,
+   24,
+   24
+  ],
+  "vernon_walk_left_3": [
+   480,
+   624,
+   24,
+   24
+  ],
+  "vernon_texting_0": [
+   504,
+   624,
+   24,
+   24
+  ],
+  "vernon_texting_1": [
+   528,
+   624,
+   24,
+   24
+  ],
+  "joy_idle_0": [
+   0,
+   648,
+   24,
+   24
+  ],
+  "joy_idle_1": [
+   24,
+   648,
+   24,
+   24
+  ],
+  "joy_blink_0": [
+   48,
+   648,
+   24,
+   24
+  ],
+  "joy_talk_0": [
+   72,
+   648,
+   24,
+   24
+  ],
+  "joy_talk_1": [
+   96,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_down_0": [
+   120,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_down_1": [
+   144,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_down_2": [
+   168,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_down_3": [
+   192,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_up_0": [
+   216,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_up_1": [
+   240,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_up_2": [
+   264,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_up_3": [
+   288,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_right_0": [
+   312,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_right_1": [
+   336,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_right_2": [
+   360,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_right_3": [
+   384,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_left_0": [
+   408,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_left_1": [
+   432,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_left_2": [
+   456,
+   648,
+   24,
+   24
+  ],
+  "joy_walk_left_3": [
+   480,
+   648,
+   24,
+   24
+  ],
+  "joy_sip_0": [
+   504,
+   648,
+   24,
+   24
+  ],
+  "joy_sip_1": [
+   528,
+   648,
+   24,
+   24
+  ],
+  "linda_idle_0": [
+   0,
+   672,
+   24,
+   24
+  ],
+  "linda_idle_1": [
+   24,
+   672,
+   24,
+   24
+  ],
+  "linda_blink_0": [
+   48,
+   672,
+   24,
+   24
+  ],
+  "linda_talk_0": [
+   72,
+   672,
+   24,
+   24
+  ],
+  "linda_talk_1": [
+   96,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_down_0": [
+   120,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_down_1": [
+   144,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_down_2": [
+   168,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_down_3": [
+   192,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_up_0": [
+   216,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_up_1": [
+   240,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_up_2": [
+   264,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_up_3": [
+   288,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_right_0": [
+   312,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_right_1": [
+   336,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_right_2": [
+   360,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_right_3": [
+   384,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_left_0": [
+   408,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_left_1": [
+   432,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_left_2": [
+   456,
+   672,
+   24,
+   24
+  ],
+  "linda_walk_left_3": [
+   480,
+   672,
+   24,
+   24
+  ],
+  "linda_forms_0": [
+   504,
+   672,
+   24,
+   24
+  ],
+  "linda_forms_1": [
+   528,
+   672,
+   24,
+   24
+  ],
+  "lowell_idle_0": [
+   0,
+   696,
+   24,
+   24
+  ],
+  "lowell_idle_1": [
+   24,
+   696,
+   24,
+   24
+  ],
+  "lowell_blink_0": [
+   48,
+   696,
+   24,
+   24
+  ],
+  "lowell_talk_0": [
+   72,
+   696,
+   24,
+   24
+  ],
+  "lowell_talk_1": [
+   96,
+   696,
+   24,
+   24
+  ],
+  "lowell_talk_2": [
+   120,
+   696,
+   24,
+   24
+  ],
+  "lowell_talk_3": [
+   144,
+   696,
+   24,
+   24
+  ],
+  "lowell_point_right_0": [
+   168,
+   696,
+   24,
+   24
+  ]
+ },
+ "anims": {
+  "bob_idle": {
+   "frames": [
+    "bob_idle_0",
+    "bob_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bob_blink": {
+   "frames": [
+    "bob_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "bob_talk": {
+   "frames": [
+    "bob_talk_0",
+    "bob_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bob_walk_down": {
+   "frames": [
+    "bob_walk_down_0",
+    "bob_walk_down_1",
+    "bob_walk_down_2",
+    "bob_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bob_walk_up": {
+   "frames": [
+    "bob_walk_up_0",
+    "bob_walk_up_1",
+    "bob_walk_up_2",
+    "bob_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bob_walk_right": {
+   "frames": [
+    "bob_walk_right_0",
+    "bob_walk_right_1",
+    "bob_walk_right_2",
+    "bob_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bob_walk_left": {
+   "frames": [
+    "bob_walk_left_0",
+    "bob_walk_left_1",
+    "bob_walk_left_2",
+    "bob_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bob_scratch": {
+   "frames": [
+    "bob_scratch_0",
+    "bob_scratch_1",
+    "bob_scratch_2"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "steve_idle": {
+   "frames": [
+    "steve_idle_0",
+    "steve_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "steve_blink": {
+   "frames": [
+    "steve_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "steve_talk": {
+   "frames": [
+    "steve_talk_0",
+    "steve_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "steve_walk_down": {
+   "frames": [
+    "steve_walk_down_0",
+    "steve_walk_down_1",
+    "steve_walk_down_2",
+    "steve_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "steve_walk_up": {
+   "frames": [
+    "steve_walk_up_0",
+    "steve_walk_up_1",
+    "steve_walk_up_2",
+    "steve_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "steve_walk_right": {
+   "frames": [
+    "steve_walk_right_0",
+    "steve_walk_right_1",
+    "steve_walk_right_2",
+    "steve_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "steve_walk_left": {
+   "frames": [
+    "steve_walk_left_0",
+    "steve_walk_left_1",
+    "steve_walk_left_2",
+    "steve_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "steve_towel": {
+   "frames": [
+    "steve_towel_0",
+    "steve_towel_1",
+    "steve_towel_2"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "pete_idle": {
+   "frames": [
+    "pete_idle_0",
+    "pete_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "pete_blink": {
+   "frames": [
+    "pete_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "pete_talk": {
+   "frames": [
+    "pete_talk_0",
+    "pete_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "pete_walk_down": {
+   "frames": [
+    "pete_walk_down_0",
+    "pete_walk_down_1",
+    "pete_walk_down_2",
+    "pete_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "pete_walk_up": {
+   "frames": [
+    "pete_walk_up_0",
+    "pete_walk_up_1",
+    "pete_walk_up_2",
+    "pete_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "pete_walk_right": {
+   "frames": [
+    "pete_walk_right_0",
+    "pete_walk_right_1",
+    "pete_walk_right_2",
+    "pete_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "pete_walk_left": {
+   "frames": [
+    "pete_walk_left_0",
+    "pete_walk_left_1",
+    "pete_walk_left_2",
+    "pete_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "pete_clipboard": {
+   "frames": [
+    "pete_clipboard_0",
+    "pete_clipboard_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "hal_idle": {
+   "frames": [
+    "hal_idle_0",
+    "hal_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "hal_blink": {
+   "frames": [
+    "hal_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "hal_talk": {
+   "frames": [
+    "hal_talk_0",
+    "hal_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hal_walk_down": {
+   "frames": [
+    "hal_walk_down_0",
+    "hal_walk_down_1",
+    "hal_walk_down_2",
+    "hal_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hal_walk_up": {
+   "frames": [
+    "hal_walk_up_0",
+    "hal_walk_up_1",
+    "hal_walk_up_2",
+    "hal_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hal_walk_right": {
+   "frames": [
+    "hal_walk_right_0",
+    "hal_walk_right_1",
+    "hal_walk_right_2",
+    "hal_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hal_walk_left": {
+   "frames": [
+    "hal_walk_left_0",
+    "hal_walk_left_1",
+    "hal_walk_left_2",
+    "hal_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hal_flip": {
+   "frames": [
+    "hal_flip_0",
+    "hal_flip_1",
+    "hal_flip_2"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "inez_idle": {
+   "frames": [
+    "inez_idle_0",
+    "inez_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "inez_blink": {
+   "frames": [
+    "inez_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "inez_talk": {
+   "frames": [
+    "inez_talk_0",
+    "inez_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "inez_walk_down": {
+   "frames": [
+    "inez_walk_down_0",
+    "inez_walk_down_1",
+    "inez_walk_down_2",
+    "inez_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "inez_walk_up": {
+   "frames": [
+    "inez_walk_up_0",
+    "inez_walk_up_1",
+    "inez_walk_up_2",
+    "inez_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "inez_walk_right": {
+   "frames": [
+    "inez_walk_right_0",
+    "inez_walk_right_1",
+    "inez_walk_right_2",
+    "inez_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "inez_walk_left": {
+   "frames": [
+    "inez_walk_left_0",
+    "inez_walk_left_1",
+    "inez_walk_left_2",
+    "inez_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "inez_voice_note": {
+   "frames": [
+    "inez_voice_note_0",
+    "inez_voice_note_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "hyunwoo_idle": {
+   "frames": [
+    "hyunwoo_idle_0",
+    "hyunwoo_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "hyunwoo_blink": {
+   "frames": [
+    "hyunwoo_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "hyunwoo_talk": {
+   "frames": [
+    "hyunwoo_talk_0",
+    "hyunwoo_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hyunwoo_walk_down": {
+   "frames": [
+    "hyunwoo_walk_down_0",
+    "hyunwoo_walk_down_1",
+    "hyunwoo_walk_down_2",
+    "hyunwoo_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hyunwoo_walk_up": {
+   "frames": [
+    "hyunwoo_walk_up_0",
+    "hyunwoo_walk_up_1",
+    "hyunwoo_walk_up_2",
+    "hyunwoo_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hyunwoo_walk_right": {
+   "frames": [
+    "hyunwoo_walk_right_0",
+    "hyunwoo_walk_right_1",
+    "hyunwoo_walk_right_2",
+    "hyunwoo_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hyunwoo_walk_left": {
+   "frames": [
+    "hyunwoo_walk_left_0",
+    "hyunwoo_walk_left_1",
+    "hyunwoo_walk_left_2",
+    "hyunwoo_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hyunwoo_mug": {
+   "frames": [
+    "hyunwoo_mug_0",
+    "hyunwoo_mug_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "vinny_idle": {
+   "frames": [
+    "vinny_idle_0",
+    "vinny_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "vinny_blink": {
+   "frames": [
+    "vinny_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "vinny_talk": {
+   "frames": [
+    "vinny_talk_0",
+    "vinny_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vinny_walk_down": {
+   "frames": [
+    "vinny_walk_down_0",
+    "vinny_walk_down_1",
+    "vinny_walk_down_2",
+    "vinny_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vinny_walk_up": {
+   "frames": [
+    "vinny_walk_up_0",
+    "vinny_walk_up_1",
+    "vinny_walk_up_2",
+    "vinny_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vinny_walk_right": {
+   "frames": [
+    "vinny_walk_right_0",
+    "vinny_walk_right_1",
+    "vinny_walk_right_2",
+    "vinny_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vinny_walk_left": {
+   "frames": [
+    "vinny_walk_left_0",
+    "vinny_walk_left_1",
+    "vinny_walk_left_2",
+    "vinny_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vinny_loupe": {
+   "frames": [
+    "vinny_loupe_0",
+    "vinny_loupe_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "rosa_idle": {
+   "frames": [
+    "rosa_idle_0",
+    "rosa_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "rosa_blink": {
+   "frames": [
+    "rosa_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "rosa_talk": {
+   "frames": [
+    "rosa_talk_0",
+    "rosa_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "rosa_walk_down": {
+   "frames": [
+    "rosa_walk_down_0",
+    "rosa_walk_down_1",
+    "rosa_walk_down_2",
+    "rosa_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "rosa_walk_up": {
+   "frames": [
+    "rosa_walk_up_0",
+    "rosa_walk_up_1",
+    "rosa_walk_up_2",
+    "rosa_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "rosa_walk_right": {
+   "frames": [
+    "rosa_walk_right_0",
+    "rosa_walk_right_1",
+    "rosa_walk_right_2",
+    "rosa_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "rosa_walk_left": {
+   "frames": [
+    "rosa_walk_left_0",
+    "rosa_walk_left_1",
+    "rosa_walk_left_2",
+    "rosa_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "rosa_polish_glass": {
+   "frames": [
+    "rosa_polish_glass_0",
+    "rosa_polish_glass_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "earlene_idle": {
+   "frames": [
+    "earlene_idle_0",
+    "earlene_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "earlene_blink": {
+   "frames": [
+    "earlene_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "earlene_talk": {
+   "frames": [
+    "earlene_talk_0",
+    "earlene_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "earlene_walk_down": {
+   "frames": [
+    "earlene_walk_down_0",
+    "earlene_walk_down_1",
+    "earlene_walk_down_2",
+    "earlene_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "earlene_walk_up": {
+   "frames": [
+    "earlene_walk_up_0",
+    "earlene_walk_up_1",
+    "earlene_walk_up_2",
+    "earlene_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "earlene_walk_right": {
+   "frames": [
+    "earlene_walk_right_0",
+    "earlene_walk_right_1",
+    "earlene_walk_right_2",
+    "earlene_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "earlene_walk_left": {
+   "frames": [
+    "earlene_walk_left_0",
+    "earlene_walk_left_1",
+    "earlene_walk_left_2",
+    "earlene_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "earlene_cb_radio": {
+   "frames": [
+    "earlene_cb_radio_0",
+    "earlene_cb_radio_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "darius_idle": {
+   "frames": [
+    "darius_idle_0",
+    "darius_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "darius_blink": {
+   "frames": [
+    "darius_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "darius_talk": {
+   "frames": [
+    "darius_talk_0",
+    "darius_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "darius_walk_down": {
+   "frames": [
+    "darius_walk_down_0",
+    "darius_walk_down_1",
+    "darius_walk_down_2",
+    "darius_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "darius_walk_up": {
+   "frames": [
+    "darius_walk_up_0",
+    "darius_walk_up_1",
+    "darius_walk_up_2",
+    "darius_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "darius_walk_right": {
+   "frames": [
+    "darius_walk_right_0",
+    "darius_walk_right_1",
+    "darius_walk_right_2",
+    "darius_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "darius_walk_left": {
+   "frames": [
+    "darius_walk_left_0",
+    "darius_walk_left_1",
+    "darius_walk_left_2",
+    "darius_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "darius_snip": {
+   "frames": [
+    "darius_snip_0",
+    "darius_snip_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "bettina_idle": {
+   "frames": [
+    "bettina_idle_0",
+    "bettina_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bettina_blink": {
+   "frames": [
+    "bettina_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "bettina_talk": {
+   "frames": [
+    "bettina_talk_0",
+    "bettina_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bettina_walk_down": {
+   "frames": [
+    "bettina_walk_down_0",
+    "bettina_walk_down_1",
+    "bettina_walk_down_2",
+    "bettina_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bettina_walk_up": {
+   "frames": [
+    "bettina_walk_up_0",
+    "bettina_walk_up_1",
+    "bettina_walk_up_2",
+    "bettina_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bettina_walk_right": {
+   "frames": [
+    "bettina_walk_right_0",
+    "bettina_walk_right_1",
+    "bettina_walk_right_2",
+    "bettina_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bettina_walk_left": {
+   "frames": [
+    "bettina_walk_left_0",
+    "bettina_walk_left_1",
+    "bettina_walk_left_2",
+    "bettina_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bettina_loaf": {
+   "frames": [
+    "bettina_loaf_0",
+    "bettina_loaf_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "marge_idle": {
+   "frames": [
+    "marge_idle_0",
+    "marge_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "marge_blink": {
+   "frames": [
+    "marge_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "marge_talk": {
+   "frames": [
+    "marge_talk_0",
+    "marge_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "marge_walk_down": {
+   "frames": [
+    "marge_walk_down_0",
+    "marge_walk_down_1",
+    "marge_walk_down_2",
+    "marge_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "marge_walk_up": {
+   "frames": [
+    "marge_walk_up_0",
+    "marge_walk_up_1",
+    "marge_walk_up_2",
+    "marge_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "marge_walk_right": {
+   "frames": [
+    "marge_walk_right_0",
+    "marge_walk_right_1",
+    "marge_walk_right_2",
+    "marge_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "marge_walk_left": {
+   "frames": [
+    "marge_walk_left_0",
+    "marge_walk_left_1",
+    "marge_walk_left_2",
+    "marge_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "marge_ledger": {
+   "frames": [
+    "marge_ledger_0",
+    "marge_ledger_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "wendell_idle": {
+   "frames": [
+    "wendell_idle_0",
+    "wendell_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "wendell_blink": {
+   "frames": [
+    "wendell_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "wendell_talk": {
+   "frames": [
+    "wendell_talk_0",
+    "wendell_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "wendell_walk_down": {
+   "frames": [
+    "wendell_walk_down_0",
+    "wendell_walk_down_1",
+    "wendell_walk_down_2",
+    "wendell_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "wendell_walk_up": {
+   "frames": [
+    "wendell_walk_up_0",
+    "wendell_walk_up_1",
+    "wendell_walk_up_2",
+    "wendell_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "wendell_walk_right": {
+   "frames": [
+    "wendell_walk_right_0",
+    "wendell_walk_right_1",
+    "wendell_walk_right_2",
+    "wendell_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "wendell_walk_left": {
+   "frames": [
+    "wendell_walk_left_0",
+    "wendell_walk_left_1",
+    "wendell_walk_left_2",
+    "wendell_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "wendell_shrug": {
+   "frames": [
+    "wendell_shrug_0",
+    "wendell_shrug_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lolly_idle": {
+   "frames": [
+    "lolly_idle_0",
+    "lolly_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lolly_blink": {
+   "frames": [
+    "lolly_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lolly_talk": {
+   "frames": [
+    "lolly_talk_0",
+    "lolly_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lolly_walk_down": {
+   "frames": [
+    "lolly_walk_down_0",
+    "lolly_walk_down_1",
+    "lolly_walk_down_2",
+    "lolly_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lolly_walk_up": {
+   "frames": [
+    "lolly_walk_up_0",
+    "lolly_walk_up_1",
+    "lolly_walk_up_2",
+    "lolly_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lolly_walk_right": {
+   "frames": [
+    "lolly_walk_right_0",
+    "lolly_walk_right_1",
+    "lolly_walk_right_2",
+    "lolly_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lolly_walk_left": {
+   "frames": [
+    "lolly_walk_left_0",
+    "lolly_walk_left_1",
+    "lolly_walk_left_2",
+    "lolly_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lolly_toaster": {
+   "frames": [
+    "lolly_toaster_0",
+    "lolly_toaster_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "santiago_idle": {
+   "frames": [
+    "santiago_idle_0",
+    "santiago_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "santiago_blink": {
+   "frames": [
+    "santiago_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "santiago_talk": {
+   "frames": [
+    "santiago_talk_0",
+    "santiago_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "santiago_walk_down": {
+   "frames": [
+    "santiago_walk_down_0",
+    "santiago_walk_down_1",
+    "santiago_walk_down_2",
+    "santiago_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "santiago_walk_up": {
+   "frames": [
+    "santiago_walk_up_0",
+    "santiago_walk_up_1",
+    "santiago_walk_up_2",
+    "santiago_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "santiago_walk_right": {
+   "frames": [
+    "santiago_walk_right_0",
+    "santiago_walk_right_1",
+    "santiago_walk_right_2",
+    "santiago_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "santiago_walk_left": {
+   "frames": [
+    "santiago_walk_left_0",
+    "santiago_walk_left_1",
+    "santiago_walk_left_2",
+    "santiago_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "santiago_tongs": {
+   "frames": [
+    "santiago_tongs_0",
+    "santiago_tongs_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "doyle_idle": {
+   "frames": [
+    "doyle_idle_0",
+    "doyle_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "doyle_blink": {
+   "frames": [
+    "doyle_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "doyle_talk": {
+   "frames": [
+    "doyle_talk_0",
+    "doyle_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "doyle_walk_down": {
+   "frames": [
+    "doyle_walk_down_0",
+    "doyle_walk_down_1",
+    "doyle_walk_down_2",
+    "doyle_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "doyle_walk_up": {
+   "frames": [
+    "doyle_walk_up_0",
+    "doyle_walk_up_1",
+    "doyle_walk_up_2",
+    "doyle_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "doyle_walk_right": {
+   "frames": [
+    "doyle_walk_right_0",
+    "doyle_walk_right_1",
+    "doyle_walk_right_2",
+    "doyle_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "doyle_walk_left": {
+   "frames": [
+    "doyle_walk_left_0",
+    "doyle_walk_left_1",
+    "doyle_walk_left_2",
+    "doyle_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "doyle_sip": {
+   "frames": [
+    "doyle_sip_0",
+    "doyle_sip_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "grandma_idle": {
+   "frames": [
+    "grandma_idle_0",
+    "grandma_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "grandma_blink": {
+   "frames": [
+    "grandma_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "grandma_talk": {
+   "frames": [
+    "grandma_talk_0",
+    "grandma_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "grandma_walk_down": {
+   "frames": [
+    "grandma_walk_down_0",
+    "grandma_walk_down_1",
+    "grandma_walk_down_2",
+    "grandma_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "grandma_walk_up": {
+   "frames": [
+    "grandma_walk_up_0",
+    "grandma_walk_up_1",
+    "grandma_walk_up_2",
+    "grandma_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "grandma_walk_right": {
+   "frames": [
+    "grandma_walk_right_0",
+    "grandma_walk_right_1",
+    "grandma_walk_right_2",
+    "grandma_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "grandma_walk_left": {
+   "frames": [
+    "grandma_walk_left_0",
+    "grandma_walk_left_1",
+    "grandma_walk_left_2",
+    "grandma_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "grandma_texting": {
+   "frames": [
+    "grandma_texting_0",
+    "grandma_texting_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "walker_1_idle": {
+   "frames": [
+    "walker_1_idle_0",
+    "walker_1_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_1_talk": {
+   "frames": [
+    "walker_1_talk_0",
+    "walker_1_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_1_walk_down": {
+   "frames": [
+    "walker_1_walk_down_0",
+    "walker_1_walk_down_1",
+    "walker_1_walk_down_2",
+    "walker_1_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_1_walk_up": {
+   "frames": [
+    "walker_1_walk_up_0",
+    "walker_1_walk_up_1",
+    "walker_1_walk_up_2",
+    "walker_1_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_1_walk_right": {
+   "frames": [
+    "walker_1_walk_right_0",
+    "walker_1_walk_right_1",
+    "walker_1_walk_right_2",
+    "walker_1_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_1_walk_left": {
+   "frames": [
+    "walker_1_walk_left_0",
+    "walker_1_walk_left_1",
+    "walker_1_walk_left_2",
+    "walker_1_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_2_idle": {
+   "frames": [
+    "walker_2_idle_0",
+    "walker_2_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_2_talk": {
+   "frames": [
+    "walker_2_talk_0",
+    "walker_2_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_2_walk_down": {
+   "frames": [
+    "walker_2_walk_down_0",
+    "walker_2_walk_down_1",
+    "walker_2_walk_down_2",
+    "walker_2_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_2_walk_up": {
+   "frames": [
+    "walker_2_walk_up_0",
+    "walker_2_walk_up_1",
+    "walker_2_walk_up_2",
+    "walker_2_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_2_walk_right": {
+   "frames": [
+    "walker_2_walk_right_0",
+    "walker_2_walk_right_1",
+    "walker_2_walk_right_2",
+    "walker_2_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_2_walk_left": {
+   "frames": [
+    "walker_2_walk_left_0",
+    "walker_2_walk_left_1",
+    "walker_2_walk_left_2",
+    "walker_2_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_3_idle": {
+   "frames": [
+    "walker_3_idle_0",
+    "walker_3_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_3_talk": {
+   "frames": [
+    "walker_3_talk_0",
+    "walker_3_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_3_walk_down": {
+   "frames": [
+    "walker_3_walk_down_0",
+    "walker_3_walk_down_1",
+    "walker_3_walk_down_2",
+    "walker_3_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_3_walk_up": {
+   "frames": [
+    "walker_3_walk_up_0",
+    "walker_3_walk_up_1",
+    "walker_3_walk_up_2",
+    "walker_3_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_3_walk_right": {
+   "frames": [
+    "walker_3_walk_right_0",
+    "walker_3_walk_right_1",
+    "walker_3_walk_right_2",
+    "walker_3_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_3_walk_left": {
+   "frames": [
+    "walker_3_walk_left_0",
+    "walker_3_walk_left_1",
+    "walker_3_walk_left_2",
+    "walker_3_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_4_idle": {
+   "frames": [
+    "walker_4_idle_0",
+    "walker_4_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_4_talk": {
+   "frames": [
+    "walker_4_talk_0",
+    "walker_4_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_4_walk_down": {
+   "frames": [
+    "walker_4_walk_down_0",
+    "walker_4_walk_down_1",
+    "walker_4_walk_down_2",
+    "walker_4_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_4_walk_up": {
+   "frames": [
+    "walker_4_walk_up_0",
+    "walker_4_walk_up_1",
+    "walker_4_walk_up_2",
+    "walker_4_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_4_walk_right": {
+   "frames": [
+    "walker_4_walk_right_0",
+    "walker_4_walk_right_1",
+    "walker_4_walk_right_2",
+    "walker_4_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_4_walk_left": {
+   "frames": [
+    "walker_4_walk_left_0",
+    "walker_4_walk_left_1",
+    "walker_4_walk_left_2",
+    "walker_4_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_5_idle": {
+   "frames": [
+    "walker_5_idle_0",
+    "walker_5_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_5_talk": {
+   "frames": [
+    "walker_5_talk_0",
+    "walker_5_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_5_walk_down": {
+   "frames": [
+    "walker_5_walk_down_0",
+    "walker_5_walk_down_1",
+    "walker_5_walk_down_2",
+    "walker_5_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_5_walk_up": {
+   "frames": [
+    "walker_5_walk_up_0",
+    "walker_5_walk_up_1",
+    "walker_5_walk_up_2",
+    "walker_5_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_5_walk_right": {
+   "frames": [
+    "walker_5_walk_right_0",
+    "walker_5_walk_right_1",
+    "walker_5_walk_right_2",
+    "walker_5_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_5_walk_left": {
+   "frames": [
+    "walker_5_walk_left_0",
+    "walker_5_walk_left_1",
+    "walker_5_walk_left_2",
+    "walker_5_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_6_idle": {
+   "frames": [
+    "walker_6_idle_0",
+    "walker_6_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_6_talk": {
+   "frames": [
+    "walker_6_talk_0",
+    "walker_6_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_6_walk_down": {
+   "frames": [
+    "walker_6_walk_down_0",
+    "walker_6_walk_down_1",
+    "walker_6_walk_down_2",
+    "walker_6_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_6_walk_up": {
+   "frames": [
+    "walker_6_walk_up_0",
+    "walker_6_walk_up_1",
+    "walker_6_walk_up_2",
+    "walker_6_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_6_walk_right": {
+   "frames": [
+    "walker_6_walk_right_0",
+    "walker_6_walk_right_1",
+    "walker_6_walk_right_2",
+    "walker_6_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_6_walk_left": {
+   "frames": [
+    "walker_6_walk_left_0",
+    "walker_6_walk_left_1",
+    "walker_6_walk_left_2",
+    "walker_6_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_7_idle": {
+   "frames": [
+    "walker_7_idle_0",
+    "walker_7_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_7_talk": {
+   "frames": [
+    "walker_7_talk_0",
+    "walker_7_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_7_walk_down": {
+   "frames": [
+    "walker_7_walk_down_0",
+    "walker_7_walk_down_1",
+    "walker_7_walk_down_2",
+    "walker_7_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_7_walk_up": {
+   "frames": [
+    "walker_7_walk_up_0",
+    "walker_7_walk_up_1",
+    "walker_7_walk_up_2",
+    "walker_7_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_7_walk_right": {
+   "frames": [
+    "walker_7_walk_right_0",
+    "walker_7_walk_right_1",
+    "walker_7_walk_right_2",
+    "walker_7_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_7_walk_left": {
+   "frames": [
+    "walker_7_walk_left_0",
+    "walker_7_walk_left_1",
+    "walker_7_walk_left_2",
+    "walker_7_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_8_idle": {
+   "frames": [
+    "walker_8_idle_0",
+    "walker_8_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "walker_8_talk": {
+   "frames": [
+    "walker_8_talk_0",
+    "walker_8_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_8_walk_down": {
+   "frames": [
+    "walker_8_walk_down_0",
+    "walker_8_walk_down_1",
+    "walker_8_walk_down_2",
+    "walker_8_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_8_walk_up": {
+   "frames": [
+    "walker_8_walk_up_0",
+    "walker_8_walk_up_1",
+    "walker_8_walk_up_2",
+    "walker_8_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_8_walk_right": {
+   "frames": [
+    "walker_8_walk_right_0",
+    "walker_8_walk_right_1",
+    "walker_8_walk_right_2",
+    "walker_8_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "walker_8_walk_left": {
+   "frames": [
+    "walker_8_walk_left_0",
+    "walker_8_walk_left_1",
+    "walker_8_walk_left_2",
+    "walker_8_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_idle": {
+   "frames": [
+    "dremo_idle_0",
+    "dremo_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dremo_blink": {
+   "frames": [
+    "dremo_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dremo_talk": {
+   "frames": [
+    "dremo_talk_0",
+    "dremo_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_walk_down": {
+   "frames": [
+    "dremo_walk_down_0",
+    "dremo_walk_down_1",
+    "dremo_walk_down_2",
+    "dremo_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_walk_up": {
+   "frames": [
+    "dremo_walk_up_0",
+    "dremo_walk_up_1",
+    "dremo_walk_up_2",
+    "dremo_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_walk_right": {
+   "frames": [
+    "dremo_walk_right_0",
+    "dremo_walk_right_1",
+    "dremo_walk_right_2",
+    "dremo_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_walk_left": {
+   "frames": [
+    "dremo_walk_left_0",
+    "dremo_walk_left_1",
+    "dremo_walk_left_2",
+    "dremo_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dremo_shrug": {
+   "frames": [
+    "dremo_shrug_0",
+    "dremo_shrug_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "vernon_idle": {
+   "frames": [
+    "vernon_idle_0",
+    "vernon_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "vernon_blink": {
+   "frames": [
+    "vernon_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "vernon_talk": {
+   "frames": [
+    "vernon_talk_0",
+    "vernon_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vernon_walk_down": {
+   "frames": [
+    "vernon_walk_down_0",
+    "vernon_walk_down_1",
+    "vernon_walk_down_2",
+    "vernon_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vernon_walk_up": {
+   "frames": [
+    "vernon_walk_up_0",
+    "vernon_walk_up_1",
+    "vernon_walk_up_2",
+    "vernon_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vernon_walk_right": {
+   "frames": [
+    "vernon_walk_right_0",
+    "vernon_walk_right_1",
+    "vernon_walk_right_2",
+    "vernon_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vernon_walk_left": {
+   "frames": [
+    "vernon_walk_left_0",
+    "vernon_walk_left_1",
+    "vernon_walk_left_2",
+    "vernon_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "vernon_texting": {
+   "frames": [
+    "vernon_texting_0",
+    "vernon_texting_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "joy_idle": {
+   "frames": [
+    "joy_idle_0",
+    "joy_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "joy_blink": {
+   "frames": [
+    "joy_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "joy_talk": {
+   "frames": [
+    "joy_talk_0",
+    "joy_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "joy_walk_down": {
+   "frames": [
+    "joy_walk_down_0",
+    "joy_walk_down_1",
+    "joy_walk_down_2",
+    "joy_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "joy_walk_up": {
+   "frames": [
+    "joy_walk_up_0",
+    "joy_walk_up_1",
+    "joy_walk_up_2",
+    "joy_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "joy_walk_right": {
+   "frames": [
+    "joy_walk_right_0",
+    "joy_walk_right_1",
+    "joy_walk_right_2",
+    "joy_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "joy_walk_left": {
+   "frames": [
+    "joy_walk_left_0",
+    "joy_walk_left_1",
+    "joy_walk_left_2",
+    "joy_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "joy_sip": {
+   "frames": [
+    "joy_sip_0",
+    "joy_sip_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "linda_idle": {
+   "frames": [
+    "linda_idle_0",
+    "linda_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "linda_blink": {
+   "frames": [
+    "linda_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "linda_talk": {
+   "frames": [
+    "linda_talk_0",
+    "linda_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "linda_walk_down": {
+   "frames": [
+    "linda_walk_down_0",
+    "linda_walk_down_1",
+    "linda_walk_down_2",
+    "linda_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "linda_walk_up": {
+   "frames": [
+    "linda_walk_up_0",
+    "linda_walk_up_1",
+    "linda_walk_up_2",
+    "linda_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "linda_walk_right": {
+   "frames": [
+    "linda_walk_right_0",
+    "linda_walk_right_1",
+    "linda_walk_right_2",
+    "linda_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "linda_walk_left": {
+   "frames": [
+    "linda_walk_left_0",
+    "linda_walk_left_1",
+    "linda_walk_left_2",
+    "linda_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "linda_forms": {
+   "frames": [
+    "linda_forms_0",
+    "linda_forms_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lowell_idle": {
+   "frames": [
+    "lowell_idle_0",
+    "lowell_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lowell_blink": {
+   "frames": [
+    "lowell_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lowell_talk": {
+   "frames": [
+    "lowell_talk_0",
+    "lowell_talk_1",
+    "lowell_talk_2",
+    "lowell_talk_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "lowell_point_right": {
+   "frames": [
+    "lowell_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  }
+ },
+ "notes": {
+  "walk_left": "mirror copies of the right-facing frames, already flipped for you",
+  "talk": "frame 0 mouth shut, frame 1 open; loop while the bubble is up",
+  "signature": "one move each for the named people (see cast); loops at 4 fps, play it 1-3 times then go back to idle",
+  "passers-by": "walker_1..8 have idle, talk and walking only. Dogs, the sandwich, the cane, the float, the briefcase and the purse are part of the frames",
+  "props past the body": "Hal's pancake, Bettina's baguette and Lolly's hat poke above the head; nothing leaves the 24x24 frame",
+  "lowell": "Lowell has idle, blink, talk (4 frames: shut, open, a little hand, open) and point_right only; he stays at the shelter. His face is frame x 6-17, y 5-13"
+ },
+ "cast": {
+  "bob": {
+   "name": "Budget Bob",
+   "about": "contractor: cheap, fast, rough. Mullet, stubble, flannel, tape measure",
+   "walker": false,
+   "signature": "scratch"
+  },
+  "steve": {
+   "name": "Standard Steve",
+   "about": "contractor: tidy, on schedule. White hard hat, pressed polo, a perfect little towel",
+   "walker": false,
+   "signature": "towel"
+  },
+  "pete": {
+   "name": "Premier Pete",
+   "about": "contractor: the best, and he knows it. Tall quiff, sunglasses, black vest",
+   "walker": false,
+   "signature": "clipboard"
+  },
+  "hal": {
+   "name": "Hal Oduya",
+   "about": "Hal's Diner, 61. Big, gruff, paper diner cap, white shirt, apron",
+   "walker": false,
+   "signature": "flip"
+  },
+  "inez": {
+   "name": "Inez Paredes",
+   "about": "Suds City Laundromat, 50s. Big curls with a grey streak, teal cardigan, voice notes",
+   "walker": false,
+   "signature": "voice_note"
+  },
+  "hyunwoo": {
+   "name": "Hyun-woo Baek",
+   "about": "Baek's Corner Mart, 60s. Neat grey flat-top, glasses, tan vest, one 2009 souvenir mug",
+   "walker": false,
+   "signature": "mug"
+  },
+  "vinny": {
+   "name": "Cousin Vinny",
+   "about": "Vinny's Pawn & Loan. Charcoal fedora, purple suit, gold chain",
+   "walker": false,
+   "signature": "loupe"
+  },
+  "rosa": {
+   "name": "Rosa Kline",
+   "about": "The Last Call, 40s. High maroon ponytail, black band tee",
+   "walker": false,
+   "signature": "polish_glass"
+  },
+  "earlene": {
+   "name": "Earlene Dwyer",
+   "about": "Earlene's Gas & Bait, 70s. Blue trucker cap, white curls, glasses, fishing vest",
+   "walker": false,
+   "signature": "cb_radio"
+  },
+  "darius": {
+   "name": "Darius Haddad",
+   "about": "Shear Gossip, 40s. High-top fade, goatee, black vest, pink tie",
+   "walker": false,
+   "signature": "snip"
+  },
+  "bettina": {
+   "name": "Bettina Fogarty",
+   "about": "Fogarty's Bakery, 50s. Tall puffy baker's hat, floury apron, rosy",
+   "walker": false,
+   "signature": "loaf"
+  },
+  "marge": {
+   "name": "Marge Isley",
+   "about": "Isley's Video. Auburn beehive, cat-eye glasses, ledger of late fees",
+   "walker": false,
+   "signature": "ledger"
+  },
+  "wendell": {
+   "name": "Wendell Isley",
+   "about": "Isley's Video. Bald, long grey beard, cosy sweater, no late fees ever",
+   "walker": false,
+   "signature": "shrug"
+  },
+  "lolly": {
+   "name": "Lolly Pruszynski",
+   "about": "Lolly's Second Chances, 60s. Floppy purple sun hat, beads, long patchwork dress",
+   "walker": false,
+   "signature": "toaster"
+  },
+  "santiago": {
+   "name": "Santiago Quintero",
+   "about": "La Reina del Lote taco truck, 30s. Top-knot, moustache, black tee, green apron",
+   "walker": false,
+   "signature": "tongs"
+  },
+  "doyle": {
+   "name": "Doyle Pickett",
+   "about": "Starlite Motor Inn, 60s. Combover, stubble, bathrobe and slippers, mug",
+   "walker": false,
+   "signature": "sip"
+  },
+  "grandma": {
+   "name": "Grandma",
+   "about": "your grandmother, 1 Oak. White bun, glasses, lavender cardigan, big purse, always texting",
+   "walker": false,
+   "signature": "texting"
+  },
+  "walker_1": {
+   "name": "Jogger",
+   "about": "tall, spiky hair, neon tank, shorts, earbuds",
+   "walker": true,
+   "signature": null
+  },
+  "walker_2": {
+   "name": "Little-dog walker",
+   "about": "long hair, pastel coat, a tiny white dog on a leash",
+   "walker": true,
+   "signature": null
+  },
+  "walker_3": {
+   "name": "Big guy",
+   "about": "broad, green beanie, full beard, tank top",
+   "walker": true,
+   "signature": null
+  },
+  "walker_4": {
+   "name": "Sandwich guy",
+   "about": "curly hair, slim, carries a sub sandwich longer than he is",
+   "walker": true,
+   "signature": null
+  },
+  "walker_5": {
+   "name": "Old man with a cane",
+   "about": "short, newsboy cap, white moustache, cardigan, cane",
+   "walker": true,
+   "signature": null
+  },
+  "walker_6": {
+   "name": "Pool-float lady",
+   "about": "round, sun visor, sunglasses, flamingo pool float round her middle",
+   "walker": true,
+   "signature": null
+  },
+  "walker_7": {
+   "name": "Businesswoman",
+   "about": "tall, sharp bob, grey suit, briefcase",
+   "walker": true,
+   "signature": null
+  },
+  "walker_8": {
+   "name": "Big-dog walker",
+   "about": "afro, orange hoodie, a huge golden dog",
+   "walker": true,
+   "signature": null
+  },
+  "dremo": {
+   "name": "Dremo",
+   "about": "Dremo Construction (not Redmo). Lu Lu's old boss: yellow painter's cap, painty overalls over a tee, worried about a monkey",
+   "walker": false,
+   "signature": "shrug"
+  },
+  "vernon": {
+   "name": "Vernon",
+   "about": "Coralee Haskins's manager. Slicked hair, a loud checked jacket with a lot going on, two phones",
+   "walker": false,
+   "signature": "texting"
+  },
+  "joy": {
+   "name": "Joy",
+   "about": "Nick's wife, from up north. Round, white curls, little glasses, a cranberry coat with white cuffs, rosy cheeks",
+   "walker": false,
+   "signature": "sip"
+  },
+  "linda": {
+   "name": "Linda",
+   "about": "Dave's cousin. Tight dark ponytail, plain grey suit, white shirt, very sensible shoes, doesn't blink a lot",
+   "walker": false,
+   "signature": "forms"
+  },
+  "lowell": {
+   "name": "Lowell Pettibone",
+   "about": "the animal shelter, 66. Sold shoes for years and still dresses for it: white shirt, sleeves rolled, rust sweater vest, yellow tape measure round his neck, round glasses, a little cat hair",
+   "walker": false,
+   "signature": null
+  }
+ }
+}

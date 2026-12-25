@@ -1,0 +1,13560 @@
+{
+ "world": {
+  "w": 1100,
+  "h": 1140
+ },
+ "tile_note": "1 map pixel = 1 game pixel; x,y top-left, w,h footprint (roof to ground line); door = where people walk in (ground line); street_point = where the lot's path meets its sidewalk; windows = [x,y,w,h] of each pane of glass (the same in all four seasons); walks = lines people can walk on: kind 'walk' is a sidewalk, 'court' a parking court, 'lane' an alley or gravel lane, 'path' a park path. Where a 'walk' line crosses a road there is a painted crossing.",
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "map_files": "map_<season>.png",
+ "lots": [
+  {
+   "id": "elm_1",
+   "address": "1 Dogwood St",
+   "x": 201,
+   "y": 221,
+   "w": 39,
+   "h": 31,
+   "door": [
+    221,
+    252
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    221,
+    261
+   ],
+   "facing": "front",
+   "start": "me",
+   "story": "roni",
+   "windows": [
+    [
+     207,
+     241,
+     6,
+     5
+    ],
+    [
+     229,
+     241,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_2",
+   "address": "2 Dogwood St",
+   "x": 244,
+   "y": 212,
+   "w": 27,
+   "h": 40,
+   "door": [
+    264,
+    252
+   ],
+   "type": "rowhouse",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 38000,
+   "rent": 340,
+   "kind": "apartment",
+   "street": "Elm St",
+   "street_point": [
+    264,
+    261
+   ],
+   "facing": "front",
+   "start": "sale",
+   "story": "wreck",
+   "windows": [
+    [
+     250,
+     249,
+     3,
+     2
+    ],
+    [
+     261,
+     226,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "elm_3",
+   "address": "3 Dogwood St",
+   "x": 276,
+   "y": 221,
+   "w": 43,
+   "h": 31,
+   "door": [
+    298,
+    252
+   ],
+   "type": "duplex",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 83000,
+   "rent": 745,
+   "kind": "apartment",
+   "street": "Elm St",
+   "street_point": [
+    298,
+    261
+   ],
+   "facing": "front",
+   "start": "me",
+   "units": 2,
+   "story": "gerald",
+   "windows": [
+    [
+     282,
+     240,
+     6,
+     5
+    ],
+    [
+     308,
+     240,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_4",
+   "address": "4 Dogwood St",
+   "x": 323,
+   "y": 217,
+   "w": 39,
+   "h": 35,
+   "door": [
+    343,
+    252
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 36000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    343,
+    261
+   ],
+   "facing": "front",
+   "start": "today",
+   "story": "today",
+   "windows": [
+    [
+     329,
+     243,
+     4,
+     6
+    ],
+    [
+     334,
+     231,
+     3,
+     2
+    ],
+    [
+     350,
+     231,
+     3,
+     2
+    ],
+    [
+     353,
+     243,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "elm_5",
+   "address": "5 Dogwood St",
+   "x": 367,
+   "y": 221,
+   "w": 41,
+   "h": 31,
+   "door": [
+    403,
+    252
+   ],
+   "type": "splitlevel",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 63000,
+   "rent": 565,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    403,
+    261
+   ],
+   "facing": "front",
+   "start": "me",
+   "story": "dot",
+   "windows": [
+    [
+     390,
+     235,
+     8,
+     4
+    ],
+    [
+     391,
+     245,
+     3,
+     2
+    ],
+    [
+     403,
+     235,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "elm_6",
+   "address": "6 Dogwood St",
+   "x": 412,
+   "y": 229,
+   "w": 45,
+   "h": 23,
+   "door": [
+    436,
+    252
+   ],
+   "type": "ranch",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 55000,
+   "rent": 495,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    436,
+    261
+   ],
+   "facing": "front",
+   "start": "me",
+   "story": "band",
+   "windows": [
+    [
+     418,
+     243,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_11",
+   "address": "11 Dogwood St",
+   "x": 552,
+   "y": 221,
+   "w": 39,
+   "h": 31,
+   "door": [
+    571,
+    252
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    571,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     558,
+     241,
+     6,
+     5
+    ],
+    [
+     580,
+     241,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_7",
+   "address": "7 Dogwood St",
+   "x": 486,
+   "y": 219,
+   "w": 23,
+   "h": 33,
+   "door": [
+    494,
+    252
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    494,
+    261
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": [
+    [
+     496,
+     229,
+     3,
+     3
+    ],
+    [
+     501,
+     238,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "elm_9",
+   "address": "9 Dogwood St",
+   "x": 512,
+   "y": 217,
+   "w": 39,
+   "h": 35,
+   "door": [
+    531,
+    252
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 23000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    531,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     518,
+     243,
+     4,
+     6
+    ],
+    [
+     522,
+     231,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "elm_13",
+   "address": "13 Dogwood St",
+   "x": 594,
+   "y": 219,
+   "w": 23,
+   "h": 33,
+   "door": [
+    609,
+    252
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    609,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     600,
+     238,
+     3,
+     9
+    ],
+    [
+     605,
+     229,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_15",
+   "address": "15 Dogwood St",
+   "x": 618,
+   "y": 221,
+   "w": 39,
+   "h": 31,
+   "door": [
+    637,
+    252
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 28000,
+   "rent": 250,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    637,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     624,
+     241,
+     6,
+     5
+    ],
+    [
+     646,
+     241,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_17",
+   "address": "17 Dogwood St",
+   "x": 660,
+   "y": 219,
+   "w": 23,
+   "h": 33,
+   "door": [
+    668,
+    252
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    668,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     670,
+     229,
+     3,
+     3
+    ],
+    [
+     675,
+     238,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "elm_19",
+   "address": "19 Dogwood St",
+   "x": 684,
+   "y": 217,
+   "w": 39,
+   "h": 35,
+   "door": [
+    704,
+    252
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 36000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    704,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     690,
+     243,
+     4,
+     6
+    ],
+    [
+     695,
+     231,
+     3,
+     2
+    ],
+    [
+     711,
+     231,
+     3,
+     2
+    ],
+    [
+     714,
+     243,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "elm_21",
+   "address": "21 Dogwood St",
+   "x": 726,
+   "y": 219,
+   "w": 23,
+   "h": 33,
+   "door": [
+    741,
+    252
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 1,
+   "baths": 1,
+   "price": 38000,
+   "rent": 340,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    741,
+    261
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     732,
+     238,
+     3,
+     9
+    ],
+    [
+     737,
+     229,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_8",
+   "address": "8 Dogwood St",
+   "x": 200,
+   "y": 284,
+   "w": 39,
+   "h": 31,
+   "door": [
+    219,
+    315
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    225,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     206,
+     304,
+     6,
+     5
+    ],
+    [
+     228,
+     304,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_10",
+   "address": "10 Dogwood St",
+   "x": 242,
+   "y": 284,
+   "w": 23,
+   "h": 33,
+   "door": [
+    257,
+    317
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    247,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     248,
+     303,
+     3,
+     9
+    ],
+    [
+     253,
+     294,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_12",
+   "address": "12 Dogwood St",
+   "x": 268,
+   "y": 284,
+   "w": 39,
+   "h": 35,
+   "door": [
+    288,
+    319
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 52000,
+   "rent": 470,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    281,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     274,
+     310,
+     4,
+     6
+    ],
+    [
+     279,
+     298,
+     3,
+     2
+    ],
+    [
+     295,
+     298,
+     3,
+     2
+    ],
+    [
+     298,
+     310,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "elm_14",
+   "address": "14 Dogwood St",
+   "x": 309,
+   "y": 284,
+   "w": 39,
+   "h": 31,
+   "door": [
+    329,
+    315
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    331,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     315,
+     304,
+     6,
+     5
+    ],
+    [
+     337,
+     304,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_16",
+   "address": "16 Dogwood St",
+   "x": 351,
+   "y": 284,
+   "w": 23,
+   "h": 33,
+   "door": [
+    359,
+    317
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    360,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     361,
+     294,
+     3,
+     3
+    ],
+    [
+     366,
+     303,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "elm_18",
+   "address": "18 Dogwood St",
+   "x": 377,
+   "y": 284,
+   "w": 39,
+   "h": 31,
+   "door": [
+    397,
+    315
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    402,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     383,
+     304,
+     6,
+     5
+    ],
+    [
+     405,
+     304,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_20",
+   "address": "20 Dogwood St",
+   "x": 419,
+   "y": 284,
+   "w": 39,
+   "h": 35,
+   "door": [
+    438,
+    319
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    436,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     425,
+     310,
+     4,
+     6
+    ],
+    [
+     429,
+     298,
+     3,
+     2
+    ],
+    [
+     445,
+     298,
+     3,
+     2
+    ],
+    [
+     449,
+     310,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "elm_22",
+   "address": "22 Dogwood St",
+   "x": 488,
+   "y": 284,
+   "w": 39,
+   "h": 31,
+   "door": [
+    508,
+    315
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    510,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     494,
+     304,
+     6,
+     5
+    ],
+    [
+     516,
+     304,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_24",
+   "address": "24 Dogwood St",
+   "x": 533,
+   "y": 284,
+   "w": 23,
+   "h": 33,
+   "door": [
+    548,
+    317
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    547,
+    278
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     539,
+     303,
+     3,
+     9
+    ],
+    [
+     544,
+     294,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_26",
+   "address": "26 Dogwood St",
+   "x": 561,
+   "y": 284,
+   "w": 39,
+   "h": 35,
+   "door": [
+    580,
+    319
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 36000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    583,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     567,
+     310,
+     4,
+     6
+    ],
+    [
+     571,
+     298,
+     3,
+     2
+    ],
+    [
+     587,
+     298,
+     3,
+     2
+    ],
+    [
+     591,
+     310,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "elm_28",
+   "address": "28 Dogwood St",
+   "x": 606,
+   "y": 284,
+   "w": 23,
+   "h": 33,
+   "door": [
+    621,
+    317
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 13000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    615,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     617,
+     294,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_30",
+   "address": "30 Dogwood St",
+   "x": 635,
+   "y": 284,
+   "w": 39,
+   "h": 31,
+   "door": [
+    654,
+    315
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 28000,
+   "rent": 250,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    660,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     641,
+     304,
+     6,
+     5
+    ],
+    [
+     663,
+     304,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "elm_32",
+   "address": "32 Dogwood St",
+   "x": 679,
+   "y": 284,
+   "w": 23,
+   "h": 33,
+   "door": [
+    694,
+    317
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    696,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     685,
+     303,
+     3,
+     9
+    ],
+    [
+     690,
+     294,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elm_34",
+   "address": "34 Dogwood St",
+   "x": 708,
+   "y": 284,
+   "w": 39,
+   "h": 35,
+   "door": [
+    728,
+    319
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 52000,
+   "rent": 470,
+   "kind": "house",
+   "street": "Elm St",
+   "street_point": [
+    730,
+    278
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     714,
+     310,
+     4,
+     6
+    ],
+    [
+     719,
+     298,
+     3,
+     2
+    ],
+    [
+     735,
+     298,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "depot_2",
+   "address": "2 Depot Rd",
+   "x": 201,
+   "y": 163,
+   "w": 39,
+   "h": 31,
+   "door": [
+    220,
+    194
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    218,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     207,
+     183,
+     6,
+     5
+    ],
+    [
+     229,
+     183,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "depot_4",
+   "address": "4 Depot Rd",
+   "x": 245,
+   "y": 163,
+   "w": 39,
+   "h": 35,
+   "door": [
+    265,
+    198
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    267,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     251,
+     189,
+     4,
+     6
+    ],
+    [
+     256,
+     177,
+     3,
+     2
+    ],
+    [
+     272,
+     177,
+     3,
+     2
+    ],
+    [
+     275,
+     189,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "depot_6",
+   "address": "6 Depot Rd",
+   "x": 289,
+   "y": 163,
+   "w": 23,
+   "h": 33,
+   "door": [
+    304,
+    196
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 1,
+   "baths": 1,
+   "price": 38000,
+   "rent": 340,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    298,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     295,
+     182,
+     3,
+     9
+    ],
+    [
+     300,
+     173,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "depot_8",
+   "address": "8 Depot Rd",
+   "x": 318,
+   "y": 163,
+   "w": 39,
+   "h": 31,
+   "door": [
+    338,
+    194
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 28000,
+   "rent": 250,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    340,
+    157
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     324,
+     183,
+     6,
+     5
+    ],
+    [
+     346,
+     183,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "depot_10",
+   "address": "10 Depot Rd",
+   "x": 362,
+   "y": 163,
+   "w": 23,
+   "h": 33,
+   "door": [
+    370,
+    196
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 13000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    379,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     372,
+     173,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "depot_12",
+   "address": "12 Depot Rd",
+   "x": 390,
+   "y": 163,
+   "w": 39,
+   "h": 35,
+   "door": [
+    410,
+    198
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 36000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    412,
+    157
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     396,
+     189,
+     4,
+     6
+    ],
+    [
+     401,
+     177,
+     3,
+     2
+    ],
+    [
+     417,
+     177,
+     3,
+     2
+    ],
+    [
+     420,
+     189,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "depot_14",
+   "address": "14 Depot Rd",
+   "x": 434,
+   "y": 163,
+   "w": 23,
+   "h": 33,
+   "door": [
+    449,
+    196
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 21000,
+   "rent": 190,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    451,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     440,
+     182,
+     3,
+     9
+    ],
+    [
+     445,
+     173,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "depot_16",
+   "address": "16 Depot Rd",
+   "x": 487,
+   "y": 163,
+   "w": 39,
+   "h": 31,
+   "door": [
+    506,
+    194
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    512,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     493,
+     183,
+     6,
+     5
+    ],
+    [
+     515,
+     183,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "depot_18",
+   "address": "18 Depot Rd",
+   "x": 529,
+   "y": 163,
+   "w": 23,
+   "h": 33,
+   "door": [
+    544,
+    196
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    538,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     535,
+     182,
+     3,
+     9
+    ],
+    [
+     540,
+     173,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "depot_20",
+   "address": "20 Depot Rd",
+   "x": 556,
+   "y": 163,
+   "w": 39,
+   "h": 35,
+   "door": [
+    576,
+    198
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 52000,
+   "rent": 470,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    581,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     562,
+     189,
+     4,
+     6
+    ],
+    [
+     567,
+     177,
+     3,
+     2
+    ],
+    [
+     583,
+     177,
+     3,
+     2
+    ],
+    [
+     586,
+     189,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "depot_22",
+   "address": "22 Depot Rd",
+   "x": 598,
+   "y": 163,
+   "w": 39,
+   "h": 31,
+   "door": [
+    618,
+    194
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    620,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     604,
+     183,
+     6,
+     5
+    ],
+    [
+     626,
+     183,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "depot_24",
+   "address": "24 Depot Rd",
+   "x": 640,
+   "y": 163,
+   "w": 39,
+   "h": 35,
+   "door": [
+    660,
+    198
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 36000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    662,
+    157
+   ],
+   "facing": "back",
+   "start": "sale",
+   "windows": [
+    [
+     646,
+     189,
+     4,
+     6
+    ],
+    [
+     651,
+     177,
+     3,
+     2
+    ],
+    [
+     667,
+     177,
+     3,
+     2
+    ],
+    [
+     670,
+     189,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "depot_26",
+   "address": "26 Depot Rd",
+   "x": 683,
+   "y": 163,
+   "w": 23,
+   "h": 33,
+   "door": [
+    691,
+    196
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    697,
+    157
+   ],
+   "facing": "back",
+   "start": "sale",
+   "windows": [
+    [
+     693,
+     173,
+     3,
+     3
+    ],
+    [
+     698,
+     182,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "depot_28",
+   "address": "28 Depot Rd",
+   "x": 709,
+   "y": 163,
+   "w": 39,
+   "h": 31,
+   "door": [
+    729,
+    194
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Depot Rd",
+   "street_point": [
+    731,
+    157
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     715,
+     183,
+     6,
+     5
+    ],
+    [
+     737,
+     183,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "cross_2",
+   "address": "2 Cross St",
+   "x": 488,
+   "y": 341,
+   "w": 23,
+   "h": 33,
+   "door": [
+    503,
+    374
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 21000,
+   "rent": 190,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    482,
+    382
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     494,
+     360,
+     3,
+     9
+    ],
+    [
+     499,
+     351,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "acres_2",
+   "address": "2 Acres Ln",
+   "x": 104,
+   "y": 168,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    188
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    191
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     110,
+     174,
+     3,
+     2
+    ],
+    [
+     117,
+     174,
+     3,
+     2
+    ],
+    [
+     136,
+     174,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_4",
+   "address": "4 Acres Ln",
+   "x": 104,
+   "y": 196,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    216
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    219
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     110,
+     202,
+     3,
+     2
+    ],
+    [
+     117,
+     202,
+     3,
+     2
+    ],
+    [
+     136,
+     202,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_6",
+   "address": "6 Acres Ln",
+   "x": 104,
+   "y": 224,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    244
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    247
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     110,
+     230,
+     3,
+     2
+    ],
+    [
+     117,
+     230,
+     3,
+     2
+    ],
+    [
+     136,
+     230,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_8",
+   "address": "8 Acres Ln",
+   "x": 100,
+   "y": 252,
+   "w": 49,
+   "h": 20,
+   "door": [
+    126,
+    272
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    275
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     110,
+     258,
+     8,
+     4
+    ],
+    [
+     134,
+     258,
+     3,
+     2
+    ],
+    [
+     141,
+     258,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_10",
+   "address": "10 Acres Ln",
+   "x": 100,
+   "y": 280,
+   "w": 49,
+   "h": 20,
+   "door": [
+    126,
+    300
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    303
+   ],
+   "facing": "side",
+   "start": "me",
+   "windows": [
+    [
+     110,
+     286,
+     8,
+     4
+    ],
+    [
+     134,
+     286,
+     3,
+     2
+    ],
+    [
+     141,
+     286,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_12",
+   "address": "12 Acres Ln",
+   "x": 104,
+   "y": 308,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    328
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    331
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     117,
+     314,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_14",
+   "address": "14 Acres Ln",
+   "x": 104,
+   "y": 336,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    356
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    359
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     117,
+     342,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_16",
+   "address": "16 Acres Ln",
+   "x": 100,
+   "y": 364,
+   "w": 49,
+   "h": 20,
+   "door": [
+    126,
+    384
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    387
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     134,
+     370,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_18",
+   "address": "18 Acres Ln",
+   "x": 104,
+   "y": 392,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    412
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 8000,
+   "rent": 70,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    415
+   ],
+   "facing": "side",
+   "start": "sale",
+   "windows": [
+    [
+     110,
+     398,
+     3,
+     2
+    ],
+    [
+     117,
+     398,
+     3,
+     2
+    ],
+    [
+     136,
+     398,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_1",
+   "address": "1 Acres Ln",
+   "x": 8,
+   "y": 168,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    188
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    191
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     174,
+     3,
+     2
+    ],
+    [
+     21,
+     174,
+     3,
+     2
+    ],
+    [
+     40,
+     174,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_3",
+   "address": "3 Acres Ln",
+   "x": 4,
+   "y": 196,
+   "w": 49,
+   "h": 20,
+   "door": [
+    30,
+    216
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    219
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     202,
+     8,
+     4
+    ],
+    [
+     38,
+     202,
+     3,
+     2
+    ],
+    [
+     45,
+     202,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_5",
+   "address": "5 Acres Ln",
+   "x": 4,
+   "y": 224,
+   "w": 49,
+   "h": 20,
+   "door": [
+    30,
+    244
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    247
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     38,
+     230,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_7",
+   "address": "7 Acres Ln",
+   "x": 4,
+   "y": 252,
+   "w": 49,
+   "h": 20,
+   "door": [
+    30,
+    272
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    275
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     38,
+     258,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_9",
+   "address": "9 Acres Ln",
+   "x": 4,
+   "y": 280,
+   "w": 49,
+   "h": 20,
+   "door": [
+    30,
+    300
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 8000,
+   "rent": 70,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    303
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     286,
+     8,
+     4
+    ],
+    [
+     38,
+     286,
+     3,
+     2
+    ],
+    [
+     45,
+     286,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_11",
+   "address": "11 Acres Ln",
+   "x": 8,
+   "y": 308,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    328
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    331
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     314,
+     3,
+     2
+    ],
+    [
+     21,
+     314,
+     3,
+     2
+    ],
+    [
+     40,
+     314,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_13",
+   "address": "13 Acres Ln",
+   "x": 4,
+   "y": 336,
+   "w": 49,
+   "h": 20,
+   "door": [
+    30,
+    356
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 5000,
+   "rent": 45,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    359
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     342,
+     8,
+     4
+    ],
+    [
+     38,
+     342,
+     3,
+     2
+    ],
+    [
+     45,
+     342,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_15",
+   "address": "15 Acres Ln",
+   "x": 8,
+   "y": 364,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    384
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    387
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     21,
+     370,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_17",
+   "address": "17 Acres Ln",
+   "x": 8,
+   "y": 392,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    412
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 8000,
+   "rent": 70,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    415
+   ],
+   "facing": "side",
+   "start": "other",
+   "windows": [
+    [
+     14,
+     398,
+     3,
+     2
+    ],
+    [
+     21,
+     398,
+     3,
+     2
+    ],
+    [
+     40,
+     398,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "main_1",
+   "address": "1 Main St",
+   "x": 3,
+   "y": 552,
+   "w": 34,
+   "h": 14,
+   "door": [
+    20,
+    566
+   ],
+   "type": "overgrown",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 0,
+   "baths": 0,
+   "price": 4000,
+   "rent": 0,
+   "kind": "land",
+   "street": "Main St",
+   "street_point": [
+    20,
+    577
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": []
+  },
+  {
+   "id": "main_3",
+   "address": "3 Main St",
+   "x": 47,
+   "y": 533,
+   "w": 23,
+   "h": 33,
+   "door": [
+    62,
+    566
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 9000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    62,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     58,
+     543,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "main_5",
+   "address": "5 Main St",
+   "x": 90,
+   "y": 535,
+   "w": 39,
+   "h": 31,
+   "door": [
+    110,
+    566
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 28000,
+   "rent": 250,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    110,
+    575
+   ],
+   "facing": "front",
+   "start": "me",
+   "windows": [
+    [
+     96,
+     555,
+     6,
+     5
+    ],
+    [
+     118,
+     555,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_7",
+   "address": "7 Main St",
+   "x": 132,
+   "y": 531,
+   "w": 39,
+   "h": 35,
+   "door": [
+    151,
+    566
+   ],
+   "type": "capecod",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 52000,
+   "rent": 470,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    151,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     138,
+     557,
+     4,
+     6
+    ],
+    [
+     142,
+     545,
+     3,
+     2
+    ],
+    [
+     158,
+     545,
+     3,
+     2
+    ],
+    [
+     162,
+     557,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_1",
+   "address": "1 Chestnut St",
+   "x": 237,
+   "y": 343,
+   "w": 41,
+   "h": 47,
+   "door": [
+    257,
+    390
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 150000,
+   "rent": 1350,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    257,
+    401
+   ],
+   "facing": "front",
+   "start": "other",
+   "story": "grandma",
+   "windows": [
+    [
+     243,
+     366,
+     6,
+     7
+    ],
+    [
+     254,
+     368,
+     4,
+     6
+    ],
+    [
+     269,
+     362,
+     3,
+     3
+    ],
+    [
+     269,
+     369,
+     4,
+     6
+    ],
+    [
+     269,
+     380,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_3",
+   "address": "3 Chestnut St",
+   "x": 283,
+   "y": 347,
+   "w": 39,
+   "h": 43,
+   "door": [
+    303,
+    390
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 77000,
+   "rent": 695,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    303,
+    401
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     290,
+     367,
+     4,
+     6
+    ],
+    [
+     290,
+     380,
+     4,
+     6
+    ],
+    [
+     301,
+     367,
+     4,
+     6
+    ],
+    [
+     312,
+     367,
+     4,
+     6
+    ],
+    [
+     312,
+     380,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_5",
+   "address": "5 Chestnut St",
+   "x": 328,
+   "y": 343,
+   "w": 41,
+   "h": 47,
+   "door": [
+    349,
+    390
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    349,
+    401
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     334,
+     369,
+     4,
+     6
+    ],
+    [
+     334,
+     380,
+     4,
+     6
+    ],
+    [
+     335,
+     362,
+     3,
+     3
+    ],
+    [
+     349,
+     368,
+     4,
+     6
+    ],
+    [
+     358,
+     366,
+     6,
+     7
+    ],
+    [
+     358,
+     380,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_7",
+   "address": "7 Chestnut St",
+   "x": 374,
+   "y": 355,
+   "w": 39,
+   "h": 35,
+   "door": [
+    393,
+    390
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 72000,
+   "rent": 650,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    393,
+    401
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     380,
+     381,
+     4,
+     6
+    ],
+    [
+     384,
+     369,
+     3,
+     2
+    ],
+    [
+     400,
+     369,
+     3,
+     2
+    ],
+    [
+     404,
+     381,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_2",
+   "address": "2 Chestnut St",
+   "x": 200,
+   "y": 439,
+   "w": 41,
+   "h": 47,
+   "door": [
+    220,
+    486
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    226,
+    426
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     206,
+     462,
+     6,
+     7
+    ],
+    [
+     206,
+     476,
+     6,
+     7
+    ],
+    [
+     217,
+     464,
+     4,
+     6
+    ],
+    [
+     232,
+     458,
+     3,
+     3
+    ],
+    [
+     232,
+     465,
+     4,
+     6
+    ],
+    [
+     232,
+     476,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_4",
+   "address": "4 Chestnut St",
+   "x": 245,
+   "y": 433,
+   "w": 39,
+   "h": 43,
+   "door": [
+    265,
+    476
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 110000,
+   "rent": 990,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    258,
+    426
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     252,
+     453,
+     4,
+     6
+    ],
+    [
+     252,
+     466,
+     4,
+     6
+    ],
+    [
+     263,
+     453,
+     4,
+     6
+    ],
+    [
+     274,
+     453,
+     4,
+     6
+    ],
+    [
+     274,
+     466,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_6",
+   "address": "6 Chestnut St",
+   "x": 330,
+   "y": 439,
+   "w": 41,
+   "h": 47,
+   "door": [
+    351,
+    486
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    356,
+    426
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     336,
+     465,
+     4,
+     6
+    ],
+    [
+     336,
+     476,
+     4,
+     6
+    ],
+    [
+     337,
+     458,
+     3,
+     3
+    ],
+    [
+     351,
+     464,
+     4,
+     6
+    ],
+    [
+     360,
+     462,
+     6,
+     7
+    ],
+    [
+     360,
+     476,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_8",
+   "address": "8 Chestnut St",
+   "x": 374,
+   "y": 433,
+   "w": 39,
+   "h": 35,
+   "door": [
+    393,
+    468
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 72000,
+   "rent": 650,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    387,
+    426
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     380,
+     459,
+     4,
+     6
+    ],
+    [
+     384,
+     447,
+     3,
+     2
+    ],
+    [
+     400,
+     447,
+     3,
+     2
+    ],
+    [
+     404,
+     459,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_2",
+   "address": "2 Main St",
+   "x": 2,
+   "y": 617,
+   "w": 39,
+   "h": 43,
+   "door": [
+    21,
+    660
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 77000,
+   "rent": 695,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    15,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     9,
+     637,
+     4,
+     6
+    ],
+    [
+     9,
+     650,
+     4,
+     6
+    ],
+    [
+     20,
+     637,
+     4,
+     6
+    ],
+    [
+     31,
+     637,
+     4,
+     6
+    ],
+    [
+     31,
+     650,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_4",
+   "address": "4 Main St",
+   "x": 45,
+   "y": 623,
+   "w": 41,
+   "h": 47,
+   "door": [
+    65,
+    670
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 84000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    71,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     51,
+     646,
+     6,
+     7
+    ],
+    [
+     51,
+     660,
+     6,
+     7
+    ],
+    [
+     62,
+     648,
+     4,
+     6
+    ],
+    [
+     77,
+     642,
+     3,
+     3
+    ],
+    [
+     77,
+     649,
+     4,
+     6
+    ],
+    [
+     77,
+     660,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_6",
+   "address": "6 Main St",
+   "x": 89,
+   "y": 617,
+   "w": 39,
+   "h": 43,
+   "door": [
+    109,
+    660
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 137000,
+   "rent": 1235,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    114,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     96,
+     637,
+     4,
+     6
+    ],
+    [
+     96,
+     650,
+     4,
+     6
+    ],
+    [
+     107,
+     637,
+     4,
+     6
+    ],
+    [
+     118,
+     637,
+     4,
+     6
+    ],
+    [
+     118,
+     650,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_8",
+   "address": "8 Main St",
+   "x": 201,
+   "y": 617,
+   "w": 39,
+   "h": 35,
+   "door": [
+    220,
+    652
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 90000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    218,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     207,
+     643,
+     4,
+     6
+    ],
+    [
+     211,
+     631,
+     3,
+     2
+    ],
+    [
+     227,
+     631,
+     3,
+     2
+    ],
+    [
+     231,
+     643,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_1",
+   "address": "1 Walnut St",
+   "x": 2,
+   "y": 699,
+   "w": 41,
+   "h": 47,
+   "door": [
+    22,
+    746
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    22,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     8,
+     722,
+     6,
+     7
+    ],
+    [
+     8,
+     736,
+     6,
+     7
+    ],
+    [
+     19,
+     724,
+     4,
+     6
+    ],
+    [
+     34,
+     718,
+     3,
+     3
+    ],
+    [
+     34,
+     725,
+     4,
+     6
+    ],
+    [
+     34,
+     736,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_3",
+   "address": "3 Walnut St",
+   "x": 46,
+   "y": 703,
+   "w": 39,
+   "h": 43,
+   "door": [
+    66,
+    746
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 137000,
+   "rent": 1235,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    66,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     53,
+     723,
+     4,
+     6
+    ],
+    [
+     53,
+     736,
+     4,
+     6
+    ],
+    [
+     64,
+     723,
+     4,
+     6
+    ],
+    [
+     75,
+     723,
+     4,
+     6
+    ],
+    [
+     75,
+     736,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_5",
+   "address": "5 Walnut St",
+   "x": 88,
+   "y": 699,
+   "w": 41,
+   "h": 47,
+   "door": [
+    109,
+    746
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 150000,
+   "rent": 1350,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    109,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     94,
+     725,
+     4,
+     6
+    ],
+    [
+     94,
+     736,
+     4,
+     6
+    ],
+    [
+     95,
+     718,
+     3,
+     3
+    ],
+    [
+     109,
+     724,
+     4,
+     6
+    ],
+    [
+     118,
+     722,
+     6,
+     7
+    ],
+    [
+     118,
+     736,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "walnut_7",
+   "address": "7 Walnut St",
+   "x": 132,
+   "y": 711,
+   "w": 39,
+   "h": 35,
+   "door": [
+    152,
+    746
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 90000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    152,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     138,
+     737,
+     4,
+     6
+    ],
+    [
+     143,
+     725,
+     3,
+     2
+    ],
+    [
+     159,
+     725,
+     3,
+     2
+    ],
+    [
+     162,
+     737,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_2",
+   "address": "2 Walnut St",
+   "x": 2,
+   "y": 793,
+   "w": 39,
+   "h": 43,
+   "door": [
+    21,
+    836
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 137000,
+   "rent": 1235,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    19,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     9,
+     813,
+     4,
+     6
+    ],
+    [
+     9,
+     826,
+     4,
+     6
+    ],
+    [
+     20,
+     813,
+     4,
+     6
+    ],
+    [
+     31,
+     813,
+     4,
+     6
+    ],
+    [
+     31,
+     826,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_4",
+   "address": "4 Walnut St",
+   "x": 45,
+   "y": 799,
+   "w": 41,
+   "h": 47,
+   "door": [
+    66,
+    846
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    71,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     51,
+     825,
+     4,
+     6
+    ],
+    [
+     51,
+     836,
+     4,
+     6
+    ],
+    [
+     52,
+     818,
+     3,
+     3
+    ],
+    [
+     66,
+     824,
+     4,
+     6
+    ],
+    [
+     75,
+     822,
+     6,
+     7
+    ],
+    [
+     75,
+     836,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "walnut_6",
+   "address": "6 Walnut St",
+   "x": 89,
+   "y": 793,
+   "w": 39,
+   "h": 35,
+   "door": [
+    108,
+    828
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 90000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    111,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     95,
+     819,
+     4,
+     6
+    ],
+    [
+     99,
+     807,
+     3,
+     2
+    ],
+    [
+     115,
+     807,
+     3,
+     2
+    ],
+    [
+     119,
+     819,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_8",
+   "address": "8 Walnut St",
+   "x": 132,
+   "y": 793,
+   "w": 39,
+   "h": 43,
+   "door": [
+    152,
+    836
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 110000,
+   "rent": 990,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    157,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     139,
+     813,
+     4,
+     6
+    ],
+    [
+     139,
+     826,
+     4,
+     6
+    ],
+    [
+     150,
+     813,
+     4,
+     6
+    ],
+    [
+     161,
+     813,
+     4,
+     6
+    ],
+    [
+     161,
+     826,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_9",
+   "address": "9 Walnut St",
+   "x": 202,
+   "y": 703,
+   "w": 39,
+   "h": 43,
+   "door": [
+    222,
+    746
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 137000,
+   "rent": 1235,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    222,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "story": "funeral",
+   "windows": [
+    [
+     209,
+     723,
+     4,
+     6
+    ],
+    [
+     209,
+     736,
+     4,
+     6
+    ],
+    [
+     220,
+     723,
+     4,
+     6
+    ],
+    [
+     231,
+     723,
+     4,
+     6
+    ],
+    [
+     231,
+     736,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_11",
+   "address": "11 Walnut St",
+   "x": 207,
+   "y": 799,
+   "w": 41,
+   "h": 47,
+   "door": [
+    227,
+    846
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1080,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    230,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     213,
+     822,
+     6,
+     7
+    ],
+    [
+     213,
+     836,
+     6,
+     7
+    ],
+    [
+     224,
+     824,
+     4,
+     6
+    ],
+    [
+     239,
+     818,
+     3,
+     3
+    ],
+    [
+     239,
+     825,
+     4,
+     6
+    ],
+    [
+     239,
+     836,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "linden_1",
+   "address": "1 Linden St",
+   "x": 642,
+   "y": 864,
+   "w": 39,
+   "h": 38,
+   "door": [
+    675,
+    902
+   ],
+   "type": "cornershop",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 60000,
+   "rent": 540,
+   "kind": "shop",
+   "street": "Linden St",
+   "street_point": [
+    675,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "story": "tacos",
+   "windows": [
+    [
+     648,
+     874,
+     4,
+     6
+    ],
+    [
+     660,
+     874,
+     4,
+     6
+    ],
+    [
+     672,
+     874,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "linden_3",
+   "address": "3 Linden St",
+   "x": 686,
+   "y": 856,
+   "w": 27,
+   "h": 40,
+   "door": [
+    706,
+    896
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Linden St",
+   "street_point": [
+    706,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     691,
+     870,
+     6,
+     7
+    ],
+    [
+     692,
+     893,
+     3,
+     2
+    ],
+    [
+     703,
+     870,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "linden_5",
+   "address": "5 Linden St",
+   "x": 717,
+   "y": 865,
+   "w": 43,
+   "h": 31,
+   "door": [
+    739,
+    896
+   ],
+   "type": "duplex",
+   "district": "duplex strip",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 33000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Linden St",
+   "street_point": [
+    739,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 2,
+   "windows": [
+    [
+     749,
+     884,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "linden_7",
+   "address": "7 Linden St",
+   "x": 765,
+   "y": 854,
+   "w": 55,
+   "h": 42,
+   "door": [
+    793,
+    896
+   ],
+   "type": "apartment",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 125000,
+   "rent": 1125,
+   "kind": "apartment",
+   "street": "Linden St",
+   "street_point": [
+    793,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 4,
+   "windows": [
+    [
+     771,
+     866,
+     4,
+     6
+    ],
+    [
+     771,
+     876,
+     4,
+     6
+    ],
+    [
+     771,
+     886,
+     4,
+     6
+    ],
+    [
+     781,
+     866,
+     4,
+     6
+    ],
+    [
+     781,
+     876,
+     4,
+     6
+    ],
+    [
+     781,
+     886,
+     4,
+     6
+    ],
+    [
+     801,
+     866,
+     4,
+     6
+    ],
+    [
+     801,
+     876,
+     4,
+     6
+    ],
+    [
+     801,
+     886,
+     4,
+     6
+    ],
+    [
+     811,
+     866,
+     4,
+     6
+    ],
+    [
+     811,
+     876,
+     4,
+     6
+    ],
+    [
+     811,
+     886,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "market_8",
+   "address": "8 Market St",
+   "x": 642,
+   "y": 793,
+   "w": 55,
+   "h": 42,
+   "door": [
+    670,
+    835
+   ],
+   "type": "apartment",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 125000,
+   "rent": 1125,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    667,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 4,
+   "story": "apts",
+   "windows": [
+    [
+     648,
+     805,
+     4,
+     6
+    ],
+    [
+     648,
+     815,
+     4,
+     6
+    ],
+    [
+     648,
+     825,
+     4,
+     6
+    ],
+    [
+     658,
+     805,
+     4,
+     6
+    ],
+    [
+     658,
+     815,
+     4,
+     6
+    ],
+    [
+     658,
+     825,
+     4,
+     6
+    ],
+    [
+     678,
+     805,
+     4,
+     6
+    ],
+    [
+     678,
+     815,
+     4,
+     6
+    ],
+    [
+     678,
+     825,
+     4,
+     6
+    ],
+    [
+     688,
+     805,
+     4,
+     6
+    ],
+    [
+     688,
+     815,
+     4,
+     6
+    ],
+    [
+     688,
+     825,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "market_10",
+   "address": "10 Market St",
+   "x": 702,
+   "y": 793,
+   "w": 27,
+   "h": 40,
+   "door": [
+    722,
+    833
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    721,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     707,
+     807,
+     6,
+     7
+    ],
+    [
+     707,
+     820,
+     4,
+     6
+    ],
+    [
+     719,
+     807,
+     6,
+     7
+    ],
+    [
+     719,
+     817,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "market_12",
+   "address": "12 Market St",
+   "x": 733,
+   "y": 793,
+   "w": 43,
+   "h": 31,
+   "door": [
+    755,
+    824
+   ],
+   "type": "duplex",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    760,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 2,
+   "windows": [
+    [
+     739,
+     812,
+     6,
+     5
+    ],
+    [
+     765,
+     812,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_14",
+   "address": "14 Market St",
+   "x": 781,
+   "y": 793,
+   "w": 55,
+   "h": 42,
+   "door": [
+    809,
+    835
+   ],
+   "type": "apartment",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 125000,
+   "rent": 1125,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    814,
+    784
+   ],
+   "facing": "back",
+   "start": "me",
+   "units": 4,
+   "windows": [
+    [
+     787,
+     805,
+     4,
+     6
+    ],
+    [
+     787,
+     815,
+     4,
+     6
+    ],
+    [
+     787,
+     825,
+     4,
+     6
+    ],
+    [
+     797,
+     805,
+     4,
+     6
+    ],
+    [
+     797,
+     815,
+     4,
+     6
+    ],
+    [
+     797,
+     825,
+     4,
+     6
+    ],
+    [
+     817,
+     805,
+     4,
+     6
+    ],
+    [
+     817,
+     815,
+     4,
+     6
+    ],
+    [
+     817,
+     825,
+     4,
+     6
+    ],
+    [
+     827,
+     805,
+     4,
+     6
+    ],
+    [
+     827,
+     815,
+     4,
+     6
+    ],
+    [
+     827,
+     825,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "market_2",
+   "address": "2 Market St",
+   "x": 340,
+   "y": 793,
+   "w": 27,
+   "h": 40,
+   "door": [
+    360,
+    833
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    347,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     345,
+     807,
+     6,
+     7
+    ],
+    [
+     345,
+     820,
+     4,
+     6
+    ],
+    [
+     357,
+     807,
+     6,
+     7
+    ],
+    [
+     357,
+     817,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "market_4",
+   "address": "4 Market St",
+   "x": 371,
+   "y": 793,
+   "w": 55,
+   "h": 42,
+   "door": [
+    399,
+    835
+   ],
+   "type": "apartment",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 180000,
+   "rent": 1620,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    392,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 4,
+   "windows": [
+    [
+     377,
+     805,
+     4,
+     6
+    ],
+    [
+     377,
+     815,
+     4,
+     6
+    ],
+    [
+     377,
+     825,
+     4,
+     6
+    ],
+    [
+     387,
+     805,
+     4,
+     6
+    ],
+    [
+     387,
+     815,
+     4,
+     6
+    ],
+    [
+     387,
+     825,
+     4,
+     6
+    ],
+    [
+     407,
+     805,
+     4,
+     6
+    ],
+    [
+     407,
+     815,
+     4,
+     6
+    ],
+    [
+     407,
+     825,
+     4,
+     6
+    ],
+    [
+     417,
+     805,
+     4,
+     6
+    ],
+    [
+     417,
+     815,
+     4,
+     6
+    ],
+    [
+     417,
+     825,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "market_6",
+   "address": "6 Market St",
+   "x": 430,
+   "y": 793,
+   "w": 43,
+   "h": 31,
+   "door": [
+    451,
+    824
+   ],
+   "type": "duplex",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 51000,
+   "rent": 460,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    457,
+    784
+   ],
+   "facing": "back",
+   "start": "sale",
+   "units": 2,
+   "windows": [
+    [
+     436,
+     812,
+     6,
+     5
+    ],
+    [
+     462,
+     812,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_1",
+   "address": "1 Pine St",
+   "x": 778,
+   "y": 170,
+   "w": 43,
+   "h": 31,
+   "door": [
+    814,
+    201
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    814,
+    210
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     801,
+     184,
+     8,
+     4
+    ],
+    [
+     802,
+     194,
+     3,
+     2
+    ],
+    [
+     814,
+     184,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "pine_3",
+   "address": "3 Pine St",
+   "x": 824,
+   "y": 178,
+   "w": 45,
+   "h": 23,
+   "door": [
+    845,
+    201
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    845,
+    210
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     853,
+     192,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_5",
+   "address": "5 Pine St",
+   "x": 950,
+   "y": 170,
+   "w": 43,
+   "h": 31,
+   "door": [
+    986,
+    201
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    986,
+    210
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": [
+    [
+     973,
+     184,
+     8,
+     4
+    ],
+    [
+     974,
+     194,
+     3,
+     2
+    ],
+    [
+     986,
+     184,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "pine_7",
+   "address": "7 Pine St",
+   "x": 1000,
+   "y": 178,
+   "w": 49,
+   "h": 23,
+   "door": [
+    1021,
+    201
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    1021,
+    210
+   ],
+   "facing": "front",
+   "start": "me",
+   "windows": [
+    [
+     1025,
+     192,
+     3,
+     2
+    ],
+    [
+     1033,
+     192,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_2",
+   "address": "2 Pine St",
+   "x": 778,
+   "y": 244,
+   "w": 45,
+   "h": 23,
+   "door": [
+    799,
+    267
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    794,
+    237
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     785,
+     258,
+     6,
+     5
+    ],
+    [
+     807,
+     258,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_4",
+   "address": "4 Pine St",
+   "x": 830,
+   "y": 244,
+   "w": 43,
+   "h": 31,
+   "door": [
+    837,
+    275
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    845,
+    237
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     835,
+     258,
+     3,
+     2
+    ],
+    [
+     843,
+     258,
+     8,
+     4
+    ],
+    [
+     847,
+     268,
+     3,
+     2
+    ],
+    [
+     860,
+     268,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_6",
+   "address": "6 Pine St",
+   "x": 949,
+   "y": 244,
+   "w": 49,
+   "h": 23,
+   "door": [
+    977,
+    267
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    979,
+    237
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     955,
+     258,
+     11,
+     5
+    ],
+    [
+     971,
+     258,
+     3,
+     2
+    ],
+    [
+     986,
+     258,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_8",
+   "address": "8 Pine St",
+   "x": 1004,
+   "y": 244,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1040,
+    275
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    1031,
+    237
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1012,
+     268,
+     6,
+     5
+    ],
+    [
+     1027,
+     258,
+     8,
+     4
+    ],
+    [
+     1028,
+     268,
+     3,
+     2
+    ],
+    [
+     1040,
+     258,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_1",
+   "address": "1 Birch St",
+   "x": 778,
+   "y": 291,
+   "w": 43,
+   "h": 31,
+   "door": [
+    814,
+    322
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    814,
+    331
+   ],
+   "facing": "front",
+   "start": "me",
+   "windows": [
+    [
+     801,
+     305,
+     8,
+     4
+    ],
+    [
+     802,
+     315,
+     3,
+     2
+    ],
+    [
+     814,
+     305,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_3",
+   "address": "3 Birch St",
+   "x": 826,
+   "y": 299,
+   "w": 49,
+   "h": 23,
+   "door": [
+    854,
+    322
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    854,
+    331
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     832,
+     313,
+     11,
+     5
+    ],
+    [
+     848,
+     313,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_5",
+   "address": "5 Birch St",
+   "x": 950,
+   "y": 291,
+   "w": 43,
+   "h": 31,
+   "door": [
+    986,
+    322
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    986,
+    331
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": [
+    [
+     973,
+     305,
+     8,
+     4
+    ],
+    [
+     974,
+     315,
+     3,
+     2
+    ],
+    [
+     986,
+     305,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_7",
+   "address": "7 Birch St",
+   "x": 1000,
+   "y": 299,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1021,
+    322
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    1021,
+    331
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": [
+    [
+     1029,
+     313,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "birch_2",
+   "address": "2 Birch St",
+   "x": 777,
+   "y": 365,
+   "w": 43,
+   "h": 31,
+   "door": [
+    813,
+    396
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    801,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     785,
+     389,
+     6,
+     5
+    ],
+    [
+     800,
+     379,
+     8,
+     4
+    ],
+    [
+     801,
+     389,
+     3,
+     2
+    ],
+    [
+     813,
+     379,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_4",
+   "address": "4 Birch St",
+   "x": 822,
+   "y": 365,
+   "w": 45,
+   "h": 23,
+   "door": [
+    846,
+    388
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    842,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     828,
+     379,
+     11,
+     5
+    ],
+    [
+     855,
+     379,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "birch_6",
+   "address": "6 Birch St",
+   "x": 950,
+   "y": 365,
+   "w": 43,
+   "h": 31,
+   "door": [
+    957,
+    396
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    969,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     955,
+     379,
+     3,
+     2
+    ],
+    [
+     963,
+     379,
+     8,
+     4
+    ],
+    [
+     967,
+     389,
+     3,
+     2
+    ],
+    [
+     980,
+     389,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "birch_8",
+   "address": "8 Birch St",
+   "x": 1000,
+   "y": 365,
+   "w": 49,
+   "h": 23,
+   "door": [
+    1028,
+    388
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    1027,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1006,
+     379,
+     11,
+     5
+    ],
+    [
+     1022,
+     379,
+     3,
+     2
+    ],
+    [
+     1037,
+     379,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "linden_9",
+   "address": "9 Linden St",
+   "x": 950,
+   "y": 873,
+   "w": 45,
+   "h": 23,
+   "door": [
+    974,
+    896
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    974,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     956,
+     887,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "linden_11",
+   "address": "11 Linden St",
+   "x": 1001,
+   "y": 865,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1008,
+    896
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    1008,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     1006,
+     879,
+     3,
+     2
+    ],
+    [
+     1014,
+     879,
+     8,
+     4
+    ],
+    [
+     1018,
+     889,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "linden_13",
+   "address": "13 Linden St",
+   "x": 1050,
+   "y": 873,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1071,
+    896
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    1071,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     1079,
+     887,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "linden_15",
+   "address": "15 Linden St",
+   "x": 877,
+   "y": 865,
+   "w": 43,
+   "h": 31,
+   "door": [
+    913,
+    896
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    913,
+    905
+   ],
+   "facing": "front",
+   "start": "sale",
+   "windows": [
+    [
+     900,
+     879,
+     8,
+     4
+    ],
+    [
+     901,
+     889,
+     3,
+     2
+    ],
+    [
+     913,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "linden_2",
+   "address": "2 Linden St",
+   "x": 950,
+   "y": 929,
+   "w": 43,
+   "h": 31,
+   "door": [
+    986,
+    960
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    977,
+    922
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     958,
+     953,
+     6,
+     5
+    ],
+    [
+     973,
+     943,
+     8,
+     4
+    ],
+    [
+     974,
+     953,
+     3,
+     2
+    ],
+    [
+     986,
+     943,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "linden_4",
+   "address": "4 Linden St",
+   "x": 1000,
+   "y": 929,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1021,
+    952
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    1025,
+    922
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1007,
+     943,
+     6,
+     5
+    ],
+    [
+     1029,
+     943,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "linden_6",
+   "address": "6 Linden St",
+   "x": 1052,
+   "y": 929,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1059,
+    960
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Linden St",
+   "street_point": [
+    1079,
+    922
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1057,
+     943,
+     3,
+     2
+    ],
+    [
+     1065,
+     943,
+     8,
+     4
+    ],
+    [
+     1069,
+     953,
+     3,
+     2
+    ],
+    [
+     1082,
+     953,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_9",
+   "address": "9 Main St",
+   "x": 824,
+   "y": 535,
+   "w": 43,
+   "h": 31,
+   "door": [
+    860,
+    566
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    860,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     847,
+     549,
+     8,
+     4
+    ],
+    [
+     848,
+     559,
+     3,
+     2
+    ],
+    [
+     860,
+     549,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "main_11",
+   "address": "11 Main St",
+   "x": 872,
+   "y": 543,
+   "w": 45,
+   "h": 23,
+   "door": [
+    896,
+    566
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    896,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     878,
+     557,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_13",
+   "address": "13 Main St",
+   "x": 950,
+   "y": 535,
+   "w": 43,
+   "h": 31,
+   "door": [
+    957,
+    566
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    957,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     955,
+     549,
+     3,
+     2
+    ],
+    [
+     963,
+     549,
+     8,
+     4
+    ],
+    [
+     967,
+     559,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "main_15",
+   "address": "15 Main St",
+   "x": 1000,
+   "y": 543,
+   "w": 49,
+   "h": 23,
+   "door": [
+    1028,
+    566
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    1028,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     1006,
+     557,
+     11,
+     5
+    ],
+    [
+     1022,
+     557,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "main_10",
+   "address": "10 Main St",
+   "x": 877,
+   "y": 617,
+   "w": 43,
+   "h": 31,
+   "door": [
+    884,
+    648
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    892,
+    608
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     882,
+     631,
+     3,
+     2
+    ],
+    [
+     890,
+     631,
+     8,
+     4
+    ],
+    [
+     894,
+     641,
+     3,
+     2
+    ],
+    [
+     907,
+     641,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_12",
+   "address": "12 Main St",
+   "x": 950,
+   "y": 617,
+   "w": 45,
+   "h": 23,
+   "door": [
+    974,
+    640
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    966,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     956,
+     631,
+     11,
+     5
+    ],
+    [
+     983,
+     631,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_14",
+   "address": "14 Main St",
+   "x": 1001,
+   "y": 617,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1037,
+    648
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    1028,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1009,
+     641,
+     6,
+     5
+    ],
+    [
+     1024,
+     631,
+     8,
+     4
+    ],
+    [
+     1025,
+     641,
+     3,
+     2
+    ],
+    [
+     1037,
+     631,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "main_16",
+   "address": "16 Main St",
+   "x": 1050,
+   "y": 617,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1071,
+    640
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    1070,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1057,
+     631,
+     6,
+     5
+    ],
+    [
+     1079,
+     631,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_1",
+   "address": "1 Market St",
+   "x": 828,
+   "y": 717,
+   "w": 43,
+   "h": 31,
+   "door": [
+    835,
+    748
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    835,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     833,
+     731,
+     3,
+     2
+    ],
+    [
+     841,
+     731,
+     8,
+     4
+    ],
+    [
+     845,
+     741,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "market_3",
+   "address": "3 Market St",
+   "x": 874,
+   "y": 725,
+   "w": 45,
+   "h": 23,
+   "door": [
+    898,
+    748
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    898,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     880,
+     739,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_5",
+   "address": "5 Market St",
+   "x": 950,
+   "y": 717,
+   "w": 43,
+   "h": 31,
+   "door": [
+    957,
+    748
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 51000,
+   "rent": 460,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    957,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     955,
+     731,
+     3,
+     2
+    ],
+    [
+     963,
+     731,
+     8,
+     4
+    ],
+    [
+     967,
+     741,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "market_7",
+   "address": "7 Market St",
+   "x": 1000,
+   "y": 725,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1024,
+    748
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    1024,
+    757
+   ],
+   "facing": "front",
+   "start": "today",
+   "windows": [
+    [
+     1006,
+     739,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_9",
+   "address": "9 Market St",
+   "x": 1052,
+   "y": 717,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1059,
+    748
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    1059,
+    757
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     1057,
+     731,
+     3,
+     2
+    ],
+    [
+     1065,
+     731,
+     8,
+     4
+    ],
+    [
+     1069,
+     741,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "market_16",
+   "address": "16 Market St",
+   "x": 877,
+   "y": 793,
+   "w": 43,
+   "h": 31,
+   "door": [
+    913,
+    824
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    904,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     885,
+     817,
+     6,
+     5
+    ],
+    [
+     900,
+     807,
+     8,
+     4
+    ],
+    [
+     901,
+     817,
+     3,
+     2
+    ],
+    [
+     913,
+     807,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "market_18",
+   "address": "18 Market St",
+   "x": 950,
+   "y": 793,
+   "w": 45,
+   "h": 23,
+   "door": [
+    974,
+    816
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    975,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     956,
+     807,
+     11,
+     5
+    ],
+    [
+     983,
+     807,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_20",
+   "address": "20 Market St",
+   "x": 1001,
+   "y": 793,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1008,
+    824
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    1028,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1006,
+     807,
+     3,
+     2
+    ],
+    [
+     1014,
+     807,
+     8,
+     4
+    ],
+    [
+     1018,
+     817,
+     3,
+     2
+    ],
+    [
+     1031,
+     817,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_22",
+   "address": "22 Market St",
+   "x": 1050,
+   "y": 793,
+   "w": 45,
+   "h": 23,
+   "door": [
+    1071,
+    816
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Market St",
+   "street_point": [
+    1070,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     1057,
+     807,
+     6,
+     5
+    ],
+    [
+     1079,
+     807,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "tower_2",
+   "address": "2 Tower St",
+   "x": 874,
+   "y": 178,
+   "w": 45,
+   "h": 23,
+   "door": [
+    898,
+    201
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Tower St",
+   "street_point": [
+    898,
+    210
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     880,
+     192,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_1",
+   "address": "1 Flats Rd",
+   "x": 3,
+   "y": 866,
+   "w": 39,
+   "h": 31,
+   "door": [
+    23,
+    897
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 12000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    23,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "story": "burned",
+   "windows": []
+  },
+  {
+   "id": "flats_3",
+   "address": "3 Flats Rd",
+   "x": 46,
+   "y": 866,
+   "w": 43,
+   "h": 31,
+   "door": [
+    68,
+    897
+   ],
+   "type": "duplex",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 31000,
+   "rent": 280,
+   "kind": "apartment",
+   "street": "Flats Rd",
+   "street_point": [
+    68,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 2,
+   "windows": [
+    [
+     52,
+     885,
+     6,
+     5
+    ],
+    [
+     78,
+     885,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_5",
+   "address": "5 Flats Rd",
+   "x": 93,
+   "y": 864,
+   "w": 23,
+   "h": 33,
+   "door": [
+    101,
+    897
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 9000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    101,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "windows": [
+    [
+     103,
+     874,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "flats_2",
+   "address": "2 Flats Rd",
+   "x": 2,
+   "y": 926,
+   "w": 23,
+   "h": 33,
+   "door": [
+    10,
+    959
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 14000,
+   "rent": 125,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    16,
+    921
+   ],
+   "facing": "back",
+   "start": "me",
+   "windows": [
+    [
+     12,
+     936,
+     3,
+     3
+    ],
+    [
+     17,
+     945,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "flats_4",
+   "address": "4 Flats Rd",
+   "x": 28,
+   "y": 926,
+   "w": 39,
+   "h": 31,
+   "door": [
+    47,
+    957
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 170,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    53,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     34,
+     946,
+     6,
+     5
+    ],
+    [
+     56,
+     946,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_6",
+   "address": "6 Flats Rd",
+   "x": 104,
+   "y": 926,
+   "w": 43,
+   "h": 31,
+   "door": [
+    125,
+    957
+   ],
+   "type": "duplex",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 19000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Flats Rd",
+   "street_point": [
+    119,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 2,
+   "windows": [
+    [
+     110,
+     945,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_8",
+   "address": "8 Flats Rd",
+   "x": 148,
+   "y": 926,
+   "w": 23,
+   "h": 33,
+   "door": [
+    156,
+    959
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 9000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    153,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     158,
+     936,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "flats_10",
+   "address": "10 Flats Rd",
+   "x": 200,
+   "y": 926,
+   "w": 39,
+   "h": 31,
+   "door": [
+    220,
+    957
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 170,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    213,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "windows": [
+    [
+     206,
+     946,
+     6,
+     5
+    ],
+    [
+     228,
+     946,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_12",
+   "address": "12 Flats Rd",
+   "x": 242,
+   "y": 926,
+   "w": 43,
+   "h": 31,
+   "door": [
+    264,
+    957
+   ],
+   "type": "duplex",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 19000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Flats Rd",
+   "street_point": [
+    261,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 2,
+   "windows": [
+    [
+     274,
+     945,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "oak_1",
+   "address": "1 Oak Ave",
+   "x": 646,
+   "y": 1091,
+   "w": 39,
+   "h": 31,
+   "door": [
+    666,
+    1122
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 170,
+   "kind": "house",
+   "street": "Oak Ave",
+   "street_point": [
+    635,
+    1125
+   ],
+   "facing": "side",
+   "start": "sale",
+   "windows": [
+    [
+     652,
+     1111,
+     6,
+     5
+    ],
+    [
+     674,
+     1111,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "shop_laundry",
+   "address": "Laundry",
+   "name": "Laundry",
+   "x": 493,
+   "y": 528,
+   "w": 52,
+   "h": 44,
+   "door": [
+    519,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    519,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     496,
+     559,
+     35,
+     11
+    ],
+    [
+     534,
+     558,
+     8,
+     14
+    ]
+   ]
+  },
+  {
+   "id": "shop_store",
+   "address": "Store",
+   "name": "Store",
+   "x": 545,
+   "y": 528,
+   "w": 46,
+   "h": 44,
+   "door": [
+    568,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    568,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     548,
+     558,
+     29,
+     11
+    ]
+   ]
+  },
+  {
+   "id": "shop_pawn",
+   "address": "Pawn",
+   "name": "Pawn",
+   "x": 591,
+   "y": 528,
+   "w": 44,
+   "h": 44,
+   "door": [
+    613,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    613,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     597,
+     529,
+     4,
+     6
+    ],
+    [
+     609,
+     529,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "shop_diner",
+   "address": "Diner",
+   "name": "Diner",
+   "x": 635,
+   "y": 528,
+   "w": 56,
+   "h": 44,
+   "door": [
+    663,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    663,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     638,
+     555,
+     40,
+     12
+    ],
+    [
+     681,
+     559,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_bar",
+   "address": "Bar",
+   "name": "Bar",
+   "x": 691,
+   "y": 528,
+   "w": 50,
+   "h": 44,
+   "door": [
+    716,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    716,
+    577
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "shop_hair",
+   "address": "Hair",
+   "name": "Hair",
+   "x": 262,
+   "y": 534,
+   "w": 40,
+   "h": 38,
+   "door": [
+    282,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    282,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     265,
+     561,
+     23,
+     8
+    ],
+    [
+     292,
+     559,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_thrift",
+   "address": "Thrift",
+   "name": "Thrift",
+   "x": 304,
+   "y": 530,
+   "w": 48,
+   "h": 42,
+   "door": [
+    328,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    328,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     307,
+     557,
+     31,
+     12
+    ],
+    [
+     342,
+     559,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_cashs",
+   "address": "Cash$",
+   "name": "Cash$",
+   "x": 354,
+   "y": 536,
+   "w": 44,
+   "h": 36,
+   "door": [
+    376,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    376,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     357,
+     558,
+     27,
+     11
+    ],
+    [
+     388,
+     559,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_videos",
+   "address": "Videos",
+   "name": "Videos",
+   "x": 400,
+   "y": 532,
+   "w": 46,
+   "h": 40,
+   "door": [
+    423,
+    572
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Main St",
+   "street_point": [
+    423,
+    577
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     403,
+     559,
+     29,
+     10
+    ],
+    [
+     436,
+     559,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_hardware",
+   "address": "Hardware",
+   "name": "Hardware",
+   "x": 352,
+   "y": 708,
+   "w": 56,
+   "h": 46,
+   "door": [
+    380,
+    754
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Market St",
+   "street_point": [
+    380,
+    759
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     355,
+     730,
+     39,
+     21
+    ],
+    [
+     398,
+     741,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_bakery",
+   "address": "Bakery",
+   "name": "Bakery",
+   "x": 410,
+   "y": 718,
+   "w": 44,
+   "h": 36,
+   "door": [
+    432,
+    754
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Market St",
+   "street_point": [
+    432,
+    759
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     413,
+     745,
+     27,
+     6
+    ],
+    [
+     444,
+     741,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_liquor",
+   "address": "Liquor",
+   "name": "Liquor",
+   "x": 456,
+   "y": 714,
+   "w": 46,
+   "h": 40,
+   "door": [
+    479,
+    754
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Market St",
+   "street_point": [
+    479,
+    759
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     459,
+     736,
+     29,
+     15
+    ],
+    [
+     492,
+     741,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_mart",
+   "address": "Mart",
+   "name": "Mart",
+   "x": 698,
+   "y": 720,
+   "w": 36,
+   "h": 34,
+   "door": [
+    716,
+    754
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Market St",
+   "street_point": [
+    716,
+    759
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     701,
+     747,
+     19,
+     4
+    ],
+    [
+     724,
+     741,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "shop_1889_bldg",
+   "address": "1889 Bldg",
+   "name": "1889 Bldg",
+   "x": 736,
+   "y": 690,
+   "w": 22,
+   "h": 64,
+   "door": [
+    746,
+    754
+   ],
+   "type": "business",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Market St",
+   "street_point": [
+    746,
+    759
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     739,
+     698,
+     4,
+     3
+    ],
+    [
+     739,
+     702,
+     4,
+     2
+    ],
+    [
+     739,
+     708,
+     4,
+     3
+    ],
+    [
+     739,
+     712,
+     4,
+     2
+    ],
+    [
+     739,
+     718,
+     4,
+     3
+    ],
+    [
+     739,
+     722,
+     4,
+     2
+    ],
+    [
+     739,
+     728,
+     4,
+     3
+    ],
+    [
+     739,
+     732,
+     4,
+     2
+    ],
+    [
+     744,
+     746,
+     6,
+     4
+    ],
+    [
+     748,
+     698,
+     4,
+     3
+    ],
+    [
+     748,
+     702,
+     4,
+     2
+    ],
+    [
+     748,
+     708,
+     4,
+     3
+    ],
+    [
+     748,
+     712,
+     4,
+     2
+    ],
+    [
+     748,
+     718,
+     4,
+     3
+    ],
+    [
+     748,
+     722,
+     4,
+     2
+    ],
+    [
+     748,
+     728,
+     4,
+     3
+    ],
+    [
+     748,
+     732,
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "shop_salvage",
+   "address": "Salvage",
+   "name": "Salvage",
+   "x": 6,
+   "y": 46,
+   "w": 162,
+   "h": 90,
+   "door": [
+    90,
+    136
+   ],
+   "type": "business",
+   "district": "industry",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Depot Rd",
+   "street_point": [
+    90,
+    141
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "shop_car_wash",
+   "address": "Car Wash",
+   "name": "Car Wash",
+   "x": 548,
+   "y": 860,
+   "w": 46,
+   "h": 40,
+   "door": [
+    571,
+    900
+   ],
+   "type": "business",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Linden St",
+   "street_point": [
+    571,
+    904
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "shop_gas",
+   "address": "Gas",
+   "name": "Gas",
+   "x": 460,
+   "y": 858,
+   "w": 80,
+   "h": 42,
+   "door": [
+    500,
+    900
+   ],
+   "type": "business",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Linden St",
+   "street_point": [
+    500,
+    904
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     511,
+     886,
+     14,
+     9
+    ],
+    [
+     527,
+     886,
+     3,
+     14
+    ],
+    [
+     531,
+     886,
+     2,
+     14
+    ]
+   ]
+  },
+  {
+   "id": "shop_motel",
+   "address": "Motel",
+   "name": "Motel",
+   "x": 342,
+   "y": 854,
+   "w": 86,
+   "h": 46,
+   "door": [
+    385,
+    900
+   ],
+   "type": "business",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Linden St",
+   "street_point": [
+    385,
+    904
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     352,
+     888,
+     5,
+     5
+    ],
+    [
+     365,
+     888,
+     5,
+     5
+    ],
+    [
+     378,
+     888,
+     5,
+     5
+    ],
+    [
+     391,
+     888,
+     5,
+     5
+    ],
+    [
+     404,
+     888,
+     5,
+     5
+    ],
+    [
+     417,
+     888,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "shop_mill_antiques",
+   "address": "Mill Antiques",
+   "name": "Mill Antiques",
+   "x": 960,
+   "y": 1017,
+   "w": 66,
+   "h": 50,
+   "door": [
+    980,
+    1067
+   ],
+   "type": "business",
+   "district": "park",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Mill Ln",
+   "street_point": [
+    980,
+    1068
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     966,
+     1044,
+     3,
+     2
+    ],
+    [
+     978,
+     1028,
+     3,
+     2
+    ],
+    [
+     989,
+     1044,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_19",
+   "address": "19 Acres Ln",
+   "x": 8,
+   "y": 420,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    440
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 8000,
+   "rent": 70,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    443
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     14,
+     426,
+     3,
+     2
+    ],
+    [
+     21,
+     426,
+     3,
+     2
+    ],
+    [
+     40,
+     426,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "acres_20",
+   "address": "20 Acres Ln",
+   "x": 100,
+   "y": 420,
+   "w": 49,
+   "h": 20,
+   "door": [
+    126,
+    440
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    443
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     134,
+     426,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_21",
+   "address": "21 Acres Ln",
+   "x": 8,
+   "y": 448,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    468
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    471
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     21,
+     454,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_22",
+   "address": "22 Acres Ln",
+   "x": 100,
+   "y": 448,
+   "w": 49,
+   "h": 20,
+   "door": [
+    126,
+    468
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    471
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     134,
+     454,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_23",
+   "address": "23 Acres Ln",
+   "x": 8,
+   "y": 476,
+   "w": 49,
+   "h": 20,
+   "door": [
+    31,
+    496
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 3000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    499
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     21,
+     482,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "acres_24",
+   "address": "24 Acres Ln",
+   "x": 104,
+   "y": 476,
+   "w": 49,
+   "h": 20,
+   "door": [
+    127,
+    496
+   ],
+   "type": "trailer",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 8000,
+   "rent": 70,
+   "kind": "house",
+   "street": "Acres Ln",
+   "street_point": [
+    82,
+    499
+   ],
+   "facing": "side",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     110,
+     482,
+     3,
+     2
+    ],
+    [
+     117,
+     482,
+     3,
+     2
+    ],
+    [
+     136,
+     482,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "bank_1",
+   "address": "1 Bank St",
+   "x": 700,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    720,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Bank St",
+   "street_point": [
+    720,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     705,
+     636,
+     6,
+     7
+    ],
+    [
+     705,
+     649,
+     4,
+     6
+    ],
+    [
+     706,
+     659,
+     3,
+     2
+    ],
+    [
+     717,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "bank_3",
+   "address": "3 Bank St",
+   "x": 729,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    749,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Bank St",
+   "street_point": [
+    749,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     734,
+     636,
+     6,
+     7
+    ],
+    [
+     734,
+     649,
+     4,
+     6
+    ],
+    [
+     735,
+     659,
+     3,
+     2
+    ],
+    [
+     746,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "bank_5",
+   "address": "5 Bank St",
+   "name": "The Regent",
+   "x": 758,
+   "y": 620,
+   "w": 55,
+   "h": 42,
+   "door": [
+    786,
+    662
+   ],
+   "type": "apartment",
+   "district": "downtown",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 125000,
+   "rent": 1125,
+   "kind": "apartment",
+   "street": "Bank St",
+   "street_point": [
+    786,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 4,
+   "new": true,
+   "windows": [
+    [
+     764,
+     632,
+     4,
+     6
+    ],
+    [
+     764,
+     642,
+     4,
+     6
+    ],
+    [
+     764,
+     652,
+     4,
+     6
+    ],
+    [
+     774,
+     632,
+     4,
+     6
+    ],
+    [
+     774,
+     642,
+     4,
+     6
+    ],
+    [
+     774,
+     652,
+     4,
+     6
+    ],
+    [
+     794,
+     632,
+     4,
+     6
+    ],
+    [
+     794,
+     642,
+     4,
+     6
+    ],
+    [
+     794,
+     652,
+     4,
+     6
+    ],
+    [
+     804,
+     632,
+     4,
+     6
+    ],
+    [
+     804,
+     642,
+     4,
+     6
+    ],
+    [
+     804,
+     652,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "bank_7",
+   "address": "7 Bank St",
+   "name": "Starlite Apartments",
+   "x": 815,
+   "y": 620,
+   "w": 55,
+   "h": 42,
+   "door": [
+    843,
+    662
+   ],
+   "type": "apartment",
+   "district": "downtown",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 225000,
+   "rent": 2025,
+   "kind": "apartment",
+   "street": "Bank St",
+   "street_point": [
+    843,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 4,
+   "new": true,
+   "windows": [
+    [
+     821,
+     632,
+     4,
+     6
+    ],
+    [
+     821,
+     642,
+     4,
+     6
+    ],
+    [
+     821,
+     652,
+     4,
+     6
+    ],
+    [
+     831,
+     632,
+     4,
+     6
+    ],
+    [
+     831,
+     642,
+     4,
+     6
+    ],
+    [
+     831,
+     652,
+     4,
+     6
+    ],
+    [
+     851,
+     632,
+     4,
+     6
+    ],
+    [
+     851,
+     642,
+     4,
+     6
+    ],
+    [
+     851,
+     652,
+     4,
+     6
+    ],
+    [
+     861,
+     632,
+     4,
+     6
+    ],
+    [
+     861,
+     642,
+     4,
+     6
+    ],
+    [
+     861,
+     652,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "birch_10",
+   "address": "10 Birch St",
+   "x": 870,
+   "y": 365,
+   "w": 49,
+   "h": 23,
+   "door": [
+    898,
+    388
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    892,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     876,
+     379,
+     11,
+     5
+    ],
+    [
+     892,
+     379,
+     3,
+     2
+    ],
+    [
+     907,
+     379,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "birch_11",
+   "address": "11 Birch St",
+   "x": 1052,
+   "y": 291,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1088,
+    322
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    1088,
+    331
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1075,
+     305,
+     8,
+     4
+    ],
+    [
+     1076,
+     315,
+     3,
+     2
+    ],
+    [
+     1088,
+     305,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "birch_12",
+   "address": "12 Birch St",
+   "x": 1056,
+   "y": 365,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1075,
+    400
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 60000,
+   "rent": 540,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    1078,
+    358
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1062,
+     391,
+     4,
+     6
+    ],
+    [
+     1066,
+     379,
+     3,
+     2
+    ],
+    [
+     1082,
+     379,
+     3,
+     2
+    ],
+    [
+     1086,
+     391,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "birch_9",
+   "address": "9 Birch St",
+   "x": 879,
+   "y": 287,
+   "w": 39,
+   "h": 35,
+   "door": [
+    898,
+    322
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 76000,
+   "rent": 685,
+   "kind": "house",
+   "street": "Birch St",
+   "street_point": [
+    898,
+    331
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     885,
+     313,
+     4,
+     6
+    ],
+    [
+     889,
+     301,
+     3,
+     2
+    ],
+    [
+     905,
+     301,
+     3,
+     2
+    ],
+    [
+     909,
+     313,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_10",
+   "address": "10 Chestnut St",
+   "x": 287,
+   "y": 433,
+   "w": 39,
+   "h": 43,
+   "door": [
+    307,
+    476
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 77000,
+   "rent": 695,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    309,
+    426
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     294,
+     453,
+     4,
+     6
+    ],
+    [
+     294,
+     466,
+     4,
+     6
+    ],
+    [
+     305,
+     453,
+     4,
+     6
+    ],
+    [
+     316,
+     453,
+     4,
+     6
+    ],
+    [
+     316,
+     466,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_12",
+   "address": "12 Chestnut St",
+   "x": 417,
+   "y": 439,
+   "w": 41,
+   "h": 47,
+   "door": [
+    438,
+    486
+   ],
+   "type": "victorian",
+   "district": "old blocks",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 150000,
+   "rent": 1350,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    440,
+    426
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     423,
+     465,
+     4,
+     6
+    ],
+    [
+     423,
+     476,
+     4,
+     6
+    ],
+    [
+     424,
+     458,
+     3,
+     3
+    ],
+    [
+     438,
+     464,
+     4,
+     6
+    ],
+    [
+     447,
+     462,
+     6,
+     7
+    ],
+    [
+     447,
+     476,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "chestnut_9",
+   "address": "9 Chestnut St",
+   "x": 418,
+   "y": 355,
+   "w": 39,
+   "h": 35,
+   "door": [
+    438,
+    390
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 72000,
+   "rent": 650,
+   "kind": "house",
+   "street": "Chestnut St",
+   "street_point": [
+    438,
+    401
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     424,
+     381,
+     4,
+     6
+    ],
+    [
+     429,
+     369,
+     3,
+     2
+    ],
+    [
+     445,
+     369,
+     3,
+     2
+    ],
+    [
+     448,
+     381,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "court_1",
+   "address": "1 Court St",
+   "x": 352,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    372,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Court St",
+   "street_point": [
+    372,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     357,
+     636,
+     6,
+     7
+    ],
+    [
+     357,
+     649,
+     4,
+     6
+    ],
+    [
+     358,
+     659,
+     3,
+     2
+    ],
+    [
+     369,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "court_3",
+   "address": "3 Court St",
+   "x": 382,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    402,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Court St",
+   "street_point": [
+    402,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     387,
+     636,
+     6,
+     7
+    ],
+    [
+     387,
+     649,
+     4,
+     6
+    ],
+    [
+     388,
+     659,
+     3,
+     2
+    ],
+    [
+     399,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "court_5",
+   "address": "5 Court St",
+   "name": "The Albion",
+   "x": 410,
+   "y": 620,
+   "w": 55,
+   "h": 42,
+   "door": [
+    438,
+    662
+   ],
+   "type": "apartment",
+   "district": "downtown",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 125000,
+   "rent": 1125,
+   "kind": "apartment",
+   "street": "Court St",
+   "street_point": [
+    438,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 4,
+   "new": true,
+   "windows": [
+    [
+     416,
+     632,
+     4,
+     6
+    ],
+    [
+     416,
+     642,
+     4,
+     6
+    ],
+    [
+     416,
+     652,
+     4,
+     6
+    ],
+    [
+     426,
+     632,
+     4,
+     6
+    ],
+    [
+     426,
+     642,
+     4,
+     6
+    ],
+    [
+     426,
+     652,
+     4,
+     6
+    ],
+    [
+     446,
+     632,
+     4,
+     6
+    ],
+    [
+     446,
+     642,
+     4,
+     6
+    ],
+    [
+     446,
+     652,
+     4,
+     6
+    ],
+    [
+     456,
+     632,
+     4,
+     6
+    ],
+    [
+     456,
+     642,
+     4,
+     6
+    ],
+    [
+     456,
+     652,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "court_7",
+   "address": "7 Court St",
+   "x": 468,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    488,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Court St",
+   "street_point": [
+    488,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     473,
+     636,
+     6,
+     7
+    ],
+    [
+     473,
+     649,
+     4,
+     6
+    ],
+    [
+     474,
+     659,
+     3,
+     2
+    ],
+    [
+     485,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "court_9",
+   "address": "9 Court St",
+   "x": 496,
+   "y": 622,
+   "w": 27,
+   "h": 40,
+   "door": [
+    516,
+    662
+   ],
+   "type": "rowhouse",
+   "district": "downtown",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Court St",
+   "street_point": [
+    516,
+    663
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     501,
+     636,
+     6,
+     7
+    ],
+    [
+     501,
+     649,
+     4,
+     6
+    ],
+    [
+     502,
+     659,
+     3,
+     2
+    ],
+    [
+     513,
+     636,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "flats_11",
+   "address": "11 Flats Rd",
+   "x": 200,
+   "y": 866,
+   "w": 43,
+   "h": 31,
+   "door": [
+    221,
+    897
+   ],
+   "type": "duplex",
+   "district": "rough end",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Flats Rd",
+   "street_point": [
+    221,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 2,
+   "new": true,
+   "windows": [
+    [
+     206,
+     885,
+     6,
+     5
+    ],
+    [
+     232,
+     885,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_13",
+   "address": "13 Flats Rd",
+   "x": 246,
+   "y": 866,
+   "w": 39,
+   "h": 31,
+   "door": [
+    265,
+    897
+   ],
+   "type": "bungalow",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 12000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    265,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     252,
+     886,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "flats_14",
+   "address": "14 Flats Rd",
+   "x": 69,
+   "y": 926,
+   "w": 23,
+   "h": 33,
+   "door": [
+    84,
+    959
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 14000,
+   "rent": 125,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    83,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     75,
+     945,
+     3,
+     9
+    ],
+    [
+     80,
+     936,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "flats_15",
+   "address": "15 Flats Rd",
+   "x": 288,
+   "y": 864,
+   "w": 23,
+   "h": 33,
+   "door": [
+    296,
+    897
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 9000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    296,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     298,
+     874,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "flats_16",
+   "address": "16 Flats Rd",
+   "x": 288,
+   "y": 926,
+   "w": 23,
+   "h": 33,
+   "door": [
+    303,
+    959
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 9000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    302,
+    921
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     299,
+     936,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "flats_7",
+   "address": "7 Flats Rd",
+   "x": 120,
+   "y": 864,
+   "w": 23,
+   "h": 33,
+   "door": [
+    128,
+    897
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 14000,
+   "rent": 125,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    128,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     130,
+     874,
+     3,
+     3
+    ],
+    [
+     135,
+     883,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "flats_9",
+   "address": "9 Flats Rd",
+   "x": 147,
+   "y": 864,
+   "w": 23,
+   "h": 33,
+   "door": [
+    162,
+    897
+   ],
+   "type": "shotgun",
+   "district": "rough end",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 14000,
+   "rent": 125,
+   "kind": "house",
+   "street": "Flats Rd",
+   "street_point": [
+    162,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     153,
+     883,
+     3,
+     9
+    ],
+    [
+     158,
+     874,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "linden_17",
+   "address": "17 Linden St",
+   "x": 825,
+   "y": 865,
+   "w": 43,
+   "h": 31,
+   "door": [
+    846,
+    896
+   ],
+   "type": "duplex",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Linden St",
+   "street_point": [
+    846,
+    905
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 2,
+   "new": true,
+   "windows": [
+    [
+     831,
+     884,
+     6,
+     5
+    ],
+    [
+     857,
+     884,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "main_17",
+   "address": "17 Main St",
+   "name": "Soda fountain",
+   "x": 778,
+   "y": 534,
+   "w": 39,
+   "h": 38,
+   "door": [
+    811,
+    572
+   ],
+   "type": "cornershop",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 78000,
+   "rent": 700,
+   "kind": "shop",
+   "street": "Main St",
+   "street_point": [
+    811,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     784,
+     544,
+     4,
+     6
+    ],
+    [
+     796,
+     544,
+     4,
+     6
+    ],
+    [
+     808,
+     544,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_18",
+   "address": "18 Main St",
+   "x": 132,
+   "y": 617,
+   "w": 39,
+   "h": 35,
+   "door": [
+    151,
+    652
+   ],
+   "type": "capecod",
+   "district": "old blocks",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 50000,
+   "rent": 450,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    157,
+    610
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     138,
+     643,
+     4,
+     6
+    ],
+    [
+     142,
+     631,
+     3,
+     2
+    ],
+    [
+     158,
+     631,
+     3,
+     2
+    ],
+    [
+     162,
+     643,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "main_19",
+   "address": "19 Main St",
+   "x": 1056,
+   "y": 531,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1075,
+    566
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 42000,
+   "rent": 380,
+   "kind": "house",
+   "street": "Main St",
+   "street_point": [
+    1075,
+    575
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1062,
+     557,
+     4,
+     6
+    ],
+    [
+     1066,
+     545,
+     3,
+     2
+    ],
+    [
+     1082,
+     545,
+     3,
+     2
+    ],
+    [
+     1086,
+     557,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "maple_1",
+   "address": "1 Maple St",
+   "x": 778,
+   "y": 420,
+   "w": 49,
+   "h": 23,
+   "door": [
+    806,
+    443
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    806,
+    452
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     784,
+     434,
+     11,
+     5
+    ],
+    [
+     800,
+     434,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "maple_10",
+   "address": "10 Maple St",
+   "x": 1006,
+   "y": 486,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1013,
+    517
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    1033,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1011,
+     500,
+     3,
+     2
+    ],
+    [
+     1019,
+     500,
+     8,
+     4
+    ],
+    [
+     1023,
+     510,
+     3,
+     2
+    ],
+    [
+     1036,
+     510,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "maple_12",
+   "address": "12 Maple St",
+   "x": 1056,
+   "y": 486,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1075,
+    521
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 60000,
+   "rent": 540,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    1081,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1062,
+     512,
+     4,
+     6
+    ],
+    [
+     1066,
+     500,
+     3,
+     2
+    ],
+    [
+     1082,
+     500,
+     3,
+     2
+    ],
+    [
+     1086,
+     512,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "maple_2",
+   "address": "2 Maple St",
+   "x": 778,
+   "y": 486,
+   "w": 43,
+   "h": 31,
+   "door": [
+    785,
+    517
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    797,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     783,
+     500,
+     3,
+     2
+    ],
+    [
+     791,
+     500,
+     8,
+     4
+    ],
+    [
+     795,
+     510,
+     3,
+     2
+    ],
+    [
+     808,
+     510,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "maple_3",
+   "address": "3 Maple St",
+   "x": 832,
+   "y": 408,
+   "w": 39,
+   "h": 35,
+   "door": [
+    852,
+    443
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 42000,
+   "rent": 380,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    852,
+    452
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     838,
+     434,
+     4,
+     6
+    ],
+    [
+     843,
+     422,
+     3,
+     2
+    ],
+    [
+     859,
+     422,
+     3,
+     2
+    ],
+    [
+     862,
+     434,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "maple_4",
+   "address": "4 Maple St",
+   "x": 826,
+   "y": 486,
+   "w": 45,
+   "h": 23,
+   "door": [
+    847,
+    509
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 45000,
+   "rent": 405,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    854,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     833,
+     500,
+     6,
+     5
+    ],
+    [
+     855,
+     500,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "maple_5",
+   "address": "5 Maple St",
+   "x": 875,
+   "y": 412,
+   "w": 43,
+   "h": 31,
+   "door": [
+    911,
+    443
+   ],
+   "type": "splitlevel",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 73000,
+   "rent": 655,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    911,
+    452
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     898,
+     426,
+     8,
+     4
+    ],
+    [
+     899,
+     436,
+     3,
+     2
+    ],
+    [
+     911,
+     426,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "maple_6",
+   "address": "6 Maple St",
+   "x": 875,
+   "y": 486,
+   "w": 43,
+   "h": 31,
+   "door": [
+    897,
+    517
+   ],
+   "type": "duplex",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 54000,
+   "rent": 485,
+   "kind": "apartment",
+   "street": "Maple St",
+   "street_point": [
+    902,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 2,
+   "new": true,
+   "windows": [
+    [
+     881,
+     505,
+     6,
+     5
+    ],
+    [
+     907,
+     505,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "maple_8",
+   "address": "8 Maple St",
+   "x": 950,
+   "y": 486,
+   "w": 49,
+   "h": 23,
+   "door": [
+    971,
+    509
+   ],
+   "type": "ranch",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Maple St",
+   "street_point": [
+    980,
+    479
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     957,
+     500,
+     6,
+     5
+    ],
+    [
+     975,
+     500,
+     3,
+     2
+    ],
+    [
+     983,
+     500,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "market_11",
+   "address": "11 Market St",
+   "name": "The Lofts",
+   "x": 762,
+   "y": 719,
+   "w": 60,
+   "h": 35,
+   "door": [
+    780,
+    754
+   ],
+   "type": "apartment",
+   "district": "downtown",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 180000,
+   "rent": 1620,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    780,
+    759
+   ],
+   "facing": "front",
+   "start": "other",
+   "units": 4,
+   "new": true,
+   "windows": []
+  },
+  {
+   "id": "market_24",
+   "address": "24 Market St",
+   "x": 476,
+   "y": 793,
+   "w": 27,
+   "h": 40,
+   "door": [
+    496,
+    833
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    483,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     481,
+     807,
+     6,
+     7
+    ],
+    [
+     481,
+     820,
+     4,
+     6
+    ],
+    [
+     493,
+     807,
+     6,
+     7
+    ],
+    [
+     493,
+     817,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "market_26",
+   "address": "26 Market St",
+   "x": 507,
+   "y": 793,
+   "w": 55,
+   "h": 42,
+   "door": [
+    535,
+    835
+   ],
+   "type": "apartment",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 180000,
+   "rent": 1620,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    537,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 4,
+   "new": true,
+   "windows": [
+    [
+     513,
+     805,
+     4,
+     6
+    ],
+    [
+     513,
+     815,
+     4,
+     6
+    ],
+    [
+     513,
+     825,
+     4,
+     6
+    ],
+    [
+     523,
+     805,
+     4,
+     6
+    ],
+    [
+     523,
+     815,
+     4,
+     6
+    ],
+    [
+     523,
+     825,
+     4,
+     6
+    ],
+    [
+     543,
+     805,
+     4,
+     6
+    ],
+    [
+     543,
+     815,
+     4,
+     6
+    ],
+    [
+     543,
+     825,
+     4,
+     6
+    ],
+    [
+     553,
+     805,
+     4,
+     6
+    ],
+    [
+     553,
+     815,
+     4,
+     6
+    ],
+    [
+     553,
+     825,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "market_28",
+   "address": "28 Market St",
+   "x": 566,
+   "y": 793,
+   "w": 27,
+   "h": 40,
+   "door": [
+    586,
+    833
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    585,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     571,
+     807,
+     6,
+     7
+    ],
+    [
+     571,
+     820,
+     4,
+     6
+    ],
+    [
+     583,
+     807,
+     6,
+     7
+    ],
+    [
+     583,
+     817,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "market_30",
+   "address": "30 Market St",
+   "x": 841,
+   "y": 793,
+   "w": 27,
+   "h": 40,
+   "door": [
+    861,
+    833
+   ],
+   "type": "rowhouse",
+   "district": "duplex strip",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 395,
+   "kind": "apartment",
+   "street": "Market St",
+   "street_point": [
+    857,
+    784
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     846,
+     807,
+     6,
+     7
+    ],
+    [
+     846,
+     820,
+     4,
+     6
+    ],
+    [
+     858,
+     807,
+     6,
+     7
+    ],
+    [
+     858,
+     817,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "pine_10",
+   "address": "10 Pine St",
+   "x": 878,
+   "y": 244,
+   "w": 39,
+   "h": 35,
+   "door": [
+    898,
+    279
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 60000,
+   "rent": 540,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    900,
+    237
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     884,
+     270,
+     4,
+     6
+    ],
+    [
+     889,
+     258,
+     3,
+     2
+    ],
+    [
+     905,
+     258,
+     3,
+     2
+    ],
+    [
+     908,
+     270,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "pine_12",
+   "address": "12 Pine St",
+   "x": 1053,
+   "y": 244,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1075,
+    275
+   ],
+   "type": "duplex",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 54000,
+   "rent": 485,
+   "kind": "apartment",
+   "street": "Pine St",
+   "street_point": [
+    1072,
+    237
+   ],
+   "facing": "back",
+   "start": "other",
+   "units": 2,
+   "new": true,
+   "windows": [
+    [
+     1059,
+     263,
+     6,
+     5
+    ],
+    [
+     1085,
+     263,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "pine_9",
+   "address": "9 Pine St",
+   "x": 1056,
+   "y": 166,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1075,
+    201
+   ],
+   "type": "capecod",
+   "district": "fifties",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 42000,
+   "rent": 380,
+   "kind": "house",
+   "street": "Pine St",
+   "street_point": [
+    1075,
+    210
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     1062,
+     192,
+     4,
+     6
+    ],
+    [
+     1066,
+     180,
+     3,
+     2
+    ],
+    [
+     1082,
+     180,
+     3,
+     2
+    ],
+    [
+     1086,
+     192,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_1",
+   "address": "1 Tin Alley",
+   "x": 514,
+   "y": 341,
+   "w": 23,
+   "h": 33,
+   "door": [
+    522,
+    374
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    522,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     524,
+     351,
+     3,
+     3
+    ],
+    [
+     529,
+     360,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_10",
+   "address": "10 Tin Alley",
+   "x": 612,
+   "y": 388,
+   "w": 39,
+   "h": 35,
+   "door": [
+    632,
+    423
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    634,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     618,
+     414,
+     4,
+     6
+    ],
+    [
+     623,
+     402,
+     3,
+     2
+    ],
+    [
+     639,
+     402,
+     3,
+     2
+    ],
+    [
+     642,
+     414,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_11",
+   "address": "11 Tin Alley",
+   "x": 682,
+   "y": 341,
+   "w": 23,
+   "h": 33,
+   "door": [
+    690,
+    374
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    690,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     692,
+     351,
+     3,
+     3
+    ],
+    [
+     697,
+     360,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_12",
+   "address": "12 Tin Alley",
+   "x": 654,
+   "y": 388,
+   "w": 23,
+   "h": 33,
+   "door": [
+    662,
+    421
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    659,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     664,
+     398,
+     3,
+     3
+    ],
+    [
+     669,
+     407,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_13",
+   "address": "13 Tin Alley",
+   "x": 708,
+   "y": 343,
+   "w": 39,
+   "h": 31,
+   "door": [
+    727,
+    374
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 18000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    727,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     714,
+     363,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_14",
+   "address": "14 Tin Alley",
+   "x": 682,
+   "y": 388,
+   "w": 23,
+   "h": 33,
+   "door": [
+    690,
+    421
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    696,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     692,
+     398,
+     3,
+     3
+    ],
+    [
+     697,
+     407,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_16",
+   "address": "16 Tin Alley",
+   "x": 708,
+   "y": 388,
+   "w": 39,
+   "h": 31,
+   "door": [
+    727,
+    419
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    730,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     714,
+     408,
+     6,
+     5
+    ],
+    [
+     736,
+     408,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_2",
+   "address": "2 Tin Alley",
+   "x": 488,
+   "y": 388,
+   "w": 23,
+   "h": 33,
+   "door": [
+    503,
+    421
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 21000,
+   "rent": 190,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    502,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     494,
+     407,
+     3,
+     9
+    ],
+    [
+     499,
+     398,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_3",
+   "address": "3 Tin Alley",
+   "x": 542,
+   "y": 343,
+   "w": 39,
+   "h": 31,
+   "door": [
+    561,
+    374
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 41000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    561,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     548,
+     363,
+     6,
+     5
+    ],
+    [
+     570,
+     363,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_4",
+   "address": "4 Tin Alley",
+   "x": 514,
+   "y": 388,
+   "w": 23,
+   "h": 33,
+   "door": [
+    522,
+    421
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    528,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     524,
+     398,
+     3,
+     3
+    ],
+    [
+     529,
+     407,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_5",
+   "address": "5 Tin Alley",
+   "x": 584,
+   "y": 341,
+   "w": 23,
+   "h": 33,
+   "door": [
+    599,
+    374
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    599,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     590,
+     360,
+     3,
+     9
+    ],
+    [
+     595,
+     351,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_6",
+   "address": "6 Tin Alley",
+   "x": 542,
+   "y": 388,
+   "w": 39,
+   "h": 31,
+   "door": [
+    561,
+    419
+   ],
+   "type": "bungalow",
+   "district": "cottages",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 28000,
+   "rent": 250,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    564,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     548,
+     408,
+     6,
+     5
+    ],
+    [
+     570,
+     408,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_7",
+   "address": "7 Tin Alley",
+   "x": 612,
+   "y": 341,
+   "w": 23,
+   "h": 33,
+   "door": [
+    627,
+    374
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 13000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    627,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     623,
+     351,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_8",
+   "address": "8 Tin Alley",
+   "x": 584,
+   "y": 388,
+   "w": 23,
+   "h": 33,
+   "door": [
+    599,
+    421
+   ],
+   "type": "shotgun",
+   "district": "cottages",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 30000,
+   "rent": 270,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    593,
+    383
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     590,
+     407,
+     3,
+     9
+    ],
+    [
+     595,
+     398,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "tin_alley_9",
+   "address": "9 Tin Alley",
+   "x": 638,
+   "y": 339,
+   "w": 39,
+   "h": 35,
+   "door": [
+    658,
+    374
+   ],
+   "type": "capecod",
+   "district": "cottages",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 65000,
+   "rent": 585,
+   "kind": "house",
+   "street": "Tin Alley",
+   "street_point": [
+    658,
+    381
+   ],
+   "facing": "front",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     644,
+     365,
+     4,
+     6
+    ],
+    [
+     649,
+     353,
+     3,
+     2
+    ],
+    [
+     665,
+     353,
+     3,
+     2
+    ],
+    [
+     668,
+     365,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "walnut_10",
+   "address": "10 Walnut St",
+   "x": 265,
+   "y": 793,
+   "w": 39,
+   "h": 43,
+   "door": [
+    284,
+    836
+   ],
+   "type": "colonial",
+   "district": "old blocks",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 110000,
+   "rent": 990,
+   "kind": "house",
+   "street": "Walnut St",
+   "street_point": [
+    287,
+    786
+   ],
+   "facing": "back",
+   "start": "other",
+   "new": true,
+   "windows": [
+    [
+     272,
+     813,
+     4,
+     6
+    ],
+    [
+     272,
+     826,
+     4,
+     6
+    ],
+    [
+     283,
+     813,
+     4,
+     6
+    ],
+    [
+     294,
+     813,
+     4,
+     6
+    ],
+    [
+     294,
+     826,
+     4,
+     6
+    ]
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "name": "Main St",
+   "kind": "road",
+   "width": 22,
+   "x1": -10,
+   "y1": 592,
+   "x2": 1110,
+   "y2": 592,
+   "labels": [
+    [
+     130,
+     586
+    ],
+    [
+     640,
+     586
+    ],
+    [
+     1010,
+     586
+    ]
+   ]
+  },
+  {
+   "name": "Oak Ave",
+   "kind": "boulevard",
+   "width": 30,
+   "x1": 616,
+   "y1": 1150,
+   "x2": 616,
+   "y2": 780,
+   "labels": [
+    [
+     616,
+     960
+    ]
+   ]
+  },
+  {
+   "name": "Market St",
+   "kind": "road",
+   "width": 16,
+   "x1": 326,
+   "y1": 772,
+   "x2": 1110,
+   "y2": 772,
+   "labels": [
+    [
+     450,
+     767
+    ],
+    [
+     860,
+     767
+    ]
+   ]
+  },
+  {
+   "name": "Elm St",
+   "label": "Dogwood St",
+   "kind": "side",
+   "width": 12,
+   "x1": 186,
+   "y1": 271,
+   "x2": 762,
+   "y2": 271,
+   "labels": [
+    [
+     330,
+     265
+    ],
+    [
+     620,
+     265
+    ]
+   ]
+  },
+  {
+   "name": "Depot Rd",
+   "kind": "narrow",
+   "width": 10,
+   "x1": -10,
+   "y1": 150,
+   "x2": 934,
+   "y2": 150,
+   "labels": [
+    [
+     330,
+     145
+    ],
+    [
+     700,
+     145
+    ]
+   ]
+  },
+  {
+   "name": "Chestnut St",
+   "kind": "side",
+   "width": 12,
+   "x1": 186,
+   "y1": 414,
+   "x2": 472,
+   "y2": 414,
+   "labels": [
+    [
+     330,
+     409
+    ]
+   ]
+  },
+  {
+   "name": "Walnut St",
+   "kind": "side",
+   "width": 16,
+   "x1": -10,
+   "y1": 772,
+   "x2": 326,
+   "y2": 772,
+   "labels": [
+    [
+     100,
+     767
+    ]
+   ]
+  },
+  {
+   "name": "Pine St",
+   "kind": "side",
+   "width": 14,
+   "x1": 762,
+   "y1": 224,
+   "x2": 1110,
+   "y2": 224,
+   "labels": [
+    [
+     850,
+     219
+    ]
+   ]
+  },
+  {
+   "name": "Birch St",
+   "kind": "side",
+   "width": 14,
+   "x1": 762,
+   "y1": 345,
+   "x2": 1110,
+   "y2": 345,
+   "labels": [
+    [
+     850,
+     340
+    ]
+   ]
+  },
+  {
+   "name": "Maple St",
+   "kind": "side",
+   "width": 14,
+   "x1": 762,
+   "y1": 466,
+   "x2": 1110,
+   "y2": 466,
+   "labels": [
+    [
+     850,
+     461
+    ]
+   ]
+  },
+  {
+   "name": "Linden St",
+   "kind": "side",
+   "width": 12,
+   "x1": 326,
+   "y1": 914,
+   "x2": 1110,
+   "y2": 914,
+   "labels": [
+    [
+     760,
+     909
+    ]
+   ]
+  },
+  {
+   "name": "Court St",
+   "kind": "side",
+   "width": 12,
+   "x1": 549,
+   "y1": 604,
+   "x2": 549,
+   "y2": 763,
+   "labels": []
+  },
+  {
+   "name": "Bank St",
+   "kind": "side",
+   "width": 12,
+   "x1": 686,
+   "y1": 604,
+   "x2": 686,
+   "y2": 763,
+   "labels": []
+  },
+  {
+   "name": "Park St",
+   "kind": "side",
+   "width": 12,
+   "x1": 326,
+   "y1": 604,
+   "x2": 326,
+   "y2": 919,
+   "labels": [
+    [
+     326,
+     700
+    ]
+   ]
+  },
+  {
+   "name": "Grove St",
+   "kind": "side",
+   "width": 12,
+   "x1": 186,
+   "y1": 145,
+   "x2": 186,
+   "y2": 919,
+   "labels": [
+    [
+     186,
+     460
+    ],
+    [
+     186,
+     700
+    ]
+   ]
+  },
+  {
+   "name": "Acres Ln",
+   "kind": "gravel",
+   "width": 10,
+   "x1": 83,
+   "y1": 155,
+   "x2": 83,
+   "y2": 581,
+   "labels": [
+    [
+     83,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "Ash St",
+   "kind": "side",
+   "width": 12,
+   "x1": 763,
+   "y1": 145,
+   "x2": 763,
+   "y2": 581,
+   "labels": [
+    [
+     763,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Tower St",
+   "kind": "side",
+   "width": 12,
+   "x1": 934,
+   "y1": 145,
+   "x2": 934,
+   "y2": 919,
+   "labels": [
+    [
+     934,
+     400
+    ],
+    [
+     934,
+     700
+    ]
+   ]
+  },
+  {
+   "name": "Cross St",
+   "kind": "narrow",
+   "width": 12,
+   "x1": 473,
+   "y1": 145,
+   "x2": 473,
+   "y2": 581,
+   "labels": [
+    [
+     473,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "Farm Rd",
+   "kind": "gravel",
+   "width": 12,
+   "x1": 186,
+   "y1": -10,
+   "x2": 186,
+   "y2": 144,
+   "labels": []
+  },
+  {
+   "name": "Flats Rd",
+   "kind": "gravel",
+   "width": 12,
+   "x1": -10,
+   "y1": 914,
+   "x2": 326,
+   "y2": 914,
+   "labels": [
+    [
+     110,
+     909
+    ]
+   ]
+  },
+  {
+   "name": "Shop alley",
+   "kind": "alley",
+   "width": 6,
+   "x1": 485,
+   "y1": 510,
+   "x2": 750,
+   "y2": 510,
+   "labels": []
+  },
+  {
+   "name": "Chestnut alley",
+   "kind": "alley",
+   "width": 10,
+   "x1": 192,
+   "y1": 513,
+   "x2": 466,
+   "y2": 513,
+   "labels": []
+  },
+  {
+   "name": "Tin Alley",
+   "kind": "alley",
+   "width": 8,
+   "x1": 479,
+   "y1": 382,
+   "x2": 756,
+   "y2": 382,
+   "labels": []
+  },
+  {
+   "name": "Mill Ln",
+   "kind": "gravel",
+   "width": 12,
+   "x1": 934,
+   "y1": 920,
+   "x2": 934,
+   "y2": 1068,
+   "labels": []
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Salvage yard",
+   "x": 87,
+   "y": 91,
+   "box": [
+    6,
+    46,
+    162,
+    90
+   ]
+  },
+  {
+   "name": "Feed and Seed",
+   "x": 261,
+   "y": 114,
+   "box": [
+    206,
+    96,
+    110,
+    36
+   ]
+  },
+  {
+   "name": "Train depot",
+   "x": 526,
+   "y": 79,
+   "box": [
+    496,
+    62,
+    60,
+    34
+   ],
+   "windows": [
+    [
+     505,
+     84,
+     3,
+     9
+    ],
+    [
+     520,
+     86,
+     5,
+     3
+    ],
+    [
+     533,
+     84,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Lumber yard",
+   "x": 695,
+   "y": 99,
+   "box": [
+    640,
+    62,
+    110,
+    74
+   ]
+  },
+  {
+   "name": "Storage",
+   "x": 842,
+   "y": 99,
+   "box": [
+    776,
+    62,
+    132,
+    74
+   ]
+  },
+  {
+   "name": "Water tower",
+   "x": 932,
+   "y": 103,
+   "box": [
+    912,
+    70,
+    40,
+    66
+   ]
+  },
+  {
+   "name": "Sunny Acres",
+   "x": 83,
+   "y": 330,
+   "box": [
+    0,
+    166,
+    172,
+    354
+   ]
+  },
+  {
+   "name": "Parking",
+   "x": 617,
+   "y": 477,
+   "box": [
+    485,
+    442,
+    265,
+    70
+   ]
+  },
+  {
+   "name": "Parking",
+   "x": 227,
+   "y": 545,
+   "box": [
+    198,
+    519,
+    59,
+    52
+   ]
+  },
+  {
+   "name": "Town Hall",
+   "x": 617,
+   "y": 700,
+   "box": [
+    561,
+    614,
+    112,
+    139
+   ],
+   "windows": [
+    [
+     576,
+     722,
+     3,
+     9
+    ],
+    [
+     576,
+     737,
+     3,
+     9
+    ],
+    [
+     585,
+     722,
+     3,
+     9
+    ],
+    [
+     585,
+     737,
+     3,
+     9
+    ],
+    [
+     614,
+     738,
+     6,
+     2
+    ],
+    [
+     643,
+     722,
+     3,
+     9
+    ],
+    [
+     643,
+     737,
+     3,
+     9
+    ],
+    [
+     652,
+     722,
+     3,
+     9
+    ],
+    [
+     652,
+     737,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "Church and cemetery",
+   "x": 280,
+   "y": 690,
+   "box": [
+    246,
+    620,
+    66,
+    130
+   ],
+   "windows": [
+    [
+     266,
+     716,
+     6,
+     7
+    ],
+    [
+     288,
+     737,
+     6,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "Motel",
+   "x": 385,
+   "y": 877,
+   "box": [
+    342,
+    854,
+    86,
+    46
+   ]
+  },
+  {
+   "name": "Public pool",
+   "x": 1036,
+   "y": 426,
+   "box": [
+    950,
+    406,
+    148,
+    40
+   ]
+  },
+  {
+   "name": "School",
+   "x": 725,
+   "y": 966,
+   "box": [
+    650,
+    946,
+    150,
+    40
+   ],
+   "windows": [
+    [
+     656,
+     959,
+     8,
+     4
+    ],
+    [
+     656,
+     972,
+     8,
+     4
+    ],
+    [
+     668,
+     959,
+     8,
+     4
+    ],
+    [
+     668,
+     972,
+     8,
+     4
+    ],
+    [
+     680,
+     959,
+     8,
+     4
+    ],
+    [
+     680,
+     972,
+     8,
+     4
+    ],
+    [
+     692,
+     959,
+     8,
+     4
+    ],
+    [
+     692,
+     972,
+     8,
+     4
+    ],
+    [
+     719,
+     973,
+     4,
+     3
+    ],
+    [
+     727,
+     973,
+     4,
+     3
+    ],
+    [
+     752,
+     959,
+     8,
+     4
+    ],
+    [
+     752,
+     972,
+     8,
+     4
+    ],
+    [
+     764,
+     959,
+     8,
+     4
+    ],
+    [
+     764,
+     972,
+     8,
+     4
+    ],
+    [
+     776,
+     959,
+     8,
+     4
+    ],
+    [
+     776,
+     972,
+     8,
+     4
+    ],
+    [
+     788,
+     959,
+     8,
+     4
+    ],
+    [
+     788,
+     972,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Ball field",
+   "x": 867,
+   "y": 984,
+   "box": [
+    816,
+    936,
+    102,
+    96
+   ]
+  },
+  {
+   "name": "Community garden",
+   "x": 382,
+   "y": 1001,
+   "box": [
+    332,
+    968,
+    100,
+    66
+   ]
+  },
+  {
+   "name": "Creek Park",
+   "x": 300,
+   "y": 1000,
+   "box": [
+    0,
+    928,
+    596,
+    130
+   ]
+  },
+  {
+   "name": "Old mill",
+   "x": 993,
+   "y": 1042,
+   "box": [
+    960,
+    1017,
+    66,
+    50
+   ]
+  },
+  {
+   "name": "Farm",
+   "x": 227,
+   "y": 1112,
+   "box": [
+    154,
+    1092,
+    146,
+    40
+   ]
+  }
+ ],
+ "districts": {
+  "country": {
+   "rects": [
+    [
+     0,
+     0,
+     1100,
+     1140
+    ]
+   ],
+   "grass": [
+    138,
+    190,
+    92
+   ]
+  },
+  "industry": {
+   "rects": [
+    [
+     0,
+     20,
+     1100,
+     139
+    ],
+    [
+     757,
+     20,
+     1100,
+     164
+    ]
+   ],
+   "grass": [
+    150,
+    168,
+    98
+   ]
+  },
+  "rough end": {
+   "rects": [
+    [
+     0,
+     139,
+     186,
+     593
+    ],
+    [
+     0,
+     867,
+     326,
+     976
+    ]
+   ],
+   "grass": [
+    168,
+    174,
+    96
+   ]
+  },
+  "cottages": {
+   "rects": [
+    [
+     186,
+     139,
+     763,
+     332
+    ],
+    [
+     473,
+     332,
+     763,
+     441
+    ]
+   ],
+   "grass": [
+    142,
+    180,
+    84
+   ]
+  },
+  "old blocks": {
+   "rects": [
+    [
+     186,
+     332,
+     473,
+     508
+    ],
+    [
+     0,
+     593,
+     326,
+     867
+    ]
+   ],
+   "grass": [
+    74,
+    158,
+    92
+   ]
+  },
+  "downtown": {
+   "rects": [
+    [
+     186,
+     508,
+     473,
+     593
+    ],
+    [
+     473,
+     441,
+     763,
+     593
+    ],
+    [
+     326,
+     593,
+     872,
+     772
+    ]
+   ],
+   "grass": [
+    196,
+    188,
+    174
+   ]
+  },
+  "fifties": {
+   "rects": [
+    [
+     763,
+     164,
+     1100,
+     593
+    ],
+    [
+     872,
+     593,
+     1100,
+     976
+    ]
+   ],
+   "grass": [
+    100,
+    208,
+    122
+   ]
+  },
+  "duplex strip": {
+   "rects": [
+    [
+     326,
+     772,
+     872,
+     914
+    ]
+   ],
+   "grass": [
+    134,
+    176,
+    110
+   ]
+  },
+  "park": {
+   "rects": [
+    [
+     0,
+     976,
+     1100,
+     1059
+    ],
+    [
+     326,
+     914,
+     940,
+     1059
+    ],
+    [
+     561,
+     614,
+     674,
+     754
+    ]
+   ],
+   "grass": [
+    104,
+    190,
+    96
+   ]
+  }
+ },
+ "creek": [
+  [
+   -10,
+   1066
+  ],
+  [
+   120,
+   1062
+  ],
+  [
+   240,
+   1072
+  ],
+  [
+   360,
+   1066
+  ],
+  [
+   480,
+   1074
+  ],
+  [
+   600,
+   1068
+  ],
+  [
+   720,
+   1076
+  ],
+  [
+   840,
+   1070
+  ],
+  [
+   960,
+   1078
+  ],
+  [
+   1110,
+   1072
+  ]
+ ],
+ "rail_y": 29,
+ "walks": [
+  {
+   "pts": [
+    [
+     192,
+     142
+    ],
+    [
+     945,
+     142
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     158
+    ],
+    [
+     945,
+     158
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     150,
+     261
+    ],
+    [
+     774,
+     261
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     192,
+     279
+    ],
+    [
+     774,
+     279
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     174,
+     401
+    ],
+    [
+     484,
+     401
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     192,
+     427
+    ],
+    [
+     466,
+     427
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     751,
+     210
+    ],
+    [
+     1099,
+     210
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     769,
+     238
+    ],
+    [
+     1099,
+     238
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     751,
+     331
+    ],
+    [
+     1099,
+     331
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     769,
+     359
+    ],
+    [
+     1099,
+     359
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     751,
+     452
+    ],
+    [
+     1099,
+     452
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     769,
+     480
+    ],
+    [
+     1099,
+     480
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     577
+    ],
+    [
+     1099,
+     577
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     609
+    ],
+    [
+     1099,
+     609
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     759
+    ],
+    [
+     1099,
+     759
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     785
+    ],
+    [
+     1099,
+     785
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     905
+    ],
+    [
+     1099,
+     905
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     923
+    ],
+    [
+     1099,
+     923
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     177,
+     139
+    ],
+    [
+     177,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     195,
+     139
+    ],
+    [
+     195,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     464,
+     139
+    ],
+    [
+     464,
+     613
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     482,
+     139
+    ],
+    [
+     482,
+     581
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     754,
+     139
+    ],
+    [
+     754,
+     613
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     772,
+     139
+    ],
+    [
+     772,
+     581
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     925,
+     139
+    ],
+    [
+     925,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     943,
+     139
+    ],
+    [
+     943,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     317,
+     572
+    ],
+    [
+     317,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     335,
+     604
+    ],
+    [
+     335,
+     925
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     540,
+     572
+    ],
+    [
+     540,
+     789
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     558,
+     604
+    ],
+    [
+     558,
+     763
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     677,
+     604
+    ],
+    [
+     677,
+     763
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     695,
+     572
+    ],
+    [
+     695,
+     789
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     599,
+     754
+    ],
+    [
+     599,
+     1139
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     635,
+     780
+    ],
+    [
+     635,
+     1139
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     141
+    ],
+    [
+     192,
+     141
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     479,
+     459
+    ],
+    [
+     750,
+     459
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     485,
+     491
+    ],
+    [
+     756,
+     491
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     501,
+     459
+    ],
+    [
+     501,
+     510
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     485,
+     510
+    ],
+    [
+     750,
+     510
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     338,
+     663
+    ],
+    [
+     536,
+     663
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     698,
+     663
+    ],
+    [
+     871,
+     663
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     940,
+     681
+    ],
+    [
+     1099,
+     681
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     479,
+     382
+    ],
+    [
+     756,
+     382
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     192,
+     513
+    ],
+    [
+     466,
+     513
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     617,
+     609
+    ],
+    [
+     617,
+     700
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     558,
+     642
+    ],
+    [
+     676,
+     642
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     638,
+     997
+    ],
+    [
+     806,
+     997
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     0,
+     1042
+    ],
+    [
+     596,
+     1042
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     325,
+     922
+    ],
+    [
+     325,
+     1042
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     325,
+     960
+    ],
+    [
+     598,
+     960
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     437,
+     960
+    ],
+    [
+     437,
+     1042
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     97,
+     922
+    ],
+    [
+     97,
+     1042
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     97,
+     1042
+    ],
+    [
+     97,
+     1088
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     83,
+     157
+    ],
+    [
+     83,
+     576
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     934,
+     922
+    ],
+    [
+     934,
+     1068
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     934,
+     1068
+    ],
+    [
+     982,
+     1068
+    ]
+   ],
+   "kind": "path"
+  }
+ ],
+ "crossings": [
+  [
+   174,
+   145,
+   179,
+   154
+  ],
+  [
+   174,
+   582,
+   179,
+   603
+  ],
+  [
+   174,
+   764,
+   179,
+   779
+  ],
+  [
+   180,
+   155,
+   191,
+   160
+  ],
+  [
+   180,
+   258,
+   191,
+   263
+  ],
+  [
+   180,
+   398,
+   191,
+   403
+  ],
+  [
+   180,
+   572,
+   191,
+   581
+  ],
+  [
+   180,
+   604,
+   191,
+   613
+  ],
+  [
+   180,
+   754,
+   191,
+   763
+  ],
+  [
+   180,
+   780,
+   191,
+   789
+  ],
+  [
+   180,
+   902,
+   191,
+   907
+  ],
+  [
+   192,
+   145,
+   197,
+   154
+  ],
+  [
+   192,
+   264,
+   197,
+   275
+  ],
+  [
+   192,
+   408,
+   197,
+   419
+  ],
+  [
+   192,
+   582,
+   197,
+   603
+  ],
+  [
+   192,
+   764,
+   197,
+   779
+  ],
+  [
+   314,
+   582,
+   319,
+   603
+  ],
+  [
+   314,
+   764,
+   319,
+   779
+  ],
+  [
+   320,
+   604,
+   331,
+   613
+  ],
+  [
+   320,
+   754,
+   331,
+   763
+  ],
+  [
+   320,
+   780,
+   331,
+   789
+  ],
+  [
+   320,
+   902,
+   331,
+   907
+  ],
+  [
+   332,
+   764,
+   337,
+   779
+  ],
+  [
+   332,
+   908,
+   337,
+   919
+  ],
+  [
+   461,
+   145,
+   466,
+   154
+  ],
+  [
+   461,
+   264,
+   466,
+   275
+  ],
+  [
+   461,
+   408,
+   466,
+   419
+  ],
+  [
+   461,
+   582,
+   466,
+   603
+  ],
+  [
+   467,
+   155,
+   478,
+   160
+  ],
+  [
+   467,
+   258,
+   478,
+   263
+  ],
+  [
+   467,
+   276,
+   478,
+   281
+  ],
+  [
+   467,
+   398,
+   478,
+   403
+  ],
+  [
+   467,
+   572,
+   478,
+   581
+  ],
+  [
+   479,
+   145,
+   484,
+   154
+  ],
+  [
+   479,
+   264,
+   484,
+   275
+  ],
+  [
+   537,
+   582,
+   542,
+   603
+  ],
+  [
+   537,
+   764,
+   542,
+   779
+  ],
+  [
+   543,
+   604,
+   554,
+   613
+  ],
+  [
+   543,
+   754,
+   554,
+   763
+  ],
+  [
+   596,
+   764,
+   601,
+   779
+  ],
+  [
+   596,
+   908,
+   601,
+   919
+  ],
+  [
+   602,
+   780,
+   631,
+   789
+  ],
+  [
+   602,
+   902,
+   631,
+   907
+  ],
+  [
+   602,
+   920,
+   631,
+   925
+  ],
+  [
+   632,
+   908,
+   637,
+   919
+  ],
+  [
+   680,
+   604,
+   691,
+   613
+  ],
+  [
+   680,
+   754,
+   691,
+   763
+  ],
+  [
+   692,
+   582,
+   697,
+   603
+  ],
+  [
+   692,
+   764,
+   697,
+   779
+  ],
+  [
+   751,
+   145,
+   756,
+   154
+  ],
+  [
+   751,
+   264,
+   756,
+   275
+  ],
+  [
+   751,
+   582,
+   756,
+   603
+  ],
+  [
+   757,
+   155,
+   768,
+   160
+  ],
+  [
+   757,
+   207,
+   768,
+   212
+  ],
+  [
+   757,
+   258,
+   768,
+   263
+  ],
+  [
+   757,
+   276,
+   768,
+   281
+  ],
+  [
+   757,
+   328,
+   768,
+   333
+  ],
+  [
+   757,
+   449,
+   768,
+   454
+  ],
+  [
+   757,
+   572,
+   768,
+   581
+  ],
+  [
+   769,
+   145,
+   774,
+   154
+  ],
+  [
+   769,
+   217,
+   774,
+   230
+  ],
+  [
+   769,
+   338,
+   774,
+   351
+  ],
+  [
+   769,
+   459,
+   774,
+   472
+  ],
+  [
+   922,
+   145,
+   927,
+   154
+  ],
+  [
+   922,
+   217,
+   927,
+   230
+  ],
+  [
+   922,
+   338,
+   927,
+   351
+  ],
+  [
+   922,
+   459,
+   927,
+   472
+  ],
+  [
+   922,
+   582,
+   927,
+   603
+  ],
+  [
+   922,
+   764,
+   927,
+   779
+  ],
+  [
+   922,
+   908,
+   927,
+   919
+  ],
+  [
+   928,
+   155,
+   939,
+   160
+  ],
+  [
+   928,
+   207,
+   939,
+   212
+  ],
+  [
+   928,
+   235,
+   939,
+   240
+  ],
+  [
+   928,
+   328,
+   939,
+   333
+  ],
+  [
+   928,
+   356,
+   939,
+   361
+  ],
+  [
+   928,
+   449,
+   939,
+   454
+  ],
+  [
+   928,
+   477,
+   939,
+   482
+  ],
+  [
+   928,
+   572,
+   939,
+   581
+  ],
+  [
+   928,
+   604,
+   939,
+   613
+  ],
+  [
+   928,
+   754,
+   939,
+   763
+  ],
+  [
+   928,
+   780,
+   939,
+   789
+  ],
+  [
+   928,
+   902,
+   939,
+   907
+  ],
+  [
+   940,
+   217,
+   945,
+   230
+  ],
+  [
+   940,
+   338,
+   945,
+   351
+  ],
+  [
+   940,
+   459,
+   945,
+   472
+  ],
+  [
+   940,
+   582,
+   945,
+   603
+  ],
+  [
+   940,
+   764,
+   945,
+   779
+  ],
+  [
+   940,
+   908,
+   945,
+   919
+  ]
+ ],
+ "story_view": {
+  "x": 329,
+  "y": 300,
+  "note": "middle of the Dogwood St story row and Grandma's on Chestnut St"
+ }
+}

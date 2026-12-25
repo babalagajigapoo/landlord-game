@@ -1,0 +1,14864 @@
+{
+ "world": {
+  "w": 1100,
+  "h": 1140
+ },
+ "tile_note": "1 map pixel = 1 game pixel; x,y top-left, w,h footprint (roof to ground line); door = where people walk in (ground line); street_point = where the lot's path meets its sidewalk; windows = [x,y,w,h] of each pane of glass (the same in all four seasons); walks = lines people can walk on: kind 'walk' is a sidewalk, 'court' a parking court, 'lane' an alley or gravel lane, 'path' a park path. Where a 'walk' line crosses a road there is a painted crossing.",
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "map_files": "map_<season>.png",
+ "lots": [
+  {
+   "id": "ns_north_1",
+   "address": "1 North Ave",
+   "x": 3,
+   "y": 611,
+   "w": 29,
+   "h": 47,
+   "door": [
+    10,
+    658
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 164000,
+   "rent": 1385,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    10,
+    665
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     15,
+     623,
+     3,
+     2
+    ],
+    [
+     15,
+     636,
+     3,
+     2
+    ],
+    [
+     15,
+     649,
+     3,
+     2
+    ],
+    [
+     25,
+     622,
+     4,
+     6
+    ],
+    [
+     25,
+     635,
+     4,
+     6
+    ],
+    [
+     25,
+     648,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_2",
+   "address": "2 North Ave",
+   "x": 2,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    26,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 8,
+   "baths": 4,
+   "price": 87000,
+   "rent": 740,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    23,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     19,
+     716,
+     3,
+     2
+    ],
+    [
+     19,
+     728,
+     3,
+     2
+    ],
+    [
+     19,
+     740,
+     3,
+     2
+    ],
+    [
+     40,
+     716,
+     4,
+     6
+    ],
+    [
+     40,
+     728,
+     4,
+     6
+    ],
+    [
+     40,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_3",
+   "address": "3 North Ave",
+   "x": 36,
+   "y": 618,
+   "w": 27,
+   "h": 40,
+   "door": [
+    56,
+    658
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 53000,
+   "rent": 450,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    56,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     41,
+     632,
+     6,
+     7
+    ],
+    [
+     41,
+     645,
+     4,
+     6
+    ],
+    [
+     42,
+     655,
+     3,
+     2
+    ],
+    [
+     53,
+     632,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_4",
+   "address": "4 North Ave",
+   "x": 52,
+   "y": 703,
+   "w": 55,
+   "h": 42,
+   "door": [
+    80,
+    745
+   ],
+   "type": "apartment",
+   "style": "apartment",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 197000,
+   "rent": 1665,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    77,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     58,
+     715,
+     4,
+     6
+    ],
+    [
+     58,
+     725,
+     4,
+     6
+    ],
+    [
+     58,
+     735,
+     4,
+     6
+    ],
+    [
+     68,
+     715,
+     4,
+     6
+    ],
+    [
+     68,
+     725,
+     4,
+     6
+    ],
+    [
+     68,
+     735,
+     4,
+     6
+    ],
+    [
+     88,
+     715,
+     4,
+     6
+    ],
+    [
+     88,
+     725,
+     4,
+     6
+    ],
+    [
+     88,
+     735,
+     4,
+     6
+    ],
+    [
+     98,
+     715,
+     4,
+     6
+    ],
+    [
+     98,
+     725,
+     4,
+     6
+    ],
+    [
+     98,
+     735,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_5",
+   "address": "5 North Ave",
+   "x": 66,
+   "y": 611,
+   "w": 29,
+   "h": 47,
+   "door": [
+    73,
+    658
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 164000,
+   "rent": 1385,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    73,
+    665
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     78,
+     623,
+     3,
+     2
+    ],
+    [
+     78,
+     636,
+     3,
+     2
+    ],
+    [
+     78,
+     649,
+     3,
+     2
+    ],
+    [
+     88,
+     622,
+     4,
+     6
+    ],
+    [
+     88,
+     635,
+     4,
+     6
+    ],
+    [
+     88,
+     648,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_6",
+   "address": "6 North Ave",
+   "x": 111,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    135,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 197000,
+   "rent": 1665,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    132,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     117,
+     716,
+     4,
+     6
+    ],
+    [
+     117,
+     728,
+     4,
+     6
+    ],
+    [
+     117,
+     740,
+     4,
+     6
+    ],
+    [
+     128,
+     716,
+     3,
+     2
+    ],
+    [
+     128,
+     728,
+     3,
+     2
+    ],
+    [
+     128,
+     740,
+     3,
+     2
+    ],
+    [
+     138,
+     716,
+     3,
+     2
+    ],
+    [
+     138,
+     728,
+     3,
+     2
+    ],
+    [
+     138,
+     740,
+     3,
+     2
+    ],
+    [
+     149,
+     716,
+     4,
+     6
+    ],
+    [
+     149,
+     728,
+     4,
+     6
+    ],
+    [
+     149,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_7",
+   "address": "7 North Ave",
+   "x": 194,
+   "y": 615,
+   "w": 47,
+   "h": 43,
+   "door": [
+    212,
+    658
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 90000,
+   "rent": 760,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    212,
+    665
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     200,
+     635,
+     4,
+     6
+    ],
+    [
+     200,
+     650,
+     6,
+     5
+    ],
+    [
+     210,
+     635,
+     4,
+     6
+    ],
+    [
+     222,
+     635,
+     4,
+     6
+    ],
+    [
+     230,
+     650,
+     6,
+     5
+    ],
+    [
+     232,
+     635,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_8",
+   "address": "8 North Ave",
+   "x": 167,
+   "y": 703,
+   "w": 27,
+   "h": 40,
+   "door": [
+    187,
+    743
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    174,
+    694
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     172,
+     717,
+     6,
+     7
+    ],
+    [
+     172,
+     730,
+     4,
+     6
+    ],
+    [
+     184,
+     717,
+     6,
+     7
+    ],
+    [
+     184,
+     727,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_9",
+   "address": "9 North Ave",
+   "x": 450,
+   "y": 618,
+   "w": 27,
+   "h": 40,
+   "door": [
+    470,
+    658
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 53000,
+   "rent": 450,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    470,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     455,
+     632,
+     6,
+     7
+    ],
+    [
+     456,
+     655,
+     3,
+     2
+    ],
+    [
+     467,
+     632,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_10",
+   "address": "10 North Ave",
+   "x": 196,
+   "y": 704,
+   "w": 47,
+   "h": 43,
+   "door": [
+    235,
+    747
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    217,
+    694
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     202,
+     724,
+     4,
+     6
+    ],
+    [
+     210,
+     737,
+     6,
+     5
+    ],
+    [
+     212,
+     724,
+     4,
+     6
+    ],
+    [
+     223,
+     737,
+     6,
+     5
+    ],
+    [
+     224,
+     724,
+     4,
+     6
+    ],
+    [
+     234,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_11",
+   "address": "11 North Ave",
+   "x": 480,
+   "y": 618,
+   "w": 27,
+   "h": 40,
+   "door": [
+    500,
+    658
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 53000,
+   "rent": 450,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    500,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     485,
+     632,
+     6,
+     7
+    ],
+    [
+     485,
+     645,
+     4,
+     6
+    ],
+    [
+     486,
+     655,
+     3,
+     2
+    ],
+    [
+     497,
+     632,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_12",
+   "address": "12 North Ave",
+   "x": 246,
+   "y": 703,
+   "w": 27,
+   "h": 40,
+   "door": [
+    266,
+    743
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    262,
+    694
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     251,
+     717,
+     6,
+     7
+    ],
+    [
+     251,
+     730,
+     4,
+     6
+    ],
+    [
+     263,
+     717,
+     6,
+     7
+    ],
+    [
+     263,
+     727,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_13",
+   "address": "13 North Ave",
+   "x": 772,
+   "y": 618,
+   "w": 27,
+   "h": 40,
+   "door": [
+    792,
+    658
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "north ave",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 310,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    792,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     777,
+     632,
+     6,
+     7
+    ],
+    [
+     777,
+     645,
+     4,
+     6
+    ],
+    [
+     778,
+     655,
+     3,
+     2
+    ],
+    [
+     789,
+     632,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_14",
+   "address": "14 North Ave",
+   "x": 275,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    299,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    296,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     281,
+     716,
+     4,
+     6
+    ],
+    [
+     281,
+     728,
+     4,
+     6
+    ],
+    [
+     281,
+     740,
+     4,
+     6
+    ],
+    [
+     292,
+     716,
+     3,
+     2
+    ],
+    [
+     292,
+     728,
+     3,
+     2
+    ],
+    [
+     292,
+     740,
+     3,
+     2
+    ],
+    [
+     302,
+     716,
+     3,
+     2
+    ],
+    [
+     302,
+     728,
+     3,
+     2
+    ],
+    [
+     302,
+     740,
+     3,
+     2
+    ],
+    [
+     313,
+     716,
+     4,
+     6
+    ],
+    [
+     313,
+     728,
+     4,
+     6
+    ],
+    [
+     313,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_15",
+   "address": "15 North Ave",
+   "x": 825,
+   "y": 616,
+   "w": 55,
+   "h": 42,
+   "door": [
+    853,
+    658
+   ],
+   "type": "apartment",
+   "style": "apartment",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 219000,
+   "rent": 1850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    853,
+    665
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     831,
+     628,
+     4,
+     6
+    ],
+    [
+     831,
+     638,
+     4,
+     6
+    ],
+    [
+     831,
+     648,
+     4,
+     6
+    ],
+    [
+     841,
+     628,
+     4,
+     6
+    ],
+    [
+     841,
+     638,
+     4,
+     6
+    ],
+    [
+     841,
+     648,
+     4,
+     6
+    ],
+    [
+     861,
+     628,
+     4,
+     6
+    ],
+    [
+     861,
+     638,
+     4,
+     6
+    ],
+    [
+     861,
+     648,
+     4,
+     6
+    ],
+    [
+     871,
+     628,
+     4,
+     6
+    ],
+    [
+     871,
+     638,
+     4,
+     6
+    ],
+    [
+     871,
+     648,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_16",
+   "address": "16 North Ave",
+   "x": 348,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    372,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    374,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     354,
+     716,
+     4,
+     6
+    ],
+    [
+     354,
+     728,
+     4,
+     6
+    ],
+    [
+     354,
+     740,
+     4,
+     6
+    ],
+    [
+     365,
+     716,
+     3,
+     2
+    ],
+    [
+     365,
+     728,
+     3,
+     2
+    ],
+    [
+     365,
+     740,
+     3,
+     2
+    ],
+    [
+     375,
+     716,
+     3,
+     2
+    ],
+    [
+     375,
+     728,
+     3,
+     2
+    ],
+    [
+     375,
+     740,
+     3,
+     2
+    ],
+    [
+     386,
+     716,
+     4,
+     6
+    ],
+    [
+     386,
+     728,
+     4,
+     6
+    ],
+    [
+     386,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_17",
+   "address": "17 North Ave",
+   "x": 883,
+   "y": 611,
+   "w": 29,
+   "h": 47,
+   "door": [
+    905,
+    658
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 164000,
+   "rent": 1385,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    905,
+    665
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     887,
+     622,
+     4,
+     6
+    ],
+    [
+     887,
+     635,
+     4,
+     6
+    ],
+    [
+     887,
+     648,
+     4,
+     6
+    ],
+    [
+     898,
+     623,
+     3,
+     2
+    ],
+    [
+     898,
+     636,
+     3,
+     2
+    ],
+    [
+     898,
+     649,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_18",
+   "address": "18 North Ave",
+   "x": 398,
+   "y": 703,
+   "w": 27,
+   "h": 40,
+   "door": [
+    418,
+    743
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 47000,
+   "rent": 400,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    405,
+    694
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     403,
+     717,
+     6,
+     7
+    ],
+    [
+     403,
+     730,
+     4,
+     6
+    ],
+    [
+     415,
+     717,
+     6,
+     7
+    ],
+    [
+     415,
+     727,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_19",
+   "address": "19 North Ave",
+   "x": 915,
+   "y": 616,
+   "w": 55,
+   "h": 42,
+   "door": [
+    943,
+    658
+   ],
+   "type": "apartment",
+   "style": "apartment",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 219000,
+   "rent": 1850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    943,
+    665
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     921,
+     628,
+     4,
+     6
+    ],
+    [
+     921,
+     638,
+     4,
+     6
+    ],
+    [
+     921,
+     648,
+     4,
+     6
+    ],
+    [
+     931,
+     628,
+     4,
+     6
+    ],
+    [
+     931,
+     638,
+     4,
+     6
+    ],
+    [
+     931,
+     648,
+     4,
+     6
+    ],
+    [
+     951,
+     628,
+     4,
+     6
+    ],
+    [
+     951,
+     638,
+     4,
+     6
+    ],
+    [
+     951,
+     648,
+     4,
+     6
+    ],
+    [
+     961,
+     628,
+     4,
+     6
+    ],
+    [
+     961,
+     638,
+     4,
+     6
+    ],
+    [
+     961,
+     648,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_20",
+   "address": "20 North Ave",
+   "x": 426,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    450,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    452,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     432,
+     716,
+     4,
+     6
+    ],
+    [
+     432,
+     728,
+     4,
+     6
+    ],
+    [
+     432,
+     740,
+     4,
+     6
+    ],
+    [
+     443,
+     716,
+     3,
+     2
+    ],
+    [
+     443,
+     728,
+     3,
+     2
+    ],
+    [
+     443,
+     740,
+     3,
+     2
+    ],
+    [
+     453,
+     716,
+     3,
+     2
+    ],
+    [
+     453,
+     728,
+     3,
+     2
+    ],
+    [
+     453,
+     740,
+     3,
+     2
+    ],
+    [
+     464,
+     716,
+     4,
+     6
+    ],
+    [
+     464,
+     728,
+     4,
+     6
+    ],
+    [
+     464,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_21",
+   "address": "21 North Ave",
+   "x": 973,
+   "y": 618,
+   "w": 27,
+   "h": 40,
+   "door": [
+    993,
+    658
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "north ave",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 310,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    993,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     978,
+     632,
+     6,
+     7
+    ],
+    [
+     978,
+     645,
+     4,
+     6
+    ],
+    [
+     979,
+     655,
+     3,
+     2
+    ],
+    [
+     990,
+     632,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_22",
+   "address": "22 North Ave",
+   "x": 477,
+   "y": 704,
+   "w": 29,
+   "h": 47,
+   "door": [
+    499,
+    751
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 103000,
+   "rent": 875,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    494,
+    694
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     487,
+     716,
+     4,
+     6
+    ],
+    [
+     487,
+     742,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_23",
+   "address": "23 North Ave",
+   "x": 1002,
+   "y": 615,
+   "w": 47,
+   "h": 43,
+   "door": [
+    1020,
+    658
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "north ave",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 62000,
+   "rent": 525,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    1020,
+    665
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     1008,
+     635,
+     4,
+     6
+    ],
+    [
+     1008,
+     650,
+     6,
+     5
+    ],
+    [
+     1018,
+     635,
+     4,
+     6
+    ],
+    [
+     1030,
+     635,
+     4,
+     6
+    ],
+    [
+     1038,
+     650,
+     6,
+     5
+    ],
+    [
+     1040,
+     635,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_24",
+   "address": "24 North Ave",
+   "x": 736,
+   "y": 704,
+   "w": 29,
+   "h": 47,
+   "door": [
+    743,
+    751
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 147000,
+   "rent": 1245,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    744,
+    694
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     752,
+     716,
+     4,
+     6
+    ],
+    [
+     752,
+     729,
+     4,
+     6
+    ],
+    [
+     752,
+     742,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_25",
+   "address": "25 North Ave",
+   "x": 1051,
+   "y": 612,
+   "w": 47,
+   "h": 46,
+   "door": [
+    1075,
+    658
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 8,
+   "baths": 4,
+   "price": 219000,
+   "rent": 1850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    1075,
+    665
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     1056,
+     626,
+     4,
+     6
+    ],
+    [
+     1056,
+     638,
+     4,
+     6
+    ],
+    [
+     1056,
+     650,
+     4,
+     6
+    ],
+    [
+     1064,
+     626,
+     4,
+     6
+    ],
+    [
+     1064,
+     638,
+     4,
+     6
+    ],
+    [
+     1064,
+     650,
+     4,
+     6
+    ],
+    [
+     1074,
+     627,
+     2,
+     6
+    ],
+    [
+     1074,
+     639,
+     2,
+     6
+    ],
+    [
+     1082,
+     626,
+     4,
+     6
+    ],
+    [
+     1082,
+     638,
+     4,
+     6
+    ],
+    [
+     1082,
+     650,
+     4,
+     6
+    ],
+    [
+     1090,
+     626,
+     4,
+     6
+    ],
+    [
+     1090,
+     638,
+     4,
+     6
+    ],
+    [
+     1090,
+     650,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_26",
+   "address": "26 North Ave",
+   "x": 768,
+   "y": 703,
+   "w": 55,
+   "h": 42,
+   "door": [
+    796,
+    745
+   ],
+   "type": "apartment",
+   "style": "apartment",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    789,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     774,
+     715,
+     4,
+     6
+    ],
+    [
+     774,
+     725,
+     4,
+     6
+    ],
+    [
+     774,
+     735,
+     4,
+     6
+    ],
+    [
+     784,
+     715,
+     4,
+     6
+    ],
+    [
+     784,
+     725,
+     4,
+     6
+    ],
+    [
+     784,
+     735,
+     4,
+     6
+    ],
+    [
+     804,
+     715,
+     4,
+     6
+    ],
+    [
+     804,
+     725,
+     4,
+     6
+    ],
+    [
+     804,
+     735,
+     4,
+     6
+    ],
+    [
+     814,
+     715,
+     4,
+     6
+    ],
+    [
+     814,
+     725,
+     4,
+     6
+    ],
+    [
+     814,
+     735,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_28",
+   "address": "28 North Ave",
+   "x": 825,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    849,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 8,
+   "baths": 4,
+   "price": 87000,
+   "rent": 740,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    842,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     842,
+     716,
+     3,
+     2
+    ],
+    [
+     842,
+     728,
+     3,
+     2
+    ],
+    [
+     842,
+     740,
+     3,
+     2
+    ],
+    [
+     863,
+     716,
+     4,
+     6
+    ],
+    [
+     863,
+     728,
+     4,
+     6
+    ],
+    [
+     863,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_30",
+   "address": "30 North Ave",
+   "x": 874,
+   "y": 704,
+   "w": 47,
+   "h": 43,
+   "door": [
+    913,
+    747
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    900,
+    694
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     880,
+     724,
+     4,
+     6
+    ],
+    [
+     888,
+     737,
+     6,
+     5
+    ],
+    [
+     890,
+     724,
+     4,
+     6
+    ],
+    [
+     901,
+     737,
+     6,
+     5
+    ],
+    [
+     902,
+     724,
+     4,
+     6
+    ],
+    [
+     912,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_32",
+   "address": "32 North Ave",
+   "x": 924,
+   "y": 703,
+   "w": 27,
+   "h": 40,
+   "door": [
+    944,
+    743
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 47000,
+   "rent": 400,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    935,
+    694
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     929,
+     717,
+     6,
+     7
+    ],
+    [
+     929,
+     730,
+     4,
+     6
+    ],
+    [
+     941,
+     717,
+     6,
+     7
+    ],
+    [
+     941,
+     727,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_34",
+   "address": "34 North Ave",
+   "x": 953,
+   "y": 704,
+   "w": 47,
+   "h": 43,
+   "door": [
+    961,
+    747
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    970,
+    694
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     959,
+     724,
+     4,
+     6
+    ],
+    [
+     968,
+     737,
+     6,
+     5
+    ],
+    [
+     969,
+     724,
+     4,
+     6
+    ],
+    [
+     981,
+     724,
+     4,
+     6
+    ],
+    [
+     981,
+     737,
+     6,
+     5
+    ],
+    [
+     991,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_36",
+   "address": "36 North Ave",
+   "x": 1002,
+   "y": 704,
+   "w": 47,
+   "h": 46,
+   "door": [
+    1026,
+    750
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    1031,
+    694
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     1008,
+     716,
+     4,
+     6
+    ],
+    [
+     1008,
+     728,
+     4,
+     6
+    ],
+    [
+     1008,
+     740,
+     4,
+     6
+    ],
+    [
+     1019,
+     716,
+     3,
+     2
+    ],
+    [
+     1019,
+     728,
+     3,
+     2
+    ],
+    [
+     1019,
+     740,
+     3,
+     2
+    ],
+    [
+     1029,
+     716,
+     3,
+     2
+    ],
+    [
+     1029,
+     728,
+     3,
+     2
+    ],
+    [
+     1029,
+     740,
+     3,
+     2
+    ],
+    [
+     1040,
+     716,
+     4,
+     6
+    ],
+    [
+     1040,
+     728,
+     4,
+     6
+    ],
+    [
+     1040,
+     740,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_north_38",
+   "address": "38 North Ave",
+   "x": 1051,
+   "y": 704,
+   "w": 47,
+   "h": 43,
+   "door": [
+    1059,
+    747
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "North Ave",
+   "street_point": [
+    1080,
+    694
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     1057,
+     724,
+     4,
+     6
+    ],
+    [
+     1066,
+     737,
+     6,
+     5
+    ],
+    [
+     1067,
+     724,
+     4,
+     6
+    ],
+    [
+     1079,
+     724,
+     4,
+     6
+    ],
+    [
+     1079,
+     737,
+     6,
+     5
+    ],
+    [
+     1089,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_1",
+   "address": "1 Ridge Rd",
+   "x": 3,
+   "y": 139,
+   "w": 29,
+   "h": 47,
+   "door": [
+    10,
+    186
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 236000,
+   "rent": 1990,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    10,
+    195
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     15,
+     151,
+     3,
+     2
+    ],
+    [
+     15,
+     164,
+     3,
+     2
+    ],
+    [
+     15,
+     177,
+     3,
+     2
+    ],
+    [
+     25,
+     150,
+     4,
+     6
+    ],
+    [
+     25,
+     163,
+     4,
+     6
+    ],
+    [
+     25,
+     176,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_2",
+   "address": "2 Ridge Rd",
+   "x": 2,
+   "y": 220,
+   "w": 37,
+   "h": 39,
+   "door": [
+    10,
+    259
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    26,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     8,
+     237,
+     4,
+     6
+    ],
+    [
+     19,
+     237,
+     4,
+     6
+    ],
+    [
+     19,
+     250,
+     3,
+     2
+    ],
+    [
+     27,
+     249,
+     6,
+     5
+    ],
+    [
+     30,
+     237,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_3",
+   "address": "3 Ridge Rd",
+   "x": 36,
+   "y": 143,
+   "w": 39,
+   "h": 43,
+   "door": [
+    55,
+    186
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 153000,
+   "rent": 1295,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    55,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     43,
+     163,
+     4,
+     6
+    ],
+    [
+     43,
+     176,
+     4,
+     6
+    ],
+    [
+     54,
+     163,
+     4,
+     6
+    ],
+    [
+     65,
+     163,
+     4,
+     6
+    ],
+    [
+     65,
+     176,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_4",
+   "address": "4 Ridge Rd",
+   "x": 41,
+   "y": 220,
+   "w": 47,
+   "h": 43,
+   "door": [
+    80,
+    263
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "ridge",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 72000,
+   "rent": 605,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    70,
+    212
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     47,
+     240,
+     4,
+     6
+    ],
+    [
+     55,
+     253,
+     6,
+     5
+    ],
+    [
+     57,
+     240,
+     4,
+     6
+    ],
+    [
+     68,
+     253,
+     6,
+     5
+    ],
+    [
+     69,
+     240,
+     4,
+     6
+    ],
+    [
+     79,
+     240,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_5",
+   "address": "5 Ridge Rd",
+   "x": 77,
+   "y": 155,
+   "w": 39,
+   "h": 31,
+   "door": [
+    97,
+    186
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 63000,
+   "rent": 535,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    97,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     83,
+     175,
+     6,
+     5
+    ],
+    [
+     105,
+     175,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_6",
+   "address": "6 Ridge Rd",
+   "x": 90,
+   "y": 220,
+   "w": 37,
+   "h": 39,
+   "door": [
+    119,
+    259
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    106,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     96,
+     237,
+     4,
+     6
+    ],
+    [
+     97,
+     249,
+     6,
+     5
+    ],
+    [
+     107,
+     237,
+     4,
+     6
+    ],
+    [
+     108,
+     250,
+     3,
+     2
+    ],
+    [
+     118,
+     237,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_7",
+   "address": "7 Ridge Rd",
+   "x": 128,
+   "y": 143,
+   "w": 39,
+   "h": 43,
+   "door": [
+    148,
+    186
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    148,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     135,
+     163,
+     4,
+     6
+    ],
+    [
+     135,
+     176,
+     4,
+     6
+    ],
+    [
+     146,
+     163,
+     4,
+     6
+    ],
+    [
+     157,
+     163,
+     4,
+     6
+    ],
+    [
+     157,
+     176,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_8",
+   "address": "8 Ridge Rd",
+   "x": 129,
+   "y": 219,
+   "w": 39,
+   "h": 31,
+   "door": [
+    148,
+    250
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 80000,
+   "rent": 680,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    151,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     135,
+     239,
+     6,
+     5
+    ],
+    [
+     157,
+     239,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_9",
+   "address": "9 Ridge Rd",
+   "x": 170,
+   "y": 155,
+   "w": 39,
+   "h": 31,
+   "door": [
+    190,
+    186
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 63000,
+   "rent": 535,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    190,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     176,
+     175,
+     6,
+     5
+    ],
+    [
+     198,
+     175,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_10",
+   "address": "10 Ridge Rd",
+   "x": 171,
+   "y": 220,
+   "w": 29,
+   "h": 47,
+   "door": [
+    178,
+    267
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 188000,
+   "rent": 1590,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    188,
+    212
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     187,
+     232,
+     4,
+     6
+    ],
+    [
+     187,
+     245,
+     4,
+     6
+    ],
+    [
+     187,
+     258,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_11",
+   "address": "11 Ridge Rd",
+   "x": 212,
+   "y": 139,
+   "w": 29,
+   "h": 47,
+   "door": [
+    234,
+    186
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 188000,
+   "rent": 1590,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    234,
+    195
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     216,
+     150,
+     4,
+     6
+    ],
+    [
+     216,
+     163,
+     4,
+     6
+    ],
+    [
+     216,
+     176,
+     4,
+     6
+    ],
+    [
+     227,
+     151,
+     3,
+     2
+    ],
+    [
+     227,
+     164,
+     3,
+     2
+    ],
+    [
+     227,
+     177,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_12",
+   "address": "12 Ridge Rd",
+   "x": 203,
+   "y": 219,
+   "w": 39,
+   "h": 43,
+   "door": [
+    222,
+    262
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "ridge",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    228,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     210,
+     239,
+     4,
+     6
+    ],
+    [
+     210,
+     252,
+     4,
+     6
+    ],
+    [
+     221,
+     239,
+     4,
+     6
+    ],
+    [
+     232,
+     239,
+     4,
+     6
+    ],
+    [
+     232,
+     252,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_13",
+   "address": "13 Ridge Rd",
+   "x": 268,
+   "y": 143,
+   "w": 47,
+   "h": 43,
+   "door": [
+    297,
+    186
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 103000,
+   "rent": 875,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    297,
+    195
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     274,
+     163,
+     4,
+     6
+    ],
+    [
+     274,
+     178,
+     6,
+     5
+    ],
+    [
+     284,
+     163,
+     4,
+     6
+    ],
+    [
+     296,
+     163,
+     4,
+     6
+    ],
+    [
+     304,
+     178,
+     6,
+     5
+    ],
+    [
+     306,
+     163,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_14",
+   "address": "14 Ridge Rd",
+   "x": 269,
+   "y": 220,
+   "w": 37,
+   "h": 39,
+   "door": [
+    298,
+    259
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 153000,
+   "rent": 1295,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    290,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     275,
+     237,
+     4,
+     6
+    ],
+    [
+     276,
+     249,
+     6,
+     5
+    ],
+    [
+     286,
+     237,
+     4,
+     6
+    ],
+    [
+     287,
+     250,
+     3,
+     2
+    ],
+    [
+     297,
+     237,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_15",
+   "address": "15 Ridge Rd",
+   "x": 318,
+   "y": 147,
+   "w": 37,
+   "h": 39,
+   "door": [
+    345,
+    186
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    345,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     324,
+     164,
+     4,
+     6
+    ],
+    [
+     326,
+     177,
+     11,
+     5
+    ],
+    [
+     335,
+     164,
+     4,
+     6
+    ],
+    [
+     346,
+     164,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_16",
+   "address": "16 Ridge Rd",
+   "x": 311,
+   "y": 220,
+   "w": 29,
+   "h": 47,
+   "door": [
+    318,
+    267
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 131000,
+   "rent": 1105,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    323,
+    212
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     327,
+     232,
+     4,
+     6
+    ],
+    [
+     327,
+     245,
+     4,
+     6
+    ],
+    [
+     327,
+     258,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_17",
+   "address": "17 Ridge Rd",
+   "x": 356,
+   "y": 143,
+   "w": 39,
+   "h": 43,
+   "door": [
+    376,
+    186
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    376,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     363,
+     163,
+     4,
+     6
+    ],
+    [
+     363,
+     176,
+     4,
+     6
+    ],
+    [
+     374,
+     163,
+     4,
+     6
+    ],
+    [
+     385,
+     163,
+     4,
+     6
+    ],
+    [
+     385,
+     176,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_18",
+   "address": "18 Ridge Rd",
+   "x": 345,
+   "y": 220,
+   "w": 37,
+   "h": 39,
+   "door": [
+    353,
+    259
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 153000,
+   "rent": 1295,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    366,
+    212
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     351,
+     237,
+     4,
+     6
+    ],
+    [
+     362,
+     237,
+     4,
+     6
+    ],
+    [
+     362,
+     250,
+     3,
+     2
+    ],
+    [
+     370,
+     249,
+     6,
+     5
+    ],
+    [
+     373,
+     237,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_19",
+   "address": "19 Ridge Rd",
+   "x": 398,
+   "y": 147,
+   "w": 37,
+   "h": 39,
+   "door": [
+    425,
+    186
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    425,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     404,
+     164,
+     4,
+     6
+    ],
+    [
+     406,
+     177,
+     11,
+     5
+    ],
+    [
+     415,
+     164,
+     4,
+     6
+    ],
+    [
+     426,
+     164,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_20",
+   "address": "20 Ridge Rd",
+   "x": 392,
+   "y": 220,
+   "w": 29,
+   "h": 47,
+   "door": [
+    414,
+    267
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 236000,
+   "rent": 1990,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    404,
+    212
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     402,
+     232,
+     4,
+     6
+    ],
+    [
+     402,
+     258,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_21",
+   "address": "21 Ridge Rd",
+   "x": 437,
+   "y": 139,
+   "w": 29,
+   "h": 47,
+   "door": [
+    444,
+    186
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 188000,
+   "rent": 1590,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    444,
+    195
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     449,
+     151,
+     3,
+     2
+    ],
+    [
+     449,
+     164,
+     3,
+     2
+    ],
+    [
+     449,
+     177,
+     3,
+     2
+    ],
+    [
+     459,
+     150,
+     4,
+     6
+    ],
+    [
+     459,
+     163,
+     4,
+     6
+    ],
+    [
+     459,
+     176,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_22",
+   "address": "22 Ridge Rd",
+   "x": 425,
+   "y": 220,
+   "w": 47,
+   "h": 43,
+   "door": [
+    464,
+    263
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "ridge",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 129000,
+   "rent": 1090,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    442,
+    212
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     431,
+     240,
+     4,
+     6
+    ],
+    [
+     439,
+     253,
+     6,
+     5
+    ],
+    [
+     441,
+     240,
+     4,
+     6
+    ],
+    [
+     452,
+     253,
+     6,
+     5
+    ],
+    [
+     453,
+     240,
+     4,
+     6
+    ],
+    [
+     463,
+     240,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_23",
+   "address": "23 Ridge Rd",
+   "x": 470,
+   "y": 147,
+   "w": 37,
+   "h": 39,
+   "door": [
+    480,
+    186
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "ridge",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 123000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Ridge Rd",
+   "street_point": [
+    480,
+    195
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     476,
+     164,
+     4,
+     6
+    ],
+    [
+     487,
+     164,
+     4,
+     6
+    ],
+    [
+     489,
+     177,
+     11,
+     5
+    ],
+    [
+     498,
+     164,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_ridge_24",
+   "address": "24 Ridge Rd",
+   "x": 476,
+   "y": 220,
+   "w": 29,
+   "h": 47,
+   "door": [
+    498,
+    267
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "ridge",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 131000,
+   "rent": 1105,
+   "kind": "apartment",
+   "street": "Ridge Rd",
+   "street_point": [
+    484,
+    212
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     486,
+     232,
+     4,
+     6
+    ],
+    [
+     486,
+     245,
+     4,
+     6
+    ],
+    [
+     486,
+     258,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_1",
+   "address": "1 Spruce Dr",
+   "x": 2,
+   "y": 301,
+   "w": 47,
+   "h": 43,
+   "door": [
+    20,
+    344
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    20,
+    353
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     8,
+     321,
+     4,
+     6
+    ],
+    [
+     8,
+     336,
+     6,
+     5
+    ],
+    [
+     18,
+     321,
+     4,
+     6
+    ],
+    [
+     30,
+     321,
+     4,
+     6
+    ],
+    [
+     38,
+     336,
+     6,
+     5
+    ],
+    [
+     40,
+     321,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_2",
+   "address": "2 Spruce Dr",
+   "x": 2,
+   "y": 377,
+   "w": 27,
+   "h": 40,
+   "door": [
+    22,
+    417
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    13,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     7,
+     391,
+     6,
+     7
+    ],
+    [
+     7,
+     404,
+     4,
+     6
+    ],
+    [
+     19,
+     391,
+     6,
+     7
+    ],
+    [
+     19,
+     401,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_3",
+   "address": "3 Spruce Dr",
+   "x": 51,
+   "y": 311,
+   "w": 23,
+   "h": 33,
+   "door": [
+    66,
+    344
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 39000,
+   "rent": 330,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    66,
+    353
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     57,
+     330,
+     3,
+     9
+    ],
+    [
+     62,
+     321,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_4",
+   "address": "4 Spruce Dr",
+   "x": 30,
+   "y": 377,
+   "w": 27,
+   "h": 40,
+   "door": [
+    50,
+    417
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    37,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     35,
+     391,
+     6,
+     7
+    ],
+    [
+     35,
+     404,
+     4,
+     6
+    ],
+    [
+     47,
+     391,
+     6,
+     7
+    ],
+    [
+     47,
+     401,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_5",
+   "address": "5 Spruce Dr",
+   "x": 76,
+   "y": 309,
+   "w": 39,
+   "h": 35,
+   "door": [
+    95,
+    344
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 67000,
+   "rent": 565,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    95,
+    353
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     82,
+     335,
+     4,
+     6
+    ],
+    [
+     86,
+     323,
+     3,
+     2
+    ],
+    [
+     102,
+     323,
+     3,
+     2
+    ],
+    [
+     106,
+     335,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_6",
+   "address": "6 Spruce Dr",
+   "x": 61,
+   "y": 378,
+   "w": 29,
+   "h": 47,
+   "door": [
+    83,
+    425
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 155000,
+   "rent": 1310,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    69,
+    370
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     71,
+     390,
+     4,
+     6
+    ],
+    [
+     71,
+     416,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_7",
+   "address": "7 Spruce Dr",
+   "x": 117,
+   "y": 313,
+   "w": 43,
+   "h": 31,
+   "door": [
+    139,
+    344
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 106000,
+   "rent": 895,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    139,
+    353
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     123,
+     332,
+     6,
+     5
+    ],
+    [
+     149,
+     332,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_8",
+   "address": "8 Spruce Dr",
+   "x": 92,
+   "y": 377,
+   "w": 23,
+   "h": 33,
+   "door": [
+    107,
+    410
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 39000,
+   "rent": 330,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    106,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     98,
+     396,
+     3,
+     9
+    ],
+    [
+     103,
+     387,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_9",
+   "address": "9 Spruce Dr",
+   "x": 162,
+   "y": 301,
+   "w": 47,
+   "h": 43,
+   "door": [
+    191,
+    344
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 106000,
+   "rent": 895,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    191,
+    353
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     168,
+     321,
+     4,
+     6
+    ],
+    [
+     168,
+     336,
+     6,
+     5
+    ],
+    [
+     178,
+     321,
+     4,
+     6
+    ],
+    [
+     190,
+     321,
+     4,
+     6
+    ],
+    [
+     198,
+     336,
+     6,
+     5
+    ],
+    [
+     200,
+     321,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_10",
+   "address": "10 Spruce Dr",
+   "x": 126,
+   "y": 377,
+   "w": 39,
+   "h": 31,
+   "door": [
+    146,
+    408
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 66000,
+   "rent": 555,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    151,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     132,
+     397,
+     6,
+     5
+    ],
+    [
+     154,
+     397,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_11",
+   "address": "11 Spruce Dr",
+   "x": 212,
+   "y": 297,
+   "w": 29,
+   "h": 47,
+   "door": [
+    234,
+    344
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 108000,
+   "rent": 915,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    234,
+    353
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     216,
+     308,
+     4,
+     6
+    ],
+    [
+     216,
+     321,
+     4,
+     6
+    ],
+    [
+     216,
+     334,
+     4,
+     6
+    ],
+    [
+     227,
+     309,
+     3,
+     2
+    ],
+    [
+     227,
+     322,
+     3,
+     2
+    ],
+    [
+     227,
+     335,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_12",
+   "address": "12 Spruce Dr",
+   "x": 167,
+   "y": 378,
+   "w": 29,
+   "h": 47,
+   "door": [
+    189,
+    425
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 108000,
+   "rent": 915,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    179,
+    370
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     177,
+     390,
+     4,
+     6
+    ],
+    [
+     177,
+     416,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_13",
+   "address": "13 Spruce Dr",
+   "x": 270,
+   "y": 297,
+   "w": 29,
+   "h": 47,
+   "door": [
+    277,
+    344
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 6,
+   "baths": 3,
+   "price": 69000,
+   "rent": 585,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    277,
+    353
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     282,
+     309,
+     3,
+     2
+    ],
+    [
+     282,
+     335,
+     3,
+     2
+    ],
+    [
+     292,
+     321,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_14",
+   "address": "14 Spruce Dr",
+   "x": 200,
+   "y": 377,
+   "w": 43,
+   "h": 31,
+   "door": [
+    222,
+    408
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    224,
+    370
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     206,
+     396,
+     6,
+     5
+    ],
+    [
+     232,
+     396,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_15",
+   "address": "15 Spruce Dr",
+   "x": 302,
+   "y": 301,
+   "w": 47,
+   "h": 43,
+   "door": [
+    331,
+    344
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    331,
+    353
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     308,
+     321,
+     4,
+     6
+    ],
+    [
+     308,
+     336,
+     6,
+     5
+    ],
+    [
+     318,
+     321,
+     4,
+     6
+    ],
+    [
+     330,
+     321,
+     4,
+     6
+    ],
+    [
+     338,
+     336,
+     6,
+     5
+    ],
+    [
+     340,
+     321,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_16",
+   "address": "16 Spruce Dr",
+   "x": 269,
+   "y": 378,
+   "w": 29,
+   "h": 47,
+   "door": [
+    276,
+    425
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 155000,
+   "rent": 1310,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    277,
+    370
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     285,
+     390,
+     4,
+     6
+    ],
+    [
+     285,
+     403,
+     4,
+     6
+    ],
+    [
+     285,
+     416,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_17",
+   "address": "17 Spruce Dr",
+   "x": 352,
+   "y": 297,
+   "w": 29,
+   "h": 47,
+   "door": [
+    374,
+    344
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 155000,
+   "rent": 1310,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    374,
+    353
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     356,
+     308,
+     4,
+     6
+    ],
+    [
+     356,
+     321,
+     4,
+     6
+    ],
+    [
+     356,
+     334,
+     4,
+     6
+    ],
+    [
+     367,
+     309,
+     3,
+     2
+    ],
+    [
+     367,
+     322,
+     3,
+     2
+    ],
+    [
+     367,
+     335,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_18",
+   "address": "18 Spruce Dr",
+   "x": 302,
+   "y": 378,
+   "w": 37,
+   "h": 39,
+   "door": [
+    331,
+    417
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    326,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     308,
+     395,
+     4,
+     6
+    ],
+    [
+     309,
+     407,
+     6,
+     5
+    ],
+    [
+     319,
+     395,
+     4,
+     6
+    ],
+    [
+     320,
+     408,
+     3,
+     2
+    ],
+    [
+     330,
+     395,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_19",
+   "address": "19 Spruce Dr",
+   "x": 391,
+   "y": 301,
+   "w": 47,
+   "h": 43,
+   "door": [
+    409,
+    344
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 38000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    409,
+    353
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     407,
+     321,
+     4,
+     6
+    ],
+    [
+     427,
+     336,
+     6,
+     5
+    ],
+    [
+     429,
+     321,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_20",
+   "address": "20 Spruce Dr",
+   "x": 340,
+   "y": 378,
+   "w": 47,
+   "h": 43,
+   "door": [
+    348,
+    421
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 106000,
+   "rent": 895,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    357,
+    370
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     346,
+     398,
+     4,
+     6
+    ],
+    [
+     355,
+     411,
+     6,
+     5
+    ],
+    [
+     356,
+     398,
+     4,
+     6
+    ],
+    [
+     368,
+     398,
+     4,
+     6
+    ],
+    [
+     368,
+     411,
+     6,
+     5
+    ],
+    [
+     378,
+     398,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_21",
+   "address": "21 Spruce Dr",
+   "x": 441,
+   "y": 313,
+   "w": 39,
+   "h": 31,
+   "door": [
+    461,
+    344
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 23000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    461,
+    353
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     469,
+     333,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_22",
+   "address": "22 Spruce Dr",
+   "x": 390,
+   "y": 377,
+   "w": 27,
+   "h": 40,
+   "door": [
+    410,
+    417
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    406,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     395,
+     391,
+     6,
+     7
+    ],
+    [
+     395,
+     404,
+     4,
+     6
+    ],
+    [
+     407,
+     391,
+     6,
+     7
+    ],
+    [
+     407,
+     401,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_23",
+   "address": "23 Spruce Dr",
+   "x": 483,
+   "y": 311,
+   "w": 23,
+   "h": 33,
+   "door": [
+    498,
+    344
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 17000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    498,
+    353
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     494,
+     321,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_24",
+   "address": "24 Spruce Dr",
+   "x": 418,
+   "y": 378,
+   "w": 47,
+   "h": 43,
+   "door": [
+    457,
+    421
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 60000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Spruce Dr",
+   "street_point": [
+    444,
+    370
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     424,
+     398,
+     4,
+     6
+    ],
+    [
+     432,
+     411,
+     6,
+     5
+    ],
+    [
+     434,
+     398,
+     4,
+     6
+    ],
+    [
+     445,
+     411,
+     6,
+     5
+    ],
+    [
+     446,
+     398,
+     4,
+     6
+    ],
+    [
+     456,
+     398,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_spruce_26",
+   "address": "26 Spruce Dr",
+   "x": 468,
+   "y": 377,
+   "w": 39,
+   "h": 35,
+   "door": [
+    487,
+    412
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 46000,
+   "rent": 390,
+   "kind": "house",
+   "street": "Spruce Dr",
+   "street_point": [
+    490,
+    370
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     474,
+     403,
+     4,
+     6
+    ],
+    [
+     478,
+     391,
+     3,
+     2
+    ],
+    [
+     494,
+     391,
+     3,
+     2
+    ],
+    [
+     498,
+     403,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_1",
+   "address": "1 Cedar Rd",
+   "x": 3,
+   "y": 455,
+   "w": 29,
+   "h": 47,
+   "door": [
+    25,
+    502
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 6,
+   "baths": 3,
+   "price": 69000,
+   "rent": 585,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    25,
+    511
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     7,
+     479,
+     4,
+     6
+    ],
+    [
+     18,
+     467,
+     3,
+     2
+    ],
+    [
+     18,
+     493,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_2",
+   "address": "2 Cedar Rd",
+   "x": 2,
+   "y": 535,
+   "w": 39,
+   "h": 31,
+   "door": [
+    21,
+    566
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 310,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    27,
+    528
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     8,
+     555,
+     6,
+     5
+    ],
+    [
+     30,
+     555,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_3",
+   "address": "3 Cedar Rd",
+   "x": 35,
+   "y": 459,
+   "w": 47,
+   "h": 43,
+   "door": [
+    53,
+    502
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    53,
+    511
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     41,
+     479,
+     4,
+     6
+    ],
+    [
+     41,
+     494,
+     6,
+     5
+    ],
+    [
+     51,
+     479,
+     4,
+     6
+    ],
+    [
+     63,
+     479,
+     4,
+     6
+    ],
+    [
+     71,
+     494,
+     6,
+     5
+    ],
+    [
+     73,
+     479,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_4",
+   "address": "4 Cedar Rd",
+   "x": 44,
+   "y": 536,
+   "w": 29,
+   "h": 47,
+   "door": [
+    51,
+    583
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 155000,
+   "rent": 1310,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    52,
+    528
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     60,
+     548,
+     4,
+     6
+    ],
+    [
+     60,
+     561,
+     4,
+     6
+    ],
+    [
+     60,
+     574,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_5",
+   "address": "5 Cedar Rd",
+   "x": 85,
+   "y": 455,
+   "w": 29,
+   "h": 47,
+   "door": [
+    92,
+    502
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 6,
+   "baths": 3,
+   "price": 69000,
+   "rent": 585,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    92,
+    511
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     97,
+     467,
+     3,
+     2
+    ],
+    [
+     97,
+     493,
+     3,
+     2
+    ],
+    [
+     107,
+     479,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_6",
+   "address": "6 Cedar Rd",
+   "x": 76,
+   "y": 536,
+   "w": 47,
+   "h": 43,
+   "door": [
+    84,
+    579
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 60000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    93,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     82,
+     556,
+     4,
+     6
+    ],
+    [
+     91,
+     569,
+     6,
+     5
+    ],
+    [
+     92,
+     556,
+     4,
+     6
+    ],
+    [
+     104,
+     556,
+     4,
+     6
+    ],
+    [
+     104,
+     569,
+     6,
+     5
+    ],
+    [
+     114,
+     556,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_7",
+   "address": "7 Cedar Rd",
+   "x": 126,
+   "y": 467,
+   "w": 39,
+   "h": 35,
+   "door": [
+    145,
+    502
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 29000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    145,
+    511
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     132,
+     493,
+     4,
+     6
+    ],
+    [
+     136,
+     481,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_8",
+   "address": "8 Cedar Rd",
+   "x": 125,
+   "y": 535,
+   "w": 23,
+   "h": 33,
+   "door": [
+    133,
+    568
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 27000,
+   "rent": 230,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    142,
+    528
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     135,
+     545,
+     3,
+     3
+    ],
+    [
+     140,
+     554,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_9",
+   "address": "9 Cedar Rd",
+   "x": 166,
+   "y": 462,
+   "w": 27,
+   "h": 40,
+   "door": [
+    186,
+    502
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 35000,
+   "rent": 295,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    186,
+    511
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     171,
+     476,
+     6,
+     7
+    ],
+    [
+     171,
+     489,
+     4,
+     6
+    ],
+    [
+     172,
+     499,
+     3,
+     2
+    ],
+    [
+     183,
+     476,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_10",
+   "address": "10 Cedar Rd",
+   "x": 150,
+   "y": 535,
+   "w": 43,
+   "h": 31,
+   "door": [
+    172,
+    566
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    169,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     156,
+     554,
+     6,
+     5
+    ],
+    [
+     182,
+     554,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_11",
+   "address": "11 Cedar Rd",
+   "x": 196,
+   "y": 459,
+   "w": 47,
+   "h": 43,
+   "door": [
+    214,
+    502
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 38000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    214,
+    511
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     212,
+     479,
+     4,
+     6
+    ],
+    [
+     232,
+     494,
+     6,
+     5
+    ],
+    [
+     234,
+     479,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_12",
+   "address": "12 Cedar Rd",
+   "x": 195,
+   "y": 536,
+   "w": 47,
+   "h": 43,
+   "door": [
+    203,
+    579
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 60000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    212,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     201,
+     556,
+     4,
+     6
+    ],
+    [
+     210,
+     569,
+     6,
+     5
+    ],
+    [
+     211,
+     556,
+     4,
+     6
+    ],
+    [
+     223,
+     556,
+     4,
+     6
+    ],
+    [
+     223,
+     569,
+     6,
+     5
+    ],
+    [
+     233,
+     556,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_13",
+   "address": "13 Cedar Rd",
+   "x": 269,
+   "y": 455,
+   "w": 29,
+   "h": 47,
+   "door": [
+    291,
+    502
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 194000,
+   "rent": 1645,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    291,
+    511
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     273,
+     466,
+     4,
+     6
+    ],
+    [
+     273,
+     479,
+     4,
+     6
+    ],
+    [
+     273,
+     492,
+     4,
+     6
+    ],
+    [
+     284,
+     467,
+     3,
+     2
+    ],
+    [
+     284,
+     480,
+     3,
+     2
+    ],
+    [
+     284,
+     493,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_14",
+   "address": "14 Cedar Rd",
+   "x": 268,
+   "y": 536,
+   "w": 37,
+   "h": 39,
+   "door": [
+    297,
+    575
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 70000,
+   "rent": 595,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    280,
+    528
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     274,
+     553,
+     4,
+     6
+    ],
+    [
+     275,
+     565,
+     6,
+     5
+    ],
+    [
+     285,
+     553,
+     4,
+     6
+    ],
+    [
+     286,
+     566,
+     3,
+     2
+    ],
+    [
+     296,
+     553,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_15",
+   "address": "15 Cedar Rd",
+   "x": 302,
+   "y": 459,
+   "w": 47,
+   "h": 43,
+   "door": [
+    331,
+    502
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 85000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    331,
+    511
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     308,
+     479,
+     4,
+     6
+    ],
+    [
+     308,
+     494,
+     6,
+     5
+    ],
+    [
+     318,
+     479,
+     4,
+     6
+    ],
+    [
+     330,
+     479,
+     4,
+     6
+    ],
+    [
+     338,
+     494,
+     6,
+     5
+    ],
+    [
+     340,
+     479,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_16",
+   "address": "16 Cedar Rd",
+   "x": 308,
+   "y": 536,
+   "w": 47,
+   "h": 43,
+   "door": [
+    316,
+    579
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 60000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    325,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     314,
+     556,
+     4,
+     6
+    ],
+    [
+     323,
+     569,
+     6,
+     5
+    ],
+    [
+     324,
+     556,
+     4,
+     6
+    ],
+    [
+     336,
+     556,
+     4,
+     6
+    ],
+    [
+     336,
+     569,
+     6,
+     5
+    ],
+    [
+     346,
+     556,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_17",
+   "address": "17 Cedar Rd",
+   "x": 350,
+   "y": 471,
+   "w": 39,
+   "h": 31,
+   "door": [
+    369,
+    502
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 66000,
+   "rent": 555,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    369,
+    511
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     356,
+     491,
+     6,
+     5
+    ],
+    [
+     378,
+     491,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_18",
+   "address": "18 Cedar Rd",
+   "x": 356,
+   "y": 535,
+   "w": 43,
+   "h": 31,
+   "door": [
+    378,
+    566
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 60000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    380,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     362,
+     554,
+     6,
+     5
+    ],
+    [
+     388,
+     554,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_19",
+   "address": "19 Cedar Rd",
+   "x": 393,
+   "y": 455,
+   "w": 29,
+   "h": 47,
+   "door": [
+    415,
+    502
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 108000,
+   "rent": 915,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    415,
+    511
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     397,
+     466,
+     4,
+     6
+    ],
+    [
+     397,
+     479,
+     4,
+     6
+    ],
+    [
+     397,
+     492,
+     4,
+     6
+    ],
+    [
+     408,
+     467,
+     3,
+     2
+    ],
+    [
+     408,
+     480,
+     3,
+     2
+    ],
+    [
+     408,
+     493,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_20",
+   "address": "20 Cedar Rd",
+   "x": 402,
+   "y": 535,
+   "w": 23,
+   "h": 33,
+   "door": [
+    410,
+    568
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 39000,
+   "rent": 330,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    419,
+    528
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     412,
+     545,
+     3,
+     3
+    ],
+    [
+     417,
+     554,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_21",
+   "address": "21 Cedar Rd",
+   "x": 424,
+   "y": 471,
+   "w": 43,
+   "h": 31,
+   "door": [
+    445,
+    502
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "terraces",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 38000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    445,
+    511
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     430,
+     490,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_22",
+   "address": "22 Cedar Rd",
+   "x": 426,
+   "y": 536,
+   "w": 47,
+   "h": 43,
+   "door": [
+    434,
+    579
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 106000,
+   "rent": 895,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    447,
+    528
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     432,
+     556,
+     4,
+     6
+    ],
+    [
+     441,
+     569,
+     6,
+     5
+    ],
+    [
+     442,
+     556,
+     4,
+     6
+    ],
+    [
+     454,
+     556,
+     4,
+     6
+    ],
+    [
+     454,
+     569,
+     6,
+     5
+    ],
+    [
+     464,
+     556,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_23",
+   "address": "23 Cedar Rd",
+   "x": 470,
+   "y": 463,
+   "w": 37,
+   "h": 39,
+   "door": [
+    480,
+    502
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "terraces",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "house",
+   "street": "Cedar Rd",
+   "street_point": [
+    480,
+    511
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     476,
+     480,
+     4,
+     6
+    ],
+    [
+     487,
+     480,
+     4,
+     6
+    ],
+    [
+     489,
+     493,
+     11,
+     5
+    ],
+    [
+     498,
+     480,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_cedar_24",
+   "address": "24 Cedar Rd",
+   "x": 477,
+   "y": 536,
+   "w": 29,
+   "h": 47,
+   "door": [
+    499,
+    583
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "terraces",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 194000,
+   "rent": 1645,
+   "kind": "apartment",
+   "street": "Cedar Rd",
+   "street_point": [
+    489,
+    528
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     487,
+     548,
+     4,
+     6
+    ],
+    [
+     487,
+     574,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_1",
+   "address": "1 Quarry Rd",
+   "x": 532,
+   "y": 248,
+   "w": 36,
+   "h": 30,
+   "door": [
+    547,
+    278
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 56000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    547,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     537,
+     269,
+     4,
+     6
+    ],
+    [
+     553,
+     269,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_2",
+   "address": "2 Quarry Rd",
+   "x": 536,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    552,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    552,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     539,
+     336,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_3",
+   "address": "3 Quarry Rd",
+   "x": 570,
+   "y": 247,
+   "w": 39,
+   "h": 31,
+   "door": [
+    590,
+    278
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    590,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     598,
+     267,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_4",
+   "address": "4 Quarry Rd",
+   "x": 581,
+   "y": 312,
+   "w": 29,
+   "h": 47,
+   "door": [
+    588,
+    359
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 91000,
+   "rent": 770,
+   "kind": "apartment",
+   "street": "Quarry Rd",
+   "street_point": [
+    593,
+    304
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     597,
+     324,
+     4,
+     6
+    ],
+    [
+     597,
+     337,
+     4,
+     6
+    ],
+    [
+     597,
+     350,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_5",
+   "address": "5 Quarry Rd",
+   "x": 611,
+   "y": 248,
+   "w": 36,
+   "h": 30,
+   "door": [
+    626,
+    278
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    626,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     616,
+     269,
+     4,
+     6
+    ],
+    [
+     632,
+     269,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_6",
+   "address": "6 Quarry Rd",
+   "x": 620,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    636,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    636,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     623,
+     336,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_7",
+   "address": "7 Quarry Rd",
+   "x": 649,
+   "y": 245,
+   "w": 23,
+   "h": 33,
+   "door": [
+    657,
+    278
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 23000,
+   "rent": 195,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    657,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     659,
+     255,
+     3,
+     3
+    ],
+    [
+     664,
+     264,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_8",
+   "address": "8 Quarry Rd",
+   "x": 668,
+   "y": 312,
+   "w": 47,
+   "h": 43,
+   "door": [
+    676,
+    355
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Quarry Rd",
+   "street_point": [
+    689,
+    304
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     674,
+     332,
+     4,
+     6
+    ],
+    [
+     683,
+     345,
+     6,
+     5
+    ],
+    [
+     684,
+     332,
+     4,
+     6
+    ],
+    [
+     696,
+     332,
+     4,
+     6
+    ],
+    [
+     696,
+     345,
+     6,
+     5
+    ],
+    [
+     706,
+     332,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_9",
+   "address": "9 Quarry Rd",
+   "x": 673,
+   "y": 235,
+   "w": 47,
+   "h": 43,
+   "door": [
+    702,
+    278
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 32000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Quarry Rd",
+   "street_point": [
+    702,
+    287
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     679,
+     255,
+     4,
+     6
+    ],
+    [
+     679,
+     270,
+     6,
+     5
+    ],
+    [
+     701,
+     255,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_10",
+   "address": "10 Quarry Rd",
+   "x": 719,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    739,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    740,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     725,
+     333,
+     6,
+     5
+    ],
+    [
+     750,
+     336,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_11",
+   "address": "11 Quarry Rd",
+   "x": 721,
+   "y": 248,
+   "w": 36,
+   "h": 30,
+   "door": [
+    736,
+    278
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    736,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     726,
+     269,
+     4,
+     6
+    ],
+    [
+     742,
+     269,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_12",
+   "address": "12 Quarry Rd",
+   "x": 761,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    777,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    785,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     764,
+     336,
+     3,
+     2
+    ],
+    [
+     786,
+     333,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_13",
+   "address": "13 Quarry Rd",
+   "x": 759,
+   "y": 245,
+   "w": 23,
+   "h": 33,
+   "door": [
+    767,
+    278
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 23000,
+   "rent": 195,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    767,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     769,
+     255,
+     3,
+     3
+    ],
+    [
+     774,
+     264,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_14",
+   "address": "14 Quarry Rd",
+   "x": 826,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    842,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    838,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     829,
+     336,
+     3,
+     2
+    ],
+    [
+     851,
+     333,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_15",
+   "address": "15 Quarry Rd",
+   "x": 785,
+   "y": 248,
+   "w": 36,
+   "h": 30,
+   "door": [
+    806,
+    278
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    806,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     797,
+     269,
+     4,
+     6
+    ],
+    [
+     813,
+     269,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_16",
+   "address": "16 Quarry Rd",
+   "x": 864,
+   "y": 311,
+   "w": 39,
+   "h": 31,
+   "door": [
+    883,
+    342
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    877,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     870,
+     331,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_17",
+   "address": "17 Quarry Rd",
+   "x": 822,
+   "y": 247,
+   "w": 39,
+   "h": 31,
+   "door": [
+    841,
+    278
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    841,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     828,
+     267,
+     6,
+     5
+    ],
+    [
+     850,
+     267,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_18",
+   "address": "18 Quarry Rd",
+   "x": 906,
+   "y": 312,
+   "w": 36,
+   "h": 30,
+   "door": [
+    922,
+    342
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    930,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     909,
+     336,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_19",
+   "address": "19 Quarry Rd",
+   "x": 862,
+   "y": 248,
+   "w": 36,
+   "h": 30,
+   "door": [
+    877,
+    278
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    877,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     867,
+     269,
+     4,
+     6
+    ],
+    [
+     883,
+     269,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_20",
+   "address": "20 Quarry Rd",
+   "x": 944,
+   "y": 311,
+   "w": 23,
+   "h": 33,
+   "door": [
+    952,
+    344
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    961,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     954,
+     321,
+     3,
+     3
+    ],
+    [
+     959,
+     330,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_21",
+   "address": "21 Quarry Rd",
+   "x": 1042,
+   "y": 231,
+   "w": 29,
+   "h": 47,
+   "door": [
+    1064,
+    278
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "quarry side",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 164000,
+   "rent": 1385,
+   "kind": "apartment",
+   "street": "Quarry Rd",
+   "street_point": [
+    1064,
+    287
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     1046,
+     242,
+     4,
+     6
+    ],
+    [
+     1046,
+     255,
+     4,
+     6
+    ],
+    [
+     1046,
+     268,
+     4,
+     6
+    ],
+    [
+     1057,
+     243,
+     3,
+     2
+    ],
+    [
+     1057,
+     256,
+     3,
+     2
+    ],
+    [
+     1057,
+     269,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_22",
+   "address": "22 Quarry Rd",
+   "x": 969,
+   "y": 311,
+   "w": 39,
+   "h": 35,
+   "door": [
+    989,
+    346
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "quarry side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 70000,
+   "rent": 595,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    991,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     975,
+     337,
+     4,
+     6
+    ],
+    [
+     980,
+     325,
+     3,
+     2
+    ],
+    [
+     996,
+     325,
+     3,
+     2
+    ],
+    [
+     999,
+     337,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_23",
+   "address": "23 Quarry Rd",
+   "x": 1075,
+   "y": 245,
+   "w": 23,
+   "h": 33,
+   "door": [
+    1083,
+    278
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 23000,
+   "rent": 195,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    1083,
+    287
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1085,
+     255,
+     3,
+     3
+    ],
+    [
+     1090,
+     264,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_24",
+   "address": "24 Quarry Rd",
+   "x": 1010,
+   "y": 312,
+   "w": 47,
+   "h": 43,
+   "door": [
+    1049,
+    355
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Quarry Rd",
+   "street_point": [
+    1027,
+    304
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     1016,
+     332,
+     4,
+     6
+    ],
+    [
+     1024,
+     345,
+     6,
+     5
+    ],
+    [
+     1026,
+     332,
+     4,
+     6
+    ],
+    [
+     1037,
+     345,
+     6,
+     5
+    ],
+    [
+     1038,
+     332,
+     4,
+     6
+    ],
+    [
+     1048,
+     332,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_quarry_26",
+   "address": "26 Quarry Rd",
+   "x": 1059,
+   "y": 311,
+   "w": 39,
+   "h": 31,
+   "door": [
+    1078,
+    342
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Quarry Rd",
+   "street_point": [
+    1076,
+    304
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1065,
+     331,
+     6,
+     5
+    ],
+    [
+     1087,
+     331,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_1",
+   "address": "1 Gravel Rd",
+   "x": 534,
+   "y": 429,
+   "w": 36,
+   "h": 30,
+   "door": [
+    555,
+    459
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    555,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     546,
+     450,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_2",
+   "address": "2 Gravel Rd",
+   "x": 533,
+   "y": 488,
+   "w": 23,
+   "h": 33,
+   "door": [
+    541,
+    521
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    550,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     543,
+     498,
+     3,
+     3
+    ],
+    [
+     548,
+     507,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_3",
+   "address": "3 Gravel Rd",
+   "x": 572,
+   "y": 416,
+   "w": 47,
+   "h": 43,
+   "door": [
+    590,
+    459
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 72000,
+   "rent": 605,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    590,
+    467
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     578,
+     436,
+     4,
+     6
+    ],
+    [
+     578,
+     451,
+     6,
+     5
+    ],
+    [
+     588,
+     436,
+     4,
+     6
+    ],
+    [
+     600,
+     436,
+     4,
+     6
+    ],
+    [
+     608,
+     451,
+     6,
+     5
+    ],
+    [
+     610,
+     436,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_4",
+   "address": "4 Gravel Rd",
+   "x": 558,
+   "y": 488,
+   "w": 39,
+   "h": 31,
+   "door": [
+    578,
+    519
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    571,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     564,
+     508,
+     6,
+     5
+    ],
+    [
+     586,
+     508,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_5",
+   "address": "5 Gravel Rd",
+   "x": 621,
+   "y": 429,
+   "w": 36,
+   "h": 30,
+   "door": [
+    636,
+    459
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    636,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     626,
+     450,
+     4,
+     6
+    ],
+    [
+     642,
+     450,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_6",
+   "address": "6 Gravel Rd",
+   "x": 599,
+   "y": 489,
+   "w": 36,
+   "h": 30,
+   "door": [
+    619,
+    519
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    611,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     605,
+     510,
+     6,
+     5
+    ],
+    [
+     630,
+     513,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_7",
+   "address": "7 Gravel Rd",
+   "x": 667,
+   "y": 426,
+   "w": 23,
+   "h": 33,
+   "door": [
+    675,
+    459
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 1,
+   "baths": 1,
+   "price": 15000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    675,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     677,
+     436,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_8",
+   "address": "8 Gravel Rd",
+   "x": 638,
+   "y": 488,
+   "w": 39,
+   "h": 35,
+   "door": [
+    658,
+    523
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 24000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    663,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     665,
+     502,
+     3,
+     2
+    ],
+    [
+     668,
+     514,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_9",
+   "address": "9 Gravel Rd",
+   "x": 695,
+   "y": 412,
+   "w": 29,
+   "h": 47,
+   "door": [
+    702,
+    459
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 131000,
+   "rent": 1105,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    702,
+    467
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     707,
+     424,
+     3,
+     2
+    ],
+    [
+     707,
+     437,
+     3,
+     2
+    ],
+    [
+     707,
+     450,
+     3,
+     2
+    ],
+    [
+     717,
+     423,
+     4,
+     6
+    ],
+    [
+     717,
+     436,
+     4,
+     6
+    ],
+    [
+     717,
+     449,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_10",
+   "address": "10 Gravel Rd",
+   "x": 680,
+   "y": 489,
+   "w": 29,
+   "h": 47,
+   "door": [
+    687,
+    536
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 91000,
+   "rent": 770,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    688,
+    482
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     696,
+     501,
+     4,
+     6
+    ],
+    [
+     696,
+     527,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_11",
+   "address": "11 Gravel Rd",
+   "x": 728,
+   "y": 426,
+   "w": 23,
+   "h": 33,
+   "door": [
+    743,
+    459
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 23000,
+   "rent": 195,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    743,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     734,
+     445,
+     3,
+     9
+    ],
+    [
+     739,
+     436,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_12",
+   "address": "12 Gravel Rd",
+   "x": 712,
+   "y": 489,
+   "w": 36,
+   "h": 30,
+   "door": [
+    732,
+    519
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    733,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     718,
+     510,
+     6,
+     5
+    ],
+    [
+     743,
+     513,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_13",
+   "address": "13 Gravel Rd",
+   "x": 758,
+   "y": 445,
+   "w": 39,
+   "h": 14,
+   "door": [
+    777,
+    459
+   ],
+   "type": "overgrown",
+   "style": "empty lot",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 0,
+   "baths": 0,
+   "price": 5000,
+   "rent": 0,
+   "kind": "land",
+   "street": "Gravel Rd",
+   "street_point": [
+    777,
+    467
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "ns_gravel_14",
+   "address": "14 Gravel Rd",
+   "x": 751,
+   "y": 489,
+   "w": 47,
+   "h": 43,
+   "door": [
+    759,
+    532
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    780,
+    482
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     757,
+     509,
+     4,
+     6
+    ],
+    [
+     766,
+     522,
+     6,
+     5
+    ],
+    [
+     767,
+     509,
+     4,
+     6
+    ],
+    [
+     779,
+     509,
+     4,
+     6
+    ],
+    [
+     779,
+     522,
+     6,
+     5
+    ],
+    [
+     789,
+     509,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_15",
+   "address": "15 Gravel Rd",
+   "x": 826,
+   "y": 445,
+   "w": 38,
+   "h": 14,
+   "door": [
+    845,
+    459
+   ],
+   "type": "overgrown",
+   "style": "empty lot",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 0,
+   "baths": 0,
+   "price": 5000,
+   "rent": 0,
+   "kind": "land",
+   "street": "Gravel Rd",
+   "street_point": [
+    845,
+    467
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "ns_gravel_16",
+   "address": "16 Gravel Rd",
+   "x": 825,
+   "y": 489,
+   "w": 36,
+   "h": 30,
+   "door": [
+    845,
+    519
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 56000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    837,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     831,
+     510,
+     6,
+     5
+    ],
+    [
+     856,
+     513,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_17",
+   "address": "17 Gravel Rd",
+   "x": 870,
+   "y": 424,
+   "w": 39,
+   "h": 35,
+   "door": [
+    889,
+    459
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 39000,
+   "rent": 330,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    889,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     876,
+     450,
+     4,
+     6
+    ],
+    [
+     880,
+     438,
+     3,
+     2
+    ],
+    [
+     896,
+     438,
+     3,
+     2
+    ],
+    [
+     900,
+     450,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_18",
+   "address": "18 Gravel Rd",
+   "x": 864,
+   "y": 488,
+   "w": 39,
+   "h": 31,
+   "door": [
+    883,
+    519
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    881,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     870,
+     508,
+     6,
+     5
+    ],
+    [
+     892,
+     508,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_19",
+   "address": "19 Gravel Rd",
+   "x": 912,
+   "y": 426,
+   "w": 23,
+   "h": 33,
+   "door": [
+    920,
+    459
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    920,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     922,
+     436,
+     3,
+     3
+    ],
+    [
+     927,
+     445,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_20",
+   "address": "20 Gravel Rd",
+   "x": 905,
+   "y": 489,
+   "w": 36,
+   "h": 30,
+   "door": [
+    925,
+    519
+   ],
+   "type": "bungalow",
+   "style": "stonecottage",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 19000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    917,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     936,
+     513,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_21",
+   "address": "21 Gravel Rd",
+   "x": 936,
+   "y": 428,
+   "w": 39,
+   "h": 31,
+   "door": [
+    955,
+    459
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 44000,
+   "rent": 370,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    955,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     942,
+     448,
+     6,
+     5
+    ],
+    [
+     964,
+     448,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_22",
+   "address": "22 Gravel Rd",
+   "x": 944,
+   "y": 488,
+   "w": 23,
+   "h": 33,
+   "door": [
+    952,
+    521
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 23000,
+   "rent": 195,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    958,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     954,
+     498,
+     3,
+     3
+    ],
+    [
+     959,
+     507,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_23",
+   "address": "23 Gravel Rd",
+   "x": 978,
+   "y": 416,
+   "w": 47,
+   "h": 43,
+   "door": [
+    996,
+    459
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    996,
+    467
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     984,
+     436,
+     4,
+     6
+    ],
+    [
+     984,
+     451,
+     6,
+     5
+    ],
+    [
+     994,
+     436,
+     4,
+     6
+    ],
+    [
+     1006,
+     436,
+     4,
+     6
+    ],
+    [
+     1014,
+     451,
+     6,
+     5
+    ],
+    [
+     1016,
+     436,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_24",
+   "address": "24 Gravel Rd",
+   "x": 969,
+   "y": 488,
+   "w": 39,
+   "h": 35,
+   "door": [
+    988,
+    523
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "quarry side",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 24000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    994,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     975,
+     514,
+     4,
+     6
+    ],
+    [
+     979,
+     502,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_25",
+   "address": "25 Gravel Rd",
+   "x": 1027,
+   "y": 412,
+   "w": 29,
+   "h": 47,
+   "door": [
+    1049,
+    459
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "quarry side",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 131000,
+   "rent": 1105,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    1049,
+    467
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     1031,
+     423,
+     4,
+     6
+    ],
+    [
+     1031,
+     436,
+     4,
+     6
+    ],
+    [
+     1031,
+     449,
+     4,
+     6
+    ],
+    [
+     1042,
+     424,
+     3,
+     2
+    ],
+    [
+     1042,
+     437,
+     3,
+     2
+    ],
+    [
+     1042,
+     450,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_26",
+   "address": "26 Gravel Rd",
+   "x": 1010,
+   "y": 488,
+   "w": 39,
+   "h": 31,
+   "door": [
+    1030,
+    519
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 30000,
+   "rent": 255,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    1027,
+    482
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1016,
+     508,
+     6,
+     5
+    ],
+    [
+     1038,
+     508,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_27",
+   "address": "27 Gravel Rd",
+   "x": 1060,
+   "y": 424,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1080,
+    459
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 39000,
+   "rent": 330,
+   "kind": "house",
+   "street": "Gravel Rd",
+   "street_point": [
+    1080,
+    467
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1066,
+     450,
+     4,
+     6
+    ],
+    [
+     1071,
+     438,
+     3,
+     2
+    ],
+    [
+     1087,
+     438,
+     3,
+     2
+    ],
+    [
+     1090,
+     450,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_gravel_28",
+   "address": "28 Gravel Rd",
+   "x": 1051,
+   "y": 489,
+   "w": 47,
+   "h": 43,
+   "door": [
+    1090,
+    532
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "quarry side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 50000,
+   "rent": 420,
+   "kind": "apartment",
+   "street": "Gravel Rd",
+   "street_point": [
+    1068,
+    482
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     1057,
+     509,
+     4,
+     6
+    ],
+    [
+     1065,
+     522,
+     6,
+     5
+    ],
+    [
+     1067,
+     509,
+     4,
+     6
+    ],
+    [
+     1078,
+     522,
+     6,
+     5
+    ],
+    [
+     1079,
+     509,
+     4,
+     6
+    ],
+    [
+     1089,
+     509,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_1",
+   "address": "1 Valley Rd",
+   "x": 2,
+   "y": 799,
+   "w": 37,
+   "h": 39,
+   "door": [
+    12,
+    838
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 43000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    12,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     19,
+     816,
+     4,
+     6
+    ],
+    [
+     21,
+     829,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_2",
+   "address": "2 Valley Rd",
+   "x": 2,
+   "y": 872,
+   "w": 47,
+   "h": 46,
+   "door": [
+    26,
+    918
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    19,
+    864
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     8,
+     884,
+     4,
+     6
+    ],
+    [
+     8,
+     896,
+     4,
+     6
+    ],
+    [
+     8,
+     908,
+     4,
+     6
+    ],
+    [
+     19,
+     884,
+     3,
+     2
+    ],
+    [
+     19,
+     896,
+     3,
+     2
+    ],
+    [
+     19,
+     908,
+     3,
+     2
+    ],
+    [
+     29,
+     884,
+     3,
+     2
+    ],
+    [
+     29,
+     896,
+     3,
+     2
+    ],
+    [
+     29,
+     908,
+     3,
+     2
+    ],
+    [
+     40,
+     884,
+     4,
+     6
+    ],
+    [
+     40,
+     896,
+     4,
+     6
+    ],
+    [
+     40,
+     908,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_3",
+   "address": "3 Valley Rd",
+   "x": 41,
+   "y": 807,
+   "w": 43,
+   "h": 31,
+   "door": [
+    62,
+    838
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    62,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     47,
+     826,
+     6,
+     5
+    ],
+    [
+     73,
+     826,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_4",
+   "address": "4 Valley Rd",
+   "x": 51,
+   "y": 871,
+   "w": 23,
+   "h": 33,
+   "door": [
+    66,
+    904
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 36000,
+   "rent": 310,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    60,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     57,
+     890,
+     3,
+     9
+    ],
+    [
+     62,
+     881,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_5",
+   "address": "5 Valley Rd",
+   "x": 87,
+   "y": 791,
+   "w": 29,
+   "h": 47,
+   "door": [
+    109,
+    838
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 147000,
+   "rent": 1245,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    109,
+    847
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     91,
+     802,
+     4,
+     6
+    ],
+    [
+     91,
+     815,
+     4,
+     6
+    ],
+    [
+     91,
+     828,
+     4,
+     6
+    ],
+    [
+     102,
+     803,
+     3,
+     2
+    ],
+    [
+     102,
+     816,
+     3,
+     2
+    ],
+    [
+     102,
+     829,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_6",
+   "address": "6 Valley Rd",
+   "x": 76,
+   "y": 871,
+   "w": 43,
+   "h": 31,
+   "door": [
+    98,
+    902
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    100,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     82,
+     890,
+     6,
+     5
+    ],
+    [
+     108,
+     890,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_7",
+   "address": "7 Valley Rd",
+   "x": 119,
+   "y": 807,
+   "w": 39,
+   "h": 31,
+   "door": [
+    138,
+    838
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 22000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    138,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     125,
+     827,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_8",
+   "address": "8 Valley Rd",
+   "x": 121,
+   "y": 872,
+   "w": 37,
+   "h": 39,
+   "door": [
+    150,
+    911
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 96000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    133,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     127,
+     889,
+     4,
+     6
+    ],
+    [
+     128,
+     901,
+     6,
+     5
+    ],
+    [
+     138,
+     889,
+     4,
+     6
+    ],
+    [
+     139,
+     902,
+     3,
+     2
+    ],
+    [
+     149,
+     889,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_9",
+   "address": "9 Valley Rd",
+   "x": 166,
+   "y": 799,
+   "w": 37,
+   "h": 39,
+   "door": [
+    176,
+    838
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 43000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    176,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     183,
+     816,
+     4,
+     6
+    ],
+    [
+     185,
+     829,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_10",
+   "address": "10 Valley Rd",
+   "x": 161,
+   "y": 872,
+   "w": 29,
+   "h": 47,
+   "door": [
+    168,
+    919
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 183000,
+   "rent": 1550,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    169,
+    864
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     177,
+     884,
+     4,
+     6
+    ],
+    [
+     177,
+     897,
+     4,
+     6
+    ],
+    [
+     177,
+     910,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_11",
+   "address": "11 Valley Rd",
+   "x": 206,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    235,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    235,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     212,
+     815,
+     4,
+     6
+    ],
+    [
+     212,
+     830,
+     6,
+     5
+    ],
+    [
+     222,
+     815,
+     4,
+     6
+    ],
+    [
+     234,
+     815,
+     4,
+     6
+    ],
+    [
+     242,
+     830,
+     6,
+     5
+    ],
+    [
+     244,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_12",
+   "address": "12 Valley Rd",
+   "x": 193,
+   "y": 871,
+   "w": 39,
+   "h": 31,
+   "door": [
+    213,
+    902
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 62000,
+   "rent": 525,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    215,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     199,
+     891,
+     6,
+     5
+    ],
+    [
+     221,
+     891,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_13",
+   "address": "13 Valley Rd",
+   "x": 254,
+   "y": 807,
+   "w": 39,
+   "h": 31,
+   "door": [
+    274,
+    838
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 22000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    274,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     282,
+     827,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_14",
+   "address": "14 Valley Rd",
+   "x": 234,
+   "y": 872,
+   "w": 47,
+   "h": 43,
+   "door": [
+    273,
+    915
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    255,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     240,
+     892,
+     4,
+     6
+    ],
+    [
+     248,
+     905,
+     6,
+     5
+    ],
+    [
+     250,
+     892,
+     4,
+     6
+    ],
+    [
+     261,
+     905,
+     6,
+     5
+    ],
+    [
+     262,
+     892,
+     4,
+     6
+    ],
+    [
+     272,
+     892,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_15",
+   "address": "15 Valley Rd",
+   "x": 296,
+   "y": 798,
+   "w": 27,
+   "h": 40,
+   "door": [
+    316,
+    838
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    316,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     301,
+     812,
+     6,
+     7
+    ],
+    [
+     301,
+     825,
+     4,
+     6
+    ],
+    [
+     302,
+     835,
+     3,
+     2
+    ],
+    [
+     313,
+     812,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_16",
+   "address": "16 Valley Rd",
+   "x": 283,
+   "y": 871,
+   "w": 39,
+   "h": 31,
+   "door": [
+    302,
+    902
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    308,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     289,
+     891,
+     6,
+     5
+    ],
+    [
+     311,
+     891,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_17",
+   "address": "17 Valley Rd",
+   "x": 348,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    366,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    366,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     354,
+     815,
+     4,
+     6
+    ],
+    [
+     354,
+     830,
+     6,
+     5
+    ],
+    [
+     364,
+     815,
+     4,
+     6
+    ],
+    [
+     376,
+     815,
+     4,
+     6
+    ],
+    [
+     384,
+     830,
+     6,
+     5
+    ],
+    [
+     386,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_18",
+   "address": "18 Valley Rd",
+   "x": 532,
+   "y": 872,
+   "w": 47,
+   "h": 43,
+   "door": [
+    540,
+    915
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    561,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     538,
+     892,
+     4,
+     6
+    ],
+    [
+     547,
+     905,
+     6,
+     5
+    ],
+    [
+     548,
+     892,
+     4,
+     6
+    ],
+    [
+     560,
+     892,
+     4,
+     6
+    ],
+    [
+     560,
+     905,
+     6,
+     5
+    ],
+    [
+     570,
+     892,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_19",
+   "address": "19 Valley Rd",
+   "x": 398,
+   "y": 792,
+   "w": 47,
+   "h": 46,
+   "door": [
+    422,
+    838
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    422,
+    847
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     403,
+     806,
+     4,
+     6
+    ],
+    [
+     403,
+     818,
+     4,
+     6
+    ],
+    [
+     403,
+     830,
+     4,
+     6
+    ],
+    [
+     411,
+     806,
+     4,
+     6
+    ],
+    [
+     411,
+     818,
+     4,
+     6
+    ],
+    [
+     411,
+     830,
+     4,
+     6
+    ],
+    [
+     421,
+     807,
+     2,
+     6
+    ],
+    [
+     421,
+     819,
+     2,
+     6
+    ],
+    [
+     429,
+     806,
+     4,
+     6
+    ],
+    [
+     429,
+     818,
+     4,
+     6
+    ],
+    [
+     429,
+     830,
+     4,
+     6
+    ],
+    [
+     437,
+     806,
+     4,
+     6
+    ],
+    [
+     437,
+     818,
+     4,
+     6
+    ],
+    [
+     437,
+     830,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_20",
+   "address": "20 Valley Rd",
+   "x": 582,
+   "y": 871,
+   "w": 39,
+   "h": 31,
+   "door": [
+    602,
+    902
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    595,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     588,
+     891,
+     6,
+     5
+    ],
+    [
+     610,
+     891,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_21",
+   "address": "21 Valley Rd",
+   "x": 446,
+   "y": 798,
+   "w": 27,
+   "h": 40,
+   "door": [
+    466,
+    838
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 47000,
+   "rent": 400,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    466,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     451,
+     812,
+     6,
+     7
+    ],
+    [
+     451,
+     825,
+     4,
+     6
+    ],
+    [
+     452,
+     835,
+     3,
+     2
+    ],
+    [
+     463,
+     812,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_22",
+   "address": "22 Valley Rd",
+   "x": 622,
+   "y": 872,
+   "w": 37,
+   "h": 39,
+   "door": [
+    630,
+    911
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 96000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    634,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     628,
+     889,
+     4,
+     6
+    ],
+    [
+     639,
+     889,
+     4,
+     6
+    ],
+    [
+     639,
+     902,
+     3,
+     2
+    ],
+    [
+     647,
+     901,
+     6,
+     5
+    ],
+    [
+     650,
+     889,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_23",
+   "address": "23 Valley Rd",
+   "x": 477,
+   "y": 791,
+   "w": 29,
+   "h": 47,
+   "door": [
+    499,
+    838
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 103000,
+   "rent": 875,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    499,
+    847
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     481,
+     802,
+     4,
+     6
+    ],
+    [
+     481,
+     815,
+     4,
+     6
+    ],
+    [
+     481,
+     828,
+     4,
+     6
+    ],
+    [
+     492,
+     803,
+     3,
+     2
+    ],
+    [
+     492,
+     816,
+     3,
+     2
+    ],
+    [
+     492,
+     829,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_24",
+   "address": "24 Valley Rd",
+   "x": 662,
+   "y": 872,
+   "w": 47,
+   "h": 43,
+   "door": [
+    701,
+    915
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    688,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     668,
+     892,
+     4,
+     6
+    ],
+    [
+     676,
+     905,
+     6,
+     5
+    ],
+    [
+     678,
+     892,
+     4,
+     6
+    ],
+    [
+     689,
+     905,
+     6,
+     5
+    ],
+    [
+     690,
+     892,
+     4,
+     6
+    ],
+    [
+     700,
+     892,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_25",
+   "address": "25 Valley Rd",
+   "x": 532,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    550,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    550,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     538,
+     815,
+     4,
+     6
+    ],
+    [
+     538,
+     830,
+     6,
+     5
+    ],
+    [
+     548,
+     815,
+     4,
+     6
+    ],
+    [
+     560,
+     815,
+     4,
+     6
+    ],
+    [
+     568,
+     830,
+     6,
+     5
+    ],
+    [
+     570,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_26",
+   "address": "26 Valley Rd",
+   "x": 735,
+   "y": 871,
+   "w": 43,
+   "h": 31,
+   "door": [
+    757,
+    902
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    750,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     741,
+     890,
+     6,
+     5
+    ],
+    [
+     767,
+     890,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_27",
+   "address": "27 Valley Rd",
+   "x": 582,
+   "y": 798,
+   "w": 27,
+   "h": 40,
+   "door": [
+    602,
+    838
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 47000,
+   "rent": 400,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    602,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     587,
+     812,
+     6,
+     7
+    ],
+    [
+     587,
+     825,
+     4,
+     6
+    ],
+    [
+     588,
+     835,
+     3,
+     2
+    ],
+    [
+     599,
+     812,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_28",
+   "address": "28 Valley Rd",
+   "x": 781,
+   "y": 872,
+   "w": 29,
+   "h": 47,
+   "door": [
+    803,
+    919
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 6,
+   "baths": 3,
+   "price": 147000,
+   "rent": 1245,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    793,
+    864
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     791,
+     884,
+     4,
+     6
+    ],
+    [
+     791,
+     897,
+     4,
+     6
+    ],
+    [
+     791,
+     910,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_29",
+   "address": "29 Valley Rd",
+   "x": 622,
+   "y": 799,
+   "w": 37,
+   "h": 39,
+   "door": [
+    632,
+    838
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 67000,
+   "rent": 565,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    632,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     628,
+     816,
+     4,
+     6
+    ],
+    [
+     639,
+     816,
+     4,
+     6
+    ],
+    [
+     641,
+     829,
+     11,
+     5
+    ],
+    [
+     650,
+     816,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_30",
+   "address": "30 Valley Rd",
+   "x": 813,
+   "y": 872,
+   "w": 47,
+   "h": 46,
+   "door": [
+    837,
+    918
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    834,
+    864
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     819,
+     884,
+     4,
+     6
+    ],
+    [
+     819,
+     896,
+     4,
+     6
+    ],
+    [
+     819,
+     908,
+     4,
+     6
+    ],
+    [
+     830,
+     884,
+     3,
+     2
+    ],
+    [
+     830,
+     896,
+     3,
+     2
+    ],
+    [
+     830,
+     908,
+     3,
+     2
+    ],
+    [
+     840,
+     884,
+     3,
+     2
+    ],
+    [
+     840,
+     896,
+     3,
+     2
+    ],
+    [
+     840,
+     908,
+     3,
+     2
+    ],
+    [
+     851,
+     884,
+     4,
+     6
+    ],
+    [
+     851,
+     896,
+     4,
+     6
+    ],
+    [
+     851,
+     908,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_31",
+   "address": "31 Valley Rd",
+   "x": 662,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    691,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    691,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     668,
+     815,
+     4,
+     6
+    ],
+    [
+     668,
+     830,
+     6,
+     5
+    ],
+    [
+     678,
+     815,
+     4,
+     6
+    ],
+    [
+     690,
+     815,
+     4,
+     6
+    ],
+    [
+     698,
+     830,
+     6,
+     5
+    ],
+    [
+     700,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_32",
+   "address": "32 Valley Rd",
+   "x": 862,
+   "y": 871,
+   "w": 23,
+   "h": 33,
+   "door": [
+    877,
+    904
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 26000,
+   "rent": 215,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    876,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     868,
+     890,
+     3,
+     9
+    ],
+    [
+     873,
+     881,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_33",
+   "address": "33 Valley Rd",
+   "x": 735,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    753,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    753,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     741,
+     815,
+     4,
+     6
+    ],
+    [
+     741,
+     830,
+     6,
+     5
+    ],
+    [
+     751,
+     815,
+     4,
+     6
+    ],
+    [
+     763,
+     815,
+     4,
+     6
+    ],
+    [
+     771,
+     830,
+     6,
+     5
+    ],
+    [
+     773,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_34",
+   "address": "34 Valley Rd",
+   "x": 887,
+   "y": 871,
+   "w": 39,
+   "h": 31,
+   "door": [
+    906,
+    902
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    904,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     893,
+     891,
+     6,
+     5
+    ],
+    [
+     915,
+     891,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_35",
+   "address": "35 Valley Rd",
+   "x": 784,
+   "y": 799,
+   "w": 37,
+   "h": 39,
+   "door": [
+    811,
+    838
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 67000,
+   "rent": 565,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    811,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     790,
+     816,
+     4,
+     6
+    ],
+    [
+     792,
+     829,
+     11,
+     5
+    ],
+    [
+     801,
+     816,
+     4,
+     6
+    ],
+    [
+     812,
+     816,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_36",
+   "address": "36 Valley Rd",
+   "x": 928,
+   "y": 872,
+   "w": 47,
+   "h": 46,
+   "door": [
+    952,
+    918
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    949,
+    864
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     934,
+     884,
+     4,
+     6
+    ],
+    [
+     934,
+     896,
+     4,
+     6
+    ],
+    [
+     934,
+     908,
+     4,
+     6
+    ],
+    [
+     945,
+     884,
+     3,
+     2
+    ],
+    [
+     945,
+     896,
+     3,
+     2
+    ],
+    [
+     945,
+     908,
+     3,
+     2
+    ],
+    [
+     955,
+     884,
+     3,
+     2
+    ],
+    [
+     955,
+     896,
+     3,
+     2
+    ],
+    [
+     955,
+     908,
+     3,
+     2
+    ],
+    [
+     966,
+     884,
+     4,
+     6
+    ],
+    [
+     966,
+     896,
+     4,
+     6
+    ],
+    [
+     966,
+     908,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_37",
+   "address": "37 Valley Rd",
+   "x": 823,
+   "y": 795,
+   "w": 47,
+   "h": 43,
+   "door": [
+    841,
+    838
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 35000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    841,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     839,
+     815,
+     4,
+     6
+    ],
+    [
+     859,
+     830,
+     6,
+     5
+    ],
+    [
+     861,
+     815,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_38",
+   "address": "38 Valley Rd",
+   "x": 977,
+   "y": 871,
+   "w": 43,
+   "h": 31,
+   "door": [
+    999,
+    902
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    992,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     983,
+     890,
+     6,
+     5
+    ],
+    [
+     1009,
+     890,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_39",
+   "address": "39 Valley Rd",
+   "x": 872,
+   "y": 798,
+   "w": 27,
+   "h": 40,
+   "door": [
+    892,
+    838
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 33000,
+   "rent": 280,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    892,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     877,
+     812,
+     6,
+     7
+    ],
+    [
+     877,
+     825,
+     4,
+     6
+    ],
+    [
+     878,
+     835,
+     3,
+     2
+    ],
+    [
+     889,
+     812,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_40",
+   "address": "40 Valley Rd",
+   "x": 1022,
+   "y": 871,
+   "w": 27,
+   "h": 40,
+   "door": [
+    1042,
+    911
+   ],
+   "type": "rowhouse",
+   "style": "rowhouse",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 47000,
+   "rent": 400,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    1033,
+    864
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1027,
+     885,
+     6,
+     7
+    ],
+    [
+     1027,
+     898,
+     4,
+     6
+    ],
+    [
+     1039,
+     885,
+     6,
+     7
+    ],
+    [
+     1039,
+     895,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_41",
+   "address": "41 Valley Rd",
+   "x": 901,
+   "y": 807,
+   "w": 43,
+   "h": 31,
+   "door": [
+    922,
+    838
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    922,
+    847
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     907,
+     826,
+     6,
+     5
+    ],
+    [
+     933,
+     826,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_42",
+   "address": "42 Valley Rd",
+   "x": 1051,
+   "y": 872,
+   "w": 47,
+   "h": 43,
+   "door": [
+    1059,
+    915
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    1077,
+    864
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     1057,
+     892,
+     4,
+     6
+    ],
+    [
+     1066,
+     905,
+     6,
+     5
+    ],
+    [
+     1067,
+     892,
+     4,
+     6
+    ],
+    [
+     1079,
+     892,
+     4,
+     6
+    ],
+    [
+     1079,
+     905,
+     6,
+     5
+    ],
+    [
+     1089,
+     892,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_43",
+   "address": "43 Valley Rd",
+   "x": 946,
+   "y": 805,
+   "w": 23,
+   "h": 33,
+   "door": [
+    954,
+    838
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 26000,
+   "rent": 215,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    954,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     956,
+     815,
+     3,
+     3
+    ],
+    [
+     961,
+     824,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_45",
+   "address": "45 Valley Rd",
+   "x": 971,
+   "y": 807,
+   "w": 39,
+   "h": 31,
+   "door": [
+    990,
+    838
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    990,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     977,
+     827,
+     6,
+     5
+    ],
+    [
+     999,
+     827,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_47",
+   "address": "47 Valley Rd",
+   "x": 1012,
+   "y": 799,
+   "w": 37,
+   "h": 39,
+   "door": [
+    1022,
+    838
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 96000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Valley Rd",
+   "street_point": [
+    1022,
+    847
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1018,
+     816,
+     4,
+     6
+    ],
+    [
+     1029,
+     816,
+     4,
+     6
+    ],
+    [
+     1031,
+     829,
+     11,
+     5
+    ],
+    [
+     1040,
+     816,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_valley_49",
+   "address": "49 Valley Rd",
+   "x": 1051,
+   "y": 792,
+   "w": 47,
+   "h": 46,
+   "door": [
+    1075,
+    838
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 8,
+   "baths": 4,
+   "price": 137000,
+   "rent": 1160,
+   "kind": "apartment",
+   "street": "Valley Rd",
+   "street_point": [
+    1075,
+    847
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     1056,
+     806,
+     4,
+     6
+    ],
+    [
+     1056,
+     818,
+     4,
+     6
+    ],
+    [
+     1056,
+     830,
+     4,
+     6
+    ],
+    [
+     1064,
+     806,
+     4,
+     6
+    ],
+    [
+     1064,
+     818,
+     4,
+     6
+    ],
+    [
+     1064,
+     830,
+     4,
+     6
+    ],
+    [
+     1074,
+     807,
+     2,
+     6
+    ],
+    [
+     1074,
+     819,
+     2,
+     6
+    ],
+    [
+     1082,
+     806,
+     4,
+     6
+    ],
+    [
+     1082,
+     818,
+     4,
+     6
+    ],
+    [
+     1082,
+     830,
+     4,
+     6
+    ],
+    [
+     1090,
+     806,
+     4,
+     6
+    ],
+    [
+     1090,
+     818,
+     4,
+     6
+    ],
+    [
+     1090,
+     830,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_1",
+   "address": "1 Hollow Rd",
+   "x": 2,
+   "y": 961,
+   "w": 39,
+   "h": 31,
+   "door": [
+    21,
+    992
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 62000,
+   "rent": 525,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    21,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     8,
+     981,
+     6,
+     5
+    ],
+    [
+     30,
+     981,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_2",
+   "address": "2 Hollow Rd",
+   "x": 2,
+   "y": 1025,
+   "w": 43,
+   "h": 31,
+   "door": [
+    24,
+    1056
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 101000,
+   "rent": 850,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    29,
+    1018
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     8,
+     1044,
+     6,
+     5
+    ],
+    [
+     34,
+     1044,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_3",
+   "address": "3 Hollow Rd",
+   "x": 43,
+   "y": 946,
+   "w": 47,
+   "h": 46,
+   "door": [
+    67,
+    992
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    67,
+    1001
+   ],
+   "facing": "front",
+   "units": 4,
+   "windows": [
+    [
+     48,
+     960,
+     4,
+     6
+    ],
+    [
+     48,
+     972,
+     4,
+     6
+    ],
+    [
+     48,
+     984,
+     4,
+     6
+    ],
+    [
+     56,
+     960,
+     4,
+     6
+    ],
+    [
+     56,
+     972,
+     4,
+     6
+    ],
+    [
+     56,
+     984,
+     4,
+     6
+    ],
+    [
+     66,
+     961,
+     2,
+     6
+    ],
+    [
+     66,
+     973,
+     2,
+     6
+    ],
+    [
+     74,
+     960,
+     4,
+     6
+    ],
+    [
+     74,
+     972,
+     4,
+     6
+    ],
+    [
+     74,
+     984,
+     4,
+     6
+    ],
+    [
+     82,
+     960,
+     4,
+     6
+    ],
+    [
+     82,
+     972,
+     4,
+     6
+    ],
+    [
+     82,
+     984,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_4",
+   "address": "4 Hollow Rd",
+   "x": 47,
+   "y": 1026,
+   "w": 37,
+   "h": 39,
+   "door": [
+    55,
+    1065
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1015,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    63,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     53,
+     1043,
+     4,
+     6
+    ],
+    [
+     64,
+     1043,
+     4,
+     6
+    ],
+    [
+     64,
+     1056,
+     3,
+     2
+    ],
+    [
+     72,
+     1055,
+     6,
+     5
+    ],
+    [
+     75,
+     1043,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_5",
+   "address": "5 Hollow Rd",
+   "x": 92,
+   "y": 949,
+   "w": 47,
+   "h": 43,
+   "door": [
+    121,
+    992
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 35000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    121,
+    1001
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     98,
+     969,
+     4,
+     6
+    ],
+    [
+     98,
+     984,
+     6,
+     5
+    ],
+    [
+     120,
+     969,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_6",
+   "address": "6 Hollow Rd",
+   "x": 86,
+   "y": 1026,
+   "w": 47,
+   "h": 46,
+   "door": [
+    110,
+    1072
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    115,
+    1018
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     92,
+     1038,
+     4,
+     6
+    ],
+    [
+     92,
+     1050,
+     4,
+     6
+    ],
+    [
+     92,
+     1062,
+     4,
+     6
+    ],
+    [
+     103,
+     1038,
+     3,
+     2
+    ],
+    [
+     103,
+     1050,
+     3,
+     2
+    ],
+    [
+     103,
+     1062,
+     3,
+     2
+    ],
+    [
+     113,
+     1038,
+     3,
+     2
+    ],
+    [
+     113,
+     1050,
+     3,
+     2
+    ],
+    [
+     113,
+     1062,
+     3,
+     2
+    ],
+    [
+     124,
+     1038,
+     4,
+     6
+    ],
+    [
+     124,
+     1050,
+     4,
+     6
+    ],
+    [
+     124,
+     1062,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_7",
+   "address": "7 Hollow Rd",
+   "x": 141,
+   "y": 953,
+   "w": 37,
+   "h": 39,
+   "door": [
+    151,
+    992
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 67000,
+   "rent": 565,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    151,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     147,
+     970,
+     4,
+     6
+    ],
+    [
+     158,
+     970,
+     4,
+     6
+    ],
+    [
+     160,
+     983,
+     11,
+     5
+    ],
+    [
+     169,
+     970,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_8",
+   "address": "8 Hollow Rd",
+   "x": 135,
+   "y": 1025,
+   "w": 39,
+   "h": 31,
+   "door": [
+    154,
+    1056
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    157,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     141,
+     1045,
+     6,
+     5
+    ],
+    [
+     163,
+     1045,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_9",
+   "address": "9 Hollow Rd",
+   "x": 180,
+   "y": 961,
+   "w": 39,
+   "h": 31,
+   "door": [
+    200,
+    992
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    200,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     186,
+     981,
+     6,
+     5
+    ],
+    [
+     208,
+     981,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_10",
+   "address": "10 Hollow Rd",
+   "x": 176,
+   "y": 1026,
+   "w": 47,
+   "h": 43,
+   "door": [
+    215,
+    1069
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    202,
+    1018
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     182,
+     1046,
+     4,
+     6
+    ],
+    [
+     190,
+     1059,
+     6,
+     5
+    ],
+    [
+     192,
+     1046,
+     4,
+     6
+    ],
+    [
+     203,
+     1059,
+     6,
+     5
+    ],
+    [
+     204,
+     1046,
+     4,
+     6
+    ],
+    [
+     214,
+     1046,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_11",
+   "address": "11 Hollow Rd",
+   "x": 221,
+   "y": 961,
+   "w": 43,
+   "h": 31,
+   "door": [
+    243,
+    992
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    243,
+    1001
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     227,
+     980,
+     6,
+     5
+    ],
+    [
+     253,
+     980,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_12",
+   "address": "12 Hollow Rd",
+   "x": 225,
+   "y": 1025,
+   "w": 23,
+   "h": 33,
+   "door": [
+    233,
+    1058
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 1,
+   "baths": 1,
+   "price": 36000,
+   "rent": 310,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    239,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     235,
+     1035,
+     3,
+     3
+    ],
+    [
+     240,
+     1044,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_13",
+   "address": "13 Hollow Rd",
+   "x": 266,
+   "y": 959,
+   "w": 23,
+   "h": 33,
+   "door": [
+    274,
+    992
+   ],
+   "type": "shotgun",
+   "style": "shotgun",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 1,
+   "baths": 1,
+   "price": 26000,
+   "rent": 215,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    274,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     276,
+     969,
+     3,
+     3
+    ],
+    [
+     281,
+     978,
+     3,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_14",
+   "address": "14 Hollow Rd",
+   "x": 250,
+   "y": 1025,
+   "w": 39,
+   "h": 31,
+   "door": [
+    269,
+    1056
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 50000,
+   "rent": 420,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    275,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     256,
+     1045,
+     6,
+     5
+    ],
+    [
+     278,
+     1045,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_15",
+   "address": "15 Hollow Rd",
+   "x": 292,
+   "y": 945,
+   "w": 29,
+   "h": 47,
+   "door": [
+    314,
+    992
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 103000,
+   "rent": 875,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    314,
+    1001
+   ],
+   "facing": "front",
+   "units": 3,
+   "windows": [
+    [
+     296,
+     956,
+     4,
+     6
+    ],
+    [
+     296,
+     969,
+     4,
+     6
+    ],
+    [
+     296,
+     982,
+     4,
+     6
+    ],
+    [
+     307,
+     957,
+     3,
+     2
+    ],
+    [
+     307,
+     970,
+     3,
+     2
+    ],
+    [
+     307,
+     983,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_16",
+   "address": "16 Hollow Rd",
+   "x": 292,
+   "y": 1026,
+   "w": 29,
+   "h": 47,
+   "door": [
+    299,
+    1073
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 6,
+   "baths": 3,
+   "price": 183000,
+   "rent": 1550,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    300,
+    1018
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     308,
+     1038,
+     4,
+     6
+    ],
+    [
+     308,
+     1051,
+     4,
+     6
+    ],
+    [
+     308,
+     1064,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_17",
+   "address": "17 Hollow Rd",
+   "x": 532,
+   "y": 949,
+   "w": 47,
+   "h": 43,
+   "door": [
+    561,
+    992
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 35000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    561,
+    1001
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     538,
+     969,
+     4,
+     6
+    ],
+    [
+     538,
+     984,
+     6,
+     5
+    ],
+    [
+     560,
+     969,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_18",
+   "address": "18 Hollow Rd",
+   "x": 348,
+   "y": 1026,
+   "w": 37,
+   "h": 39,
+   "door": [
+    356,
+    1065
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 43000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    372,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     365,
+     1043,
+     4,
+     6
+    ],
+    [
+     373,
+     1055,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_19",
+   "address": "19 Hollow Rd",
+   "x": 582,
+   "y": 953,
+   "w": 37,
+   "h": 39,
+   "door": [
+    592,
+    992
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 120000,
+   "rent": 1015,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    592,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     588,
+     970,
+     4,
+     6
+    ],
+    [
+     599,
+     970,
+     4,
+     6
+    ],
+    [
+     601,
+     983,
+     11,
+     5
+    ],
+    [
+     610,
+     970,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_20",
+   "address": "20 Hollow Rd",
+   "x": 389,
+   "y": 1026,
+   "w": 29,
+   "h": 47,
+   "door": [
+    396,
+    1073
+   ],
+   "type": "apartment",
+   "style": "tripledecker",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 6,
+   "baths": 3,
+   "price": 103000,
+   "rent": 875,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    401,
+    1018
+   ],
+   "facing": "back",
+   "units": 3,
+   "windows": [
+    [
+     405,
+     1038,
+     4,
+     6
+    ],
+    [
+     405,
+     1051,
+     4,
+     6
+    ],
+    [
+     405,
+     1064,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_21",
+   "address": "21 Hollow Rd",
+   "x": 620,
+   "y": 949,
+   "w": 47,
+   "h": 43,
+   "door": [
+    649,
+    992
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 56000,
+   "rent": 475,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    649,
+    1001
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     626,
+     969,
+     4,
+     6
+    ],
+    [
+     626,
+     984,
+     6,
+     5
+    ],
+    [
+     636,
+     969,
+     4,
+     6
+    ],
+    [
+     648,
+     969,
+     4,
+     6
+    ],
+    [
+     656,
+     984,
+     6,
+     5
+    ],
+    [
+     658,
+     969,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_22",
+   "address": "22 Hollow Rd",
+   "x": 420,
+   "y": 1026,
+   "w": 47,
+   "h": 46,
+   "door": [
+    444,
+    1072
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 8,
+   "baths": 4,
+   "price": 87000,
+   "rent": 740,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    437,
+    1018
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     437,
+     1038,
+     3,
+     2
+    ],
+    [
+     437,
+     1050,
+     3,
+     2
+    ],
+    [
+     437,
+     1062,
+     3,
+     2
+    ],
+    [
+     458,
+     1038,
+     4,
+     6
+    ],
+    [
+     458,
+     1050,
+     4,
+     6
+    ],
+    [
+     458,
+     1062,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_23",
+   "address": "23 Hollow Rd",
+   "x": 670,
+   "y": 961,
+   "w": 39,
+   "h": 31,
+   "door": [
+    690,
+    992
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    690,
+    1001
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     676,
+     981,
+     6,
+     5
+    ],
+    [
+     698,
+     981,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_24",
+   "address": "24 Hollow Rd",
+   "x": 470,
+   "y": 1026,
+   "w": 37,
+   "h": 39,
+   "door": [
+    478,
+    1065
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 96000,
+   "rent": 810,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    491,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     476,
+     1043,
+     4,
+     6
+    ],
+    [
+     487,
+     1043,
+     4,
+     6
+    ],
+    [
+     487,
+     1056,
+     3,
+     2
+    ],
+    [
+     495,
+     1055,
+     6,
+     5
+    ],
+    [
+     498,
+     1043,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_26",
+   "address": "26 Hollow Rd",
+   "x": 532,
+   "y": 1026,
+   "w": 47,
+   "h": 43,
+   "door": [
+    571,
+    1069
+   ],
+   "type": "duplex",
+   "style": "twin",
+   "district": "hollow",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 80000,
+   "rent": 680,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    561,
+    1018
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     538,
+     1046,
+     4,
+     6
+    ],
+    [
+     546,
+     1059,
+     6,
+     5
+    ],
+    [
+     548,
+     1046,
+     4,
+     6
+    ],
+    [
+     559,
+     1059,
+     6,
+     5
+    ],
+    [
+     560,
+     1046,
+     4,
+     6
+    ],
+    [
+     570,
+     1046,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_28",
+   "address": "28 Hollow Rd",
+   "x": 582,
+   "y": 1025,
+   "w": 39,
+   "h": 31,
+   "door": [
+    602,
+    1056
+   ],
+   "type": "bungalow",
+   "style": "bungalow",
+   "district": "hollow",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 34000,
+   "rent": 285,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    604,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     588,
+     1045,
+     6,
+     5
+    ],
+    [
+     610,
+     1045,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_30",
+   "address": "30 Hollow Rd",
+   "x": 622,
+   "y": 1026,
+   "w": 47,
+   "h": 46,
+   "door": [
+    646,
+    1072
+   ],
+   "type": "apartment",
+   "style": "walkup",
+   "district": "hollow",
+   "condition": "decent",
+   "beds": 8,
+   "baths": 4,
+   "price": 245000,
+   "rent": 2075,
+   "kind": "apartment",
+   "street": "Hollow Rd",
+   "street_point": [
+    643,
+    1018
+   ],
+   "facing": "back",
+   "units": 4,
+   "windows": [
+    [
+     628,
+     1038,
+     4,
+     6
+    ],
+    [
+     628,
+     1050,
+     4,
+     6
+    ],
+    [
+     628,
+     1062,
+     4,
+     6
+    ],
+    [
+     639,
+     1038,
+     3,
+     2
+    ],
+    [
+     639,
+     1050,
+     3,
+     2
+    ],
+    [
+     639,
+     1062,
+     3,
+     2
+    ],
+    [
+     649,
+     1038,
+     3,
+     2
+    ],
+    [
+     649,
+     1050,
+     3,
+     2
+    ],
+    [
+     649,
+     1062,
+     3,
+     2
+    ],
+    [
+     660,
+     1038,
+     4,
+     6
+    ],
+    [
+     660,
+     1050,
+     4,
+     6
+    ],
+    [
+     660,
+     1062,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_hollow_32",
+   "address": "32 Hollow Rd",
+   "x": 672,
+   "y": 1026,
+   "w": 37,
+   "h": 39,
+   "door": [
+    701,
+    1065
+   ],
+   "type": "colonial",
+   "style": "foursquare",
+   "district": "hollow",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 43000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Hollow Rd",
+   "street_point": [
+    688,
+    1018
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     679,
+     1055,
+     6,
+     5
+    ],
+    [
+     689,
+     1043,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_barber",
+   "address": "Barber",
+   "name": "Barber",
+   "x": 144,
+   "y": 612,
+   "w": 46,
+   "h": 48,
+   "door": [
+    182,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    182,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     147,
+     647,
+     28,
+     10
+    ],
+    [
+     156,
+     623,
+     4,
+     6
+    ],
+    [
+     174,
+     623,
+     4,
+     6
+    ],
+    [
+     179,
+     648,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_bikes",
+   "address": "Bikes",
+   "name": "Bikes",
+   "x": 406,
+   "y": 612,
+   "w": 42,
+   "h": 48,
+   "door": [
+    440,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    440,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     409,
+     650,
+     24,
+     7
+    ],
+    [
+     417,
+     623,
+     4,
+     6
+    ],
+    [
+     433,
+     623,
+     4,
+     6
+    ],
+    [
+     437,
+     650,
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_cafe",
+   "address": "Cafe",
+   "name": "Cafe",
+   "x": 636,
+   "y": 612,
+   "w": 40,
+   "h": 48,
+   "door": [
+    668,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    668,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     639,
+     650,
+     22,
+     7
+    ],
+    [
+     646,
+     623,
+     4,
+     6
+    ],
+    [
+     662,
+     623,
+     4,
+     6
+    ],
+    [
+     665,
+     650,
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_deli",
+   "address": "Deli",
+   "name": "Deli",
+   "x": 100,
+   "y": 612,
+   "w": 44,
+   "h": 48,
+   "door": [
+    136,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    136,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     103,
+     650,
+     26,
+     7
+    ],
+    [
+     112,
+     623,
+     4,
+     6
+    ],
+    [
+     128,
+     623,
+     4,
+     6
+    ],
+    [
+     133,
+     650,
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_flowers",
+   "address": "Flowers",
+   "name": "Flowers",
+   "x": 586,
+   "y": 612,
+   "w": 50,
+   "h": 48,
+   "door": [
+    628,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    628,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     589,
+     650,
+     32,
+     7
+    ],
+    [
+     595,
+     623,
+     4,
+     6
+    ],
+    [
+     609,
+     623,
+     4,
+     6
+    ],
+    [
+     623,
+     623,
+     4,
+     6
+    ],
+    [
+     625,
+     650,
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_hardware",
+   "address": "Hardware",
+   "name": "Hardware",
+   "x": 346,
+   "y": 612,
+   "w": 60,
+   "h": 48,
+   "door": [
+    398,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    398,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     349,
+     647,
+     42,
+     10
+    ],
+    [
+     354,
+     623,
+     4,
+     6
+    ],
+    [
+     367,
+     623,
+     4,
+     6
+    ],
+    [
+     381,
+     623,
+     4,
+     6
+    ],
+    [
+     394,
+     623,
+     4,
+     6
+    ],
+    [
+     397,
+     648,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ns_shop_records",
+   "address": "Records",
+   "name": "Records",
+   "x": 536,
+   "y": 612,
+   "w": 50,
+   "h": 48,
+   "door": [
+    578,
+    660
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "north ave",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "North Ave",
+   "street_point": [
+    578,
+    665
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     539,
+     647,
+     32,
+     10
+    ],
+    [
+     545,
+     623,
+     4,
+     6
+    ],
+    [
+     559,
+     623,
+     4,
+     6
+    ],
+    [
+     573,
+     623,
+     4,
+     6
+    ],
+    [
+     575,
+     648,
+     4,
+     6
+    ]
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "name": "North Ave",
+   "kind": "road",
+   "width": 20,
+   "x1": -10,
+   "y1": 680,
+   "x2": 1110,
+   "y2": 680,
+   "labels": [
+    [
+     120,
+     674
+    ],
+    [
+     420,
+     674
+    ],
+    [
+     640,
+     674
+    ],
+    [
+     960,
+     674
+    ]
+   ]
+  },
+  {
+   "name": "Ridge Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 204,
+   "x2": 525,
+   "y2": 204,
+   "labels": [
+    [
+     130,
+     199
+    ],
+    [
+     400,
+     199
+    ]
+   ]
+  },
+  {
+   "name": "Spruce Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 362,
+   "x2": 513,
+   "y2": 362,
+   "labels": [
+    [
+     130,
+     357
+    ],
+    [
+     400,
+     357
+    ]
+   ]
+  },
+  {
+   "name": "Cedar Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 520,
+   "x2": 513,
+   "y2": 520,
+   "labels": [
+    [
+     130,
+     515
+    ],
+    [
+     400,
+     515
+    ]
+   ]
+  },
+  {
+   "name": "Quarry Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": 526,
+   "y1": 296,
+   "x2": 1110,
+   "y2": 296,
+   "labels": [
+    [
+     660,
+     291
+    ],
+    [
+     960,
+     291
+    ]
+   ]
+  },
+  {
+   "name": "Gravel Rd",
+   "kind": "gravel",
+   "width": 10,
+   "x1": 526,
+   "y1": 475,
+   "x2": 1110,
+   "y2": 475,
+   "labels": [
+    [
+     660,
+     470
+    ],
+    [
+     960,
+     470
+    ]
+   ]
+  },
+  {
+   "name": "Valley Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 856,
+   "x2": 1110,
+   "y2": 856,
+   "labels": [
+    [
+     130,
+     851
+    ],
+    [
+     440,
+     851
+    ],
+    [
+     900,
+     851
+    ]
+   ]
+  },
+  {
+   "name": "Hollow Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 1010,
+   "x2": 733,
+   "y2": 1010,
+   "labels": [
+    [
+     130,
+     1005
+    ],
+    [
+     440,
+     1005
+    ]
+   ]
+  },
+  {
+   "name": "Slate St",
+   "kind": "side",
+   "width": 12,
+   "x1": 520,
+   "y1": 198,
+   "x2": 520,
+   "y2": 1015,
+   "labels": [
+    [
+     520,
+     430
+    ],
+    [
+     520,
+     770
+    ]
+   ]
+  },
+  {
+   "name": "Summit St",
+   "kind": "side",
+   "width": 12,
+   "x1": 256,
+   "y1": 198,
+   "x2": 256,
+   "y2": 669,
+   "labels": [
+    [
+     256,
+     430
+    ]
+   ]
+  },
+  {
+   "name": "Furnace St",
+   "kind": "side",
+   "width": 12,
+   "x1": 336,
+   "y1": 690,
+   "x2": 336,
+   "y2": 1003,
+   "labels": [
+    [
+     336,
+     930
+    ]
+   ]
+  },
+  {
+   "name": "Derrick St",
+   "kind": "side",
+   "width": 12,
+   "x1": 812,
+   "y1": 302,
+   "x2": 812,
+   "y2": 669,
+   "labels": [
+    [
+     812,
+     430
+    ]
+   ]
+  },
+  {
+   "name": "Kiln St",
+   "kind": "side",
+   "width": 12,
+   "x1": 722,
+   "y1": 690,
+   "x2": 722,
+   "y2": 1050,
+   "labels": [
+    [
+     722,
+     930
+    ]
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Old quarry",
+   "x": 868,
+   "y": 150,
+   "box": [
+    630,
+    12,
+    462,
+    202
+   ]
+  },
+  {
+   "name": "Water tower",
+   "x": 122,
+   "y": 70,
+   "box": [
+    101,
+    36,
+    42,
+    70
+   ]
+  },
+  {
+   "name": "Hill gardens",
+   "x": 380,
+   "y": 125,
+   "box": [
+    262,
+    116,
+    242,
+    19
+   ]
+  },
+  {
+   "name": "Quarry lookout",
+   "x": 970,
+   "y": 244,
+   "box": [
+    904,
+    214,
+    132,
+    69
+   ]
+  },
+  {
+   "name": "Fire house",
+   "x": 307,
+   "y": 636,
+   "box": [
+    272,
+    588,
+    70,
+    72
+   ],
+   "windows": [
+    [
+     279,
+     603,
+     2,
+     6
+    ],
+    [
+     279,
+     626,
+     4,
+     6
+    ],
+    [
+     294,
+     645,
+     3,
+     4
+    ],
+    [
+     295,
+     626,
+     4,
+     6
+    ],
+    [
+     298,
+     645,
+     3,
+     4
+    ],
+    [
+     303,
+     645,
+     3,
+     4
+    ],
+    [
+     307,
+     626,
+     4,
+     6
+    ],
+    [
+     307,
+     645,
+     3,
+     4
+    ],
+    [
+     318,
+     645,
+     3,
+     4
+    ],
+    [
+     319,
+     626,
+     4,
+     6
+    ],
+    [
+     322,
+     645,
+     3,
+     4
+    ],
+    [
+     327,
+     645,
+     3,
+     4
+    ],
+    [
+     331,
+     626,
+     4,
+     6
+    ],
+    [
+     331,
+     645,
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Quarrymen's Hall",
+   "x": 730,
+   "y": 636,
+   "box": [
+    688,
+    608,
+    84,
+    52
+   ],
+   "windows": [
+    [
+     695,
+     642,
+     6,
+     7
+    ],
+    [
+     708,
+     642,
+     6,
+     7
+    ],
+    [
+     726,
+     615,
+     4,
+     4
+    ],
+    [
+     726,
+     620,
+     4,
+     4
+    ],
+    [
+     731,
+     615,
+     4,
+     4
+    ],
+    [
+     731,
+     620,
+     4,
+     4
+    ],
+    [
+     746,
+     642,
+     6,
+     7
+    ],
+    [
+     759,
+     642,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Parking",
+   "x": 665,
+   "y": 587,
+   "box": [
+    536,
+    564,
+    259,
+    47
+   ]
+  },
+  {
+   "name": "Steps Square",
+   "x": 616,
+   "y": 736,
+   "box": [
+    532,
+    700,
+    177,
+    71
+   ]
+  },
+  {
+   "name": "The Green",
+   "x": 426,
+   "y": 932,
+   "box": [
+    348,
+    868,
+    159,
+    129
+   ]
+  },
+  {
+   "name": "Brickworks",
+   "x": 840,
+   "y": 1000,
+   "box": [
+    736,
+    944,
+    363,
+    156
+   ],
+   "windows": [
+    [
+     755,
+     993,
+     8,
+     4
+    ],
+    [
+     764,
+     979,
+     2,
+     6
+    ],
+    [
+     768,
+     993,
+     8,
+     4
+    ],
+    [
+     783,
+     979,
+     2,
+     6
+    ],
+    [
+     794,
+     993,
+     8,
+     4
+    ],
+    [
+     802,
+     979,
+     2,
+     6
+    ],
+    [
+     807,
+     993,
+     8,
+     4
+    ],
+    [
+     820,
+     993,
+     8,
+     4
+    ],
+    [
+     821,
+     979,
+     2,
+     6
+    ],
+    [
+     840,
+     979,
+     2,
+     6
+    ],
+    [
+     846,
+     993,
+     8,
+     4
+    ],
+    [
+     859,
+     979,
+     2,
+     6
+    ],
+    [
+     859,
+     993,
+     8,
+     4
+    ],
+    [
+     872,
+     993,
+     8,
+     4
+    ],
+    [
+     878,
+     979,
+     2,
+     6
+    ],
+    [
+     897,
+     979,
+     2,
+     6
+    ],
+    [
+     938,
+     1086,
+     4,
+     3
+    ]
+   ]
+  }
+ ],
+ "districts": {
+  "hill": {
+   "rects": [
+    [
+     0,
+     0,
+     1100,
+     1140
+    ]
+   ],
+   "grass": [
+    88,
+    142,
+    108
+   ]
+  },
+  "ridge": {
+   "rects": [
+    [
+     0,
+     136,
+     508,
+     291
+    ]
+   ],
+   "grass": [
+    84,
+    166,
+    124
+   ]
+  },
+  "terraces": {
+   "rects": [
+    [
+     0,
+     291,
+     532,
+     601
+    ]
+   ],
+   "grass": [
+    92,
+    158,
+    120
+   ]
+  },
+  "quarry side": {
+   "rects": [
+    [
+     526,
+     209,
+     1100,
+     561
+    ]
+   ],
+   "grass": [
+    108,
+    152,
+    120
+   ]
+  },
+  "north ave": {
+   "rects": [
+    [
+     0,
+     601,
+     1100,
+     701
+    ],
+    [
+     532,
+     562,
+     800,
+     701
+    ]
+   ],
+   "grass": [
+    176,
+    172,
+    174
+   ]
+  },
+  "hollow": {
+   "rects": [
+    [
+     0,
+     701,
+     1100,
+     1091
+    ]
+   ],
+   "grass": [
+    98,
+    156,
+    116
+   ]
+  },
+  "works": {
+   "rects": [
+    [
+     0,
+     1091,
+     1100,
+     1140
+    ],
+    [
+     734,
+     941,
+     1100,
+     1140
+    ]
+   ],
+   "grass": [
+    134,
+    146,
+    134
+   ]
+  },
+  "park": {
+   "rects": [
+    [
+     348,
+     868,
+     508,
+     998
+    ],
+    [
+     904,
+     219,
+     1037,
+     284
+    ]
+   ],
+   "grass": [
+    90,
+    172,
+    118
+   ]
+  }
+ },
+ "creek": [],
+ "rail_y": 1118,
+ "walks": [
+  {
+   "pts": [
+    [
+     0,
+     195
+    ],
+    [
+     531,
+     195
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     213
+    ],
+    [
+     513,
+     213
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     353
+    ],
+    [
+     513,
+     353
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     371
+    ],
+    [
+     513,
+     371
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     511
+    ],
+    [
+     513,
+     511
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     529
+    ],
+    [
+     513,
+     529
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     526,
+     287
+    ],
+    [
+     1099,
+     287
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     526,
+     305
+    ],
+    [
+     1099,
+     305
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     526,
+     467
+    ],
+    [
+     1099,
+     467
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     526,
+     482
+    ],
+    [
+     1099,
+     482
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     532,
+     378
+    ],
+    [
+     799,
+     378
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     824,
+     378
+    ],
+    [
+     1099,
+     378
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     665
+    ],
+    [
+     1099,
+     665
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     695
+    ],
+    [
+     1099,
+     695
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     847
+    ],
+    [
+     1099,
+     847
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     865
+    ],
+    [
+     1099,
+     865
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     1001
+    ],
+    [
+     733,
+     1001
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     1019
+    ],
+    [
+     733,
+     1019
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     511,
+     192
+    ],
+    [
+     511,
+     1021
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     529,
+     192
+    ],
+    [
+     529,
+     1021
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     247,
+     192
+    ],
+    [
+     247,
+     669
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     265,
+     192
+    ],
+    [
+     265,
+     669
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     327,
+     690
+    ],
+    [
+     327,
+     1021
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     345,
+     690
+    ],
+    [
+     345,
+     1021
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     803,
+     284
+    ],
+    [
+     803,
+     669
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     821,
+     284
+    ],
+    [
+     821,
+     669
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     713,
+     690
+    ],
+    [
+     713,
+     1021
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     731,
+     690
+    ],
+    [
+     731,
+     1050
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     387,
+     216
+    ],
+    [
+     387,
+     349
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     121,
+     374
+    ],
+    [
+     121,
+     507
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     663,
+     308
+    ],
+    [
+     663,
+     464
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     163,
+     700
+    ],
+    [
+     163,
+     843
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     616,
+     700
+    ],
+    [
+     616,
+     843
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     606
+    ],
+    [
+     510,
+     606
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     529,
+     587
+    ],
+    [
+     802,
+     587
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     821,
+     606
+    ],
+    [
+     1099,
+     606
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     529,
+     735
+    ],
+    [
+     712,
+     735
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     616,
+     695
+    ],
+    [
+     616,
+     846
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     345,
+     932
+    ],
+    [
+     510,
+     932
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     426,
+     865
+    ],
+    [
+     426,
+     1000
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     529,
+     203
+    ],
+    [
+     620,
+     203
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     970,
+     226
+    ],
+    [
+     970,
+     286
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     122,
+     104
+    ],
+    [
+     122,
+     194
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     4,
+     112
+    ],
+    [
+     511,
+     112
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     511,
+     112
+    ],
+    [
+     511,
+     194
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     256,
+     112
+    ],
+    [
+     256,
+     194
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     680,
+     612
+    ],
+    [
+     680,
+     659
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     680,
+     587
+    ],
+    [
+     680,
+     664
+    ]
+   ],
+   "kind": "walk"
+  }
+ ],
+ "crossings": [
+  [
+   244,
+   198,
+   249,
+   209
+  ],
+  [
+   244,
+   356,
+   249,
+   367
+  ],
+  [
+   244,
+   514,
+   249,
+   525
+  ],
+  [
+   250,
+   210,
+   261,
+   215
+  ],
+  [
+   250,
+   350,
+   261,
+   355
+  ],
+  [
+   250,
+   368,
+   261,
+   373
+  ],
+  [
+   250,
+   508,
+   261,
+   513
+  ],
+  [
+   250,
+   526,
+   261,
+   531
+  ],
+  [
+   250,
+   660,
+   261,
+   669
+  ],
+  [
+   262,
+   198,
+   267,
+   209
+  ],
+  [
+   262,
+   356,
+   267,
+   367
+  ],
+  [
+   262,
+   514,
+   267,
+   525
+  ],
+  [
+   324,
+   850,
+   329,
+   861
+  ],
+  [
+   324,
+   1004,
+   329,
+   1015
+  ],
+  [
+   330,
+   690,
+   341,
+   699
+  ],
+  [
+   330,
+   844,
+   341,
+   849
+  ],
+  [
+   330,
+   862,
+   341,
+   867
+  ],
+  [
+   330,
+   998,
+   341,
+   1003
+  ],
+  [
+   342,
+   850,
+   347,
+   861
+  ],
+  [
+   342,
+   1004,
+   347,
+   1015
+  ],
+  [
+   508,
+   198,
+   513,
+   209
+  ],
+  [
+   508,
+   356,
+   513,
+   367
+  ],
+  [
+   508,
+   514,
+   513,
+   525
+  ],
+  [
+   508,
+   670,
+   513,
+   689
+  ],
+  [
+   508,
+   850,
+   513,
+   861
+  ],
+  [
+   508,
+   1004,
+   513,
+   1015
+  ],
+  [
+   514,
+   660,
+   525,
+   669
+  ],
+  [
+   514,
+   690,
+   525,
+   699
+  ],
+  [
+   514,
+   844,
+   525,
+   849
+  ],
+  [
+   514,
+   862,
+   525,
+   867
+  ],
+  [
+   514,
+   998,
+   525,
+   1003
+  ],
+  [
+   526,
+   290,
+   531,
+   301
+  ],
+  [
+   526,
+   670,
+   531,
+   689
+  ],
+  [
+   526,
+   850,
+   531,
+   861
+  ],
+  [
+   526,
+   1004,
+   531,
+   1015
+  ],
+  [
+   710,
+   850,
+   715,
+   861
+  ],
+  [
+   710,
+   1004,
+   715,
+   1015
+  ],
+  [
+   716,
+   690,
+   727,
+   699
+  ],
+  [
+   716,
+   844,
+   727,
+   849
+  ],
+  [
+   716,
+   862,
+   727,
+   867
+  ],
+  [
+   716,
+   998,
+   727,
+   1003
+  ],
+  [
+   716,
+   1016,
+   727,
+   1021
+  ],
+  [
+   728,
+   850,
+   733,
+   861
+  ],
+  [
+   728,
+   1004,
+   733,
+   1015
+  ],
+  [
+   800,
+   290,
+   805,
+   301
+  ],
+  [
+   806,
+   302,
+   817,
+   307
+  ],
+  [
+   806,
+   465,
+   817,
+   469
+  ],
+  [
+   806,
+   480,
+   817,
+   484
+  ],
+  [
+   806,
+   660,
+   817,
+   669
+  ],
+  [
+   818,
+   290,
+   823,
+   301
+  ]
+ ],
+ "story_view": {
+  "x": 520,
+  "y": 430,
+  "note": "a good first look: Slate St climbing the hill, the terraces either side (Northside has no story houses)"
+ }
+}

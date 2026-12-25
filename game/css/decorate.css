@@ -1,0 +1,129 @@
+/* Decorating your home (decorate.js puts this file in the page itself). Clover, 2026-12-21. Phone first, 44 px touch targets. */
+.deco-hud { position: absolute; top: 6px; right: 6px; z-index: 3; display: flex; gap: 6px; align-items: flex-start; pointer-events: none; }
+.deco-hud > * { pointer-events: auto; }
+.deco-hud .btn.small { min-height: 44px; min-width: 64px; font-size: 21px; }
+.deco-hbtns { display: flex; gap: 6px; }
+.deco-pill { min-height: 44px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; padding: 3px 8px 1px; border: 2px solid var(--ink); border-radius: 10px;
+  background: rgba(253,243,216,.95); color: var(--ink); font: 18px/18px KP, monospace; box-shadow: 0 2px 0 var(--ink); cursor: pointer; }
+.deco-pill:active { transform: translateY(2px); box-shadow: none; }
+.deco-pill .dp-e { display: flex; align-items: center; gap: 2px; }
+.deco-pill .dp-e b { font-weight: normal; margin-left: 2px; }
+.deco-pill .dp-e b.up { color: var(--green2); } .deco-pill .dp-e b.down { color: var(--red2); }
+.deco-pill .dp-e i { font-style: normal; color: var(--gray2); }
+.deco-pill .dp-s { display: flex; align-items: center; gap: 3px; font-size: 16px; }
+
+.deco { position: absolute; left: 0; right: 0; bottom: 0; top: 58%; z-index: 5; display: flex; flex-direction: column; background: var(--cream); border-top: 3px solid var(--ink); }
+.deco.in { animation: decoIn .26s cubic-bezier(.2,1.3,.5,1); }
+.deco-hud.in { animation: tin .25s ease-out; }
+@keyframes decoIn { from { transform: translateY(40px); opacity: 0; } }
+.deco-strip { flex: 0 0 auto; min-height: 28px; padding: 4px 10px 0; font-size: 19px; line-height: 20px; color: var(--ink); background: var(--cream2); border-bottom: 2px solid rgba(43,35,64,.15); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.deco-strip.bad { background: #f9d5d0; color: var(--red2); }
+.deco-strip.good { background: #d8efcf; color: var(--green2); }
+.deco-strip.bump { animation: stripBump .28s; }
+@keyframes stripBump { 40% { transform: scale(1.03); } }
+
+.deco-modes { flex: 0 0 auto; display: flex; gap: 4px; padding: 5px 6px 0; }
+.deco-modes button { flex: 1; min-height: 44px; border: 2px solid var(--ink); border-bottom: 0; border-radius: 9px 9px 0 0; background: var(--cream2); color: var(--ink); font: 20px/20px KP, monospace; padding: 4px 2px 0; cursor: pointer; position: relative; }
+.deco-modes button.on { background: #fff; box-shadow: inset 0 4px 0 var(--orange); }
+.deco-modes .n { display: inline-block; min-width: 20px; margin-left: 4px; padding: 1px 4px 0; border-radius: 9px; background: var(--orange); color: #fff; font-size: 16px; line-height: 17px; }
+.deco-modes .n:empty { display: none; }
+.deco-modes .n.bump { animation: badgeBounce .5s cubic-bezier(.3,1.8,.5,1); }
+
+.deco-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; background: #fff; border-top: 2px solid var(--ink); padding: 6px; -webkit-overflow-scrolling: touch; }
+.deco-tabs { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+.deco-tabs::-webkit-scrollbar { display: none; }
+.deco-tabs button { flex: 0 0 auto; min-height: 40px; min-width: 44px; padding: 3px 10px 0; border: 2px solid var(--ink); border-radius: 20px; background: var(--cream); color: var(--ink); font: 19px/19px KP, monospace; cursor: pointer; }
+.deco-tabs button.on { background: var(--ink); color: #fff; }
+.deco-empty { padding: 14px 8px; color: var(--gray2); font-size: 19px; line-height: 21px; text-align: center; }
+
+/* your box: a sideways tray of cards you drag up into the room */
+.deco-tray { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 8px; touch-action: pan-x; }
+.box-card { flex: 0 0 auto; width: 84px; min-height: 104px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 3px 3px; border: 2px solid var(--ink); border-radius: 10px; background: var(--cream);
+  box-shadow: 0 3px 0 var(--ink); position: relative; user-select: none; -webkit-user-select: none; touch-action: pan-x; cursor: grab; }
+.box-card:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--ink); }
+.box-card.dim { opacity: .6; }
+.box-card.bump { animation: cardHop .3s cubic-bezier(.3,1.6,.5,1); }
+@keyframes cardHop { 40% { transform: translateY(-6px); } }
+.box-card .bc-name { font-size: 16px; line-height: 16px; text-align: center; color: var(--ink); }
+.dc-art { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; flex: 0 0 auto; pointer-events: none; }
+.dc-art canvas { max-width: 52px; max-height: 52px; image-rendering: pixelated; }
+.dtag { position: absolute; top: -6px; right: -4px; padding: 1px 5px 0; border: 2px solid var(--ink); border-radius: 8px; background: var(--gray); color: #fff; font-size: 15px; line-height: 15px; }
+.dtag.up { background: var(--green); } .dtag.no { background: var(--red); } .dtag.wait { background: var(--blue); } .dtag.wall { background: var(--purple); } .dtag.set { background: var(--pink); } .dtag.keep { background: var(--gold, #e8a33a); }
+
+/* the piece you picked */
+.deco-card { padding: 2px; }
+.deco-card.pop { animation: cardPop .3s cubic-bezier(.3,1.6,.5,1); }
+@keyframes cardPop { from { transform: scale(.94); } }
+.dc-top { display: flex; align-items: center; gap: 6px; }
+.dc-top .grow { flex: 1; min-width: 0; }
+.dc-name { font-size: 22px; line-height: 22px; color: var(--ink); }
+.dc-sub { font-size: 17px; line-height: 18px; color: var(--gray2); }
+.dc-x { width: 44px; height: 44px; flex: 0 0 auto; border: 2px solid var(--ink); border-radius: 50%; background: var(--cream); color: var(--ink); font: 20px KP, monospace; cursor: pointer; }
+.dc-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
+.dc-btns .btn.small { min-height: 44px; font-size: 20px; }
+.sw-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
+.sw-row > span { font-size: 17px; color: var(--gray2); min-width: 40px; }
+.sw-row.small { gap: 4px; margin-top: 4px; }
+.sw { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ink); background: var(--c, #ccc); cursor: pointer; padding: 0; position: relative; }
+.sw::after { content: ''; position: absolute; inset: -6px; }
+.sw.on { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--ink); }
+.sw-row.small .sw { width: 26px; height: 26px; }
+
+/* shops */
+.shop-intro { padding: 2px 4px 6px; font-size: 18px; line-height: 19px; color: var(--ink); }
+.shop-intro span { color: var(--gray2); }
+.shop-row { display: flex; align-items: center; gap: 6px; padding: 6px 2px; border-top: 2px dashed rgba(43,35,64,.15); }
+.shop-row .grow { flex: 1; min-width: 0; }
+.shop-row.bump { animation: cardHop .3s cubic-bezier(.3,1.6,.5,1); }
+.sr-top { display: flex; justify-content: space-between; gap: 6px; }
+.sr-name { font-size: 20px; line-height: 20px; color: var(--ink); }
+.sr-price { font-size: 20px; color: var(--green2); }
+.sr-note { font-size: 16px; line-height: 17px; color: var(--gray2); font-style: italic; }
+.sr-what { font-size: 16px; line-height: 17px; color: var(--ink); }
+.sr-what b { font-weight: normal; color: var(--gray2); } .sr-what b.up { color: var(--green2); } .sr-what .no { color: var(--red2); }
+.shop-row > .btn.small { min-height: 44px; min-width: 60px; }
+
+/* walls and floors */
+.look-sub { margin: 6px 2px 2px; font-size: 18px; color: var(--gray2); }
+.look-row { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 6px; }
+.look-tile { flex: 0 0 auto; width: 74px; min-height: 96px; display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 4px 2px 2px; border: 2px solid var(--ink); border-radius: 10px; background: var(--cream); color: var(--ink); cursor: pointer; font-family: KP, monospace; }
+.look-tile.on { background: #fff; box-shadow: inset 0 0 0 3px var(--orange); }
+.look-tile.dim { opacity: .55; }
+.lt-art { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--ink); border-radius: 6px; overflow: hidden; }
+.lt-art canvas { width: 48px; height: 56px; image-rendering: pixelated; }
+.lt-name { font-size: 15px; line-height: 15px; text-align: center; }
+.lt-price { font-size: 15px; color: var(--green2); }
+.look-buy { display: flex; align-items: center; gap: 6px; margin: 2px 0 4px; padding: 4px 6px; border: 2px solid var(--ink); border-radius: 10px; background: #fff6d0; font-size: 18px; }
+.look-buy span { flex: 1; min-width: 0; }
+.look-buy .btn.small { min-height: 44px; }
+
+/* stars */
+.stars { display: inline-flex; gap: 1px; vertical-align: middle; }
+.stars i { width: 13px; height: 13px; display: inline-block; background: var(--gray);
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
+.stars i.on { background: var(--gold2); }
+
+/* the home panel row (Decorate / Shop) */
+.deco-row { display: flex; gap: 8px; margin-top: 8px; }
+.deco-row .btn { flex: 1; min-height: 48px; position: relative; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.deco-badge { position: absolute; top: -8px; right: -6px; min-width: 22px; padding: 1px 5px 0; border: 2px solid var(--ink); border-radius: 11px; background: var(--red); color: #fff; font-size: 16px; line-height: 17px; text-shadow: none; }
+.deco-sum { display: flex; justify-content: space-between; gap: 6px; margin-top: 6px; font-size: 18px; color: var(--ink); }
+.deco-sum span { display: flex; align-items: center; gap: 3px; }
+
+/* a box card following your thumb before it reaches the room */
+.deco-ghost { position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; padding: 4px; border: 2px solid var(--ink); border-radius: 10px; background: rgba(253,243,216,.9); box-shadow: 0 6px 0 rgba(43,35,64,.3); }
+.deco-ghost canvas { display: block; image-rendering: pixelated; }
+
+/* the info sheet (tap the energy pill) */
+.deco-info { max-height: 60vh; overflow-y: auto; font-size: 18px; line-height: 19px; }
+.inf-h { margin: 8px 0 3px; font-size: 21px; color: var(--ink); }
+.inf-h span { display: block; font-size: 16px; color: var(--gray2); }
+.inf-row { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; border-bottom: 1px dashed rgba(43,35,64,.15); }
+.inf-row i { color: var(--gray2); } .inf-row b { font-weight: normal; color: var(--green2); }
+.inf-room { margin: 4px 0; }
+.inf-parts { display: flex; flex-direction: column; padding-left: 6px; font-size: 16px; color: var(--gray2); }
+.inf-parts .ok { color: var(--green2); } .inf-parts .bad { color: var(--red2); }
+
+/* reduce motion: nothing moves */
+.deco.still *, .deco.still, html.still .deco, html.still .deco * , html.still .deco-hud { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { .deco, .deco *, .deco-hud, .deco-row .btn { animation: none !important; transition: none !important; } }

@@ -1,0 +1,75 @@
+/* The animal shelter, the pet and treat menu, and the pet card on your page (Olive). Loaded after ui.css. */
+#overlay.shelter-on { padding: 0; background: var(--navy); display: block; }
+.shel { position: absolute; left: 0; right: 0; top: 0; height: 100%; display: flex; flex-direction: column; background: var(--cream); overflow: hidden; }
+.shel .crhead { flex: 0 0 auto; margin: 0; padding: calc(3px + env(safe-area-inset-top)) 4px 3px; }
+.shel .crtitle { margin-right: 0; font-size: var(--f2); line-height: 20px; }
+.shback, .pmx { width: 44px !important; height: 44px !important; margin: 0 !important; }
+.shcash { flex: 0 0 auto; display: flex; align-items: center; gap: 3px; min-width: 44px; padding: 2px 8px 0 4px; border: 2px solid var(--ink); border-radius: 5px; background: var(--cream); color: #2f8a3a; font-size: var(--f2); line-height: 24px; }
+.shstage { flex: 0 0 auto; line-height: 0; overflow: hidden; border-bottom: 3px solid var(--ink); background: var(--navy); cursor: pointer; touch-action: manipulation; }
+.shstage canvas { display: block; image-rendering: pixelated; }
+.shbody { flex: 0 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; touch-action: pan-y; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 8px 8px 4px; display: flex; flex-direction: column; gap: 7px; }
+.shbody > * { flex: 0 0 auto; }
+/* whatever is left over between the words and the buttons, and never more than that */
+.shfloor { flex: 1 1 0; min-height: 0; overflow: hidden; position: relative; }
+.shfloor canvas { position: absolute; left: 0; bottom: 0; display: none; image-rendering: pixelated; cursor: pointer; touch-action: manipulation; }
+.shfoot { flex: 0 0 auto; display: flex; gap: 8px; padding: 6px 8px calc(10px + env(safe-area-inset-bottom)); }
+.shfoot .btn { flex: 1 1 0; min-height: 50px; }
+.shfoot .btn.gray:not(:only-child) { flex: 0 0 38%; font-size: var(--f2); }
+
+.shtalk { display: flex; gap: 8px; align-items: flex-start; }
+.shtalk .bub { max-width: 100%; line-height: 21px; }
+.shrest { visibility: hidden; }
+.shwho { color: #7a6f86; font-size: var(--f1); line-height: 15px; }
+.shbig { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.shbig .btn { min-height: 96px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.shbig [data-pic] { line-height: 0; }
+.shfee { text-align: center; font-size: var(--f2); line-height: 21px; }
+.shseg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.shseg.three { grid-template-columns: 1fr 1fr 1fr; }
+.shseg .btn { min-height: 44px; font-size: var(--f2); padding: 4px 2px 2px; }
+#shPick { display: flex; flex-direction: column; gap: 7px; }
+.shcoats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.shcoat { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 3px 0 2px; min-height: 72px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; box-shadow: 0 3px 0 var(--ink); font: inherit; cursor: pointer; }
+.shcoat [data-pic] { line-height: 0; }
+.shcn { font-size: var(--f1); line-height: 16px; }
+.shcoat.on { background: #fff2b8; box-shadow: inset 0 0 0 3px var(--gold), 0 3px 0 var(--ink); }
+.shcard { margin: 0; font-size: var(--f2); line-height: 21px; min-height: 54px; }
+.shform { display: flex; flex-direction: column; gap: 8px; }
+.shname { display: flex; gap: 8px; align-items: stretch; }
+.shname .crname { flex: 1; min-width: 0; margin: 0; min-height: 46px; }
+.shname .btn { width: 54px; min-height: 46px; padding: 0; display: flex; align-items: center; justify-content: center; }
+.shname .btn .is { margin: 0; }
+.shideas { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
+.shideas .btn { min-height: 44px; font-size: var(--f2); padding: 4px 2px 2px; overflow: hidden; text-overflow: ellipsis; }
+.shtreats { margin: 0; }
+.shtreats .btn { min-width: 76px; min-height: 46px; }
+.tricon { flex: 0 0 auto; line-height: 0; min-width: 40px; }
+.tricon.bag { margin: -5px 0; }
+.shel[data-step=visit] .shbody { gap: 6px; }
+.tricon canvas, .petmenu .btn canvas { image-rendering: pixelated; }
+.petmenu .btn canvas { display: inline-block; vertical-align: middle; margin: -6px 4px -4px 0; }
+.shhome { text-align: center; }
+.shnew { font-size: var(--f5); line-height: 46px; color: #c23a78; }
+/* the keyboard is up: a lower picture, no speech, the name first */
+.shel.short .shtalk, .shel.short .shfee { display: none; }
+.shel.short .shname { order: -1; }
+.shel.short .shideas { order: 0; }
+.shel.short #shSex { order: 1; }
+.shel.short .shfoot { padding-bottom: 6px; }
+#overlay.rename-on { align-items: flex-start; padding-top: 70px; }
+.modal .crname { min-height: 46px; }
+#overlay.rename-on .btns .btn { min-height: 46px; }
+
+/* tap a cat or a dog */
+.petmenu { position: absolute; left: 8px; right: 8px; z-index: 40; padding: 4px 6px 8px; border: 8px solid transparent; border-image: url(../assets/ui/win.png) 4 fill / 8px stretch; image-rendering: pixelated; }
+.pmpic { image-rendering: pixelated; flex: 0 0 auto; }
+.pmx { align-self: flex-start; font-size: var(--f3) !important; }
+.pmsay { font-size: var(--f2); line-height: 21px; padding: 0 4px; }
+.petmenu .btns .btn { min-height: 48px; }
+.petmenu .btns { grid-template-columns: 2fr 3fr; }
+
+/* your page */
+.mypet .mypic { flex: 0 0 auto; width: 96px; height: 96px; padding: 0; border: 3px solid var(--ink); border-radius: 6px; background: #bfe0f2; cursor: pointer; overflow: hidden; }
+.mypet .mypic { display: flex; align-items: flex-end; justify-content: center; }
+.mypet .mypic canvas { image-rendering: pixelated; }
+.mypet .myname { min-height: 44px; margin-top: 4px; font-size: var(--f2); }

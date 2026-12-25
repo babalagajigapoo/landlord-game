@@ -1,0 +1,41 @@
+/* Fix It Up: the frame every do-it-yourself job shares (js/fix/frame.js loads this file by itself). Everything lives under .fx */
+.fx { position: absolute; inset: 0; overflow: hidden; background: #22285a; z-index: 40; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; font-family: "KP", monospace; color: #342438; }
+.fx > canvas { position: absolute; left: 0; top: 0; display: block; touch-action: none; image-rendering: pixelated; }
+.fx-safe { position: absolute; visibility: hidden; pointer-events: none; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.fx-over { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; background: rgba(18, 20, 46, .62); z-index: 2; }
+.fx-card { position: relative; width: 100%; max-width: 344px; max-height: 100%; overflow-y: auto; border: 8px solid transparent; border-image: url(../assets/ui/win.png) 4 fill / 8px stretch; image-rendering: pixelated; padding: 8px 10px 12px; text-align: center; animation: fxIn .26s cubic-bezier(.3, 1.6, .5, 1) both; }
+.fx-sign + .fx-card { padding-top: 30px; }   /* the start card's first line starts below the sign (Kip 12-23) */
+.fx-card h2 { margin: 0 0 6px; font-weight: normal; font-size: var(--f4); line-height: 32px; }
+.fx-card p { margin: 0 0 10px; font-size: var(--f2); line-height: 21px; }
+.fx-sign { margin-bottom: -6px; padding: 6px 18px 2px; max-width: 100%; background: #f2913a; border: 3px solid #342438; box-shadow: inset 0 4px 0 #ffd0a0, inset 0 -5px 0 #b0601c; color: #fff; font-size: 40px; line-height: 38px; text-shadow: 0 3px 0 #7a3a10, 2px 0 0 #7a3a10, -2px 0 0 #7a3a10, 0 -2px 0 #7a3a10; z-index: 1; animation: fxSign .45s cubic-bezier(.3, 1.8, .5, 1) both; }
+.fx-steps { list-style: none; margin: 4px 0 8px; padding: 0; text-align: left; }
+.fx-steps li { display: flex; align-items: center; gap: 9px; background: #fff; border: 2px solid #342438; border-bottom-width: 4px; padding: 5px 9px 3px; margin-bottom: 6px; font-size: var(--f2); line-height: 19px; }
+.fx-steps i { flex: 0 0 26px; height: 26px; font-style: normal; text-align: center; background: #f5c542; border: 2px solid #342438; font-size: var(--f3); line-height: 24px; }
+.fx-best { display: flex; align-items: center; gap: 10px; text-align: left; background: #f6e6bd; border: 2px solid #342438; padding: 6px 10px 4px; margin: 0 0 10px; font-size: var(--f2); line-height: 20px; }
+.fx-best canvas, .fx-best .fx-g { flex: 0 0 auto; }
+.fx-g { display: inline-block; min-width: 40px; padding: 0 5px; text-align: center; font-size: 40px; line-height: 40px; border: 3px solid currentColor; }
+.fx-g.F, .fx-g.D { color: #c4343c; } .fx-g.C { color: #6a6676; } .fx-g.B { color: #24609e; } .fx-g.A { color: #2f7f3a; } .fx-g.S, .fx-g.Sp { color: #b07a10; }
+.fx-big { display: block; width: 100%; min-height: 54px; font-size: var(--f3) !important; }
+.fx-mid { display: block; width: 100%; min-height: 48px; margin-top: 8px; }
+.fx-link { display: block; margin: 6px auto -4px; min-height: 44px; min-width: 120px; border: 0; background: none; font: inherit; font-size: var(--f2); color: #6a5a70; text-decoration: underline; cursor: pointer; }
+.fx-stampbox { position: relative; height: 134px; margin: 0 0 6px; background: #fffaf0; border: 2px solid #342438; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.fx-stampbox canvas, .fx-stampbox .fx-g { position: relative; }
+.fx-stampbox .fx-g { font-size: 80px; line-height: 78px; min-width: 100px; border-width: 6px; }
+.fx-ink { opacity: 0; } .fx-ink.on { opacity: 1; }
+.fx-ink.F { transform: rotate(-9deg); } .fx-ink.D { transform: rotate(4deg); } .fx-ink.C, .fx-ink.B, .fx-ink.A, .fx-ink.S, .fx-ink.Sp { transform: rotate(-3deg); }
+.fx-stamper { position: absolute !important; left: 50%; top: 0; transform: translate(-50%, -170px); }
+.fx-stamper.go { animation: fxStamp .74s both; }
+.fx-cap { background: #f6e6bd; border: 2px solid #342438; padding: 5px 8px 3px; margin: 0 0 8px; font-size: var(--f2); line-height: 20px; }
+.fx-cap b { font-weight: normal; color: #2f7f3a; }
+.fx-row { display: flex; align-items: baseline; font-size: var(--f2); line-height: 22px; }
+.fx-row u { flex: 1; border-bottom: 3px dotted rgba(52, 36, 56, .35); margin: 0 6px; text-decoration: none; }
+.fx-row b { font-weight: normal; }
+.fx-say { display: flex; align-items: center; gap: 10px; text-align: left; margin: 8px 0 10px; font-size: var(--f2); line-height: 20px; }
+.fx-say span { position: relative; flex: 1; background: #fff; border: 2px solid #342438; border-bottom-width: 4px; padding: 7px 9px 5px; }
+.fx-face { width: 56px; height: 56px; flex: 0 0 56px; background: #bfe0f2; border: 3px solid #342438; image-rendering: pixelated; }
+.fx-thud { animation: fxThud .22s; }
+@keyframes fxIn { from { transform: translateY(50px) scale(.94); opacity: 0; } }
+@keyframes fxSign { from { transform: translateY(-140px) rotate(-6deg); } }
+@keyframes fxThud { 0% { transform: translateY(7px); } 45% { transform: translateY(-3px); } 100% { transform: none; } }
+@keyframes fxStamp { 0% { transform: translate(-50%, -170px); } 30% { transform: translate(-50%, -30px); animation-timing-function: cubic-bezier(.7, 0, 1, 1); } 46%, 60% { transform: translate(-50%, 4px); animation-timing-function: ease-in; } 100% { transform: translate(-50%, -170px); } }
+.fx-rm *, .fx-rm .fx-card, .fx-rm .fx-sign { animation: none !important; transition: none !important; }

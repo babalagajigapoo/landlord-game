@@ -1,0 +1,8379 @@
+{
+ "image": "bits_people.png",
+ "frame_size": [
+  24,
+  24
+ ],
+ "anchor": "bottom-center",
+ "anchor_note": "same as people.json: feet on row 22, put (12, 23) on the floor spot",
+ "sets": {
+  "roni": "Roni",
+  "dot": "Dot Kessler",
+  "gerald": "Gerald",
+  "lonnie": "Lonnie Szabo",
+  "feather": "Feather Quill"
+ },
+ "frames": {
+  "roni_vacuum_0": [
+   0,
+   0,
+   24,
+   24
+  ],
+  "roni_vacuum_1": [
+   24,
+   0,
+   24,
+   24
+  ],
+  "roni_phone_0": [
+   48,
+   0,
+   24,
+   24
+  ],
+  "roni_phone_1": [
+   72,
+   0,
+   24,
+   24
+  ],
+  "roni_eat_stand_0": [
+   96,
+   0,
+   24,
+   24
+  ],
+  "roni_eat_stand_1": [
+   120,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_0": [
+   144,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_1": [
+   168,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_2": [
+   192,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_3": [
+   216,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_4": [
+   240,
+   0,
+   24,
+   24
+  ],
+  "roni_dance_5": [
+   264,
+   0,
+   24,
+   24
+  ],
+  "roni_freeze_0": [
+   288,
+   0,
+   24,
+   24
+  ],
+  "roni_slide_0": [
+   312,
+   0,
+   24,
+   24
+  ],
+  "roni_stand_on_0": [
+   336,
+   0,
+   24,
+   24
+  ],
+  "roni_smack_0": [
+   360,
+   0,
+   24,
+   24
+  ],
+  "roni_smack_1": [
+   384,
+   0,
+   24,
+   24
+  ],
+  "roni_blanket_walk_0": [
+   408,
+   0,
+   24,
+   24
+  ],
+  "roni_blanket_walk_1": [
+   432,
+   0,
+   24,
+   24
+  ],
+  "roni_blanket_walk_2": [
+   456,
+   0,
+   24,
+   24
+  ],
+  "roni_blanket_walk_3": [
+   480,
+   0,
+   24,
+   24
+  ],
+  "roni_blanket_sit_0": [
+   504,
+   0,
+   24,
+   24
+  ],
+  "roni_sweep_0": [
+   528,
+   0,
+   24,
+   24
+  ],
+  "roni_sweep_1": [
+   552,
+   0,
+   24,
+   24
+  ],
+  "roni_swing_0": [
+   576,
+   0,
+   24,
+   24
+  ],
+  "roni_swing_1": [
+   600,
+   0,
+   24,
+   24
+  ],
+  "roni_swing_2": [
+   624,
+   0,
+   24,
+   24
+  ],
+  "roni_reach_up_0": [
+   648,
+   0,
+   24,
+   24
+  ],
+  "roni_reach_up_1": [
+   672,
+   0,
+   24,
+   24
+  ],
+  "roni_hug_sway_0": [
+   696,
+   0,
+   24,
+   24
+  ],
+  "roni_hug_sway_1": [
+   720,
+   0,
+   24,
+   24
+  ],
+  "roni_peek_0": [
+   744,
+   0,
+   24,
+   24
+  ],
+  "roni_point_thumb_0": [
+   768,
+   0,
+   24,
+   24
+  ],
+  "roni_crouch_0": [
+   792,
+   0,
+   24,
+   24
+  ],
+  "roni_crouch_1": [
+   816,
+   0,
+   24,
+   24
+  ],
+  "roni_reach_sit_0": [
+   840,
+   0,
+   24,
+   24
+  ],
+  "roni_reach_sit_1": [
+   864,
+   0,
+   24,
+   24
+  ],
+  "roni_hi5_ask_0": [
+   888,
+   0,
+   24,
+   24
+  ],
+  "roni_hi5_ask_1": [
+   912,
+   0,
+   24,
+   24
+  ],
+  "roni_hi5_self_0": [
+   936,
+   0,
+   24,
+   24
+  ],
+  "roni_hi5_self_1": [
+   960,
+   0,
+   24,
+   24
+  ],
+  "roni_strum_0": [
+   984,
+   0,
+   24,
+   24
+  ],
+  "roni_strum_1": [
+   1008,
+   0,
+   24,
+   24
+  ],
+  "roni_read_0": [
+   1032,
+   0,
+   24,
+   24
+  ],
+  "roni_tug_0": [
+   1056,
+   0,
+   24,
+   24
+  ],
+  "roni_tug_1": [
+   1080,
+   0,
+   24,
+   24
+  ],
+  "roni_carry_walk_0": [
+   1104,
+   0,
+   24,
+   24
+  ],
+  "roni_carry_walk_1": [
+   1128,
+   0,
+   24,
+   24
+  ],
+  "roni_carry_walk_2": [
+   1152,
+   0,
+   24,
+   24
+  ],
+  "roni_carry_walk_3": [
+   1176,
+   0,
+   24,
+   24
+  ],
+  "roni_kneel_0": [
+   1200,
+   0,
+   24,
+   24
+  ],
+  "roni_kneel_1": [
+   1224,
+   0,
+   24,
+   24
+  ],
+  "roni_lie_couch_0": [
+   1248,
+   0,
+   24,
+   24
+  ],
+  "roni_lie_couch_1": [
+   1272,
+   0,
+   24,
+   24
+  ],
+  "roni_flex_0": [
+   1296,
+   0,
+   24,
+   24
+  ],
+  "roni_flex_1": [
+   1320,
+   0,
+   24,
+   24
+  ],
+  "roni_squat_0": [
+   1344,
+   0,
+   24,
+   24
+  ],
+  "roni_squat_1": [
+   1368,
+   0,
+   24,
+   24
+  ],
+  "roni_fan_0": [
+   1392,
+   0,
+   24,
+   24
+  ],
+  "roni_fan_1": [
+   1416,
+   0,
+   24,
+   24
+  ],
+  "roni_stuck_0": [
+   1440,
+   0,
+   24,
+   24
+  ],
+  "roni_stuck_1": [
+   1464,
+   0,
+   24,
+   24
+  ],
+  "roni_stuck_2": [
+   1488,
+   0,
+   24,
+   24
+  ],
+  "roni_stuck_3": [
+   1512,
+   0,
+   24,
+   24
+  ],
+  "roni_sneak_0": [
+   1536,
+   0,
+   24,
+   24
+  ],
+  "roni_sneak_1": [
+   1560,
+   0,
+   24,
+   24
+  ],
+  "roni_sneak_2": [
+   1584,
+   0,
+   24,
+   24
+  ],
+  "roni_sneak_3": [
+   1608,
+   0,
+   24,
+   24
+  ],
+  "roni_push_0": [
+   1632,
+   0,
+   24,
+   24
+  ],
+  "roni_push_1": [
+   1656,
+   0,
+   24,
+   24
+  ],
+  "roni_pants_shuffle_0": [
+   1680,
+   0,
+   24,
+   24
+  ],
+  "roni_pants_shuffle_1": [
+   1704,
+   0,
+   24,
+   24
+  ],
+  "roni_pants_shuffle_2": [
+   1728,
+   0,
+   24,
+   24
+  ],
+  "roni_pants_shuffle_3": [
+   1752,
+   0,
+   24,
+   24
+  ],
+  "roni_scratch_0": [
+   1776,
+   0,
+   24,
+   24
+  ],
+  "roni_scratch_1": [
+   1800,
+   0,
+   24,
+   24
+  ],
+  "roni_taste_0": [
+   1824,
+   0,
+   24,
+   24
+  ],
+  "roni_taste_1": [
+   1848,
+   0,
+   24,
+   24
+  ],
+  "roni_drum_0": [
+   1872,
+   0,
+   24,
+   24
+  ],
+  "roni_drum_1": [
+   1896,
+   0,
+   24,
+   24
+  ],
+  "roni_fold_0": [
+   1920,
+   0,
+   24,
+   24
+  ],
+  "roni_fold_1": [
+   1944,
+   0,
+   24,
+   24
+  ],
+  "roni_brush_0": [
+   1968,
+   0,
+   24,
+   24
+  ],
+  "roni_brush_1": [
+   1992,
+   0,
+   24,
+   24
+  ],
+  "roni_write_floor_0": [
+   2016,
+   0,
+   24,
+   24
+  ],
+  "roni_write_floor_1": [
+   2040,
+   0,
+   24,
+   24
+  ],
+  "roni_water_0": [
+   2064,
+   0,
+   24,
+   24
+  ],
+  "roni_water_1": [
+   2088,
+   0,
+   24,
+   24
+  ],
+  "dot_vacuum_0": [
+   0,
+   24,
+   24,
+   24
+  ],
+  "dot_vacuum_1": [
+   24,
+   24,
+   24,
+   24
+  ],
+  "dot_phone_0": [
+   48,
+   24,
+   24,
+   24
+  ],
+  "dot_phone_1": [
+   72,
+   24,
+   24,
+   24
+  ],
+  "dot_eat_stand_0": [
+   96,
+   24,
+   24,
+   24
+  ],
+  "dot_eat_stand_1": [
+   120,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_0": [
+   144,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_1": [
+   168,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_2": [
+   192,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_3": [
+   216,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_4": [
+   240,
+   24,
+   24,
+   24
+  ],
+  "dot_dance_5": [
+   264,
+   24,
+   24,
+   24
+  ],
+  "dot_freeze_0": [
+   288,
+   24,
+   24,
+   24
+  ],
+  "dot_slide_0": [
+   312,
+   24,
+   24,
+   24
+  ],
+  "dot_stand_on_0": [
+   336,
+   24,
+   24,
+   24
+  ],
+  "dot_smack_0": [
+   360,
+   24,
+   24,
+   24
+  ],
+  "dot_smack_1": [
+   384,
+   24,
+   24,
+   24
+  ],
+  "dot_blanket_walk_0": [
+   408,
+   24,
+   24,
+   24
+  ],
+  "dot_blanket_walk_1": [
+   432,
+   24,
+   24,
+   24
+  ],
+  "dot_blanket_walk_2": [
+   456,
+   24,
+   24,
+   24
+  ],
+  "dot_blanket_walk_3": [
+   480,
+   24,
+   24,
+   24
+  ],
+  "dot_blanket_sit_0": [
+   504,
+   24,
+   24,
+   24
+  ],
+  "dot_sweep_0": [
+   528,
+   24,
+   24,
+   24
+  ],
+  "dot_sweep_1": [
+   552,
+   24,
+   24,
+   24
+  ],
+  "dot_swing_0": [
+   576,
+   24,
+   24,
+   24
+  ],
+  "dot_swing_1": [
+   600,
+   24,
+   24,
+   24
+  ],
+  "dot_swing_2": [
+   624,
+   24,
+   24,
+   24
+  ],
+  "dot_reach_up_0": [
+   648,
+   24,
+   24,
+   24
+  ],
+  "dot_reach_up_1": [
+   672,
+   24,
+   24,
+   24
+  ],
+  "dot_hug_sway_0": [
+   696,
+   24,
+   24,
+   24
+  ],
+  "dot_hug_sway_1": [
+   720,
+   24,
+   24,
+   24
+  ],
+  "dot_peek_0": [
+   744,
+   24,
+   24,
+   24
+  ],
+  "dot_point_thumb_0": [
+   768,
+   24,
+   24,
+   24
+  ],
+  "dot_crouch_0": [
+   792,
+   24,
+   24,
+   24
+  ],
+  "dot_crouch_1": [
+   816,
+   24,
+   24,
+   24
+  ],
+  "dot_reach_sit_0": [
+   840,
+   24,
+   24,
+   24
+  ],
+  "dot_reach_sit_1": [
+   864,
+   24,
+   24,
+   24
+  ],
+  "dot_hi5_ask_0": [
+   888,
+   24,
+   24,
+   24
+  ],
+  "dot_hi5_ask_1": [
+   912,
+   24,
+   24,
+   24
+  ],
+  "dot_hi5_self_0": [
+   936,
+   24,
+   24,
+   24
+  ],
+  "dot_hi5_self_1": [
+   960,
+   24,
+   24,
+   24
+  ],
+  "dot_strum_0": [
+   984,
+   24,
+   24,
+   24
+  ],
+  "dot_strum_1": [
+   1008,
+   24,
+   24,
+   24
+  ],
+  "dot_read_0": [
+   1032,
+   24,
+   24,
+   24
+  ],
+  "dot_tug_0": [
+   1056,
+   24,
+   24,
+   24
+  ],
+  "dot_tug_1": [
+   1080,
+   24,
+   24,
+   24
+  ],
+  "dot_carry_walk_0": [
+   1104,
+   24,
+   24,
+   24
+  ],
+  "dot_carry_walk_1": [
+   1128,
+   24,
+   24,
+   24
+  ],
+  "dot_carry_walk_2": [
+   1152,
+   24,
+   24,
+   24
+  ],
+  "dot_carry_walk_3": [
+   1176,
+   24,
+   24,
+   24
+  ],
+  "dot_kneel_0": [
+   1200,
+   24,
+   24,
+   24
+  ],
+  "dot_kneel_1": [
+   1224,
+   24,
+   24,
+   24
+  ],
+  "dot_lie_couch_0": [
+   1248,
+   24,
+   24,
+   24
+  ],
+  "dot_lie_couch_1": [
+   1272,
+   24,
+   24,
+   24
+  ],
+  "dot_flex_0": [
+   1296,
+   24,
+   24,
+   24
+  ],
+  "dot_flex_1": [
+   1320,
+   24,
+   24,
+   24
+  ],
+  "dot_squat_0": [
+   1344,
+   24,
+   24,
+   24
+  ],
+  "dot_squat_1": [
+   1368,
+   24,
+   24,
+   24
+  ],
+  "dot_fan_0": [
+   1392,
+   24,
+   24,
+   24
+  ],
+  "dot_fan_1": [
+   1416,
+   24,
+   24,
+   24
+  ],
+  "dot_stuck_0": [
+   1440,
+   24,
+   24,
+   24
+  ],
+  "dot_stuck_1": [
+   1464,
+   24,
+   24,
+   24
+  ],
+  "dot_stuck_2": [
+   1488,
+   24,
+   24,
+   24
+  ],
+  "dot_stuck_3": [
+   1512,
+   24,
+   24,
+   24
+  ],
+  "dot_sneak_0": [
+   1536,
+   24,
+   24,
+   24
+  ],
+  "dot_sneak_1": [
+   1560,
+   24,
+   24,
+   24
+  ],
+  "dot_sneak_2": [
+   1584,
+   24,
+   24,
+   24
+  ],
+  "dot_sneak_3": [
+   1608,
+   24,
+   24,
+   24
+  ],
+  "dot_push_0": [
+   1632,
+   24,
+   24,
+   24
+  ],
+  "dot_push_1": [
+   1656,
+   24,
+   24,
+   24
+  ],
+  "dot_pants_shuffle_0": [
+   1680,
+   24,
+   24,
+   24
+  ],
+  "dot_pants_shuffle_1": [
+   1704,
+   24,
+   24,
+   24
+  ],
+  "dot_pants_shuffle_2": [
+   1728,
+   24,
+   24,
+   24
+  ],
+  "dot_pants_shuffle_3": [
+   1752,
+   24,
+   24,
+   24
+  ],
+  "dot_scratch_0": [
+   1776,
+   24,
+   24,
+   24
+  ],
+  "dot_scratch_1": [
+   1800,
+   24,
+   24,
+   24
+  ],
+  "dot_taste_0": [
+   1824,
+   24,
+   24,
+   24
+  ],
+  "dot_taste_1": [
+   1848,
+   24,
+   24,
+   24
+  ],
+  "dot_drum_0": [
+   1872,
+   24,
+   24,
+   24
+  ],
+  "dot_drum_1": [
+   1896,
+   24,
+   24,
+   24
+  ],
+  "dot_fold_0": [
+   1920,
+   24,
+   24,
+   24
+  ],
+  "dot_fold_1": [
+   1944,
+   24,
+   24,
+   24
+  ],
+  "dot_brush_0": [
+   1968,
+   24,
+   24,
+   24
+  ],
+  "dot_brush_1": [
+   1992,
+   24,
+   24,
+   24
+  ],
+  "dot_write_floor_0": [
+   2016,
+   24,
+   24,
+   24
+  ],
+  "dot_write_floor_1": [
+   2040,
+   24,
+   24,
+   24
+  ],
+  "dot_water_0": [
+   2064,
+   24,
+   24,
+   24
+  ],
+  "dot_water_1": [
+   2088,
+   24,
+   24,
+   24
+  ],
+  "dot_paper_peek_0": [
+   2112,
+   24,
+   24,
+   24
+  ],
+  "dot_paper_peek_1": [
+   2136,
+   24,
+   24,
+   24
+  ],
+  "gerald_vacuum_0": [
+   0,
+   48,
+   24,
+   24
+  ],
+  "gerald_vacuum_1": [
+   24,
+   48,
+   24,
+   24
+  ],
+  "gerald_phone_0": [
+   48,
+   48,
+   24,
+   24
+  ],
+  "gerald_phone_1": [
+   72,
+   48,
+   24,
+   24
+  ],
+  "gerald_eat_stand_0": [
+   96,
+   48,
+   24,
+   24
+  ],
+  "gerald_eat_stand_1": [
+   120,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_0": [
+   144,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_1": [
+   168,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_2": [
+   192,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_3": [
+   216,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_4": [
+   240,
+   48,
+   24,
+   24
+  ],
+  "gerald_dance_5": [
+   264,
+   48,
+   24,
+   24
+  ],
+  "gerald_freeze_0": [
+   288,
+   48,
+   24,
+   24
+  ],
+  "gerald_slide_0": [
+   312,
+   48,
+   24,
+   24
+  ],
+  "gerald_stand_on_0": [
+   336,
+   48,
+   24,
+   24
+  ],
+  "gerald_smack_0": [
+   360,
+   48,
+   24,
+   24
+  ],
+  "gerald_smack_1": [
+   384,
+   48,
+   24,
+   24
+  ],
+  "gerald_blanket_walk_0": [
+   408,
+   48,
+   24,
+   24
+  ],
+  "gerald_blanket_walk_1": [
+   432,
+   48,
+   24,
+   24
+  ],
+  "gerald_blanket_walk_2": [
+   456,
+   48,
+   24,
+   24
+  ],
+  "gerald_blanket_walk_3": [
+   480,
+   48,
+   24,
+   24
+  ],
+  "gerald_blanket_sit_0": [
+   504,
+   48,
+   24,
+   24
+  ],
+  "gerald_sweep_0": [
+   528,
+   48,
+   24,
+   24
+  ],
+  "gerald_sweep_1": [
+   552,
+   48,
+   24,
+   24
+  ],
+  "gerald_swing_0": [
+   576,
+   48,
+   24,
+   24
+  ],
+  "gerald_swing_1": [
+   600,
+   48,
+   24,
+   24
+  ],
+  "gerald_swing_2": [
+   624,
+   48,
+   24,
+   24
+  ],
+  "gerald_reach_up_0": [
+   648,
+   48,
+   24,
+   24
+  ],
+  "gerald_reach_up_1": [
+   672,
+   48,
+   24,
+   24
+  ],
+  "gerald_hug_sway_0": [
+   696,
+   48,
+   24,
+   24
+  ],
+  "gerald_hug_sway_1": [
+   720,
+   48,
+   24,
+   24
+  ],
+  "gerald_peek_0": [
+   744,
+   48,
+   24,
+   24
+  ],
+  "gerald_point_thumb_0": [
+   768,
+   48,
+   24,
+   24
+  ],
+  "gerald_crouch_0": [
+   792,
+   48,
+   24,
+   24
+  ],
+  "gerald_crouch_1": [
+   816,
+   48,
+   24,
+   24
+  ],
+  "gerald_reach_sit_0": [
+   840,
+   48,
+   24,
+   24
+  ],
+  "gerald_reach_sit_1": [
+   864,
+   48,
+   24,
+   24
+  ],
+  "gerald_hi5_ask_0": [
+   888,
+   48,
+   24,
+   24
+  ],
+  "gerald_hi5_ask_1": [
+   912,
+   48,
+   24,
+   24
+  ],
+  "gerald_hi5_self_0": [
+   936,
+   48,
+   24,
+   24
+  ],
+  "gerald_hi5_self_1": [
+   960,
+   48,
+   24,
+   24
+  ],
+  "gerald_strum_0": [
+   984,
+   48,
+   24,
+   24
+  ],
+  "gerald_strum_1": [
+   1008,
+   48,
+   24,
+   24
+  ],
+  "gerald_read_0": [
+   1032,
+   48,
+   24,
+   24
+  ],
+  "gerald_tug_0": [
+   1056,
+   48,
+   24,
+   24
+  ],
+  "gerald_tug_1": [
+   1080,
+   48,
+   24,
+   24
+  ],
+  "gerald_carry_walk_0": [
+   1104,
+   48,
+   24,
+   24
+  ],
+  "gerald_carry_walk_1": [
+   1128,
+   48,
+   24,
+   24
+  ],
+  "gerald_carry_walk_2": [
+   1152,
+   48,
+   24,
+   24
+  ],
+  "gerald_carry_walk_3": [
+   1176,
+   48,
+   24,
+   24
+  ],
+  "gerald_kneel_0": [
+   1200,
+   48,
+   24,
+   24
+  ],
+  "gerald_kneel_1": [
+   1224,
+   48,
+   24,
+   24
+  ],
+  "gerald_lie_couch_0": [
+   1248,
+   48,
+   24,
+   24
+  ],
+  "gerald_lie_couch_1": [
+   1272,
+   48,
+   24,
+   24
+  ],
+  "gerald_flex_0": [
+   1296,
+   48,
+   24,
+   24
+  ],
+  "gerald_flex_1": [
+   1320,
+   48,
+   24,
+   24
+  ],
+  "gerald_squat_0": [
+   1344,
+   48,
+   24,
+   24
+  ],
+  "gerald_squat_1": [
+   1368,
+   48,
+   24,
+   24
+  ],
+  "gerald_fan_0": [
+   1392,
+   48,
+   24,
+   24
+  ],
+  "gerald_fan_1": [
+   1416,
+   48,
+   24,
+   24
+  ],
+  "gerald_stuck_0": [
+   1440,
+   48,
+   24,
+   24
+  ],
+  "gerald_stuck_1": [
+   1464,
+   48,
+   24,
+   24
+  ],
+  "gerald_stuck_2": [
+   1488,
+   48,
+   24,
+   24
+  ],
+  "gerald_stuck_3": [
+   1512,
+   48,
+   24,
+   24
+  ],
+  "gerald_sneak_0": [
+   1536,
+   48,
+   24,
+   24
+  ],
+  "gerald_sneak_1": [
+   1560,
+   48,
+   24,
+   24
+  ],
+  "gerald_sneak_2": [
+   1584,
+   48,
+   24,
+   24
+  ],
+  "gerald_sneak_3": [
+   1608,
+   48,
+   24,
+   24
+  ],
+  "gerald_push_0": [
+   1632,
+   48,
+   24,
+   24
+  ],
+  "gerald_push_1": [
+   1656,
+   48,
+   24,
+   24
+  ],
+  "gerald_pants_shuffle_0": [
+   1680,
+   48,
+   24,
+   24
+  ],
+  "gerald_pants_shuffle_1": [
+   1704,
+   48,
+   24,
+   24
+  ],
+  "gerald_pants_shuffle_2": [
+   1728,
+   48,
+   24,
+   24
+  ],
+  "gerald_pants_shuffle_3": [
+   1752,
+   48,
+   24,
+   24
+  ],
+  "gerald_scratch_0": [
+   1776,
+   48,
+   24,
+   24
+  ],
+  "gerald_scratch_1": [
+   1800,
+   48,
+   24,
+   24
+  ],
+  "gerald_taste_0": [
+   1824,
+   48,
+   24,
+   24
+  ],
+  "gerald_taste_1": [
+   1848,
+   48,
+   24,
+   24
+  ],
+  "gerald_drum_0": [
+   1872,
+   48,
+   24,
+   24
+  ],
+  "gerald_drum_1": [
+   1896,
+   48,
+   24,
+   24
+  ],
+  "gerald_fold_0": [
+   1920,
+   48,
+   24,
+   24
+  ],
+  "gerald_fold_1": [
+   1944,
+   48,
+   24,
+   24
+  ],
+  "gerald_brush_0": [
+   1968,
+   48,
+   24,
+   24
+  ],
+  "gerald_brush_1": [
+   1992,
+   48,
+   24,
+   24
+  ],
+  "gerald_write_floor_0": [
+   2016,
+   48,
+   24,
+   24
+  ],
+  "gerald_write_floor_1": [
+   2040,
+   48,
+   24,
+   24
+  ],
+  "gerald_water_0": [
+   2064,
+   48,
+   24,
+   24
+  ],
+  "gerald_water_1": [
+   2088,
+   48,
+   24,
+   24
+  ],
+  "gerald_memo_0": [
+   2112,
+   48,
+   24,
+   24
+  ],
+  "gerald_memo_1": [
+   2136,
+   48,
+   24,
+   24
+  ],
+  "lonnie_vacuum_0": [
+   0,
+   72,
+   24,
+   24
+  ],
+  "lonnie_vacuum_1": [
+   24,
+   72,
+   24,
+   24
+  ],
+  "lonnie_phone_0": [
+   48,
+   72,
+   24,
+   24
+  ],
+  "lonnie_phone_1": [
+   72,
+   72,
+   24,
+   24
+  ],
+  "lonnie_eat_stand_0": [
+   96,
+   72,
+   24,
+   24
+  ],
+  "lonnie_eat_stand_1": [
+   120,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_0": [
+   144,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_1": [
+   168,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_2": [
+   192,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_3": [
+   216,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_4": [
+   240,
+   72,
+   24,
+   24
+  ],
+  "lonnie_dance_5": [
+   264,
+   72,
+   24,
+   24
+  ],
+  "lonnie_freeze_0": [
+   288,
+   72,
+   24,
+   24
+  ],
+  "lonnie_slide_0": [
+   312,
+   72,
+   24,
+   24
+  ],
+  "lonnie_stand_on_0": [
+   336,
+   72,
+   24,
+   24
+  ],
+  "lonnie_smack_0": [
+   360,
+   72,
+   24,
+   24
+  ],
+  "lonnie_smack_1": [
+   384,
+   72,
+   24,
+   24
+  ],
+  "lonnie_blanket_walk_0": [
+   408,
+   72,
+   24,
+   24
+  ],
+  "lonnie_blanket_walk_1": [
+   432,
+   72,
+   24,
+   24
+  ],
+  "lonnie_blanket_walk_2": [
+   456,
+   72,
+   24,
+   24
+  ],
+  "lonnie_blanket_walk_3": [
+   480,
+   72,
+   24,
+   24
+  ],
+  "lonnie_blanket_sit_0": [
+   504,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sweep_0": [
+   528,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sweep_1": [
+   552,
+   72,
+   24,
+   24
+  ],
+  "lonnie_swing_0": [
+   576,
+   72,
+   24,
+   24
+  ],
+  "lonnie_swing_1": [
+   600,
+   72,
+   24,
+   24
+  ],
+  "lonnie_swing_2": [
+   624,
+   72,
+   24,
+   24
+  ],
+  "lonnie_reach_up_0": [
+   648,
+   72,
+   24,
+   24
+  ],
+  "lonnie_reach_up_1": [
+   672,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hug_sway_0": [
+   696,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hug_sway_1": [
+   720,
+   72,
+   24,
+   24
+  ],
+  "lonnie_peek_0": [
+   744,
+   72,
+   24,
+   24
+  ],
+  "lonnie_point_thumb_0": [
+   768,
+   72,
+   24,
+   24
+  ],
+  "lonnie_crouch_0": [
+   792,
+   72,
+   24,
+   24
+  ],
+  "lonnie_crouch_1": [
+   816,
+   72,
+   24,
+   24
+  ],
+  "lonnie_reach_sit_0": [
+   840,
+   72,
+   24,
+   24
+  ],
+  "lonnie_reach_sit_1": [
+   864,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hi5_ask_0": [
+   888,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hi5_ask_1": [
+   912,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hi5_self_0": [
+   936,
+   72,
+   24,
+   24
+  ],
+  "lonnie_hi5_self_1": [
+   960,
+   72,
+   24,
+   24
+  ],
+  "lonnie_strum_0": [
+   984,
+   72,
+   24,
+   24
+  ],
+  "lonnie_strum_1": [
+   1008,
+   72,
+   24,
+   24
+  ],
+  "lonnie_read_0": [
+   1032,
+   72,
+   24,
+   24
+  ],
+  "lonnie_tug_0": [
+   1056,
+   72,
+   24,
+   24
+  ],
+  "lonnie_tug_1": [
+   1080,
+   72,
+   24,
+   24
+  ],
+  "lonnie_carry_walk_0": [
+   1104,
+   72,
+   24,
+   24
+  ],
+  "lonnie_carry_walk_1": [
+   1128,
+   72,
+   24,
+   24
+  ],
+  "lonnie_carry_walk_2": [
+   1152,
+   72,
+   24,
+   24
+  ],
+  "lonnie_carry_walk_3": [
+   1176,
+   72,
+   24,
+   24
+  ],
+  "lonnie_kneel_0": [
+   1200,
+   72,
+   24,
+   24
+  ],
+  "lonnie_kneel_1": [
+   1224,
+   72,
+   24,
+   24
+  ],
+  "lonnie_lie_couch_0": [
+   1248,
+   72,
+   24,
+   24
+  ],
+  "lonnie_lie_couch_1": [
+   1272,
+   72,
+   24,
+   24
+  ],
+  "lonnie_flex_0": [
+   1296,
+   72,
+   24,
+   24
+  ],
+  "lonnie_flex_1": [
+   1320,
+   72,
+   24,
+   24
+  ],
+  "lonnie_squat_0": [
+   1344,
+   72,
+   24,
+   24
+  ],
+  "lonnie_squat_1": [
+   1368,
+   72,
+   24,
+   24
+  ],
+  "lonnie_fan_0": [
+   1392,
+   72,
+   24,
+   24
+  ],
+  "lonnie_fan_1": [
+   1416,
+   72,
+   24,
+   24
+  ],
+  "lonnie_stuck_0": [
+   1440,
+   72,
+   24,
+   24
+  ],
+  "lonnie_stuck_1": [
+   1464,
+   72,
+   24,
+   24
+  ],
+  "lonnie_stuck_2": [
+   1488,
+   72,
+   24,
+   24
+  ],
+  "lonnie_stuck_3": [
+   1512,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sneak_0": [
+   1536,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sneak_1": [
+   1560,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sneak_2": [
+   1584,
+   72,
+   24,
+   24
+  ],
+  "lonnie_sneak_3": [
+   1608,
+   72,
+   24,
+   24
+  ],
+  "lonnie_push_0": [
+   1632,
+   72,
+   24,
+   24
+  ],
+  "lonnie_push_1": [
+   1656,
+   72,
+   24,
+   24
+  ],
+  "lonnie_pants_shuffle_0": [
+   1680,
+   72,
+   24,
+   24
+  ],
+  "lonnie_pants_shuffle_1": [
+   1704,
+   72,
+   24,
+   24
+  ],
+  "lonnie_pants_shuffle_2": [
+   1728,
+   72,
+   24,
+   24
+  ],
+  "lonnie_pants_shuffle_3": [
+   1752,
+   72,
+   24,
+   24
+  ],
+  "lonnie_scratch_0": [
+   1776,
+   72,
+   24,
+   24
+  ],
+  "lonnie_scratch_1": [
+   1800,
+   72,
+   24,
+   24
+  ],
+  "lonnie_taste_0": [
+   1824,
+   72,
+   24,
+   24
+  ],
+  "lonnie_taste_1": [
+   1848,
+   72,
+   24,
+   24
+  ],
+  "lonnie_drum_0": [
+   1872,
+   72,
+   24,
+   24
+  ],
+  "lonnie_drum_1": [
+   1896,
+   72,
+   24,
+   24
+  ],
+  "lonnie_fold_0": [
+   1920,
+   72,
+   24,
+   24
+  ],
+  "lonnie_fold_1": [
+   1944,
+   72,
+   24,
+   24
+  ],
+  "lonnie_brush_0": [
+   1968,
+   72,
+   24,
+   24
+  ],
+  "lonnie_brush_1": [
+   1992,
+   72,
+   24,
+   24
+  ],
+  "lonnie_write_floor_0": [
+   2016,
+   72,
+   24,
+   24
+  ],
+  "lonnie_write_floor_1": [
+   2040,
+   72,
+   24,
+   24
+  ],
+  "lonnie_water_0": [
+   2064,
+   72,
+   24,
+   24
+  ],
+  "lonnie_water_1": [
+   2088,
+   72,
+   24,
+   24
+  ],
+  "feather_vacuum_0": [
+   0,
+   96,
+   24,
+   24
+  ],
+  "feather_vacuum_1": [
+   24,
+   96,
+   24,
+   24
+  ],
+  "feather_phone_0": [
+   48,
+   96,
+   24,
+   24
+  ],
+  "feather_phone_1": [
+   72,
+   96,
+   24,
+   24
+  ],
+  "feather_eat_stand_0": [
+   96,
+   96,
+   24,
+   24
+  ],
+  "feather_eat_stand_1": [
+   120,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_0": [
+   144,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_1": [
+   168,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_2": [
+   192,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_3": [
+   216,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_4": [
+   240,
+   96,
+   24,
+   24
+  ],
+  "feather_dance_5": [
+   264,
+   96,
+   24,
+   24
+  ],
+  "feather_freeze_0": [
+   288,
+   96,
+   24,
+   24
+  ],
+  "feather_slide_0": [
+   312,
+   96,
+   24,
+   24
+  ],
+  "feather_stand_on_0": [
+   336,
+   96,
+   24,
+   24
+  ],
+  "feather_smack_0": [
+   360,
+   96,
+   24,
+   24
+  ],
+  "feather_smack_1": [
+   384,
+   96,
+   24,
+   24
+  ],
+  "feather_blanket_walk_0": [
+   408,
+   96,
+   24,
+   24
+  ],
+  "feather_blanket_walk_1": [
+   432,
+   96,
+   24,
+   24
+  ],
+  "feather_blanket_walk_2": [
+   456,
+   96,
+   24,
+   24
+  ],
+  "feather_blanket_walk_3": [
+   480,
+   96,
+   24,
+   24
+  ],
+  "feather_blanket_sit_0": [
+   504,
+   96,
+   24,
+   24
+  ],
+  "feather_sweep_0": [
+   528,
+   96,
+   24,
+   24
+  ],
+  "feather_sweep_1": [
+   552,
+   96,
+   24,
+   24
+  ],
+  "feather_swing_0": [
+   576,
+   96,
+   24,
+   24
+  ],
+  "feather_swing_1": [
+   600,
+   96,
+   24,
+   24
+  ],
+  "feather_swing_2": [
+   624,
+   96,
+   24,
+   24
+  ],
+  "feather_reach_up_0": [
+   648,
+   96,
+   24,
+   24
+  ],
+  "feather_reach_up_1": [
+   672,
+   96,
+   24,
+   24
+  ],
+  "feather_hug_sway_0": [
+   696,
+   96,
+   24,
+   24
+  ],
+  "feather_hug_sway_1": [
+   720,
+   96,
+   24,
+   24
+  ],
+  "feather_peek_0": [
+   744,
+   96,
+   24,
+   24
+  ],
+  "feather_point_thumb_0": [
+   768,
+   96,
+   24,
+   24
+  ],
+  "feather_crouch_0": [
+   792,
+   96,
+   24,
+   24
+  ],
+  "feather_crouch_1": [
+   816,
+   96,
+   24,
+   24
+  ],
+  "feather_reach_sit_0": [
+   840,
+   96,
+   24,
+   24
+  ],
+  "feather_reach_sit_1": [
+   864,
+   96,
+   24,
+   24
+  ],
+  "feather_hi5_ask_0": [
+   888,
+   96,
+   24,
+   24
+  ],
+  "feather_hi5_ask_1": [
+   912,
+   96,
+   24,
+   24
+  ],
+  "feather_hi5_self_0": [
+   936,
+   96,
+   24,
+   24
+  ],
+  "feather_hi5_self_1": [
+   960,
+   96,
+   24,
+   24
+  ],
+  "feather_strum_0": [
+   984,
+   96,
+   24,
+   24
+  ],
+  "feather_strum_1": [
+   1008,
+   96,
+   24,
+   24
+  ],
+  "feather_read_0": [
+   1032,
+   96,
+   24,
+   24
+  ],
+  "feather_tug_0": [
+   1056,
+   96,
+   24,
+   24
+  ],
+  "feather_tug_1": [
+   1080,
+   96,
+   24,
+   24
+  ],
+  "feather_carry_walk_0": [
+   1104,
+   96,
+   24,
+   24
+  ],
+  "feather_carry_walk_1": [
+   1128,
+   96,
+   24,
+   24
+  ],
+  "feather_carry_walk_2": [
+   1152,
+   96,
+   24,
+   24
+  ],
+  "feather_carry_walk_3": [
+   1176,
+   96,
+   24,
+   24
+  ],
+  "feather_kneel_0": [
+   1200,
+   96,
+   24,
+   24
+  ],
+  "feather_kneel_1": [
+   1224,
+   96,
+   24,
+   24
+  ],
+  "feather_lie_couch_0": [
+   1248,
+   96,
+   24,
+   24
+  ],
+  "feather_lie_couch_1": [
+   1272,
+   96,
+   24,
+   24
+  ],
+  "feather_flex_0": [
+   1296,
+   96,
+   24,
+   24
+  ],
+  "feather_flex_1": [
+   1320,
+   96,
+   24,
+   24
+  ],
+  "feather_squat_0": [
+   1344,
+   96,
+   24,
+   24
+  ],
+  "feather_squat_1": [
+   1368,
+   96,
+   24,
+   24
+  ],
+  "feather_fan_0": [
+   1392,
+   96,
+   24,
+   24
+  ],
+  "feather_fan_1": [
+   1416,
+   96,
+   24,
+   24
+  ],
+  "feather_stuck_0": [
+   1440,
+   96,
+   24,
+   24
+  ],
+  "feather_stuck_1": [
+   1464,
+   96,
+   24,
+   24
+  ],
+  "feather_stuck_2": [
+   1488,
+   96,
+   24,
+   24
+  ],
+  "feather_stuck_3": [
+   1512,
+   96,
+   24,
+   24
+  ],
+  "feather_sneak_0": [
+   1536,
+   96,
+   24,
+   24
+  ],
+  "feather_sneak_1": [
+   1560,
+   96,
+   24,
+   24
+  ],
+  "feather_sneak_2": [
+   1584,
+   96,
+   24,
+   24
+  ],
+  "feather_sneak_3": [
+   1608,
+   96,
+   24,
+   24
+  ],
+  "feather_push_0": [
+   1632,
+   96,
+   24,
+   24
+  ],
+  "feather_push_1": [
+   1656,
+   96,
+   24,
+   24
+  ],
+  "feather_pants_shuffle_0": [
+   1680,
+   96,
+   24,
+   24
+  ],
+  "feather_pants_shuffle_1": [
+   1704,
+   96,
+   24,
+   24
+  ],
+  "feather_pants_shuffle_2": [
+   1728,
+   96,
+   24,
+   24
+  ],
+  "feather_pants_shuffle_3": [
+   1752,
+   96,
+   24,
+   24
+  ],
+  "feather_scratch_0": [
+   1776,
+   96,
+   24,
+   24
+  ],
+  "feather_scratch_1": [
+   1800,
+   96,
+   24,
+   24
+  ],
+  "feather_taste_0": [
+   1824,
+   96,
+   24,
+   24
+  ],
+  "feather_taste_1": [
+   1848,
+   96,
+   24,
+   24
+  ],
+  "feather_drum_0": [
+   1872,
+   96,
+   24,
+   24
+  ],
+  "feather_drum_1": [
+   1896,
+   96,
+   24,
+   24
+  ],
+  "feather_fold_0": [
+   1920,
+   96,
+   24,
+   24
+  ],
+  "feather_fold_1": [
+   1944,
+   96,
+   24,
+   24
+  ],
+  "feather_brush_0": [
+   1968,
+   96,
+   24,
+   24
+  ],
+  "feather_brush_1": [
+   1992,
+   96,
+   24,
+   24
+  ],
+  "feather_write_floor_0": [
+   2016,
+   96,
+   24,
+   24
+  ],
+  "feather_write_floor_1": [
+   2040,
+   96,
+   24,
+   24
+  ],
+  "feather_water_0": [
+   2064,
+   96,
+   24,
+   24
+  ],
+  "feather_water_1": [
+   2088,
+   96,
+   24,
+   24
+  ],
+  "feather_nap_tea_0": [
+   2112,
+   96,
+   24,
+   24
+  ],
+  "feather_nap_tea_1": [
+   2136,
+   96,
+   24,
+   24
+  ]
+ },
+ "anims": {
+  "roni_vacuum": {
+   "frames": [
+    "roni_vacuum_0",
+    "roni_vacuum_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_phone": {
+   "frames": [
+    "roni_phone_0",
+    "roni_phone_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "roni_eat_stand": {
+   "frames": [
+    "roni_eat_stand_0",
+    "roni_eat_stand_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "roni_dance": {
+   "frames": [
+    "roni_dance_0",
+    "roni_dance_1",
+    "roni_dance_2",
+    "roni_dance_3",
+    "roni_dance_4",
+    "roni_dance_5"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "roni_freeze": {
+   "frames": [
+    "roni_freeze_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_slide": {
+   "frames": [
+    "roni_slide_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_stand_on": {
+   "frames": [
+    "roni_stand_on_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_smack": {
+   "frames": [
+    "roni_smack_0",
+    "roni_smack_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_blanket_walk": {
+   "frames": [
+    "roni_blanket_walk_0",
+    "roni_blanket_walk_1",
+    "roni_blanket_walk_2",
+    "roni_blanket_walk_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_blanket_sit": {
+   "frames": [
+    "roni_blanket_sit_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_sweep": {
+   "frames": [
+    "roni_sweep_0",
+    "roni_sweep_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_swing": {
+   "frames": [
+    "roni_swing_0",
+    "roni_swing_1",
+    "roni_swing_2"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "roni_reach_up": {
+   "frames": [
+    "roni_reach_up_0",
+    "roni_reach_up_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_hug_sway": {
+   "frames": [
+    "roni_hug_sway_0",
+    "roni_hug_sway_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_peek": {
+   "frames": [
+    "roni_peek_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_point_thumb": {
+   "frames": [
+    "roni_point_thumb_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_crouch": {
+   "frames": [
+    "roni_crouch_0",
+    "roni_crouch_1"
+   ],
+   "fps": 3,
+   "loop": false
+  },
+  "roni_reach_sit": {
+   "frames": [
+    "roni_reach_sit_0",
+    "roni_reach_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_hi5_ask": {
+   "frames": [
+    "roni_hi5_ask_0",
+    "roni_hi5_ask_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_hi5_self": {
+   "frames": [
+    "roni_hi5_self_0",
+    "roni_hi5_self_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "roni_strum": {
+   "frames": [
+    "roni_strum_0",
+    "roni_strum_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_read": {
+   "frames": [
+    "roni_read_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_tug": {
+   "frames": [
+    "roni_tug_0",
+    "roni_tug_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_carry_walk": {
+   "frames": [
+    "roni_carry_walk_0",
+    "roni_carry_walk_1",
+    "roni_carry_walk_2",
+    "roni_carry_walk_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_kneel": {
+   "frames": [
+    "roni_kneel_0",
+    "roni_kneel_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_lie_couch": {
+   "frames": [
+    "roni_lie_couch_0",
+    "roni_lie_couch_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_flex": {
+   "frames": [
+    "roni_flex_0",
+    "roni_flex_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_squat": {
+   "frames": [
+    "roni_squat_0",
+    "roni_squat_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_fan": {
+   "frames": [
+    "roni_fan_0",
+    "roni_fan_1"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "roni_stuck": {
+   "frames": [
+    "roni_stuck_0",
+    "roni_stuck_1",
+    "roni_stuck_2",
+    "roni_stuck_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_sneak": {
+   "frames": [
+    "roni_sneak_0",
+    "roni_sneak_1",
+    "roni_sneak_2",
+    "roni_sneak_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_push": {
+   "frames": [
+    "roni_push_0",
+    "roni_push_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "roni_pants_shuffle": {
+   "frames": [
+    "roni_pants_shuffle_0",
+    "roni_pants_shuffle_1",
+    "roni_pants_shuffle_2",
+    "roni_pants_shuffle_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "roni_scratch": {
+   "frames": [
+    "roni_scratch_0",
+    "roni_scratch_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_taste": {
+   "frames": [
+    "roni_taste_0",
+    "roni_taste_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_drum": {
+   "frames": [
+    "roni_drum_0",
+    "roni_drum_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_fold": {
+   "frames": [
+    "roni_fold_0",
+    "roni_fold_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_brush": {
+   "frames": [
+    "roni_brush_0",
+    "roni_brush_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_write_floor": {
+   "frames": [
+    "roni_write_floor_0",
+    "roni_write_floor_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_water": {
+   "frames": [
+    "roni_water_0",
+    "roni_water_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_vacuum": {
+   "frames": [
+    "dot_vacuum_0",
+    "dot_vacuum_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_phone": {
+   "frames": [
+    "dot_phone_0",
+    "dot_phone_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dot_eat_stand": {
+   "frames": [
+    "dot_eat_stand_0",
+    "dot_eat_stand_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dot_dance": {
+   "frames": [
+    "dot_dance_0",
+    "dot_dance_1",
+    "dot_dance_2",
+    "dot_dance_3",
+    "dot_dance_4",
+    "dot_dance_5"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "dot_freeze": {
+   "frames": [
+    "dot_freeze_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_slide": {
+   "frames": [
+    "dot_slide_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_stand_on": {
+   "frames": [
+    "dot_stand_on_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_smack": {
+   "frames": [
+    "dot_smack_0",
+    "dot_smack_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_blanket_walk": {
+   "frames": [
+    "dot_blanket_walk_0",
+    "dot_blanket_walk_1",
+    "dot_blanket_walk_2",
+    "dot_blanket_walk_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_blanket_sit": {
+   "frames": [
+    "dot_blanket_sit_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_sweep": {
+   "frames": [
+    "dot_sweep_0",
+    "dot_sweep_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_swing": {
+   "frames": [
+    "dot_swing_0",
+    "dot_swing_1",
+    "dot_swing_2"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dot_reach_up": {
+   "frames": [
+    "dot_reach_up_0",
+    "dot_reach_up_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_hug_sway": {
+   "frames": [
+    "dot_hug_sway_0",
+    "dot_hug_sway_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_peek": {
+   "frames": [
+    "dot_peek_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_point_thumb": {
+   "frames": [
+    "dot_point_thumb_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_crouch": {
+   "frames": [
+    "dot_crouch_0",
+    "dot_crouch_1"
+   ],
+   "fps": 3,
+   "loop": false
+  },
+  "dot_reach_sit": {
+   "frames": [
+    "dot_reach_sit_0",
+    "dot_reach_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_hi5_ask": {
+   "frames": [
+    "dot_hi5_ask_0",
+    "dot_hi5_ask_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_hi5_self": {
+   "frames": [
+    "dot_hi5_self_0",
+    "dot_hi5_self_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dot_strum": {
+   "frames": [
+    "dot_strum_0",
+    "dot_strum_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_read": {
+   "frames": [
+    "dot_read_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_tug": {
+   "frames": [
+    "dot_tug_0",
+    "dot_tug_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_carry_walk": {
+   "frames": [
+    "dot_carry_walk_0",
+    "dot_carry_walk_1",
+    "dot_carry_walk_2",
+    "dot_carry_walk_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_kneel": {
+   "frames": [
+    "dot_kneel_0",
+    "dot_kneel_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_lie_couch": {
+   "frames": [
+    "dot_lie_couch_0",
+    "dot_lie_couch_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_flex": {
+   "frames": [
+    "dot_flex_0",
+    "dot_flex_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_squat": {
+   "frames": [
+    "dot_squat_0",
+    "dot_squat_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_fan": {
+   "frames": [
+    "dot_fan_0",
+    "dot_fan_1"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "dot_stuck": {
+   "frames": [
+    "dot_stuck_0",
+    "dot_stuck_1",
+    "dot_stuck_2",
+    "dot_stuck_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_sneak": {
+   "frames": [
+    "dot_sneak_0",
+    "dot_sneak_1",
+    "dot_sneak_2",
+    "dot_sneak_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_push": {
+   "frames": [
+    "dot_push_0",
+    "dot_push_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dot_pants_shuffle": {
+   "frames": [
+    "dot_pants_shuffle_0",
+    "dot_pants_shuffle_1",
+    "dot_pants_shuffle_2",
+    "dot_pants_shuffle_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "dot_scratch": {
+   "frames": [
+    "dot_scratch_0",
+    "dot_scratch_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_taste": {
+   "frames": [
+    "dot_taste_0",
+    "dot_taste_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_drum": {
+   "frames": [
+    "dot_drum_0",
+    "dot_drum_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_fold": {
+   "frames": [
+    "dot_fold_0",
+    "dot_fold_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_brush": {
+   "frames": [
+    "dot_brush_0",
+    "dot_brush_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_write_floor": {
+   "frames": [
+    "dot_write_floor_0",
+    "dot_write_floor_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_water": {
+   "frames": [
+    "dot_water_0",
+    "dot_water_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_paper_peek": {
+   "frames": [
+    "dot_paper_peek_0",
+    "dot_paper_peek_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_vacuum": {
+   "frames": [
+    "gerald_vacuum_0",
+    "gerald_vacuum_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_phone": {
+   "frames": [
+    "gerald_phone_0",
+    "gerald_phone_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "gerald_eat_stand": {
+   "frames": [
+    "gerald_eat_stand_0",
+    "gerald_eat_stand_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "gerald_dance": {
+   "frames": [
+    "gerald_dance_0",
+    "gerald_dance_1",
+    "gerald_dance_2",
+    "gerald_dance_3",
+    "gerald_dance_4",
+    "gerald_dance_5"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "gerald_freeze": {
+   "frames": [
+    "gerald_freeze_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_slide": {
+   "frames": [
+    "gerald_slide_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_stand_on": {
+   "frames": [
+    "gerald_stand_on_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_smack": {
+   "frames": [
+    "gerald_smack_0",
+    "gerald_smack_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_blanket_walk": {
+   "frames": [
+    "gerald_blanket_walk_0",
+    "gerald_blanket_walk_1",
+    "gerald_blanket_walk_2",
+    "gerald_blanket_walk_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_blanket_sit": {
+   "frames": [
+    "gerald_blanket_sit_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_sweep": {
+   "frames": [
+    "gerald_sweep_0",
+    "gerald_sweep_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_swing": {
+   "frames": [
+    "gerald_swing_0",
+    "gerald_swing_1",
+    "gerald_swing_2"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "gerald_reach_up": {
+   "frames": [
+    "gerald_reach_up_0",
+    "gerald_reach_up_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_hug_sway": {
+   "frames": [
+    "gerald_hug_sway_0",
+    "gerald_hug_sway_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_peek": {
+   "frames": [
+    "gerald_peek_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_point_thumb": {
+   "frames": [
+    "gerald_point_thumb_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_crouch": {
+   "frames": [
+    "gerald_crouch_0",
+    "gerald_crouch_1"
+   ],
+   "fps": 3,
+   "loop": false
+  },
+  "gerald_reach_sit": {
+   "frames": [
+    "gerald_reach_sit_0",
+    "gerald_reach_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_hi5_ask": {
+   "frames": [
+    "gerald_hi5_ask_0",
+    "gerald_hi5_ask_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_hi5_self": {
+   "frames": [
+    "gerald_hi5_self_0",
+    "gerald_hi5_self_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "gerald_strum": {
+   "frames": [
+    "gerald_strum_0",
+    "gerald_strum_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_read": {
+   "frames": [
+    "gerald_read_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_tug": {
+   "frames": [
+    "gerald_tug_0",
+    "gerald_tug_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_carry_walk": {
+   "frames": [
+    "gerald_carry_walk_0",
+    "gerald_carry_walk_1",
+    "gerald_carry_walk_2",
+    "gerald_carry_walk_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_kneel": {
+   "frames": [
+    "gerald_kneel_0",
+    "gerald_kneel_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_lie_couch": {
+   "frames": [
+    "gerald_lie_couch_0",
+    "gerald_lie_couch_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_flex": {
+   "frames": [
+    "gerald_flex_0",
+    "gerald_flex_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_squat": {
+   "frames": [
+    "gerald_squat_0",
+    "gerald_squat_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_fan": {
+   "frames": [
+    "gerald_fan_0",
+    "gerald_fan_1"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "gerald_stuck": {
+   "frames": [
+    "gerald_stuck_0",
+    "gerald_stuck_1",
+    "gerald_stuck_2",
+    "gerald_stuck_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_sneak": {
+   "frames": [
+    "gerald_sneak_0",
+    "gerald_sneak_1",
+    "gerald_sneak_2",
+    "gerald_sneak_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_push": {
+   "frames": [
+    "gerald_push_0",
+    "gerald_push_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "gerald_pants_shuffle": {
+   "frames": [
+    "gerald_pants_shuffle_0",
+    "gerald_pants_shuffle_1",
+    "gerald_pants_shuffle_2",
+    "gerald_pants_shuffle_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "gerald_scratch": {
+   "frames": [
+    "gerald_scratch_0",
+    "gerald_scratch_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_taste": {
+   "frames": [
+    "gerald_taste_0",
+    "gerald_taste_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_drum": {
+   "frames": [
+    "gerald_drum_0",
+    "gerald_drum_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_fold": {
+   "frames": [
+    "gerald_fold_0",
+    "gerald_fold_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_brush": {
+   "frames": [
+    "gerald_brush_0",
+    "gerald_brush_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_write_floor": {
+   "frames": [
+    "gerald_write_floor_0",
+    "gerald_write_floor_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_water": {
+   "frames": [
+    "gerald_water_0",
+    "gerald_water_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_memo": {
+   "frames": [
+    "gerald_memo_0",
+    "gerald_memo_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_vacuum": {
+   "frames": [
+    "lonnie_vacuum_0",
+    "lonnie_vacuum_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_phone": {
+   "frames": [
+    "lonnie_phone_0",
+    "lonnie_phone_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "lonnie_eat_stand": {
+   "frames": [
+    "lonnie_eat_stand_0",
+    "lonnie_eat_stand_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "lonnie_dance": {
+   "frames": [
+    "lonnie_dance_0",
+    "lonnie_dance_1",
+    "lonnie_dance_2",
+    "lonnie_dance_3",
+    "lonnie_dance_4",
+    "lonnie_dance_5"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "lonnie_freeze": {
+   "frames": [
+    "lonnie_freeze_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_slide": {
+   "frames": [
+    "lonnie_slide_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_stand_on": {
+   "frames": [
+    "lonnie_stand_on_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_smack": {
+   "frames": [
+    "lonnie_smack_0",
+    "lonnie_smack_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_blanket_walk": {
+   "frames": [
+    "lonnie_blanket_walk_0",
+    "lonnie_blanket_walk_1",
+    "lonnie_blanket_walk_2",
+    "lonnie_blanket_walk_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_blanket_sit": {
+   "frames": [
+    "lonnie_blanket_sit_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_sweep": {
+   "frames": [
+    "lonnie_sweep_0",
+    "lonnie_sweep_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_swing": {
+   "frames": [
+    "lonnie_swing_0",
+    "lonnie_swing_1",
+    "lonnie_swing_2"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "lonnie_reach_up": {
+   "frames": [
+    "lonnie_reach_up_0",
+    "lonnie_reach_up_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_hug_sway": {
+   "frames": [
+    "lonnie_hug_sway_0",
+    "lonnie_hug_sway_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_peek": {
+   "frames": [
+    "lonnie_peek_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_point_thumb": {
+   "frames": [
+    "lonnie_point_thumb_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_crouch": {
+   "frames": [
+    "lonnie_crouch_0",
+    "lonnie_crouch_1"
+   ],
+   "fps": 3,
+   "loop": false
+  },
+  "lonnie_reach_sit": {
+   "frames": [
+    "lonnie_reach_sit_0",
+    "lonnie_reach_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_hi5_ask": {
+   "frames": [
+    "lonnie_hi5_ask_0",
+    "lonnie_hi5_ask_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_hi5_self": {
+   "frames": [
+    "lonnie_hi5_self_0",
+    "lonnie_hi5_self_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "lonnie_strum": {
+   "frames": [
+    "lonnie_strum_0",
+    "lonnie_strum_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_read": {
+   "frames": [
+    "lonnie_read_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_tug": {
+   "frames": [
+    "lonnie_tug_0",
+    "lonnie_tug_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_carry_walk": {
+   "frames": [
+    "lonnie_carry_walk_0",
+    "lonnie_carry_walk_1",
+    "lonnie_carry_walk_2",
+    "lonnie_carry_walk_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_kneel": {
+   "frames": [
+    "lonnie_kneel_0",
+    "lonnie_kneel_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_lie_couch": {
+   "frames": [
+    "lonnie_lie_couch_0",
+    "lonnie_lie_couch_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_flex": {
+   "frames": [
+    "lonnie_flex_0",
+    "lonnie_flex_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_squat": {
+   "frames": [
+    "lonnie_squat_0",
+    "lonnie_squat_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_fan": {
+   "frames": [
+    "lonnie_fan_0",
+    "lonnie_fan_1"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "lonnie_stuck": {
+   "frames": [
+    "lonnie_stuck_0",
+    "lonnie_stuck_1",
+    "lonnie_stuck_2",
+    "lonnie_stuck_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_sneak": {
+   "frames": [
+    "lonnie_sneak_0",
+    "lonnie_sneak_1",
+    "lonnie_sneak_2",
+    "lonnie_sneak_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_push": {
+   "frames": [
+    "lonnie_push_0",
+    "lonnie_push_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "lonnie_pants_shuffle": {
+   "frames": [
+    "lonnie_pants_shuffle_0",
+    "lonnie_pants_shuffle_1",
+    "lonnie_pants_shuffle_2",
+    "lonnie_pants_shuffle_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "lonnie_scratch": {
+   "frames": [
+    "lonnie_scratch_0",
+    "lonnie_scratch_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_taste": {
+   "frames": [
+    "lonnie_taste_0",
+    "lonnie_taste_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_drum": {
+   "frames": [
+    "lonnie_drum_0",
+    "lonnie_drum_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_fold": {
+   "frames": [
+    "lonnie_fold_0",
+    "lonnie_fold_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_brush": {
+   "frames": [
+    "lonnie_brush_0",
+    "lonnie_brush_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_write_floor": {
+   "frames": [
+    "lonnie_write_floor_0",
+    "lonnie_write_floor_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_water": {
+   "frames": [
+    "lonnie_water_0",
+    "lonnie_water_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_vacuum": {
+   "frames": [
+    "feather_vacuum_0",
+    "feather_vacuum_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_phone": {
+   "frames": [
+    "feather_phone_0",
+    "feather_phone_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_eat_stand": {
+   "frames": [
+    "feather_eat_stand_0",
+    "feather_eat_stand_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_dance": {
+   "frames": [
+    "feather_dance_0",
+    "feather_dance_1",
+    "feather_dance_2",
+    "feather_dance_3",
+    "feather_dance_4",
+    "feather_dance_5"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "feather_freeze": {
+   "frames": [
+    "feather_freeze_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_slide": {
+   "frames": [
+    "feather_slide_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_stand_on": {
+   "frames": [
+    "feather_stand_on_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_smack": {
+   "frames": [
+    "feather_smack_0",
+    "feather_smack_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_blanket_walk": {
+   "frames": [
+    "feather_blanket_walk_0",
+    "feather_blanket_walk_1",
+    "feather_blanket_walk_2",
+    "feather_blanket_walk_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_blanket_sit": {
+   "frames": [
+    "feather_blanket_sit_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_sweep": {
+   "frames": [
+    "feather_sweep_0",
+    "feather_sweep_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_swing": {
+   "frames": [
+    "feather_swing_0",
+    "feather_swing_1",
+    "feather_swing_2"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "feather_reach_up": {
+   "frames": [
+    "feather_reach_up_0",
+    "feather_reach_up_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_hug_sway": {
+   "frames": [
+    "feather_hug_sway_0",
+    "feather_hug_sway_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_peek": {
+   "frames": [
+    "feather_peek_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_point_thumb": {
+   "frames": [
+    "feather_point_thumb_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_crouch": {
+   "frames": [
+    "feather_crouch_0",
+    "feather_crouch_1"
+   ],
+   "fps": 3,
+   "loop": false
+  },
+  "feather_reach_sit": {
+   "frames": [
+    "feather_reach_sit_0",
+    "feather_reach_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_hi5_ask": {
+   "frames": [
+    "feather_hi5_ask_0",
+    "feather_hi5_ask_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_hi5_self": {
+   "frames": [
+    "feather_hi5_self_0",
+    "feather_hi5_self_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_strum": {
+   "frames": [
+    "feather_strum_0",
+    "feather_strum_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_read": {
+   "frames": [
+    "feather_read_0"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_tug": {
+   "frames": [
+    "feather_tug_0",
+    "feather_tug_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_carry_walk": {
+   "frames": [
+    "feather_carry_walk_0",
+    "feather_carry_walk_1",
+    "feather_carry_walk_2",
+    "feather_carry_walk_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_kneel": {
+   "frames": [
+    "feather_kneel_0",
+    "feather_kneel_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_lie_couch": {
+   "frames": [
+    "feather_lie_couch_0",
+    "feather_lie_couch_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_flex": {
+   "frames": [
+    "feather_flex_0",
+    "feather_flex_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_squat": {
+   "frames": [
+    "feather_squat_0",
+    "feather_squat_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_fan": {
+   "frames": [
+    "feather_fan_0",
+    "feather_fan_1"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "feather_stuck": {
+   "frames": [
+    "feather_stuck_0",
+    "feather_stuck_1",
+    "feather_stuck_2",
+    "feather_stuck_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_sneak": {
+   "frames": [
+    "feather_sneak_0",
+    "feather_sneak_1",
+    "feather_sneak_2",
+    "feather_sneak_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_push": {
+   "frames": [
+    "feather_push_0",
+    "feather_push_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_pants_shuffle": {
+   "frames": [
+    "feather_pants_shuffle_0",
+    "feather_pants_shuffle_1",
+    "feather_pants_shuffle_2",
+    "feather_pants_shuffle_3"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "feather_scratch": {
+   "frames": [
+    "feather_scratch_0",
+    "feather_scratch_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_taste": {
+   "frames": [
+    "feather_taste_0",
+    "feather_taste_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_drum": {
+   "frames": [
+    "feather_drum_0",
+    "feather_drum_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_fold": {
+   "frames": [
+    "feather_fold_0",
+    "feather_fold_1"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_brush": {
+   "frames": [
+    "feather_brush_0",
+    "feather_brush_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_write_floor": {
+   "frames": [
+    "feather_write_floor_0",
+    "feather_write_floor_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_water": {
+   "frames": [
+    "feather_water_0",
+    "feather_water_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_nap_tea": {
+   "frames": [
+    "feather_nap_tea_0",
+    "feather_nap_tea_1"
+   ],
+   "fps": 1,
+   "loop": true
+  }
+ },
+ "hands": {
+  "roni_vacuum_0": [
+   [
+    15,
+    18
+   ]
+  ],
+  "roni_vacuum_1": [
+   [
+    14,
+    18
+   ]
+  ],
+  "roni_phone_0": [
+   [
+    7,
+    15
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "roni_phone_1": [
+   [
+    7,
+    15
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "roni_eat_stand_0": [
+   [
+    13,
+    16
+   ]
+  ],
+  "roni_eat_stand_1": [
+   [
+    14,
+    18
+   ]
+  ],
+  "roni_dance_0": [
+   [
+    5,
+    11
+   ],
+   [
+    17,
+    16
+   ]
+  ],
+  "roni_dance_1": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "roni_dance_2": [
+   [
+    6,
+    16
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "roni_dance_3": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "roni_dance_4": [
+   [
+    6,
+    11
+   ],
+   [
+    17,
+    11
+   ]
+  ],
+  "roni_dance_5": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "roni_freeze_0": [
+   [
+    6,
+    11
+   ],
+   [
+    18,
+    16
+   ]
+  ],
+  "roni_slide_0": [
+   [
+    7,
+    16
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "roni_stand_on_0": [
+   [
+    7,
+    15
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "roni_smack_0": [
+   [
+    8,
+    18
+   ]
+  ],
+  "roni_smack_1": [
+   [
+    16,
+    17
+   ]
+  ],
+  "roni_blanket_walk_0": [],
+  "roni_blanket_walk_1": [],
+  "roni_blanket_walk_2": [],
+  "roni_blanket_walk_3": [],
+  "roni_blanket_sit_0": [],
+  "roni_sweep_0": [
+   [
+    14,
+    19
+   ]
+  ],
+  "roni_sweep_1": [
+   [
+    9,
+    18
+   ],
+   [
+    14,
+    19
+   ]
+  ],
+  "roni_swing_0": [
+   [
+    8,
+    18
+   ]
+  ],
+  "roni_swing_1": [
+   [
+    15,
+    15
+   ]
+  ],
+  "roni_swing_2": [
+   [
+    15,
+    18
+   ]
+  ],
+  "roni_reach_up_0": [
+   [
+    8,
+    18
+   ],
+   [
+    16,
+    9
+   ]
+  ],
+  "roni_reach_up_1": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    7
+   ]
+  ],
+  "roni_hug_sway_0": [
+   [
+    15,
+    15
+   ]
+  ],
+  "roni_hug_sway_1": [
+   [
+    16,
+    15
+   ]
+  ],
+  "roni_peek_0": [
+   [
+    7,
+    15
+   ],
+   [
+    7,
+    16
+   ]
+  ],
+  "roni_point_thumb_0": [
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    17,
+    12
+   ],
+   [
+    18,
+    11
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "roni_crouch_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "roni_crouch_1": [
+   [
+    17,
+    22
+   ]
+  ],
+  "roni_reach_sit_0": [
+   [
+    8,
+    19
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "roni_reach_sit_1": [
+   [
+    8,
+    19
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "roni_hi5_ask_0": [
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    18,
+    10
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "roni_hi5_ask_1": [
+   [
+    7,
+    18
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    16,
+    11
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ]
+  ],
+  "roni_hi5_self_0": [
+   [
+    9,
+    6
+   ],
+   [
+    14,
+    6
+   ]
+  ],
+  "roni_hi5_self_1": [
+   [
+    11,
+    6
+   ],
+   [
+    12,
+    6
+   ]
+  ],
+  "roni_strum_0": [],
+  "roni_strum_1": [
+   [
+    5,
+    15
+   ],
+   [
+    15,
+    20
+   ]
+  ],
+  "roni_read_0": [
+   [
+    8,
+    19
+   ],
+   [
+    15,
+    19
+   ]
+  ],
+  "roni_tug_0": [
+   [
+    16,
+    17
+   ]
+  ],
+  "roni_tug_1": [
+   [
+    16,
+    17
+   ]
+  ],
+  "roni_carry_walk_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_carry_walk_1": [
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_carry_walk_2": [
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_carry_walk_3": [
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_kneel_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "roni_kneel_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "roni_lie_couch_0": [],
+  "roni_lie_couch_1": [],
+  "roni_flex_0": [
+   [
+    6,
+    15
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "roni_flex_1": [
+   [
+    6,
+    15
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "roni_squat_0": [
+   [
+    9,
+    18
+   ],
+   [
+    14,
+    18
+   ]
+  ],
+  "roni_squat_1": [
+   [
+    5,
+    17
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "roni_fan_0": [
+   [
+    5,
+    16
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "roni_fan_1": [
+   [
+    5,
+    16
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "roni_stuck_0": [
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    14,
+    6
+   ]
+  ],
+  "roni_stuck_1": [
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    17,
+    5
+   ]
+  ],
+  "roni_stuck_2": [
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    18,
+    6
+   ]
+  ],
+  "roni_stuck_3": [
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    17,
+    5
+   ]
+  ],
+  "roni_sneak_0": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_sneak_1": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_sneak_2": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_sneak_3": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_push_0": [
+   [
+    16,
+    17
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "roni_push_1": [
+   [
+    16,
+    17
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "roni_pants_shuffle_0": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "roni_pants_shuffle_1": [
+   [
+    4,
+    14
+   ],
+   [
+    19,
+    14
+   ]
+  ],
+  "roni_pants_shuffle_2": [
+   [
+    6,
+    14
+   ],
+   [
+    19,
+    14
+   ]
+  ],
+  "roni_pants_shuffle_3": [
+   [
+    5,
+    14
+   ],
+   [
+    20,
+    14
+   ]
+  ],
+  "roni_scratch_0": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    19
+   ]
+  ],
+  "roni_scratch_1": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    21
+   ]
+  ],
+  "roni_taste_0": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    16
+   ]
+  ],
+  "roni_taste_1": [
+   [
+    5,
+    16
+   ],
+   [
+    19,
+    16
+   ]
+  ],
+  "roni_drum_0": [
+   [
+    7,
+    15
+   ],
+   [
+    15,
+    19
+   ]
+  ],
+  "roni_drum_1": [
+   [
+    7,
+    19
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "roni_fold_0": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    18
+   ]
+  ],
+  "roni_fold_1": [
+   [
+    8,
+    16
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "roni_brush_0": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "roni_brush_1": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "roni_write_floor_0": [
+   [
+    17,
+    21
+   ]
+  ],
+  "roni_write_floor_1": [
+   [
+    18,
+    21
+   ]
+  ],
+  "roni_water_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "roni_water_1": [
+   [
+    15,
+    17
+   ]
+  ],
+  "dot_vacuum_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "dot_vacuum_1": [
+   [
+    14,
+    17
+   ]
+  ],
+  "dot_phone_0": [
+   [
+    7,
+    14
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "dot_phone_1": [
+   [
+    7,
+    14
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "dot_eat_stand_0": [
+   [
+    13,
+    15
+   ]
+  ],
+  "dot_eat_stand_1": [
+   [
+    14,
+    17
+   ]
+  ],
+  "dot_dance_0": [
+   [
+    5,
+    10
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "dot_dance_1": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_dance_2": [
+   [
+    6,
+    15
+   ],
+   [
+    18,
+    10
+   ]
+  ],
+  "dot_dance_3": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_dance_4": [
+   [
+    6,
+    10
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "dot_dance_5": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_freeze_0": [
+   [
+    6,
+    10
+   ],
+   [
+    18,
+    15
+   ]
+  ],
+  "dot_slide_0": [
+   [
+    7,
+    15
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "dot_stand_on_0": [
+   [
+    7,
+    14
+   ],
+   [
+    16,
+    14
+   ]
+  ],
+  "dot_smack_0": [
+   [
+    8,
+    17
+   ]
+  ],
+  "dot_smack_1": [
+   [
+    16,
+    16
+   ]
+  ],
+  "dot_blanket_walk_0": [],
+  "dot_blanket_walk_1": [],
+  "dot_blanket_walk_2": [],
+  "dot_blanket_walk_3": [],
+  "dot_blanket_sit_0": [],
+  "dot_sweep_0": [
+   [
+    9,
+    17
+   ],
+   [
+    14,
+    18
+   ]
+  ],
+  "dot_sweep_1": [
+   [
+    9,
+    17
+   ]
+  ],
+  "dot_swing_0": [
+   [
+    8,
+    17
+   ]
+  ],
+  "dot_swing_1": [
+   [
+    15,
+    14
+   ]
+  ],
+  "dot_swing_2": [
+   [
+    15,
+    17
+   ]
+  ],
+  "dot_reach_up_0": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    8
+   ]
+  ],
+  "dot_reach_up_1": [
+   [
+    8,
+    16
+   ],
+   [
+    16,
+    6
+   ]
+  ],
+  "dot_hug_sway_0": [
+   [
+    15,
+    14
+   ]
+  ],
+  "dot_hug_sway_1": [
+   [
+    16,
+    14
+   ]
+  ],
+  "dot_peek_0": [
+   [
+    7,
+    14
+   ],
+   [
+    7,
+    15
+   ]
+  ],
+  "dot_point_thumb_0": [
+   [
+    8,
+    17
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    18,
+    10
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "dot_crouch_0": [
+   [
+    16,
+    20
+   ]
+  ],
+  "dot_crouch_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "dot_reach_sit_0": [
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "dot_reach_sit_1": [
+   [
+    8,
+    18
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "dot_hi5_ask_0": [
+   [
+    8,
+    17
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    9
+   ],
+   [
+    18,
+    10
+   ]
+  ],
+  "dot_hi5_ask_1": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    9
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "dot_hi5_self_0": [
+   [
+    9,
+    5
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "dot_hi5_self_1": [
+   [
+    11,
+    5
+   ],
+   [
+    12,
+    5
+   ]
+  ],
+  "dot_strum_0": [],
+  "dot_strum_1": [
+   [
+    14,
+    20
+   ]
+  ],
+  "dot_read_0": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    18
+   ]
+  ],
+  "dot_tug_0": [
+   [
+    16,
+    16
+   ]
+  ],
+  "dot_tug_1": [
+   [
+    16,
+    16
+   ]
+  ],
+  "dot_carry_walk_0": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_carry_walk_1": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_carry_walk_2": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_carry_walk_3": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_kneel_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "dot_kneel_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "dot_lie_couch_0": [],
+  "dot_lie_couch_1": [],
+  "dot_flex_0": [
+   [
+    6,
+    14
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "dot_flex_1": [
+   [
+    6,
+    14
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "dot_squat_0": [
+   [
+    9,
+    17
+   ],
+   [
+    14,
+    17
+   ]
+  ],
+  "dot_squat_1": [
+   [
+    5,
+    16
+   ],
+   [
+    18,
+    16
+   ]
+  ],
+  "dot_fan_0": [
+   [
+    5,
+    15
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "dot_fan_1": [
+   [
+    5,
+    15
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "dot_stuck_0": [
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    14,
+    4
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "dot_stuck_1": [
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "dot_stuck_2": [
+   [
+    9,
+    4
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    18,
+    4
+   ],
+   [
+    18,
+    5
+   ]
+  ],
+  "dot_stuck_3": [
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "dot_sneak_0": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_sneak_1": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_sneak_2": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_sneak_3": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_push_0": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "dot_push_1": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "dot_pants_shuffle_0": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_pants_shuffle_1": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_pants_shuffle_2": [
+   [
+    6,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "dot_pants_shuffle_3": [
+   [
+    6,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "dot_scratch_0": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    19
+   ]
+  ],
+  "dot_scratch_1": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    21
+   ]
+  ],
+  "dot_taste_0": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    15
+   ]
+  ],
+  "dot_taste_1": [
+   [
+    5,
+    15
+   ],
+   [
+    19,
+    15
+   ]
+  ],
+  "dot_drum_0": [
+   [
+    7,
+    14
+   ],
+   [
+    15,
+    18
+   ]
+  ],
+  "dot_drum_1": [
+   [
+    8,
+    18
+   ],
+   [
+    16,
+    14
+   ]
+  ],
+  "dot_fold_0": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "dot_fold_1": [
+   [
+    8,
+    15
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "dot_brush_0": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "dot_brush_1": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "dot_write_floor_0": [
+   [
+    17,
+    21
+   ]
+  ],
+  "dot_write_floor_1": [
+   [
+    18,
+    21
+   ]
+  ],
+  "dot_water_0": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_water_1": [
+   [
+    15,
+    16
+   ]
+  ],
+  "dot_paper_peek_0": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "dot_paper_peek_1": [
+   [
+    5,
+    17
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "gerald_vacuum_0": [
+   [
+    15,
+    18
+   ]
+  ],
+  "gerald_vacuum_1": [
+   [
+    14,
+    18
+   ]
+  ],
+  "gerald_phone_0": [
+   [
+    7,
+    15
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "gerald_phone_1": [
+   [
+    7,
+    15
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "gerald_eat_stand_0": [
+   [
+    13,
+    16
+   ]
+  ],
+  "gerald_eat_stand_1": [
+   [
+    14,
+    18
+   ]
+  ],
+  "gerald_dance_0": [
+   [
+    5,
+    11
+   ],
+   [
+    17,
+    16
+   ]
+  ],
+  "gerald_dance_1": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "gerald_dance_2": [
+   [
+    6,
+    16
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "gerald_dance_3": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "gerald_dance_4": [
+   [
+    6,
+    11
+   ],
+   [
+    17,
+    11
+   ]
+  ],
+  "gerald_dance_5": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "gerald_freeze_0": [
+   [
+    6,
+    11
+   ],
+   [
+    18,
+    16
+   ]
+  ],
+  "gerald_slide_0": [
+   [
+    7,
+    16
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "gerald_stand_on_0": [
+   [
+    7,
+    15
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "gerald_smack_0": [
+   [
+    8,
+    18
+   ]
+  ],
+  "gerald_smack_1": [
+   [
+    16,
+    17
+   ]
+  ],
+  "gerald_blanket_walk_0": [],
+  "gerald_blanket_walk_1": [],
+  "gerald_blanket_walk_2": [],
+  "gerald_blanket_walk_3": [],
+  "gerald_blanket_sit_0": [],
+  "gerald_sweep_0": [
+   [
+    14,
+    19
+   ]
+  ],
+  "gerald_sweep_1": [
+   [
+    9,
+    18
+   ],
+   [
+    14,
+    19
+   ]
+  ],
+  "gerald_swing_0": [
+   [
+    8,
+    18
+   ]
+  ],
+  "gerald_swing_1": [
+   [
+    15,
+    15
+   ]
+  ],
+  "gerald_swing_2": [
+   [
+    15,
+    18
+   ]
+  ],
+  "gerald_reach_up_0": [
+   [
+    8,
+    18
+   ],
+   [
+    16,
+    9
+   ]
+  ],
+  "gerald_reach_up_1": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    7
+   ]
+  ],
+  "gerald_hug_sway_0": [
+   [
+    15,
+    15
+   ]
+  ],
+  "gerald_hug_sway_1": [
+   [
+    16,
+    15
+   ]
+  ],
+  "gerald_peek_0": [
+   [
+    7,
+    15
+   ],
+   [
+    7,
+    16
+   ]
+  ],
+  "gerald_point_thumb_0": [
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    17,
+    12
+   ],
+   [
+    18,
+    11
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "gerald_crouch_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "gerald_crouch_1": [
+   [
+    17,
+    22
+   ]
+  ],
+  "gerald_reach_sit_0": [
+   [
+    8,
+    19
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "gerald_reach_sit_1": [
+   [
+    8,
+    19
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "gerald_hi5_ask_0": [
+   [
+    8,
+    18
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    18,
+    10
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "gerald_hi5_ask_1": [
+   [
+    8,
+    18
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    16,
+    11
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ]
+  ],
+  "gerald_hi5_self_0": [
+   [
+    9,
+    6
+   ],
+   [
+    14,
+    6
+   ]
+  ],
+  "gerald_hi5_self_1": [
+   [
+    11,
+    6
+   ],
+   [
+    12,
+    6
+   ]
+  ],
+  "gerald_strum_0": [],
+  "gerald_strum_1": [
+   [
+    14,
+    20
+   ]
+  ],
+  "gerald_read_0": [
+   [
+    8,
+    19
+   ],
+   [
+    15,
+    19
+   ]
+  ],
+  "gerald_tug_0": [
+   [
+    16,
+    17
+   ]
+  ],
+  "gerald_tug_1": [
+   [
+    16,
+    17
+   ]
+  ],
+  "gerald_carry_walk_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_carry_walk_1": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_carry_walk_2": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_carry_walk_3": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_kneel_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "gerald_kneel_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "gerald_lie_couch_0": [],
+  "gerald_lie_couch_1": [],
+  "gerald_flex_0": [
+   [
+    6,
+    15
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "gerald_flex_1": [
+   [
+    6,
+    15
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "gerald_squat_0": [
+   [
+    9,
+    18
+   ],
+   [
+    14,
+    18
+   ]
+  ],
+  "gerald_squat_1": [
+   [
+    5,
+    17
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "gerald_fan_0": [
+   [
+    5,
+    16
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "gerald_fan_1": [
+   [
+    5,
+    16
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "gerald_stuck_0": [
+   [
+    5,
+    5
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    14,
+    6
+   ]
+  ],
+  "gerald_stuck_1": [
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    17,
+    5
+   ]
+  ],
+  "gerald_stuck_2": [
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    18,
+    6
+   ]
+  ],
+  "gerald_stuck_3": [
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    16,
+    6
+   ],
+   [
+    17,
+    5
+   ]
+  ],
+  "gerald_sneak_0": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_sneak_1": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_sneak_2": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_sneak_3": [
+   [
+    14,
+    19
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_push_0": [
+   [
+    16,
+    17
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "gerald_push_1": [
+   [
+    16,
+    17
+   ],
+   [
+    16,
+    18
+   ]
+  ],
+  "gerald_pants_shuffle_0": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "gerald_pants_shuffle_1": [
+   [
+    5,
+    14
+   ],
+   [
+    18,
+    14
+   ]
+  ],
+  "gerald_pants_shuffle_2": [
+   [
+    6,
+    14
+   ],
+   [
+    19,
+    14
+   ]
+  ],
+  "gerald_pants_shuffle_3": [
+   [
+    6,
+    14
+   ],
+   [
+    19,
+    14
+   ]
+  ],
+  "gerald_scratch_0": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    19
+   ]
+  ],
+  "gerald_scratch_1": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    21
+   ]
+  ],
+  "gerald_taste_0": [
+   [
+    8,
+    18
+   ],
+   [
+    13,
+    16
+   ]
+  ],
+  "gerald_taste_1": [
+   [
+    5,
+    16
+   ],
+   [
+    19,
+    16
+   ]
+  ],
+  "gerald_drum_0": [
+   [
+    7,
+    15
+   ],
+   [
+    15,
+    19
+   ]
+  ],
+  "gerald_drum_1": [
+   [
+    8,
+    19
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "gerald_fold_0": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    18
+   ]
+  ],
+  "gerald_fold_1": [
+   [
+    8,
+    16
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "gerald_brush_0": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "gerald_brush_1": [
+   [
+    8,
+    18
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "gerald_write_floor_0": [
+   [
+    17,
+    21
+   ]
+  ],
+  "gerald_write_floor_1": [
+   [
+    18,
+    21
+   ]
+  ],
+  "gerald_water_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_water_1": [
+   [
+    15,
+    17
+   ]
+  ],
+  "gerald_memo_0": [
+   [
+    8,
+    18
+   ],
+   [
+    14,
+    16
+   ]
+  ],
+  "gerald_memo_1": [
+   [
+    8,
+    18
+   ],
+   [
+    14,
+    17
+   ]
+  ],
+  "lonnie_vacuum_0": [
+   [
+    15,
+    17
+   ]
+  ],
+  "lonnie_vacuum_1": [
+   [
+    14,
+    17
+   ]
+  ],
+  "lonnie_phone_0": [
+   [
+    7,
+    14
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "lonnie_phone_1": [
+   [
+    7,
+    14
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "lonnie_eat_stand_0": [
+   [
+    13,
+    15
+   ]
+  ],
+  "lonnie_eat_stand_1": [
+   [
+    14,
+    17
+   ]
+  ],
+  "lonnie_dance_0": [
+   [
+    5,
+    10
+   ],
+   [
+    17,
+    15
+   ]
+  ],
+  "lonnie_dance_1": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "lonnie_dance_2": [
+   [
+    6,
+    15
+   ],
+   [
+    18,
+    10
+   ]
+  ],
+  "lonnie_dance_3": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "lonnie_dance_4": [
+   [
+    6,
+    10
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "lonnie_dance_5": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "lonnie_freeze_0": [
+   [
+    6,
+    10
+   ],
+   [
+    18,
+    15
+   ]
+  ],
+  "lonnie_slide_0": [
+   [
+    7,
+    15
+   ],
+   [
+    16,
+    15
+   ]
+  ],
+  "lonnie_stand_on_0": [
+   [
+    7,
+    14
+   ],
+   [
+    16,
+    14
+   ]
+  ],
+  "lonnie_smack_0": [
+   [
+    8,
+    17
+   ]
+  ],
+  "lonnie_smack_1": [
+   [
+    16,
+    16
+   ]
+  ],
+  "lonnie_blanket_walk_0": [],
+  "lonnie_blanket_walk_1": [],
+  "lonnie_blanket_walk_2": [],
+  "lonnie_blanket_walk_3": [],
+  "lonnie_blanket_sit_0": [],
+  "lonnie_sweep_0": [
+   [
+    9,
+    17
+   ],
+   [
+    14,
+    18
+   ]
+  ],
+  "lonnie_sweep_1": [
+   [
+    9,
+    17
+   ]
+  ],
+  "lonnie_swing_0": [
+   [
+    8,
+    17
+   ]
+  ],
+  "lonnie_swing_1": [
+   [
+    15,
+    14
+   ]
+  ],
+  "lonnie_swing_2": [
+   [
+    15,
+    17
+   ]
+  ],
+  "lonnie_reach_up_0": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    8
+   ]
+  ],
+  "lonnie_reach_up_1": [
+   [
+    8,
+    16
+   ],
+   [
+    16,
+    6
+   ]
+  ],
+  "lonnie_hug_sway_0": [
+   [
+    15,
+    14
+   ]
+  ],
+  "lonnie_hug_sway_1": [
+   [
+    16,
+    14
+   ]
+  ],
+  "lonnie_peek_0": [
+   [
+    7,
+    14
+   ],
+   [
+    7,
+    15
+   ]
+  ],
+  "lonnie_point_thumb_0": [
+   [
+    8,
+    17
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    11
+   ],
+   [
+    18,
+    10
+   ],
+   [
+    18,
+    11
+   ]
+  ],
+  "lonnie_crouch_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "lonnie_crouch_1": [
+   [
+    17,
+    22
+   ]
+  ],
+  "lonnie_reach_sit_0": [
+   [
+    8,
+    19
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "lonnie_reach_sit_1": [
+   [
+    8,
+    19
+   ],
+   [
+    18,
+    18
+   ]
+  ],
+  "lonnie_hi5_ask_0": [
+   [
+    8,
+    17
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    9
+   ],
+   [
+    18,
+    10
+   ]
+  ],
+  "lonnie_hi5_ask_1": [
+   [
+    8,
+    17
+   ],
+   [
+    16,
+    9
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    17,
+    10
+   ]
+  ],
+  "lonnie_hi5_self_0": [
+   [
+    9,
+    5
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "lonnie_hi5_self_1": [
+   [
+    11,
+    5
+   ],
+   [
+    12,
+    5
+   ]
+  ],
+  "lonnie_strum_0": [],
+  "lonnie_strum_1": [
+   [
+    14,
+    19
+   ]
+  ],
+  "lonnie_read_0": [
+   [
+    8,
+    19
+   ],
+   [
+    15,
+    19
+   ]
+  ],
+  "lonnie_tug_0": [
+   [
+    16,
+    16
+   ]
+  ],
+  "lonnie_tug_1": [
+   [
+    16,
+    16
+   ]
+  ],
+  "lonnie_carry_walk_0": [
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_carry_walk_1": [
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_carry_walk_2": [
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_carry_walk_3": [
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_kneel_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "lonnie_kneel_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "lonnie_lie_couch_0": [],
+  "lonnie_lie_couch_1": [],
+  "lonnie_flex_0": [
+   [
+    6,
+    14
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "lonnie_flex_1": [
+   [
+    6,
+    14
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "lonnie_squat_0": [
+   [
+    9,
+    17
+   ],
+   [
+    14,
+    17
+   ]
+  ],
+  "lonnie_squat_1": [
+   [
+    5,
+    17
+   ],
+   [
+    18,
+    17
+   ]
+  ],
+  "lonnie_fan_0": [
+   [
+    5,
+    15
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "lonnie_fan_1": [
+   [
+    5,
+    15
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "lonnie_stuck_0": [
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    14,
+    4
+   ],
+   [
+    14,
+    5
+   ]
+  ],
+  "lonnie_stuck_1": [
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "lonnie_stuck_2": [
+   [
+    9,
+    4
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    18,
+    4
+   ],
+   [
+    18,
+    5
+   ]
+  ],
+  "lonnie_stuck_3": [
+   [
+    6,
+    4
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    17,
+    4
+   ]
+  ],
+  "lonnie_sneak_0": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_sneak_1": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_sneak_2": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_sneak_3": [
+   [
+    14,
+    18
+   ],
+   [
+    15,
+    15
+   ],
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_push_0": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "lonnie_push_1": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "lonnie_pants_shuffle_0": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "lonnie_pants_shuffle_1": [
+   [
+    5,
+    13
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "lonnie_pants_shuffle_2": [
+   [
+    6,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "lonnie_pants_shuffle_3": [
+   [
+    6,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "lonnie_scratch_0": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    18
+   ]
+  ],
+  "lonnie_scratch_1": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    20
+   ]
+  ],
+  "lonnie_taste_0": [
+   [
+    8,
+    17
+   ],
+   [
+    13,
+    15
+   ]
+  ],
+  "lonnie_taste_1": [
+   [
+    5,
+    15
+   ],
+   [
+    19,
+    15
+   ]
+  ],
+  "lonnie_drum_0": [
+   [
+    7,
+    14
+   ],
+   [
+    15,
+    18
+   ]
+  ],
+  "lonnie_drum_1": [
+   [
+    8,
+    18
+   ],
+   [
+    16,
+    14
+   ]
+  ],
+  "lonnie_fold_0": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    17
+   ]
+  ],
+  "lonnie_fold_1": [
+   [
+    8,
+    15
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "lonnie_brush_0": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "lonnie_brush_1": [
+   [
+    8,
+    17
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "lonnie_write_floor_0": [
+   [
+    17,
+    21
+   ]
+  ],
+  "lonnie_write_floor_1": [
+   [
+    18,
+    21
+   ]
+  ],
+  "lonnie_water_0": [
+   [
+    15,
+    16
+   ]
+  ],
+  "lonnie_water_1": [
+   [
+    15,
+    16
+   ]
+  ],
+  "feather_vacuum_0": [
+   [
+    15,
+    16
+   ]
+  ],
+  "feather_vacuum_1": [
+   [
+    14,
+    16
+   ]
+  ],
+  "feather_phone_0": [
+   [
+    5,
+    13
+   ],
+   [
+    19,
+    12
+   ]
+  ],
+  "feather_phone_1": [
+   [
+    5,
+    13
+   ],
+   [
+    19,
+    16
+   ]
+  ],
+  "feather_eat_stand_0": [
+   [
+    15,
+    14
+   ]
+  ],
+  "feather_eat_stand_1": [
+   [
+    16,
+    16
+   ]
+  ],
+  "feather_dance_0": [
+   [
+    5,
+    9
+   ],
+   [
+    19,
+    14
+   ]
+  ],
+  "feather_dance_1": [
+   [
+    3,
+    12
+   ],
+   [
+    20,
+    12
+   ]
+  ],
+  "feather_dance_2": [
+   [
+    4,
+    14
+   ],
+   [
+    18,
+    9
+   ]
+  ],
+  "feather_dance_3": [
+   [
+    3,
+    12
+   ],
+   [
+    20,
+    12
+   ]
+  ],
+  "feather_dance_4": [
+   [
+    6,
+    9
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "feather_dance_5": [
+   [
+    3,
+    12
+   ],
+   [
+    20,
+    12
+   ]
+  ],
+  "feather_freeze_0": [
+   [
+    6,
+    9
+   ],
+   [
+    20,
+    14
+   ]
+  ],
+  "feather_slide_0": [
+   [
+    7,
+    14
+   ],
+   [
+    16,
+    14
+   ]
+  ],
+  "feather_stand_on_0": [
+   [
+    6,
+    13
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "feather_smack_0": [
+   [
+    8,
+    16
+   ]
+  ],
+  "feather_smack_1": [
+   [
+    16,
+    15
+   ]
+  ],
+  "feather_blanket_walk_0": [],
+  "feather_blanket_walk_1": [],
+  "feather_blanket_walk_2": [],
+  "feather_blanket_walk_3": [],
+  "feather_blanket_sit_0": [],
+  "feather_sweep_0": [
+   [
+    7,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "feather_sweep_1": [
+   [
+    7,
+    16
+   ],
+   [
+    16,
+    17
+   ]
+  ],
+  "feather_swing_0": [
+   [
+    8,
+    16
+   ]
+  ],
+  "feather_swing_1": [
+   [
+    15,
+    13
+   ]
+  ],
+  "feather_swing_2": [
+   [
+    15,
+    16
+   ]
+  ],
+  "feather_reach_up_0": [
+   [
+    6,
+    16
+   ],
+   [
+    18,
+    7
+   ]
+  ],
+  "feather_reach_up_1": [
+   [
+    6,
+    15
+   ],
+   [
+    18,
+    5
+   ]
+  ],
+  "feather_hug_sway_0": [
+   [
+    15,
+    13
+   ]
+  ],
+  "feather_hug_sway_1": [
+   [
+    16,
+    13
+   ]
+  ],
+  "feather_peek_0": [
+   [
+    7,
+    13
+   ],
+   [
+    7,
+    14
+   ]
+  ],
+  "feather_point_thumb_0": [
+   [
+    6,
+    16
+   ],
+   [
+    19,
+    9
+   ],
+   [
+    19,
+    10
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    20,
+    10
+   ]
+  ],
+  "feather_crouch_0": [
+   [
+    16,
+    20
+   ]
+  ],
+  "feather_crouch_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "feather_reach_sit_0": [
+   [
+    6,
+    18
+   ],
+   [
+    19,
+    17
+   ]
+  ],
+  "feather_reach_sit_1": [
+   [
+    6,
+    18
+   ],
+   [
+    20,
+    17
+   ]
+  ],
+  "feather_hi5_ask_0": [
+   [
+    6,
+    16
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    17,
+    9
+   ],
+   [
+    18,
+    8
+   ],
+   [
+    18,
+    9
+   ]
+  ],
+  "feather_hi5_ask_1": [
+   [
+    6,
+    16
+   ],
+   [
+    16,
+    8
+   ],
+   [
+    16,
+    9
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    17,
+    9
+   ]
+  ],
+  "feather_hi5_self_0": [
+   [
+    9,
+    4
+   ],
+   [
+    14,
+    4
+   ]
+  ],
+  "feather_hi5_self_1": [
+   [
+    11,
+    4
+   ],
+   [
+    12,
+    4
+   ]
+  ],
+  "feather_strum_0": [
+   [
+    4,
+    13
+   ]
+  ],
+  "feather_strum_1": [
+   [
+    4,
+    13
+   ],
+   [
+    16,
+    19
+   ]
+  ],
+  "feather_read_0": [
+   [
+    6,
+    18
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "feather_tug_0": [
+   [
+    16,
+    15
+   ]
+  ],
+  "feather_tug_1": [
+   [
+    16,
+    15
+   ]
+  ],
+  "feather_carry_walk_0": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_carry_walk_1": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_carry_walk_2": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_carry_walk_3": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_kneel_0": [
+   [
+    16,
+    21
+   ]
+  ],
+  "feather_kneel_1": [
+   [
+    17,
+    21
+   ]
+  ],
+  "feather_lie_couch_0": [],
+  "feather_lie_couch_1": [],
+  "feather_flex_0": [
+   [
+    4,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "feather_flex_1": [
+   [
+    4,
+    13
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "feather_squat_0": [
+   [
+    7,
+    16
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "feather_squat_1": [
+   [
+    3,
+    16
+   ],
+   [
+    20,
+    16
+   ]
+  ],
+  "feather_fan_0": [
+   [
+    3,
+    14
+   ],
+   [
+    17,
+    8
+   ]
+  ],
+  "feather_fan_1": [
+   [
+    3,
+    14
+   ],
+   [
+    17,
+    8
+   ]
+  ],
+  "feather_stuck_0": [
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    14,
+    4
+   ]
+  ],
+  "feather_stuck_1": [
+   [
+    6,
+    3
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    16,
+    4
+   ],
+   [
+    17,
+    3
+   ]
+  ],
+  "feather_stuck_2": [
+   [
+    9,
+    3
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    18,
+    4
+   ]
+  ],
+  "feather_stuck_3": [
+   [
+    6,
+    3
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    16,
+    4
+   ],
+   [
+    17,
+    3
+   ]
+  ],
+  "feather_sneak_0": [
+   [
+    14,
+    17
+   ],
+   [
+    15,
+    14
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_sneak_1": [
+   [
+    14,
+    17
+   ],
+   [
+    15,
+    14
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_sneak_2": [
+   [
+    14,
+    17
+   ],
+   [
+    15,
+    14
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_sneak_3": [
+   [
+    14,
+    17
+   ],
+   [
+    15,
+    14
+   ],
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_push_0": [
+   [
+    16,
+    15
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "feather_push_1": [
+   [
+    16,
+    15
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "feather_pants_shuffle_0": [
+   [
+    3,
+    12
+   ],
+   [
+    20,
+    12
+   ]
+  ],
+  "feather_pants_shuffle_1": [
+   [
+    3,
+    12
+   ],
+   [
+    20,
+    12
+   ]
+  ],
+  "feather_pants_shuffle_2": [
+   [
+    4,
+    12
+   ],
+   [
+    21,
+    12
+   ]
+  ],
+  "feather_pants_shuffle_3": [
+   [
+    4,
+    12
+   ],
+   [
+    21,
+    12
+   ]
+  ],
+  "feather_scratch_0": [
+   [
+    6,
+    16
+   ],
+   [
+    13,
+    18
+   ]
+  ],
+  "feather_scratch_1": [
+   [
+    6,
+    16
+   ],
+   [
+    13,
+    20
+   ]
+  ],
+  "feather_taste_0": [
+   [
+    6,
+    16
+   ],
+   [
+    15,
+    14
+   ]
+  ],
+  "feather_taste_1": [
+   [
+    3,
+    14
+   ],
+   [
+    21,
+    14
+   ]
+  ],
+  "feather_drum_0": [
+   [
+    5,
+    13
+   ],
+   [
+    17,
+    17
+   ]
+  ],
+  "feather_drum_1": [
+   [
+    6,
+    17
+   ],
+   [
+    18,
+    13
+   ]
+  ],
+  "feather_fold_0": [
+   [
+    6,
+    16
+   ],
+   [
+    17,
+    16
+   ]
+  ],
+  "feather_fold_1": [
+   [
+    6,
+    14
+   ],
+   [
+    17,
+    14
+   ]
+  ],
+  "feather_brush_0": [
+   [
+    6,
+    16
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "feather_brush_1": [
+   [
+    6,
+    16
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "feather_write_floor_0": [
+   [
+    17,
+    21
+   ]
+  ],
+  "feather_write_floor_1": [
+   [
+    18,
+    21
+   ]
+  ],
+  "feather_water_0": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_water_1": [
+   [
+    15,
+    15
+   ]
+  ],
+  "feather_nap_tea_0": [
+   [
+    9,
+    19
+   ],
+   [
+    14,
+    19
+   ]
+  ],
+  "feather_nap_tea_1": [
+   [
+    9,
+    19
+   ],
+   [
+    14,
+    19
+   ]
+  ]
+ },
+ "side_view": [
+  "carry_walk",
+  "hug_sway",
+  "kneel",
+  "pants_shuffle",
+  "push",
+  "slide",
+  "smack",
+  "sneak",
+  "swing",
+  "tug",
+  "vacuum",
+  "water",
+  "write_floor"
+ ],
+ "crude": [
+  "pants_shuffle",
+  "scratch"
+ ],
+ "side_view_note": "these poses face right: flip them for left"
+}

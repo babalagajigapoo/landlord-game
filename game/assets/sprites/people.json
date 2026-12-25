@@ -1,0 +1,4755 @@
+{
+ "image": "people.png",
+ "frame_size": [
+  24,
+  24
+ ],
+ "anchor": "bottom-center",
+ "anchor_note": "Feet stand on row 22 of each 24x24 frame (outline on row 23). Put the frame's bottom-centre (x 12, y 23) on the floor spot. Draw the floor shadow yourself (it is not in the frames).",
+ "sets": {
+  "roni": "clothed",
+  "roni_wet": "crude: out of the shower",
+  "roni_towel": "Modesty: towel",
+  "dot": "clothed",
+  "dot_wet": "crude: out of the shower",
+  "dot_towel": "Modesty: towel",
+  "gerald": "clothed",
+  "gerald_wet": "crude: out of the shower",
+  "gerald_towel": "Modesty: towel",
+  "lonnie": "clothed",
+  "lonnie_wet": "crude: out of the shower",
+  "lonnie_towel": "Modesty: towel",
+  "feather": "cardigan (outside + Modesty at home)",
+  "feather_home": "crude: naked at home",
+  "feather_wet": "crude: out of the shower",
+  "feather_towel": "a towel: out of the shower, and all day at home with Nudity off"
+ },
+ "frames": {
+  "roni_idle_0": [
+   0,
+   0,
+   24,
+   24
+  ],
+  "roni_idle_1": [
+   24,
+   0,
+   24,
+   24
+  ],
+  "roni_blink_0": [
+   48,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_down_0": [
+   72,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_down_1": [
+   96,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_down_2": [
+   120,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_down_3": [
+   144,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_up_0": [
+   168,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_up_1": [
+   192,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_up_2": [
+   216,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_up_3": [
+   240,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_right_0": [
+   264,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_right_1": [
+   288,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_right_2": [
+   312,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_right_3": [
+   336,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_left_0": [
+   360,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_left_1": [
+   384,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_left_2": [
+   408,
+   0,
+   24,
+   24
+  ],
+  "roni_walk_left_3": [
+   432,
+   0,
+   24,
+   24
+  ],
+  "roni_sit_0": [
+   456,
+   0,
+   24,
+   24
+  ],
+  "roni_sit_1": [
+   480,
+   0,
+   24,
+   24
+  ],
+  "roni_sleep_0": [
+   504,
+   0,
+   24,
+   24
+  ],
+  "roni_sleep_1": [
+   528,
+   0,
+   24,
+   24
+  ],
+  "roni_shower_0": [
+   552,
+   0,
+   24,
+   24
+  ],
+  "roni_shower_1": [
+   576,
+   0,
+   24,
+   24
+  ],
+  "roni_toilet_0": [
+   600,
+   0,
+   24,
+   24
+  ],
+  "roni_toilet_1": [
+   624,
+   0,
+   24,
+   24
+  ],
+  "roni_cook_0": [
+   648,
+   0,
+   24,
+   24
+  ],
+  "roni_cook_1": [
+   672,
+   0,
+   24,
+   24
+  ],
+  "roni_fridge_0": [
+   696,
+   0,
+   24,
+   24
+  ],
+  "roni_fridge_1": [
+   720,
+   0,
+   24,
+   24
+  ],
+  "roni_fridge_2": [
+   744,
+   0,
+   24,
+   24
+  ],
+  "roni_held_0": [
+   768,
+   0,
+   24,
+   24
+  ],
+  "roni_held_1": [
+   792,
+   0,
+   24,
+   24
+  ],
+  "roni_held_2": [
+   816,
+   0,
+   24,
+   24
+  ],
+  "roni_held_3": [
+   840,
+   0,
+   24,
+   24
+  ],
+  "roni_land_0": [
+   864,
+   0,
+   24,
+   24
+  ],
+  "roni_land_1": [
+   888,
+   0,
+   24,
+   24
+  ],
+  "roni_point_right_0": [
+   912,
+   0,
+   24,
+   24
+  ],
+  "roni_point_left_0": [
+   936,
+   0,
+   24,
+   24
+  ],
+  "roni_talk_0": [
+   960,
+   0,
+   24,
+   24
+  ],
+  "roni_talk_1": [
+   984,
+   0,
+   24,
+   24
+  ],
+  "roni_shiver_0": [
+   1008,
+   0,
+   24,
+   24
+  ],
+  "roni_shiver_1": [
+   1032,
+   0,
+   24,
+   24
+  ],
+  "roni_wet_held_0": [
+   0,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_held_1": [
+   24,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_held_2": [
+   48,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_held_3": [
+   72,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_land_0": [
+   96,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_land_1": [
+   120,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_right_0": [
+   144,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_right_1": [
+   168,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_right_2": [
+   192,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_right_3": [
+   216,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_left_0": [
+   240,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_left_1": [
+   264,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_left_2": [
+   288,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_left_3": [
+   312,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_down_0": [
+   336,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_down_1": [
+   360,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_up_0": [
+   384,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_run_up_1": [
+   408,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_shiver_0": [
+   432,
+   24,
+   24,
+   24
+  ],
+  "roni_wet_shiver_1": [
+   456,
+   24,
+   24,
+   24
+  ],
+  "roni_towel_held_0": [
+   0,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_held_1": [
+   24,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_held_2": [
+   48,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_held_3": [
+   72,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_land_0": [
+   96,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_land_1": [
+   120,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_right_0": [
+   144,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_right_1": [
+   168,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_right_2": [
+   192,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_right_3": [
+   216,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_left_0": [
+   240,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_left_1": [
+   264,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_left_2": [
+   288,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_left_3": [
+   312,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_down_0": [
+   336,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_down_1": [
+   360,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_up_0": [
+   384,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_run_up_1": [
+   408,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_shiver_0": [
+   432,
+   48,
+   24,
+   24
+  ],
+  "roni_towel_shiver_1": [
+   456,
+   48,
+   24,
+   24
+  ],
+  "dot_idle_0": [
+   0,
+   72,
+   24,
+   24
+  ],
+  "dot_idle_1": [
+   24,
+   72,
+   24,
+   24
+  ],
+  "dot_blink_0": [
+   48,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_down_0": [
+   72,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_down_1": [
+   96,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_down_2": [
+   120,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_down_3": [
+   144,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_up_0": [
+   168,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_up_1": [
+   192,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_up_2": [
+   216,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_up_3": [
+   240,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_right_0": [
+   264,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_right_1": [
+   288,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_right_2": [
+   312,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_right_3": [
+   336,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_left_0": [
+   360,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_left_1": [
+   384,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_left_2": [
+   408,
+   72,
+   24,
+   24
+  ],
+  "dot_walk_left_3": [
+   432,
+   72,
+   24,
+   24
+  ],
+  "dot_sit_0": [
+   456,
+   72,
+   24,
+   24
+  ],
+  "dot_sit_1": [
+   480,
+   72,
+   24,
+   24
+  ],
+  "dot_sleep_0": [
+   504,
+   72,
+   24,
+   24
+  ],
+  "dot_sleep_1": [
+   528,
+   72,
+   24,
+   24
+  ],
+  "dot_shower_0": [
+   552,
+   72,
+   24,
+   24
+  ],
+  "dot_shower_1": [
+   576,
+   72,
+   24,
+   24
+  ],
+  "dot_toilet_0": [
+   600,
+   72,
+   24,
+   24
+  ],
+  "dot_toilet_1": [
+   624,
+   72,
+   24,
+   24
+  ],
+  "dot_cook_0": [
+   648,
+   72,
+   24,
+   24
+  ],
+  "dot_cook_1": [
+   672,
+   72,
+   24,
+   24
+  ],
+  "dot_fridge_0": [
+   696,
+   72,
+   24,
+   24
+  ],
+  "dot_fridge_1": [
+   720,
+   72,
+   24,
+   24
+  ],
+  "dot_fridge_2": [
+   744,
+   72,
+   24,
+   24
+  ],
+  "dot_held_0": [
+   768,
+   72,
+   24,
+   24
+  ],
+  "dot_held_1": [
+   792,
+   72,
+   24,
+   24
+  ],
+  "dot_held_2": [
+   816,
+   72,
+   24,
+   24
+  ],
+  "dot_held_3": [
+   840,
+   72,
+   24,
+   24
+  ],
+  "dot_land_0": [
+   864,
+   72,
+   24,
+   24
+  ],
+  "dot_land_1": [
+   888,
+   72,
+   24,
+   24
+  ],
+  "dot_point_right_0": [
+   912,
+   72,
+   24,
+   24
+  ],
+  "dot_point_left_0": [
+   936,
+   72,
+   24,
+   24
+  ],
+  "dot_talk_0": [
+   960,
+   72,
+   24,
+   24
+  ],
+  "dot_talk_1": [
+   984,
+   72,
+   24,
+   24
+  ],
+  "dot_shiver_0": [
+   1008,
+   72,
+   24,
+   24
+  ],
+  "dot_shiver_1": [
+   1032,
+   72,
+   24,
+   24
+  ],
+  "dot_wet_held_0": [
+   0,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_held_1": [
+   24,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_held_2": [
+   48,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_held_3": [
+   72,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_land_0": [
+   96,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_land_1": [
+   120,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_right_0": [
+   144,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_right_1": [
+   168,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_right_2": [
+   192,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_right_3": [
+   216,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_left_0": [
+   240,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_left_1": [
+   264,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_left_2": [
+   288,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_left_3": [
+   312,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_down_0": [
+   336,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_down_1": [
+   360,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_up_0": [
+   384,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_run_up_1": [
+   408,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_shiver_0": [
+   432,
+   96,
+   24,
+   24
+  ],
+  "dot_wet_shiver_1": [
+   456,
+   96,
+   24,
+   24
+  ],
+  "dot_towel_held_0": [
+   0,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_held_1": [
+   24,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_held_2": [
+   48,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_held_3": [
+   72,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_land_0": [
+   96,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_land_1": [
+   120,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_right_0": [
+   144,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_right_1": [
+   168,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_right_2": [
+   192,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_right_3": [
+   216,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_left_0": [
+   240,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_left_1": [
+   264,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_left_2": [
+   288,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_left_3": [
+   312,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_down_0": [
+   336,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_down_1": [
+   360,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_up_0": [
+   384,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_run_up_1": [
+   408,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_shiver_0": [
+   432,
+   120,
+   24,
+   24
+  ],
+  "dot_towel_shiver_1": [
+   456,
+   120,
+   24,
+   24
+  ],
+  "gerald_idle_0": [
+   0,
+   144,
+   24,
+   24
+  ],
+  "gerald_idle_1": [
+   24,
+   144,
+   24,
+   24
+  ],
+  "gerald_blink_0": [
+   48,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_down_0": [
+   72,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_down_1": [
+   96,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_down_2": [
+   120,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_down_3": [
+   144,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_up_0": [
+   168,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_up_1": [
+   192,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_up_2": [
+   216,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_up_3": [
+   240,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_right_0": [
+   264,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_right_1": [
+   288,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_right_2": [
+   312,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_right_3": [
+   336,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_left_0": [
+   360,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_left_1": [
+   384,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_left_2": [
+   408,
+   144,
+   24,
+   24
+  ],
+  "gerald_walk_left_3": [
+   432,
+   144,
+   24,
+   24
+  ],
+  "gerald_sit_0": [
+   456,
+   144,
+   24,
+   24
+  ],
+  "gerald_sit_1": [
+   480,
+   144,
+   24,
+   24
+  ],
+  "gerald_sleep_0": [
+   504,
+   144,
+   24,
+   24
+  ],
+  "gerald_sleep_1": [
+   528,
+   144,
+   24,
+   24
+  ],
+  "gerald_shower_0": [
+   552,
+   144,
+   24,
+   24
+  ],
+  "gerald_shower_1": [
+   576,
+   144,
+   24,
+   24
+  ],
+  "gerald_toilet_0": [
+   600,
+   144,
+   24,
+   24
+  ],
+  "gerald_toilet_1": [
+   624,
+   144,
+   24,
+   24
+  ],
+  "gerald_cook_0": [
+   648,
+   144,
+   24,
+   24
+  ],
+  "gerald_cook_1": [
+   672,
+   144,
+   24,
+   24
+  ],
+  "gerald_fridge_0": [
+   696,
+   144,
+   24,
+   24
+  ],
+  "gerald_fridge_1": [
+   720,
+   144,
+   24,
+   24
+  ],
+  "gerald_fridge_2": [
+   744,
+   144,
+   24,
+   24
+  ],
+  "gerald_held_0": [
+   768,
+   144,
+   24,
+   24
+  ],
+  "gerald_held_1": [
+   792,
+   144,
+   24,
+   24
+  ],
+  "gerald_held_2": [
+   816,
+   144,
+   24,
+   24
+  ],
+  "gerald_held_3": [
+   840,
+   144,
+   24,
+   24
+  ],
+  "gerald_land_0": [
+   864,
+   144,
+   24,
+   24
+  ],
+  "gerald_land_1": [
+   888,
+   144,
+   24,
+   24
+  ],
+  "gerald_point_right_0": [
+   912,
+   144,
+   24,
+   24
+  ],
+  "gerald_point_left_0": [
+   936,
+   144,
+   24,
+   24
+  ],
+  "gerald_talk_0": [
+   960,
+   144,
+   24,
+   24
+  ],
+  "gerald_talk_1": [
+   984,
+   144,
+   24,
+   24
+  ],
+  "gerald_shiver_0": [
+   1008,
+   144,
+   24,
+   24
+  ],
+  "gerald_shiver_1": [
+   1032,
+   144,
+   24,
+   24
+  ],
+  "gerald_wet_held_0": [
+   0,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_held_1": [
+   24,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_held_2": [
+   48,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_held_3": [
+   72,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_land_0": [
+   96,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_land_1": [
+   120,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_right_0": [
+   144,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_right_1": [
+   168,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_right_2": [
+   192,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_right_3": [
+   216,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_left_0": [
+   240,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_left_1": [
+   264,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_left_2": [
+   288,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_left_3": [
+   312,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_down_0": [
+   336,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_down_1": [
+   360,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_up_0": [
+   384,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_run_up_1": [
+   408,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_shiver_0": [
+   432,
+   168,
+   24,
+   24
+  ],
+  "gerald_wet_shiver_1": [
+   456,
+   168,
+   24,
+   24
+  ],
+  "gerald_towel_held_0": [
+   0,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_held_1": [
+   24,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_held_2": [
+   48,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_held_3": [
+   72,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_land_0": [
+   96,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_land_1": [
+   120,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_right_0": [
+   144,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_right_1": [
+   168,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_right_2": [
+   192,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_right_3": [
+   216,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_left_0": [
+   240,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_left_1": [
+   264,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_left_2": [
+   288,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_left_3": [
+   312,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_down_0": [
+   336,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_down_1": [
+   360,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_up_0": [
+   384,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_run_up_1": [
+   408,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_shiver_0": [
+   432,
+   192,
+   24,
+   24
+  ],
+  "gerald_towel_shiver_1": [
+   456,
+   192,
+   24,
+   24
+  ],
+  "lonnie_idle_0": [
+   0,
+   216,
+   24,
+   24
+  ],
+  "lonnie_idle_1": [
+   24,
+   216,
+   24,
+   24
+  ],
+  "lonnie_blink_0": [
+   48,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_down_0": [
+   72,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_down_1": [
+   96,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_down_2": [
+   120,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_down_3": [
+   144,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_up_0": [
+   168,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_up_1": [
+   192,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_up_2": [
+   216,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_up_3": [
+   240,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_right_0": [
+   264,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_right_1": [
+   288,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_right_2": [
+   312,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_right_3": [
+   336,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_left_0": [
+   360,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_left_1": [
+   384,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_left_2": [
+   408,
+   216,
+   24,
+   24
+  ],
+  "lonnie_walk_left_3": [
+   432,
+   216,
+   24,
+   24
+  ],
+  "lonnie_sit_0": [
+   456,
+   216,
+   24,
+   24
+  ],
+  "lonnie_sit_1": [
+   480,
+   216,
+   24,
+   24
+  ],
+  "lonnie_sleep_0": [
+   504,
+   216,
+   24,
+   24
+  ],
+  "lonnie_sleep_1": [
+   528,
+   216,
+   24,
+   24
+  ],
+  "lonnie_shower_0": [
+   552,
+   216,
+   24,
+   24
+  ],
+  "lonnie_shower_1": [
+   576,
+   216,
+   24,
+   24
+  ],
+  "lonnie_toilet_0": [
+   600,
+   216,
+   24,
+   24
+  ],
+  "lonnie_toilet_1": [
+   624,
+   216,
+   24,
+   24
+  ],
+  "lonnie_cook_0": [
+   648,
+   216,
+   24,
+   24
+  ],
+  "lonnie_cook_1": [
+   672,
+   216,
+   24,
+   24
+  ],
+  "lonnie_fridge_0": [
+   696,
+   216,
+   24,
+   24
+  ],
+  "lonnie_fridge_1": [
+   720,
+   216,
+   24,
+   24
+  ],
+  "lonnie_fridge_2": [
+   744,
+   216,
+   24,
+   24
+  ],
+  "lonnie_held_0": [
+   768,
+   216,
+   24,
+   24
+  ],
+  "lonnie_held_1": [
+   792,
+   216,
+   24,
+   24
+  ],
+  "lonnie_held_2": [
+   816,
+   216,
+   24,
+   24
+  ],
+  "lonnie_held_3": [
+   840,
+   216,
+   24,
+   24
+  ],
+  "lonnie_land_0": [
+   864,
+   216,
+   24,
+   24
+  ],
+  "lonnie_land_1": [
+   888,
+   216,
+   24,
+   24
+  ],
+  "lonnie_point_right_0": [
+   912,
+   216,
+   24,
+   24
+  ],
+  "lonnie_point_left_0": [
+   936,
+   216,
+   24,
+   24
+  ],
+  "lonnie_talk_0": [
+   960,
+   216,
+   24,
+   24
+  ],
+  "lonnie_talk_1": [
+   984,
+   216,
+   24,
+   24
+  ],
+  "lonnie_shiver_0": [
+   1008,
+   216,
+   24,
+   24
+  ],
+  "lonnie_shiver_1": [
+   1032,
+   216,
+   24,
+   24
+  ],
+  "lonnie_wet_held_0": [
+   0,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_held_1": [
+   24,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_held_2": [
+   48,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_held_3": [
+   72,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_land_0": [
+   96,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_land_1": [
+   120,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_right_0": [
+   144,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_right_1": [
+   168,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_right_2": [
+   192,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_right_3": [
+   216,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_left_0": [
+   240,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_left_1": [
+   264,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_left_2": [
+   288,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_left_3": [
+   312,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_down_0": [
+   336,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_down_1": [
+   360,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_up_0": [
+   384,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_run_up_1": [
+   408,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_shiver_0": [
+   432,
+   240,
+   24,
+   24
+  ],
+  "lonnie_wet_shiver_1": [
+   456,
+   240,
+   24,
+   24
+  ],
+  "lonnie_towel_held_0": [
+   0,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_held_1": [
+   24,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_held_2": [
+   48,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_held_3": [
+   72,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_land_0": [
+   96,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_land_1": [
+   120,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_right_0": [
+   144,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_right_1": [
+   168,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_right_2": [
+   192,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_right_3": [
+   216,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_left_0": [
+   240,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_left_1": [
+   264,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_left_2": [
+   288,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_left_3": [
+   312,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_down_0": [
+   336,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_down_1": [
+   360,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_up_0": [
+   384,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_run_up_1": [
+   408,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_shiver_0": [
+   432,
+   264,
+   24,
+   24
+  ],
+  "lonnie_towel_shiver_1": [
+   456,
+   264,
+   24,
+   24
+  ],
+  "feather_idle_0": [
+   0,
+   288,
+   24,
+   24
+  ],
+  "feather_idle_1": [
+   24,
+   288,
+   24,
+   24
+  ],
+  "feather_blink_0": [
+   48,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_down_0": [
+   72,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_down_1": [
+   96,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_down_2": [
+   120,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_down_3": [
+   144,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_up_0": [
+   168,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_up_1": [
+   192,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_up_2": [
+   216,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_up_3": [
+   240,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_right_0": [
+   264,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_right_1": [
+   288,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_right_2": [
+   312,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_right_3": [
+   336,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_left_0": [
+   360,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_left_1": [
+   384,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_left_2": [
+   408,
+   288,
+   24,
+   24
+  ],
+  "feather_walk_left_3": [
+   432,
+   288,
+   24,
+   24
+  ],
+  "feather_sit_0": [
+   456,
+   288,
+   24,
+   24
+  ],
+  "feather_sit_1": [
+   480,
+   288,
+   24,
+   24
+  ],
+  "feather_sleep_0": [
+   504,
+   288,
+   24,
+   24
+  ],
+  "feather_sleep_1": [
+   528,
+   288,
+   24,
+   24
+  ],
+  "feather_shower_0": [
+   552,
+   288,
+   24,
+   24
+  ],
+  "feather_shower_1": [
+   576,
+   288,
+   24,
+   24
+  ],
+  "feather_toilet_0": [
+   600,
+   288,
+   24,
+   24
+  ],
+  "feather_toilet_1": [
+   624,
+   288,
+   24,
+   24
+  ],
+  "feather_cook_0": [
+   648,
+   288,
+   24,
+   24
+  ],
+  "feather_cook_1": [
+   672,
+   288,
+   24,
+   24
+  ],
+  "feather_fridge_0": [
+   696,
+   288,
+   24,
+   24
+  ],
+  "feather_fridge_1": [
+   720,
+   288,
+   24,
+   24
+  ],
+  "feather_fridge_2": [
+   744,
+   288,
+   24,
+   24
+  ],
+  "feather_held_0": [
+   768,
+   288,
+   24,
+   24
+  ],
+  "feather_held_1": [
+   792,
+   288,
+   24,
+   24
+  ],
+  "feather_held_2": [
+   816,
+   288,
+   24,
+   24
+  ],
+  "feather_held_3": [
+   840,
+   288,
+   24,
+   24
+  ],
+  "feather_land_0": [
+   864,
+   288,
+   24,
+   24
+  ],
+  "feather_land_1": [
+   888,
+   288,
+   24,
+   24
+  ],
+  "feather_point_right_0": [
+   912,
+   288,
+   24,
+   24
+  ],
+  "feather_point_left_0": [
+   936,
+   288,
+   24,
+   24
+  ],
+  "feather_talk_0": [
+   960,
+   288,
+   24,
+   24
+  ],
+  "feather_talk_1": [
+   984,
+   288,
+   24,
+   24
+  ],
+  "feather_shiver_0": [
+   1008,
+   288,
+   24,
+   24
+  ],
+  "feather_shiver_1": [
+   1032,
+   288,
+   24,
+   24
+  ],
+  "feather_home_idle_0": [
+   0,
+   312,
+   24,
+   24
+  ],
+  "feather_home_idle_1": [
+   24,
+   312,
+   24,
+   24
+  ],
+  "feather_home_blink_0": [
+   48,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_down_0": [
+   72,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_down_1": [
+   96,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_down_2": [
+   120,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_down_3": [
+   144,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_up_0": [
+   168,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_up_1": [
+   192,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_up_2": [
+   216,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_up_3": [
+   240,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_right_0": [
+   264,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_right_1": [
+   288,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_right_2": [
+   312,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_right_3": [
+   336,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_left_0": [
+   360,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_left_1": [
+   384,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_left_2": [
+   408,
+   312,
+   24,
+   24
+  ],
+  "feather_home_walk_left_3": [
+   432,
+   312,
+   24,
+   24
+  ],
+  "feather_home_sit_0": [
+   456,
+   312,
+   24,
+   24
+  ],
+  "feather_home_sit_1": [
+   480,
+   312,
+   24,
+   24
+  ],
+  "feather_home_sleep_0": [
+   504,
+   312,
+   24,
+   24
+  ],
+  "feather_home_sleep_1": [
+   528,
+   312,
+   24,
+   24
+  ],
+  "feather_home_shower_0": [
+   552,
+   312,
+   24,
+   24
+  ],
+  "feather_home_shower_1": [
+   576,
+   312,
+   24,
+   24
+  ],
+  "feather_home_toilet_0": [
+   600,
+   312,
+   24,
+   24
+  ],
+  "feather_home_toilet_1": [
+   624,
+   312,
+   24,
+   24
+  ],
+  "feather_home_cook_0": [
+   648,
+   312,
+   24,
+   24
+  ],
+  "feather_home_cook_1": [
+   672,
+   312,
+   24,
+   24
+  ],
+  "feather_home_fridge_0": [
+   696,
+   312,
+   24,
+   24
+  ],
+  "feather_home_fridge_1": [
+   720,
+   312,
+   24,
+   24
+  ],
+  "feather_home_fridge_2": [
+   744,
+   312,
+   24,
+   24
+  ],
+  "feather_home_held_0": [
+   768,
+   312,
+   24,
+   24
+  ],
+  "feather_home_held_1": [
+   792,
+   312,
+   24,
+   24
+  ],
+  "feather_home_held_2": [
+   816,
+   312,
+   24,
+   24
+  ],
+  "feather_home_held_3": [
+   840,
+   312,
+   24,
+   24
+  ],
+  "feather_home_land_0": [
+   864,
+   312,
+   24,
+   24
+  ],
+  "feather_home_land_1": [
+   888,
+   312,
+   24,
+   24
+  ],
+  "feather_home_point_right_0": [
+   912,
+   312,
+   24,
+   24
+  ],
+  "feather_home_point_left_0": [
+   936,
+   312,
+   24,
+   24
+  ],
+  "feather_home_talk_0": [
+   960,
+   312,
+   24,
+   24
+  ],
+  "feather_home_talk_1": [
+   984,
+   312,
+   24,
+   24
+  ],
+  "feather_home_shiver_0": [
+   1008,
+   312,
+   24,
+   24
+  ],
+  "feather_home_shiver_1": [
+   1032,
+   312,
+   24,
+   24
+  ],
+  "feather_wet_held_0": [
+   0,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_held_1": [
+   24,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_held_2": [
+   48,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_held_3": [
+   72,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_land_0": [
+   96,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_land_1": [
+   120,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_right_0": [
+   144,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_right_1": [
+   168,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_right_2": [
+   192,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_right_3": [
+   216,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_left_0": [
+   240,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_left_1": [
+   264,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_left_2": [
+   288,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_left_3": [
+   312,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_down_0": [
+   336,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_down_1": [
+   360,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_up_0": [
+   384,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_run_up_1": [
+   408,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_shiver_0": [
+   432,
+   336,
+   24,
+   24
+  ],
+  "feather_wet_shiver_1": [
+   456,
+   336,
+   24,
+   24
+  ],
+  "feather_towel_held_0": [
+   0,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_held_1": [
+   24,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_held_2": [
+   48,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_held_3": [
+   72,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_land_0": [
+   96,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_land_1": [
+   120,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_right_0": [
+   144,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_right_1": [
+   168,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_right_2": [
+   192,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_right_3": [
+   216,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_left_0": [
+   240,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_left_1": [
+   264,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_left_2": [
+   288,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_left_3": [
+   312,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_down_0": [
+   336,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_down_1": [
+   360,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_up_0": [
+   384,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_run_up_1": [
+   408,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_shiver_0": [
+   432,
+   360,
+   24,
+   24
+  ],
+  "feather_towel_shiver_1": [
+   456,
+   360,
+   24,
+   24
+  ],
+  "roni_seat_0": [
+   0,
+   384,
+   24,
+   24
+  ],
+  "roni_seat_1": [
+   24,
+   384,
+   24,
+   24
+  ],
+  "dot_seat_0": [
+   48,
+   384,
+   24,
+   24
+  ],
+  "dot_seat_1": [
+   72,
+   384,
+   24,
+   24
+  ],
+  "gerald_seat_0": [
+   96,
+   384,
+   24,
+   24
+  ],
+  "gerald_seat_1": [
+   120,
+   384,
+   24,
+   24
+  ],
+  "lonnie_seat_0": [
+   144,
+   384,
+   24,
+   24
+  ],
+  "lonnie_seat_1": [
+   168,
+   384,
+   24,
+   24
+  ],
+  "feather_seat_0": [
+   192,
+   384,
+   24,
+   24
+  ],
+  "feather_seat_1": [
+   216,
+   384,
+   24,
+   24
+  ],
+  "feather_home_seat_0": [
+   240,
+   384,
+   24,
+   24
+  ],
+  "feather_home_seat_1": [
+   264,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_idle_0": [
+   288,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_idle_1": [
+   312,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_blink_0": [
+   336,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_down_1": [
+   360,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_down_3": [
+   384,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_up_0": [
+   408,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_up_1": [
+   432,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_up_3": [
+   456,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_right_0": [
+   480,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_right_1": [
+   504,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_left_0": [
+   528,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_walk_left_1": [
+   552,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_sit_0": [
+   576,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_sit_1": [
+   600,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_toilet_0": [
+   624,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_toilet_1": [
+   648,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_cook_0": [
+   672,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_cook_1": [
+   696,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_fridge_0": [
+   720,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_fridge_1": [
+   744,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_fridge_2": [
+   768,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_point_right_0": [
+   792,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_point_left_0": [
+   816,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_talk_1": [
+   840,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_seat_0": [
+   864,
+   384,
+   24,
+   24
+  ],
+  "feather_towel_seat_1": [
+   888,
+   384,
+   24,
+   24
+  ]
+ },
+ "anims": {
+  "roni_idle": {
+   "frames": [
+    "roni_idle_0",
+    "roni_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "roni_blink": {
+   "frames": [
+    "roni_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_walk_down": {
+   "frames": [
+    "roni_walk_down_0",
+    "roni_walk_down_1",
+    "roni_walk_down_2",
+    "roni_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_walk_up": {
+   "frames": [
+    "roni_walk_up_0",
+    "roni_walk_up_1",
+    "roni_walk_up_2",
+    "roni_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_walk_right": {
+   "frames": [
+    "roni_walk_right_0",
+    "roni_walk_right_1",
+    "roni_walk_right_2",
+    "roni_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_walk_left": {
+   "frames": [
+    "roni_walk_left_0",
+    "roni_walk_left_1",
+    "roni_walk_left_2",
+    "roni_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_sit": {
+   "frames": [
+    "roni_sit_0",
+    "roni_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_sleep": {
+   "frames": [
+    "roni_sleep_0",
+    "roni_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_shower": {
+   "frames": [
+    "roni_shower_0",
+    "roni_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "roni_toilet": {
+   "frames": [
+    "roni_toilet_0",
+    "roni_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "roni_cook": {
+   "frames": [
+    "roni_cook_0",
+    "roni_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "roni_fridge": {
+   "frames": [
+    "roni_fridge_0",
+    "roni_fridge_1",
+    "roni_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "roni_held": {
+   "frames": [
+    "roni_held_0",
+    "roni_held_1",
+    "roni_held_2",
+    "roni_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_land": {
+   "frames": [
+    "roni_land_0",
+    "roni_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "roni_point_right": {
+   "frames": [
+    "roni_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_point_left": {
+   "frames": [
+    "roni_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "roni_talk": {
+   "frames": [
+    "roni_talk_0",
+    "roni_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "roni_shiver": {
+   "frames": [
+    "roni_shiver_0",
+    "roni_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_wet_held": {
+   "frames": [
+    "roni_wet_held_0",
+    "roni_wet_held_1",
+    "roni_wet_held_2",
+    "roni_wet_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_wet_land": {
+   "frames": [
+    "roni_wet_land_0",
+    "roni_wet_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "roni_wet_run_right": {
+   "frames": [
+    "roni_wet_run_right_0",
+    "roni_wet_run_right_1",
+    "roni_wet_run_right_2",
+    "roni_wet_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_wet_run_left": {
+   "frames": [
+    "roni_wet_run_left_0",
+    "roni_wet_run_left_1",
+    "roni_wet_run_left_2",
+    "roni_wet_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_wet_run_down": {
+   "frames": [
+    "roni_wet_run_down_0",
+    "roni_wet_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_wet_run_up": {
+   "frames": [
+    "roni_wet_run_up_0",
+    "roni_wet_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_wet_shiver": {
+   "frames": [
+    "roni_wet_shiver_0",
+    "roni_wet_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_towel_held": {
+   "frames": [
+    "roni_towel_held_0",
+    "roni_towel_held_1",
+    "roni_towel_held_2",
+    "roni_towel_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_towel_land": {
+   "frames": [
+    "roni_towel_land_0",
+    "roni_towel_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "roni_towel_run_right": {
+   "frames": [
+    "roni_towel_run_right_0",
+    "roni_towel_run_right_1",
+    "roni_towel_run_right_2",
+    "roni_towel_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_towel_run_left": {
+   "frames": [
+    "roni_towel_run_left_0",
+    "roni_towel_run_left_1",
+    "roni_towel_run_left_2",
+    "roni_towel_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_towel_run_down": {
+   "frames": [
+    "roni_towel_run_down_0",
+    "roni_towel_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_towel_run_up": {
+   "frames": [
+    "roni_towel_run_up_0",
+    "roni_towel_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "roni_towel_shiver": {
+   "frames": [
+    "roni_towel_shiver_0",
+    "roni_towel_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_idle": {
+   "frames": [
+    "dot_idle_0",
+    "dot_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dot_blink": {
+   "frames": [
+    "dot_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_walk_down": {
+   "frames": [
+    "dot_walk_down_0",
+    "dot_walk_down_1",
+    "dot_walk_down_2",
+    "dot_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_walk_up": {
+   "frames": [
+    "dot_walk_up_0",
+    "dot_walk_up_1",
+    "dot_walk_up_2",
+    "dot_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_walk_right": {
+   "frames": [
+    "dot_walk_right_0",
+    "dot_walk_right_1",
+    "dot_walk_right_2",
+    "dot_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_walk_left": {
+   "frames": [
+    "dot_walk_left_0",
+    "dot_walk_left_1",
+    "dot_walk_left_2",
+    "dot_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_sit": {
+   "frames": [
+    "dot_sit_0",
+    "dot_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_sleep": {
+   "frames": [
+    "dot_sleep_0",
+    "dot_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_shower": {
+   "frames": [
+    "dot_shower_0",
+    "dot_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dot_toilet": {
+   "frames": [
+    "dot_toilet_0",
+    "dot_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_cook": {
+   "frames": [
+    "dot_cook_0",
+    "dot_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dot_fridge": {
+   "frames": [
+    "dot_fridge_0",
+    "dot_fridge_1",
+    "dot_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "dot_held": {
+   "frames": [
+    "dot_held_0",
+    "dot_held_1",
+    "dot_held_2",
+    "dot_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_land": {
+   "frames": [
+    "dot_land_0",
+    "dot_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "dot_point_right": {
+   "frames": [
+    "dot_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_point_left": {
+   "frames": [
+    "dot_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "dot_talk": {
+   "frames": [
+    "dot_talk_0",
+    "dot_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dot_shiver": {
+   "frames": [
+    "dot_shiver_0",
+    "dot_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_wet_held": {
+   "frames": [
+    "dot_wet_held_0",
+    "dot_wet_held_1",
+    "dot_wet_held_2",
+    "dot_wet_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_wet_land": {
+   "frames": [
+    "dot_wet_land_0",
+    "dot_wet_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "dot_wet_run_right": {
+   "frames": [
+    "dot_wet_run_right_0",
+    "dot_wet_run_right_1",
+    "dot_wet_run_right_2",
+    "dot_wet_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_wet_run_left": {
+   "frames": [
+    "dot_wet_run_left_0",
+    "dot_wet_run_left_1",
+    "dot_wet_run_left_2",
+    "dot_wet_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_wet_run_down": {
+   "frames": [
+    "dot_wet_run_down_0",
+    "dot_wet_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_wet_run_up": {
+   "frames": [
+    "dot_wet_run_up_0",
+    "dot_wet_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_wet_shiver": {
+   "frames": [
+    "dot_wet_shiver_0",
+    "dot_wet_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_towel_held": {
+   "frames": [
+    "dot_towel_held_0",
+    "dot_towel_held_1",
+    "dot_towel_held_2",
+    "dot_towel_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_towel_land": {
+   "frames": [
+    "dot_towel_land_0",
+    "dot_towel_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "dot_towel_run_right": {
+   "frames": [
+    "dot_towel_run_right_0",
+    "dot_towel_run_right_1",
+    "dot_towel_run_right_2",
+    "dot_towel_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_towel_run_left": {
+   "frames": [
+    "dot_towel_run_left_0",
+    "dot_towel_run_left_1",
+    "dot_towel_run_left_2",
+    "dot_towel_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dot_towel_run_down": {
+   "frames": [
+    "dot_towel_run_down_0",
+    "dot_towel_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_towel_run_up": {
+   "frames": [
+    "dot_towel_run_up_0",
+    "dot_towel_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "dot_towel_shiver": {
+   "frames": [
+    "dot_towel_shiver_0",
+    "dot_towel_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_idle": {
+   "frames": [
+    "gerald_idle_0",
+    "gerald_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "gerald_blink": {
+   "frames": [
+    "gerald_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_walk_down": {
+   "frames": [
+    "gerald_walk_down_0",
+    "gerald_walk_down_1",
+    "gerald_walk_down_2",
+    "gerald_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_walk_up": {
+   "frames": [
+    "gerald_walk_up_0",
+    "gerald_walk_up_1",
+    "gerald_walk_up_2",
+    "gerald_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_walk_right": {
+   "frames": [
+    "gerald_walk_right_0",
+    "gerald_walk_right_1",
+    "gerald_walk_right_2",
+    "gerald_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_walk_left": {
+   "frames": [
+    "gerald_walk_left_0",
+    "gerald_walk_left_1",
+    "gerald_walk_left_2",
+    "gerald_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_sit": {
+   "frames": [
+    "gerald_sit_0",
+    "gerald_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_sleep": {
+   "frames": [
+    "gerald_sleep_0",
+    "gerald_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_shower": {
+   "frames": [
+    "gerald_shower_0",
+    "gerald_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "gerald_toilet": {
+   "frames": [
+    "gerald_toilet_0",
+    "gerald_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_cook": {
+   "frames": [
+    "gerald_cook_0",
+    "gerald_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "gerald_fridge": {
+   "frames": [
+    "gerald_fridge_0",
+    "gerald_fridge_1",
+    "gerald_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "gerald_held": {
+   "frames": [
+    "gerald_held_0",
+    "gerald_held_1",
+    "gerald_held_2",
+    "gerald_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_land": {
+   "frames": [
+    "gerald_land_0",
+    "gerald_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "gerald_point_right": {
+   "frames": [
+    "gerald_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_point_left": {
+   "frames": [
+    "gerald_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "gerald_talk": {
+   "frames": [
+    "gerald_talk_0",
+    "gerald_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "gerald_shiver": {
+   "frames": [
+    "gerald_shiver_0",
+    "gerald_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_wet_held": {
+   "frames": [
+    "gerald_wet_held_0",
+    "gerald_wet_held_1",
+    "gerald_wet_held_2",
+    "gerald_wet_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_wet_land": {
+   "frames": [
+    "gerald_wet_land_0",
+    "gerald_wet_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "gerald_wet_run_right": {
+   "frames": [
+    "gerald_wet_run_right_0",
+    "gerald_wet_run_right_1",
+    "gerald_wet_run_right_2",
+    "gerald_wet_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_wet_run_left": {
+   "frames": [
+    "gerald_wet_run_left_0",
+    "gerald_wet_run_left_1",
+    "gerald_wet_run_left_2",
+    "gerald_wet_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_wet_run_down": {
+   "frames": [
+    "gerald_wet_run_down_0",
+    "gerald_wet_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_wet_run_up": {
+   "frames": [
+    "gerald_wet_run_up_0",
+    "gerald_wet_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_wet_shiver": {
+   "frames": [
+    "gerald_wet_shiver_0",
+    "gerald_wet_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_towel_held": {
+   "frames": [
+    "gerald_towel_held_0",
+    "gerald_towel_held_1",
+    "gerald_towel_held_2",
+    "gerald_towel_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_towel_land": {
+   "frames": [
+    "gerald_towel_land_0",
+    "gerald_towel_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "gerald_towel_run_right": {
+   "frames": [
+    "gerald_towel_run_right_0",
+    "gerald_towel_run_right_1",
+    "gerald_towel_run_right_2",
+    "gerald_towel_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_towel_run_left": {
+   "frames": [
+    "gerald_towel_run_left_0",
+    "gerald_towel_run_left_1",
+    "gerald_towel_run_left_2",
+    "gerald_towel_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "gerald_towel_run_down": {
+   "frames": [
+    "gerald_towel_run_down_0",
+    "gerald_towel_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_towel_run_up": {
+   "frames": [
+    "gerald_towel_run_up_0",
+    "gerald_towel_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "gerald_towel_shiver": {
+   "frames": [
+    "gerald_towel_shiver_0",
+    "gerald_towel_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_idle": {
+   "frames": [
+    "lonnie_idle_0",
+    "lonnie_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "lonnie_blink": {
+   "frames": [
+    "lonnie_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_walk_down": {
+   "frames": [
+    "lonnie_walk_down_0",
+    "lonnie_walk_down_1",
+    "lonnie_walk_down_2",
+    "lonnie_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_walk_up": {
+   "frames": [
+    "lonnie_walk_up_0",
+    "lonnie_walk_up_1",
+    "lonnie_walk_up_2",
+    "lonnie_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_walk_right": {
+   "frames": [
+    "lonnie_walk_right_0",
+    "lonnie_walk_right_1",
+    "lonnie_walk_right_2",
+    "lonnie_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_walk_left": {
+   "frames": [
+    "lonnie_walk_left_0",
+    "lonnie_walk_left_1",
+    "lonnie_walk_left_2",
+    "lonnie_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_sit": {
+   "frames": [
+    "lonnie_sit_0",
+    "lonnie_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_sleep": {
+   "frames": [
+    "lonnie_sleep_0",
+    "lonnie_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_shower": {
+   "frames": [
+    "lonnie_shower_0",
+    "lonnie_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "lonnie_toilet": {
+   "frames": [
+    "lonnie_toilet_0",
+    "lonnie_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_cook": {
+   "frames": [
+    "lonnie_cook_0",
+    "lonnie_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "lonnie_fridge": {
+   "frames": [
+    "lonnie_fridge_0",
+    "lonnie_fridge_1",
+    "lonnie_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "lonnie_held": {
+   "frames": [
+    "lonnie_held_0",
+    "lonnie_held_1",
+    "lonnie_held_2",
+    "lonnie_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_land": {
+   "frames": [
+    "lonnie_land_0",
+    "lonnie_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "lonnie_point_right": {
+   "frames": [
+    "lonnie_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_point_left": {
+   "frames": [
+    "lonnie_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "lonnie_talk": {
+   "frames": [
+    "lonnie_talk_0",
+    "lonnie_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "lonnie_shiver": {
+   "frames": [
+    "lonnie_shiver_0",
+    "lonnie_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_wet_held": {
+   "frames": [
+    "lonnie_wet_held_0",
+    "lonnie_wet_held_1",
+    "lonnie_wet_held_2",
+    "lonnie_wet_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_wet_land": {
+   "frames": [
+    "lonnie_wet_land_0",
+    "lonnie_wet_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "lonnie_wet_run_right": {
+   "frames": [
+    "lonnie_wet_run_right_0",
+    "lonnie_wet_run_right_1",
+    "lonnie_wet_run_right_2",
+    "lonnie_wet_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_wet_run_left": {
+   "frames": [
+    "lonnie_wet_run_left_0",
+    "lonnie_wet_run_left_1",
+    "lonnie_wet_run_left_2",
+    "lonnie_wet_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_wet_run_down": {
+   "frames": [
+    "lonnie_wet_run_down_0",
+    "lonnie_wet_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_wet_run_up": {
+   "frames": [
+    "lonnie_wet_run_up_0",
+    "lonnie_wet_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_wet_shiver": {
+   "frames": [
+    "lonnie_wet_shiver_0",
+    "lonnie_wet_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_towel_held": {
+   "frames": [
+    "lonnie_towel_held_0",
+    "lonnie_towel_held_1",
+    "lonnie_towel_held_2",
+    "lonnie_towel_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_towel_land": {
+   "frames": [
+    "lonnie_towel_land_0",
+    "lonnie_towel_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "lonnie_towel_run_right": {
+   "frames": [
+    "lonnie_towel_run_right_0",
+    "lonnie_towel_run_right_1",
+    "lonnie_towel_run_right_2",
+    "lonnie_towel_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_towel_run_left": {
+   "frames": [
+    "lonnie_towel_run_left_0",
+    "lonnie_towel_run_left_1",
+    "lonnie_towel_run_left_2",
+    "lonnie_towel_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "lonnie_towel_run_down": {
+   "frames": [
+    "lonnie_towel_run_down_0",
+    "lonnie_towel_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_towel_run_up": {
+   "frames": [
+    "lonnie_towel_run_up_0",
+    "lonnie_towel_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "lonnie_towel_shiver": {
+   "frames": [
+    "lonnie_towel_shiver_0",
+    "lonnie_towel_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_idle": {
+   "frames": [
+    "feather_idle_0",
+    "feather_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_blink": {
+   "frames": [
+    "feather_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_walk_down": {
+   "frames": [
+    "feather_walk_down_0",
+    "feather_walk_down_1",
+    "feather_walk_down_2",
+    "feather_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_walk_up": {
+   "frames": [
+    "feather_walk_up_0",
+    "feather_walk_up_1",
+    "feather_walk_up_2",
+    "feather_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_walk_right": {
+   "frames": [
+    "feather_walk_right_0",
+    "feather_walk_right_1",
+    "feather_walk_right_2",
+    "feather_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_walk_left": {
+   "frames": [
+    "feather_walk_left_0",
+    "feather_walk_left_1",
+    "feather_walk_left_2",
+    "feather_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_sit": {
+   "frames": [
+    "feather_sit_0",
+    "feather_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_sleep": {
+   "frames": [
+    "feather_sleep_0",
+    "feather_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_shower": {
+   "frames": [
+    "feather_shower_0",
+    "feather_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_toilet": {
+   "frames": [
+    "feather_toilet_0",
+    "feather_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_cook": {
+   "frames": [
+    "feather_cook_0",
+    "feather_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_fridge": {
+   "frames": [
+    "feather_fridge_0",
+    "feather_fridge_1",
+    "feather_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "feather_held": {
+   "frames": [
+    "feather_held_0",
+    "feather_held_1",
+    "feather_held_2",
+    "feather_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_land": {
+   "frames": [
+    "feather_land_0",
+    "feather_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "feather_point_right": {
+   "frames": [
+    "feather_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_point_left": {
+   "frames": [
+    "feather_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_talk": {
+   "frames": [
+    "feather_talk_0",
+    "feather_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_shiver": {
+   "frames": [
+    "feather_shiver_0",
+    "feather_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_home_idle": {
+   "frames": [
+    "feather_home_idle_0",
+    "feather_home_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_home_blink": {
+   "frames": [
+    "feather_home_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_home_walk_down": {
+   "frames": [
+    "feather_home_walk_down_0",
+    "feather_home_walk_down_1",
+    "feather_home_walk_down_2",
+    "feather_home_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_home_walk_up": {
+   "frames": [
+    "feather_home_walk_up_0",
+    "feather_home_walk_up_1",
+    "feather_home_walk_up_2",
+    "feather_home_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_home_walk_right": {
+   "frames": [
+    "feather_home_walk_right_0",
+    "feather_home_walk_right_1",
+    "feather_home_walk_right_2",
+    "feather_home_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_home_walk_left": {
+   "frames": [
+    "feather_home_walk_left_0",
+    "feather_home_walk_left_1",
+    "feather_home_walk_left_2",
+    "feather_home_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_home_sit": {
+   "frames": [
+    "feather_home_sit_0",
+    "feather_home_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_home_sleep": {
+   "frames": [
+    "feather_home_sleep_0",
+    "feather_home_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_home_shower": {
+   "frames": [
+    "feather_home_shower_0",
+    "feather_home_shower_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "feather_home_toilet": {
+   "frames": [
+    "feather_home_toilet_0",
+    "feather_home_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_home_cook": {
+   "frames": [
+    "feather_home_cook_0",
+    "feather_home_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_home_fridge": {
+   "frames": [
+    "feather_home_fridge_0",
+    "feather_home_fridge_1",
+    "feather_home_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "feather_home_held": {
+   "frames": [
+    "feather_home_held_0",
+    "feather_home_held_1",
+    "feather_home_held_2",
+    "feather_home_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_home_land": {
+   "frames": [
+    "feather_home_land_0",
+    "feather_home_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "feather_home_point_right": {
+   "frames": [
+    "feather_home_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_home_point_left": {
+   "frames": [
+    "feather_home_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_home_talk": {
+   "frames": [
+    "feather_home_talk_0",
+    "feather_home_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_home_shiver": {
+   "frames": [
+    "feather_home_shiver_0",
+    "feather_home_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_wet_held": {
+   "frames": [
+    "feather_wet_held_0",
+    "feather_wet_held_1",
+    "feather_wet_held_2",
+    "feather_wet_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_wet_land": {
+   "frames": [
+    "feather_wet_land_0",
+    "feather_wet_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "feather_wet_run_right": {
+   "frames": [
+    "feather_wet_run_right_0",
+    "feather_wet_run_right_1",
+    "feather_wet_run_right_2",
+    "feather_wet_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_wet_run_left": {
+   "frames": [
+    "feather_wet_run_left_0",
+    "feather_wet_run_left_1",
+    "feather_wet_run_left_2",
+    "feather_wet_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_wet_run_down": {
+   "frames": [
+    "feather_wet_run_down_0",
+    "feather_wet_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_wet_run_up": {
+   "frames": [
+    "feather_wet_run_up_0",
+    "feather_wet_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_wet_shiver": {
+   "frames": [
+    "feather_wet_shiver_0",
+    "feather_wet_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_towel_held": {
+   "frames": [
+    "feather_towel_held_0",
+    "feather_towel_held_1",
+    "feather_towel_held_2",
+    "feather_towel_held_3"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_towel_land": {
+   "frames": [
+    "feather_towel_land_0",
+    "feather_towel_land_1"
+   ],
+   "fps": 8,
+   "loop": false
+  },
+  "feather_towel_run_right": {
+   "frames": [
+    "feather_towel_run_right_0",
+    "feather_towel_run_right_1",
+    "feather_towel_run_right_2",
+    "feather_towel_run_right_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_towel_run_left": {
+   "frames": [
+    "feather_towel_run_left_0",
+    "feather_towel_run_left_1",
+    "feather_towel_run_left_2",
+    "feather_towel_run_left_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "feather_towel_run_down": {
+   "frames": [
+    "feather_towel_run_down_0",
+    "feather_towel_run_down_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_towel_run_up": {
+   "frames": [
+    "feather_towel_run_up_0",
+    "feather_towel_run_up_1"
+   ],
+   "fps": 8,
+   "loop": true
+  },
+  "feather_towel_shiver": {
+   "frames": [
+    "feather_towel_shiver_0",
+    "feather_towel_shiver_1"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "roni_seat": {
+   "frames": [
+    "roni_seat_0",
+    "roni_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dot_seat": {
+   "frames": [
+    "dot_seat_0",
+    "dot_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "gerald_seat": {
+   "frames": [
+    "gerald_seat_0",
+    "gerald_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "lonnie_seat": {
+   "frames": [
+    "lonnie_seat_0",
+    "lonnie_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_seat": {
+   "frames": [
+    "feather_seat_0",
+    "feather_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_home_seat": {
+   "frames": [
+    "feather_home_seat_0",
+    "feather_home_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_towel_idle": {
+   "frames": [
+    "feather_towel_idle_0",
+    "feather_towel_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "feather_towel_blink": {
+   "frames": [
+    "feather_towel_blink_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_towel_walk_down": {
+   "frames": [
+    "feather_towel_idle_0",
+    "feather_towel_walk_down_1",
+    "feather_towel_idle_0",
+    "feather_towel_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_towel_walk_up": {
+   "frames": [
+    "feather_towel_walk_up_0",
+    "feather_towel_walk_up_1",
+    "feather_towel_walk_up_0",
+    "feather_towel_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_towel_walk_right": {
+   "frames": [
+    "feather_towel_walk_right_0",
+    "feather_towel_walk_right_1",
+    "feather_towel_walk_right_0",
+    "feather_towel_walk_right_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_towel_walk_left": {
+   "frames": [
+    "feather_towel_walk_left_0",
+    "feather_towel_walk_left_1",
+    "feather_towel_walk_left_0",
+    "feather_towel_walk_left_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_towel_sit": {
+   "frames": [
+    "feather_towel_sit_0",
+    "feather_towel_sit_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_towel_toilet": {
+   "frames": [
+    "feather_towel_toilet_0",
+    "feather_towel_toilet_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "feather_towel_cook": {
+   "frames": [
+    "feather_towel_cook_0",
+    "feather_towel_cook_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "feather_towel_fridge": {
+   "frames": [
+    "feather_towel_fridge_0",
+    "feather_towel_fridge_1",
+    "feather_towel_fridge_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "feather_towel_point_right": {
+   "frames": [
+    "feather_towel_point_right_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_towel_point_left": {
+   "frames": [
+    "feather_towel_point_left_0"
+   ],
+   "fps": 1,
+   "loop": false
+  },
+  "feather_towel_talk": {
+   "frames": [
+    "feather_towel_idle_0",
+    "feather_towel_talk_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "feather_towel_seat": {
+   "frames": [
+    "feather_towel_seat_0",
+    "feather_towel_seat_1"
+   ],
+   "fps": 1,
+   "loop": true
+  }
+ },
+ "notes": {
+  "walk_left / run_left": "mirror copies of the right-facing frames, already flipped for you",
+  "sit": "front view on a couch seat; the couch back is the furniture's job",
+  "sleep": "head + blanket only; place it so the head sits on the bed's pillow (see house.json bed_pillow)",
+  "shower": "curtain is part of these frames; use the house kit shower_empty under it",
+  "toilet": "sit the frame on the toilet seat; newspaper covers the lap",
+  "cook / fridge_0": "back view, facing the counter on the top wall; pan is in the right hand (screen right)",
+  "fridge_1 / fridge_2": "front view, snack in the right hand (screen left), then eating",
+  "held": "dangling: lift the frame ~6 px off the floor, keep the shadow on the floor; thumb grabs the top of the head (x 12)",
+  "land": "play once on drop: squash, then settle",
+  "*_wet_*": "crude mode: grabbed out of the shower (naked, dripping). Use *_towel_* when Modesty is on",
+  "feather / feather_home": "feather_* is her cardigan (street, and home with Modesty on); feather_home_* is crude mode at home",
+  "seat": "<set>_seat = sitting ON a couch, chair or recliner (Mabel's seated pose: hips on the cushion, shins hanging). Clover 2026-12-23, made from each person's own sit frame; the house view lifts it onto the seat. _sit stays for behind a table or desk."
+ }
+}

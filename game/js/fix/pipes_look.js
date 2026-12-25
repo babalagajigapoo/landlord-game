@@ -1,0 +1,40 @@
+// How the maze of pipes looks: the pipes and where they cross, what's running at the top, the red wheels at the bottom. pipes.js uses it, and so does test/maze.html
+import { INK, spr, tile, text } from './frame.js';
+import { disc, poly } from './pix.js';
+import { COLS, ROWS } from './pipes_maze.js';
+const rnd = Math.round, TAU = Math.PI * 2, R3 = (c, col, x, y, w, h) => { c.fillStyle = col; c.fillRect(rnd(x), rnd(y), w, h); };
+// where the grid lies on this screen. The wheels are on the bottom row, with room above them so they never cover a corner, the pipes end just under the things at the top
+export function grid(G) { const y1 = G.bottom - 33, y7 = y1 - 28, y0 = Math.max(G.top + 59, y7 - 21 * (ROWS - 2)), s = (y7 - y0) / (ROWS - 2), x0 = rnd(G.AW / 2 - 13 * (COLS - 1) / 2); return { X: x => x0 + 13 * x, Y: y => y > ROWS - 2 ? y1 : rnd(y0 + s * y), y0, s }; }
+const RUN = ['#8fa0b8', '#c9d4e4', '#6c7b94'], OFF = ['#6f6a74', '#8b8590', '#5a5560'];      // body, light side, shadow side
+// one straight piece from a to b, square ends r past each
+function piece(c, a, b, K, ink = 1) { const v = a[0] === b[0], x = Math.min(a[0], b[0]), y = Math.min(a[1], b[1]), w = Math.abs(a[0] - b[0]), h = Math.abs(a[1] - b[1]); if (ink) R3(c, INK, x - 4, y - 4, w + 9, h + 9); return () => { R3(c, K[0], x - 3, y - 3, w + 7, h + 7); if (v) { R3(c, K[1], x - 2, y - 3, 2, h + 7); R3(c, K[2], x + 3, y - 3, 1, h + 7); } else { R3(c, K[1], x - 3, y - 2, w + 7, 2); R3(c, K[2], x - 3, y + 3, w + 7, 1); } }; }
+// the corners of a pipe, in pixels
+export const corners = (P, g) => { const L = []; P.forEach((p, k) => { if (!k || k === P.length - 1 || P[k + 1][2] !== p[2]) L.push([g.X(p[0]), g.Y(p[1])]); }); return L; };
+// on: which pipes have water in them. t: for the water that's going by (left out when things should hold still). glow: a pipe that's lit up
+export function pipes(c, m, G, { on = [], t = 0, glow = -1 } = {}) {
+  const g = grid(G), L = m.pipes.map(P => corners(P, g)), col = i => i === glow ? ['#e8c860', '#fff0a8', '#b08a30'] : on[i] === false ? OFF : RUN;
+  L.forEach((A, i) => { const F = []; for (let k = 1; k < A.length; k++) F.push(piece(c, A[k - 1], A[k], col(i))); F.forEach(f => f()); for (let k = 1; k < A.length - 1; k++) { const [x, y] = A[k]; if (on[i] !== false && i !== glow && spr(c, 'pipes_ends', 'pipe_corner', x - 5, y - 5)) continue; disc(c, x, y, 5, 5, INK); disc(c, x, y, 4, 4, col(i)[0]); R3(c, col(i)[1], x - 2, y - 2, 2, 2); } });
+  // the one underneath stops short on both sides of the one on top, which goes straight on with its dark edge
+  for (const o of m.over) { const P = m.pipes[o.top], k = P.findIndex(p => p[0] === o.x && p[1] === o.y), up = !(P[k][2] & 1), x = g.X(o.x), y = g.Y(o.y), K = col(o.top); if (up) { c.clearRect(x - 6, y - 4, 13, 9); R3(c, INK, x - 4, y - 8, 9, 17); R3(c, K[0], x - 3, y - 8, 7, 17); R3(c, K[1], x - 2, y - 8, 2, 17); R3(c, K[2], x + 3, y - 8, 1, 17); } else { c.clearRect(x - 4, y - 6, 9, 13); R3(c, INK, x - 8, y - 4, 17, 9); R3(c, K[0], x - 8, y - 3, 17, 7); R3(c, K[1], x - 8, y - 2, 17, 2); R3(c, K[2], x - 8, y + 3, 17, 1); } }
+  // water going by, on the ones that are open: not where another pipe lies over them
+  m.pipes.forEach((P, i) => { if (on[i] === false) return; let far = 0; for (let k = 1; k < L[i].length; k++) { const [ax, ay] = L[i][k - 1], [bx, by] = L[i][k], l = Math.abs(bx - ax) + Math.abs(by - ay); for (let d = 12 - ((far + 1200 - t * 26) % 12); d < l; d += 12) { const x = rnd(ax + (bx - ax) * d / l), y = rnd(ay + (by - ay) * d / l); if ((k > 1 && d < 7) || (k < L[i].length - 1 && l - d < 7) || m.over.some(o => o.under === i && Math.abs(g.X(o.x) - x) < 8 && Math.abs(g.Y(o.y) - y) < 8)) continue; ax === bx ? R3(c, '#5ec2f5', x, y - 2, 2, 5) : R3(c, '#5ec2f5', x - 2, y, 5, 2); } far += l; } });
+}
+export function ring(c, x, y, a, r, dark, light) { x = rnd(x); y = rnd(y); const hex = q => Array.from({ length: 6 }, (_, i) => [x + Math.cos(a + i * TAU / 6) * q, y + Math.sin(a + i * TAU / 6) * q]); poly(c, hex(r + 1.5), INK); poly(c, hex(r + .3), dark); poly(c, hex(r - 1.6), light); disc(c, x, y, 3, 3, INK); disc(c, x, y, 2, 2, '#8c97a8'); }
+export function rusty(c, x, y, i = 0) { disc(c, x, y, 11, 11, INK); disc(c, x, y, 10, 10, '#4c3a3e'); ring(c, x, y, .3 + i, 8, '#8a4526', '#c9713c'); c.fillStyle = '#e09a5c'; for (let q = 0; q < 4; q++) c.fillRect(rnd(x + Math.cos(q * 1.9 + i) * 5), rnd(y + Math.sin(q * 1.9 + i) * 5), 1, 1); }
+// what's at the end of a pipe, 26 wide and 24 tall, standing on y. Stand-ins until the real ones come
+export function end(c, what, x, y, on, t = 0) {
+  if (spr(c, 'pipes_ends', 'end_' + what + (on ? '_' + (Math.floor(t * 6) % 2) : '_off'), x - 13, y - 24)) return; const X = x - 13, Y = y - 24, w = Math.floor(t * 6) % 2, B = (a, b, d, e, col) => { R3(c, INK, X + a - 1, Y + b - 1, d + 2, e + 2); R3(c, col, X + a, Y + b, d, e); };
+  if (what === 'tap') { B(4, 15, 18, 8, '#e8edf4'); R3(c, '#b8c2d0', X + 4, Y + 20, 18, 3); B(16, 4, 3, 12, '#c4ccd8'); B(8, 4, 9, 3, '#c4ccd8'); B(8, 7, 3, 2, '#c4ccd8'); R3(c, '#c4ccd8', X + 16, Y + 4, 2, 3); if (on) R3(c, '#5ec2f5', X + 8 + w, Y + 10, 2, 9); if (on) R3(c, '#fff', X + 6 + w * 2, Y + 18, 6, 1); }
+  else if (what === 'washer') { B(3, 2, 20, 21, '#f4f1ea'); R3(c, '#c8c4bc', X + 3, Y + 6, 20, 1); R3(c, on ? '#7be05e' : '#8b8590', X + 19, Y + 3, 2, 2); disc(c, x, Y + 14, 7, 7, INK); disc(c, x, Y + 14, 6, 6, '#c8c4bc'); disc(c, x, Y + 14, 5, 5, on ? '#4a9fd8' : '#4a4458'); const a = on ? t * 9 : 1; for (let i = 0; i < 3; i++) R3(c, ['#e2574c', '#ffe04a', '#fff'][i], x + Math.cos(a + i * 2.1) * 3 - 1, Y + 14 + Math.sin(a + i * 2.1) * 3 - 1, 2, 2); }
+  else if (what === 'hose') { R3(c, '#5a9a4a', X + 1, Y + 21, 24, 3); for (const [q, col] of [[7, INK], [6, '#3f9a4a'], [4, INK], [3, '#6cc46a'], [1, INK]]) disc(c, X + 8, Y + 14, q, q, col); B(14, 11, 6, 3, '#e8b83a'); if (on) for (let i = 0; i < 5; i++) R3(c, i % 2 ? '#fff' : '#5ec2f5', X + 21 + i - w, Y + 10 + ((i * i) >> 1) + w, 2, 2); }
+  else if (what === 'radiator') { for (let i = 0; i < 5; i++) B(3 + i * 4, 6, 3, 15, on ? '#f0dcc0' : '#a8a2a8'); R3(c, INK, X + 4, Y + 21, 2, 3); R3(c, INK, X + 20, Y + 21, 2, 3); if (on) for (let i = 0; i < 3; i++) for (let q = 0; q < 4; q++) R3(c, '#ff9a5a', X + 6 + i * 6 + ((q + w) % 2), Y + q, 1, 1); }
+  else { B(3, 2, 20, 21, '#d8dfea'); R3(c, '#a8b2c4', X + 3, Y + 6, 20, 1); R3(c, on ? '#7be05e' : '#8b8590', X + 5, Y + 3, 2, 2); B(6, 9, 14, 11, on ? '#4a9fd8' : '#4a4458'); for (let i = 0; i < 3; i++) R3(c, '#fff', X + 8 + i * 4, Y + 11, 2, 6); if (on) for (let i = 0; i < 3; i++) R3(c, '#bfe6fa', X + 7 + ((i * 5 + w * 3) % 12), Y + 10 + i * 3, 1, 2); }
+}
+export function wheel(c, x, y, a = 0) { if (!spr(c, 'pipes', 'pipes_wheel_' + (rnd(a / TAU * 24) % 6 + 6) % 6, x - 15, y - 15)) { disc(c, x, y, 15, 15, INK); disc(c, x, y, 14, 14, '#d8443c'); disc(c, x, y, 9, 9, INK); } const q = a - 2.36; R3(c, INK, x + Math.cos(q) * 12 - 2, y + Math.sin(q) * 12 - 2, 5, 5); R3(c, '#fff', x + Math.cos(q) * 12 - 1, y + Math.sin(q) * 12 - 1, 3, 3); }
+export function tag(c, x, y, on) { R3(c, INK, x - 13, y, 25, 14); R3(c, '#fdf3d8', x - 12, y + 1, 23, 12); R3(c, on ? '#3f8fd0' : '#5b5368', x - 11, y + 2, 21, 10); text(c, on ? 'ON' : 'OFF', x, y + 10, { px: 8.9, align: 'center', color: '#fff' }); }
+// a whole maze, for the pictures
+export function picture(c, m, G, ends, { shut = [], t = 0, lay } = {}) {
+  const g = grid(G), on = m.pipes.map((_, i) => !shut.includes(i)); if (!tile(c, 'pipes', 'pipes_back', 0, 0, Math.ceil(G.AW), Math.ceil(G.AH))) R3(c, '#6a4a3a', 0, 0, Math.ceil(G.AW), Math.ceil(G.AH));
+  const l = lay.start(Math.ceil(G.AW), Math.ceil(G.AH)); pipes(l, m, G, { on, t }); lay.onto(c); m.pipes.forEach((P, i) => { const p = P[P.length - 1]; end(c, ends[i], g.X(p[0]), g.Y(0) - 3, on[i], t); }); m.rings.forEach((q, i) => rusty(c, g.X(q.x), g.Y(q.y), i)); m.pipes.forEach((P, i) => { const x = g.X(P[0][0]), y = g.Y(ROWS - 1); wheel(c, x, y, on[i] ? 0 : 3); });
+  return c1 => m.pipes.forEach((P, i) => tag(c1, g.X(P[0][0]), g.Y(ROWS - 1) + 17, on[i]));      // the words go on last, on the sharp screen
+}

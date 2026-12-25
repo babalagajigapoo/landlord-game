@@ -1,0 +1,3403 @@
+{
+ "about": "Kip (thirteen repairs): what people say in Sawyer's thirteen games, one game per key, each exactly as Sawyer's data/fix/fix_<game>.json. js/fix/words_rep.js reads it",
+ "smoke": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "its been chirping since 3am and around 5 i started chirping back",
+    "sorry if i chirp. ive been up with it all night. its just how i talk now"
+   ],
+   "chirp": [
+    "chirp. sorry. that was me. wait no that was it"
+   ],
+   "beep": [
+    "not that one. i dont know that one"
+   ],
+   "wrong": [
+    "that ones never said a word. put him back"
+   ],
+   "found": [
+    "theres ANOTHER one?? were they talking to each other"
+   ],
+   "good": [
+    "its so quiet. ...chirp. sorry. last one"
+   ],
+   "okay": [
+    "its quiet. i give it till 3am"
+   ],
+   "bad": [
+    "ok ill go make coffee. its gonna be a long talk"
+   ]
+  },
+  "dot": {
+   "start": [
+    "THERE'S A BIRD IN HERE! I'VE BEEN AFTER HIM ALL NIGHT! I BOUGHT A NET!",
+    "KEEP THE DOOR SHUT! THERE'S A BIRD LOOSE! I PUT OUT SEED AND EVERYTHING!"
+   ],
+   "chirp": [
+    "THERE! UP BY THE CEILING! HE'S A FAST ONE!"
+   ],
+   "beep": [
+    "THAT'S A DIFFERENT BIRD!"
+   ],
+   "wrong": [
+    "THAT'S NOT A BIRD! THAT'S A SMOKE ALARM! PUT IT BACK!"
+   ],
+   "found": [
+    "YOU GOT ONE? WHERE IS HE? ...WAIT, THERE'S TWO OF THEM?"
+   ],
+   "good": [
+    "HE'S GONE! HE NEVER EVEN TOUCHED HIS SEED!"
+   ],
+   "okay": [
+    "HE'S NAPPING. NOBODY RUN THE BLENDER."
+   ],
+   "bad": [
+    "LEAVE A WINDOW OPEN. HE'LL GO WHEN HE'S READY."
+   ]
+  },
+  "gerald": {
+   "start": [
+    "It chirps, and I say 'bless you,' and it chirps. We've been up all night.",
+    "I've said 'bless you' four hundred times. It won't stop, and so neither can I."
+   ],
+   "chirp": [
+    "Bless you!"
+   ],
+   "beep": [
+    "And bless YOU!"
+   ],
+   "wrong": [
+    "That one's been perfectly healthy! Do pop him back!"
+   ],
+   "found": [
+    "That's one better! Now, who else has got it?"
+   ],
+   "good": [
+    "...Nothing? Oh, thank heavens. I'd nearly lost my voice."
+   ],
+   "okay": [
+    "It's stopped! I'll sit up with it, just in case."
+   ],
+   "bad": [
+    "Bless you. Bless you. You go on home. Bless you."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "every time it chirps i think somethings done and i flip it. i flipped the couch cushions",
+    "sounds just like the timer at work. i keep running in here with a spatula"
+   ],
+   "chirp": [
+    "ORDER UP. no. sorry. no"
+   ],
+   "beep": [
+    "is THAT done? whats that one. who ordered that"
+   ],
+   "wrong": [
+    "thats not the one boss. that ones still raw"
+   ],
+   "found": [
+    "ok ones up. still got one on the grill"
+   ],
+   "good": [
+    "its quiet. ok. somebody take this spatula off me"
+   ],
+   "okay": [
+    "its off. im gonna keep the spatula close though"
+   ],
+   "bad": [
+    "still going. hide the couch cushions"
+   ]
+  },
+  "feather": {
+   "start": [
+    "it chirped for two days. i yelled at lonnie for whistling",
+    "i told lonnie to quit whistling. he said he wasnt. he wasnt"
+   ],
+   "chirp": [
+    "lonnie STOP. oh"
+   ],
+   "beep": [
+    "ok that one WAS lonnie"
+   ],
+   "wrong": [
+    "not that one. good guess though. i guessed lonnie"
+   ],
+   "found": [
+    "theres two?? i owe him two sorrys"
+   ],
+   "good": [
+    "its quiet. now hes whistling"
+   ],
+   "okay": [
+    "its off. next one i hear is lonnie"
+   ],
+   "bad": [
+    "still going. easier to blame lonnie"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "I thought it was one of the plants! I've been asking them one at a time!",
+    "It's not the ferns! It's not the ivy! I've had my ear on every pot in here!"
+   ],
+   "chirp": [
+    "There! Was that the cactus? Do it again! ...It's not the cactus!"
+   ],
+   "beep": [
+    "That's not a plant either! That was the first one I checked!"
+   ],
+   "wrong": [
+    "Not him! Put him back, he's been so good!"
+   ],
+   "found": [
+    "You found one! And there's MORE? Okay, nobody rustle!"
+   ],
+   "good": [
+    "It's quiet! Okay! I've got to go say sorry to a cactus!"
+   ],
+   "okay": [
+    "It's quiet! I'm still keeping an eye on that cactus!"
+   ],
+   "bad": [
+    "Still chirping! I'm going to go ask the ivy again!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, it only chirps when I say something smart.",
+    "Truthfully, I've never been so right about everything in my life."
+   ],
+   "chirp": [
+    "Truthfully, see? If I'm being honest, it's a very good listener."
+   ],
+   "beep": [
+    "Truthfully, we don't care what that one thinks."
+   ],
+   "wrong": [
+    "If I'm being honest, that one never agreed with me once."
+   ],
+   "found": [
+    "Truthfully, there were TWO of them on my side?"
+   ],
+   "good": [
+    "If I'm being honest, now how will I know?"
+   ],
+   "okay": [
+    "Truthfully, I was right all the way to the end."
+   ],
+   "bad": [
+    "If I'm being honest, it still thinks I'm brilliant."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "I've dusted every alarm in here looking for it! They've never been so shiny!",
+    "One of them's chirping! I polished them all twice, so I don't know which one's happy!"
+   ],
+   "chirp": [
+    "There it goes! I think that's a thank-you!"
+   ],
+   "beep": [
+    "That's not it, but I'm glad it's doing well!"
+   ],
+   "wrong": [
+    "Not that one! But look how clean it is on the INSIDE!"
+   ],
+   "found": [
+    "There's another one? Then I get to dust another one!"
+   ],
+   "good": [
+    "It's so quiet, I can hear the floor squeak! It's THAT clean!"
+   ],
+   "okay": [
+    "It's quiet! I'm going to go give it one more shine!"
+   ],
+   "bad": [
+    "Still chirping! I'll go around with the duster again!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Every time it chirps, Bear howls, and I have to tell him he's got a lovely voice!",
+    "Bear's been singing with it since lunch! He's getting hoarse, baby!"
+   ],
+   "chirp": [
+    "Sing it, Bear! No! DON'T sing it, Bear!"
+   ],
+   "beep": [
+    "That's not your song, Bear!"
+   ],
+   "wrong": [
+    "That one's fine, baby! It wasn't even in the band!"
+   ],
+   "found": [
+    "You got one! There's still one singing! So's Bear!"
+   ],
+   "good": [
+    "It stopped! Shh, look at him. He's waiting for his part."
+   ],
+   "okay": [
+    "It's quiet! Nobody hum, or he'll start up again!"
+   ],
+   "bad": [
+    "That's all right! I'll get him some water! It's a long song!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "I took one down and stuck it in my bag, and it chirped all through my cousin's wedding.",
+    "It's been going so long, my brother and I have a chart of whose turn it is to get up."
+   ],
+   "chirp": [
+    "That's the noise! It did that right after 'if anybody objects'!",
+    "That's his! That's one for him! Mark it down!"
+   ],
+   "beep": [
+    "No, that one wasn't invited.",
+    "That doesn't count! It's not on the chart!"
+   ],
+   "wrong": [
+    "Not that one! That one stayed HOME!",
+    "That one was MY guess! Ugh, now he's winning!"
+   ],
+   "found": [
+    "There's ANOTHER one? I TOLD the bride it wasn't just me!",
+    "One down! Whose turn was that? Was that mine?"
+   ],
+   "good": [
+    "It's quiet! Now I can call my cousin back.",
+    "It's over! Who won? Somebody go look at the chart!"
+   ],
+   "okay": [
+    "Quiet for now! Good. The baby shower's Saturday.",
+    "It's quiet! Don't take the chart down!"
+   ],
+   "bad": [
+    "Still going. I'm leaving my bag at home next time.",
+    "Fine. It's his turn."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "It's still up there somewhere.",
+    "It's still going. Somebody's sleeping in the car."
+   ],
+   "D": [
+    "It's quiet for now. There's still one that isn't done."
+   ],
+   "C": [
+    "It's quiet. Nobody's taking their earplugs out yet.",
+    "It's quiet. Everybody had to listen to it for a while first.",
+    "It's quiet. A perfectly good one's in pieces on the counter."
+   ],
+   "B": [
+    "Found it. Somebody's asleep on the couch already.",
+    "Found it, after bothering one that was fine.",
+    "Found it. The whole house knows that sound by heart now."
+   ],
+   "A": [
+    "Found it, and everybody's gone back to bed."
+   ],
+   "S": [
+    "Straight to it. It barely got to chirp.",
+    "One look and down it came."
+   ]
+  },
+  "only": {
+   "It's quiet. Everybody had to listen to it for a while first.": "slow",
+   "It's quiet. A perfectly good one's in pieces on the counter.": "wrong",
+   "Found it, after bothering one that was fine.": "wrong",
+   "Found it. The whole house knows that sound by heart now.": "slow"
+  }
+ },
+ "ac": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "please hurry. ive been hugging a bag of frozen peas. were really close now",
+    "sorry i cant shake your hand. i have to hold the peas. its so hot"
+   ],
+   "bird": [
+    "theres a bird on it. does he want a pea"
+   ],
+   "cat": [
+    "whose cat is that. hes wearing a whole COAT"
+   ],
+   "fell": [
+    "its ok!! thats why theres pillows!! are the peas ok"
+   ],
+   "rope": [
+    "its DANGLING. i cant look. hold my peas. no give them back"
+   ],
+   "good": [
+    "its COLD. ok peas. youve been so brave. you can go"
+   ],
+   "okay": [
+    "its in!! im keeping the peas out though"
+   ],
+   "bad": [
+    "its ok. me and the peas have been through worse"
+   ]
+  },
+  "dot": {
+   "start": [
+    "I'VE GOT MY FEET IN A BUCKET OF ICE AND THEY'RE NOT COMING OUT!",
+    "I'D HELP YOU LIFT IT, BUT MY FEET ARE IN A BUCKET!"
+   ],
+   "bird": [
+    "SHOO! I'D GET UP, BUT THE BUCKET!"
+   ],
+   "cat": [
+    "THAT'S NOT MY CAT, AND THAT'S NOT A CHAIR! GET DOWN!"
+   ],
+   "fell": [
+    "I'D HAVE CAUGHT THAT! THE BUCKET!"
+   ],
+   "rope": [
+    "THAT'S MY KNOT! I TIED THAT IN THE BUCKET!"
+   ],
+   "good": [
+    "IT'S COLD! IT'S TOO COLD! GET ME OUT OF THIS BUCKET!"
+   ],
+   "okay": [
+    "IT'S IN! I'LL LEAVE ONE FOOT IN THE BUCKET."
+   ],
+   "bad": [
+    "FINE! SIT DOWN! THERE'S ROOM IN HERE FOR YOUR FEET!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "Forgive me. I've loosened my tie. I'm sorry you had to see it.",
+    "It's ninety-four degrees in here, and I've undone a button. It's an emergency."
+   ],
+   "bird": [
+    "Look at him, in a full coat! What a professional!"
+   ],
+   "cat": [
+    "He's wearing FUR! In THIS! What a gentleman!"
+   ],
+   "fell": [
+    "Not to worry! I've undone a second button!"
+   ],
+   "rope": [
+    "It's dangling! Right! The waistcoat's coming off!"
+   ],
+   "good": [
+    "Ah! Lovely! Would you hand me my cardigan?"
+   ],
+   "okay": [
+    "It's in! I'll stay in shirtsleeves, just for tonight."
+   ],
+   "bad": [
+    "Right. The socks are coming off. Do look away."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "put it in the window boss but go around the egg. im frying one on the sill",
+    "its so hot im cooking on the windowsill. two minutes. hes almost done"
+   ],
+   "bird": [
+    "HEY. shoo. that ones spoken for"
+   ],
+   "cat": [
+    "cat no. cat thats HOT. ok hes eating the egg"
+   ],
+   "fell": [
+    "ITS FINE. eggs fine too"
+   ],
+   "rope": [
+    "ok its hanging out the window. is the egg ok. IS THE EGG OK"
+   ],
+   "good": [
+    "cold air!! yes!! aw man. my egg"
+   ],
+   "okay": [
+    "its in!! its blowing. sort of. the eggs still cooking so"
+   ],
+   "bad": [
+    "ok no ac. how do you want your eggs"
+   ]
+  },
+  "feather": {
+   "start": [
+    "nobody touch me",
+    "im on the floor. its cooler. go around"
+   ],
+   "bird": [
+    "go away. its too hot for birds"
+   ],
+   "cat": [
+    "cat. youre fur. think about it"
+   ],
+   "fell": [
+    "that made a breeze. do it again"
+   ],
+   "rope": [
+    "cool. a swing"
+   ],
+   "good": [
+    "ok. you can talk to me now"
+   ],
+   "okay": [
+    "its ok. you can talk. not a lot"
+   ],
+   "bad": [
+    "step over me on your way out"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "It's a JUNGLE in here! The ferns think they're on vacation! I'm the one melting!",
+    "Ninety-four degrees! Everybody in here's having the best day except me!"
+   ],
+   "bird": [
+    "Oh, look! Now HE thinks it's a jungle!"
+   ],
+   "cat": [
+    "Nibbler! You're not helping! You're so cute, and you're NOT helping!"
+   ],
+   "fell": [
+    "It's okay! It missed the palm! The palm's having a GREAT day!"
+   ],
+   "rope": [
+    "The rope's got it! Good rope! That's as good as a vine!"
+   ],
+   "good": [
+    "Oh, that's GOOD! Everybody scoot back, it's MY turn!"
+   ],
+   "okay": [
+    "It's in! I'm standing right in front of it! Sorry, palm!"
+   ],
+   "bad": [
+    "That's okay! I'll go stand under the mister with everybody else!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I've been lying on the floor and calling it yoga.",
+    "Truthfully, this is hour five of yoga."
+   ],
+   "bird": [
+    "Truthfully, he's here for the class."
+   ],
+   "cat": [
+    "If I'm being honest, that cat's better at it than I am."
+   ],
+   "fell": [
+    "Truthfully, I do that one, too."
+   ],
+   "rope": [
+    "If I'm being honest, nobody in class can hang like that."
+   ],
+   "good": [
+    "Truthfully, I can stand up! If I'm being honest, I quit yoga!"
+   ],
+   "okay": [
+    "If I'm being honest, that's enough air for one leg."
+   ],
+   "bad": [
+    "Truthfully, I'll be down here if you need me."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "I mopped, and then I dripped on it, so I mopped! I've done this floor SIX times!",
+    "I'm sweating so much, I'm mopping right behind myself! It's going great!"
+   ],
+   "bird": [
+    "He left a feather! I've got it! I've got it!"
+   ],
+   "cat": [
+    "Cat hair! Oh, this is a good day!"
+   ],
+   "fell": [
+    "Right on the pillows! I get to fluff them AGAIN!"
+   ],
+   "rope": [
+    "The rope's got it! I washed that rope this morning!"
+   ],
+   "good": [
+    "It's cold! And the floor's DRY! Come look at this floor!"
+   ],
+   "okay": [
+    "It's in! It drips a little! I was going to mop anyway!"
+   ],
+   "bad": [
+    "Still hot? Then I'm still dripping! Seventh mop!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Everybody's out, it's a hundred degrees, and I've had a whole box of popsicles, baby!",
+    "Don't count the sticks, baby! It's HOT!"
+   ],
+   "bird": [
+    "Shoo! Get your own popsicle!"
+   ],
+   "cat": [
+    "Whose cat is that?! Bear, don't look! Don't you LOOK, Bear!"
+   ],
+   "fell": [
+    "It's okay! It's okay! Have a popsicle and go again!"
+   ],
+   "rope": [
+    "Oh, thank goodness for that rope! I need a popsicle!"
+   ],
+   "good": [
+    "Oh, feel THAT! Here, baby, you get the last popsicle!"
+   ],
+   "okay": [
+    "It's blowing a little! I'll save one popsicle, just in case!"
+   ],
+   "bad": [
+    "That's all right, baby! Grape or cherry?"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "I've been going to the store just to stand in frozen foods. They know my face now.",
+    "I had forty candles in here. It's so hot, I've got one big one."
+   ],
+   "bird": [
+    "That's exactly how the manager looks at me.",
+    "Now he's got vanilla on his feet. That's going to follow him around."
+   ],
+   "cat": [
+    "Get down! ...No, I get it, buddy. I've been in the ice cream case.",
+    "Great. Now the cat's going to smell like pumpkin pie."
+   ],
+   "fell": [
+    "That's how I went into the frozen waffles!",
+    "It's all right! That pillow was lavender anyway!"
+   ],
+   "rope": [
+    "Nobody ever gives ME a rope!",
+    "Don't let it hit the driveway! The driveway's soft, too!"
+   ],
+   "good": [
+    "Cold air! In my own HOUSE! And I don't have to buy waffles!",
+    "It's cold! It's setting! Nobody touch it! It looks like a SWAN!"
+   ],
+   "okay": [
+    "It's not frozen foods. But it's a good dairy aisle!",
+    "It's cooling off! There's somebody's sock in that candle now."
+   ],
+   "bad": [
+    "Okay. Where's my big hat? They won't know it's me.",
+    "Still hot. I'm just going to put in one really big wick."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "Everybody's sitting in front of the fridge with the door open.",
+    "The rope did most of the work today."
+   ],
+   "D": [
+    "It's in. Don't lean on it."
+   ],
+   "C": [
+    "It's in. Everybody's standing very close to it.",
+    "It's in. Nobody's allowed to untie the rope.",
+    "It's in. It needed the pillows first.",
+    "It's in, and it took the hot part of the day."
+   ],
+   "B": [
+    "It's in, after some leaning.",
+    "It's in. Now they're fighting over the good chair."
+   ],
+   "A": [
+    "It's in, it's cold, and nobody's leaving this room."
+   ],
+   "S": [
+    "First try. Somebody's already asked for a blanket.",
+    "In the window, and nobody had to catch anything."
+   ]
+  },
+  "only": {
+   "The rope did most of the work today.": "rope",
+   "It's in. Nobody's allowed to untie the rope.": "rope",
+   "It's in. It needed the pillows first.": "fell",
+   "It's in, and it took the hot part of the day.": "slow",
+   "In the window, and nobody had to catch anything.": "clean"
+  }
+ },
+ "furnace": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "im right behind you. im at the top of the stairs but im SO behind you",
+    "sorry i dont do basements. i can hold the flashlight from up here"
+   ],
+   "lit": [
+    "theres a FACE. oh. its the fire. hi fire"
+   ],
+   "draft": [
+    "something BREATHED. did you feel that. it BREATHED"
+   ],
+   "out": [
+    "its dark its dark its dark. say something. say ANYTHING"
+   ],
+   "good": [
+    "its warm?? ok i came down one step. look at me"
+   ],
+   "okay": [
+    "its on. ok come up. come up FAST"
+   ],
+   "bad": [
+    "its cold but were both alive so thats good"
+   ]
+  },
+  "dot": {
+   "start": [
+    "I'VE GOT FOUR SWEATERS ON AND I CAN'T PUT MY ARMS DOWN!",
+    "HAND ME THAT! NO, UP HERE! MY ARMS DON'T GO DOWN THERE!"
+   ],
+   "lit": [
+    "THERE IT IS! I'D CLAP, BUT THEY WON'T REACH!"
+   ],
+   "draft": [
+    "BLOCK IT! I CAN'T! I CAN'T TURN AROUND!"
+   ],
+   "out": [
+    "WELL, NOW I NEED A FIFTH! WHO'S GOING TO PUT IT ON ME?"
+   ],
+   "good": [
+    "IT'S WARM! GET THESE OFF ME! PULL! PULL!"
+   ],
+   "okay": [
+    "IT'S ON! TAKE ONE OFF ME! THE ITCHY ONE!"
+   ],
+   "bad": [
+    "BRING ME THE BIG SWEATER! THE ONE FROM THE COUCH!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "I've given the fern my hot water bottle. We've been sharing the bed for warmth.",
+    "The fern hogs the blankets. I'd no idea. Do hurry."
+   ],
+   "lit": [
+    "A flame! Gerald, look! It's a fire! He's thrilled!"
+   ],
+   "draft": [
+    "Mind the draft! He's only wearing a pot!"
+   ],
+   "out": [
+    "Out it goes. Right. Back into bed, the pair of us."
+   ],
+   "good": [
+    "It's warm! He can have his own room again!"
+   ],
+   "okay": [
+    "It's on! He can have his own room, with the door open."
+   ],
+   "bad": [
+    "Budge over, Gerald."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "boss i cant feel my hands. ive been drumming in mittens. sounds like a pillow fight",
+    "i got a show tonight and im gonna have to play it in mittens. hurry boss"
+   ],
+   "lit": [
+    "ok. ok. one finger came back"
+   ],
+   "draft": [
+    "cover it!! i got three fingers back!! i need the rest"
+   ],
+   "out": [
+    "aaand theyre gone. bye fingers"
+   ],
+   "good": [
+    "I GOT ALL TEN. listen to this. LISTEN"
+   ],
+   "okay": [
+    "i got seven back. thats enough for the slow songs"
+   ],
+   "bad": [
+    "ok mittens then. were a soft rock band now"
+   ]
+  },
+  "feather": {
+   "start": [
+    "theres one good blanket. lonnies a burrito on the couch",
+    "fix it so lonnie lets go of the blanket"
+   ],
+   "lit": [
+    "good. he let go of a corner"
+   ],
+   "draft": [
+    "nope. he took the corner back"
+   ],
+   "out": [
+    "he pulled his head in. i lost the pillow too"
+   ],
+   "good": [
+    "its warm. he kicked it off. its MINE"
+   ],
+   "okay": [
+    "he gave me half. ill take it"
+   ],
+   "bad": [
+    "fine. ill make a burrito out of the rug"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "I knit everybody a little sweater! The cactus was HARD!",
+    "Do you like the hats? The ferns picked their own colors!"
+   ],
+   "lit": [
+    "There it is! Look, everybody! That's going to be so cozy!"
+   ],
+   "draft": [
+    "Keep that mitt up! I've still got half a scarf to go!"
+   ],
+   "out": [
+    "That's okay! I've got more yarn!"
+   ],
+   "good": [
+    "It's warm! Sweaters off! CAREFUL with the cactus!"
+   ],
+   "okay": [
+    "It's on! We'll keep the hats! They love the hats!"
+   ],
+   "bad": [
+    "Then the ivy's getting leg warmers! It's got a LOT of legs!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "Truthfully, I ordered nine pizzas for the heat. If I'm being honest, one's in my coat.",
+    "If I'm being honest, I'm wearing a pizza. Truthfully, it's the warmest thing I own."
+   ],
+   "lit": [
+    "Truthfully, hello, you. If I'm being honest, that beats pepperoni."
+   ],
+   "draft": [
+    "If I'm being honest, use a pizza box! Truthfully, use two!"
+   ],
+   "out": [
+    "Truthfully, back to the pizza."
+   ],
+   "good": [
+    "If I'm being honest, so now I've just got nine pizzas."
+   ],
+   "okay": [
+    "Truthfully, I'll keep one on my lap."
+   ],
+   "bad": [
+    "If I'm being honest, I'm ordering another one."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "Is it dusty down there? Is it REALLY dusty? I've been saving it!",
+    "I've never done the basement! It's all cobwebs! I brought every rag I own!"
+   ],
+   "lit": [
+    "Now I can SEE! Look at all this dust! This'll take all DAY!"
+   ],
+   "draft": [
+    "The wind's blowing the dust right to me! Thank you!"
+   ],
+   "out": [
+    "It's dark! I can still FEEL it! There's so MUCH of it!"
+   ],
+   "good": [
+    "It's warm! I'm going to be down here till Thursday!"
+   ],
+   "okay": [
+    "It's on! You go ahead! I've only done one shelf!"
+   ],
+   "bad": [
+    "Still cold? Scrubbing warms you right up! Grab a rag!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "You're going down there like THAT? Put this hat on, baby! It's COLD!",
+    "Take my scarf! Take these socks! I know they've got ducks on them! Take them!"
+   ],
+   "lit": [
+    "There it is! Don't you take that hat off yet!"
+   ],
+   "draft": [
+    "That wind's going right down your NECK! Zip up, baby!"
+   ],
+   "out": [
+    "That's okay! Here, put this coat on over the other coat!"
+   ],
+   "good": [
+    "It's WARM! Okay, baby, now I need the duck socks back!"
+   ],
+   "okay": [
+    "It's on! You keep that hat on till tomorrow!"
+   ],
+   "bad": [
+    "Still cold? Hold still! I've got one more blanket for you!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My grandmother's here, and she's 'not cold.' She's told me eleven times.",
+    "I told everybody I keep it cold on purpose. I said it's a spa."
+   ],
+   "lit": [
+    "Grandma, look, it's lit... she says she never noticed it was off.",
+    "Well, there goes the spa."
+   ],
+   "draft": [
+    "She says there's no draft. She's wearing the bath mat.",
+    "Feel that? People pay good money for that!"
+   ],
+   "out": [
+    "She says it's fine. She's got my curtains on now.",
+    "And that's our famous ice facial. That's extra."
+   ],
+   "good": [
+    "She says it's too hot.",
+    "It's WARM! It was never a spa! I LIED about the spa!"
+   ],
+   "okay": [
+    "She says don't fuss. She's sitting on the vent.",
+    "It's a bit warmer! I'll put out some cucumbers."
+   ],
+   "bad": [
+    "She's 'not cold.' She's asking where I keep the other bath mat.",
+    "Okay! Everybody back in your robes!"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "Still cold down there. Everybody's back under the blankets.",
+    "Still cold. The matches are right where you left them."
+   ],
+   "D": [
+    "It's on. Don't slam any doors."
+   ],
+   "C": [
+    "It's on, for now. Everybody's keeping one sock on.",
+    "It's on, after a good few matches."
+   ],
+   "B": [
+    "It's on. The extra blankets can go back in the closet.",
+    "It's on. It went out once or twice first."
+   ],
+   "A": [
+    "Lit, and warm by supper."
+   ],
+   "S": [
+    "One match, and it never flickered.",
+    "It's warm all the way up, and somebody's opened a window."
+   ]
+  },
+  "only": {
+   "It's on, after a good few matches.": "matches",
+   "It's on. It went out once or twice first.": "out",
+   "One match, and it never flickered.": "clean"
+  }
+ },
+ "ducts": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "wait before you tape it. what SONG is that. its driving me nuts",
+    "it whistles a song and i know it. i KNOW it. dont tape it yet"
+   ],
+   "part": [
+    "da da daaa da. come on. what IS that"
+   ],
+   "burst": [
+    "THATS THE CHORUS. ok so its not a slow one"
+   ],
+   "good": [
+    "it stopped and i STILL dont know what it was"
+   ],
+   "okay": [
+    "its just doing the end part now"
+   ],
+   "bad": [
+    "da da DAAA da. PLEASE. what is that"
+   ]
+  },
+  "dot": {
+   "start": [
+    "SOMEBODY'S BEEN WHISTLING AT ME ALL DAY! I PUT ON THE GOOD SHIRT!",
+    "IT WHISTLED WHEN I GOT OUT OF MY CHAIR! I'VE STILL GOT IT!"
+   ],
+   "part": [
+    "HA! IT CAN'T HELP ITSELF!"
+   ],
+   "burst": [
+    "THERE'S ANOTHER ONE! IT'S THE SHIRT! IT'S GOT TO BE THE SHIRT!"
+   ],
+   "good": [
+    "IT STOPPED! ...WHAT'S WRONG WITH THE SHIRT?"
+   ],
+   "okay": [
+    "IT'S PLAYING HARD TO GET NOW!"
+   ],
+   "bad": [
+    "STILL AT IT! FINE! LET IT LOOK!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "It sounds exactly like my train. I've had my coat on since lunch.",
+    "I keep hearing the 4:15. I've got my suitcase and everything."
+   ],
+   "part": [
+    "Mind the gap! Sorry. But do."
+   ],
+   "burst": [
+    "That'll be the EXPRESS!"
+   ],
+   "good": [
+    "It's gone quiet. I believe I've missed it."
+   ],
+   "okay": [
+    "Ah. That's only the slow train."
+   ],
+   "bad": [
+    "All aboard, then! I'll fetch the fern!"
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "boss i plugged one with gum. it blew the biggest bubble. i took a picture",
+    "careful with that one, theres gum in it. its kinda breathing"
+   ],
+   "part": [
+    "yeah thats what it did to the gum"
+   ],
+   "burst": [
+    "NEW ONE. ok. hang on. im chewing"
+   ],
+   "good": [
+    "so just tape huh. i chewed the whole pack"
+   ],
+   "okay": [
+    "its holding. lemme put one gum on it for luck"
+   ],
+   "bad": [
+    "were out of tape?? ok everybody chew"
+   ]
+  },
+  "feather": {
+   "start": [
+    "i can hear lonnie in the vents. hes singing to the toaster",
+    "dont tell him. but every room gets the toaster song"
+   ],
+   "part": [
+    "still hear him. second verse"
+   ],
+   "burst": [
+    "now hes in the bathroom too. hes doing harmony"
+   ],
+   "good": [
+    "cant hear him. its weird. open one back up"
+   ],
+   "okay": [
+    "just a little lonnie now. thats the right amount"
+   ],
+   "bad": [
+    "oh good. encore"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "Everybody by that vent's been DANCING all week! My feet are freezing, but LOOK!",
+    "The leak makes the big fern dance! I don't want to stop him! But my toes!"
+   ],
+   "part": [
+    "It's still going! So's the fern!"
+   ],
+   "burst": [
+    "There's a new one! Now the IVY'S dancing!"
+   ],
+   "good": [
+    "My toes are WARM! Okay, everybody take a bow!"
+   ],
+   "okay": [
+    "It's just a little wiggle now! That's a slow dance!"
+   ],
+   "bad": [
+    "Okay! It's a party! I'll dance in two pairs of socks!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I've been using it to dry my hair.",
+    "Truthfully, that hole's better than any hair dryer I've ever owned."
+   ],
+   "part": [
+    "Truthfully, that's the cool setting."
+   ],
+   "burst": [
+    "If I'm being honest, that's the one for curls!"
+   ],
+   "good": [
+    "Truthfully, great work. If I'm being honest, I'm half dry."
+   ],
+   "okay": [
+    "If I'm being honest, there's just enough left for the front."
+   ],
+   "bad": [
+    "Truthfully, I'm booked until four."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "It blows all the dust right OUT of there! I've been standing here with a bag!",
+    "It's been doing its own dusting! I'm so proud of it!"
+   ],
+   "part": [
+    "There's still some coming! Keep it coming! I've got the bag!"
+   ],
+   "burst": [
+    "A NEW one! I need another bag!"
+   ],
+   "good": [
+    "It's sealed! The rest of the dust's INSIDE! Can I go in?"
+   ],
+   "okay": [
+    "There's a little puff left! I'll stand by it!"
+   ],
+   "bad": [
+    "Out of tape! I've got four bags full! FOUR!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Bear thinks somebody's whistling for him! He's been to every door, baby!",
+    "It whistles, and Bear goes running, and there's NOBODY THERE! He's so good!"
+   ],
+   "part": [
+    "There he goes again! Bear, it's not for you!"
+   ],
+   "burst": [
+    "Now there's TWO! He doesn't know which way to go!"
+   ],
+   "good": [
+    "It stopped! Come here, Bear! It was me! It was me all along!"
+   ],
+   "okay": [
+    "Just a little whistle! He only gets halfway up now!"
+   ],
+   "bad": [
+    "Go on, Bear! Go see who it is! He LOVES it, baby!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My nephews found out they can yell in one vent and come out in the bathroom.",
+    "Shh! Somebody next door's learning the flute. I left them a nice note."
+   ],
+   "part": [
+    "Hear that? 'I am the ghost of the towels.' He's been at it since nine.",
+    "Oh, that was a tricky bit! Good for them!"
+   ],
+   "burst": [
+    "Now they can reach the KITCHEN!",
+    "They've got a friend over! It's a duet!"
+   ],
+   "good": [
+    "It's quiet. Oh no. Where ARE they?",
+    "It stopped. ...Was it my note?"
+   ],
+   "okay": [
+    "I can only hear the little one now. He just does 'boo.'",
+    "They're practicing softly now! They got my note!"
+   ],
+   "bad": [
+    "'Attention, shoppers.' Great. They found the one by my bed.",
+    "They're not getting any better. I'll write another note."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The roll's empty and the duct's still whistling.",
+    "Ran out of tape before it ran out of holes."
+   ],
+   "D": [
+    "Taped, mostly. It still sounds a bit like a kettle."
+   ],
+   "C": [
+    "It's holding. Nobody's allowed to bump it.",
+    "It's holding. There's more tape than duct now.",
+    "It's holding, but it blew for a good while first."
+   ],
+   "B": [
+    "All sealed. The far bedroom's finally warm.",
+    "All sealed. It took some strips on top of strips.",
+    "All sealed. A lot of warm air got away first."
+   ],
+   "A": [
+    "Sealed up, and air in every room."
+   ],
+   "S": [
+    "Not a whistle, and most of the roll's still there.",
+    "One strip each, and not a whistle."
+   ]
+  },
+  "only": {
+   "Ran out of tape before it ran out of holes.": "out",
+   "It's holding. There's more tape than duct now.": "extra",
+   "It's holding, but it blew for a good while first.": "slow",
+   "All sealed. It took some strips on top of strips.": "extra",
+   "All sealed. A lot of warm air got away first.": "slow",
+   "One strip each, and not a whistle.": "clean"
+  }
+ },
+ "suds": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "sorry sorry i used dish soap. also fuse is in there. look for a tail",
+    "can you see a cat. hes orange. i can only see foam"
+   ],
+   "burp": [
+    "it got TALLER. fuse!! hold your breath!!"
+   ],
+   "spill": [
+    "is that him. is that him. no its soap"
+   ],
+   "good": [
+    "fuse was on the counter. the whole time. watching me yell"
+   ],
+   "okay": [
+    "ok i found him. hes fluffier. hes not speaking to me"
+   ],
+   "bad": [
+    "one of those bubbles just meowed"
+   ]
+  },
+  "dot": {
+   "start": [
+    "I'VE GOT A BEARD NOW! LOOK AT THIS! LOOK AT MY BEARD!",
+    "HOLD ON, I'M NOT READY! I'M DOING EYEBROWS!"
+   ],
+   "burp": [
+    "MORE BEARD!"
+   ],
+   "spill": [
+    "LOOK AT THAT ONE! GIVE HIM A HAT!"
+   ],
+   "good": [
+    "IT'S GONE?! I WASN'T DONE BEING HANDSOME!"
+   ],
+   "okay": [
+    "LEAVE ME ENOUGH FOR THE EYEBROWS!"
+   ],
+   "bad": [
+    "NOW YOU'VE GOT ONE! YOU LOOK LIKE A SEA CAPTAIN!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "It's snowed! In the kitchen! I've gone and found my sled!",
+    "I haven't seen snow like this since I was a boy! Mind, that was colder, and less lemony."
+   ],
+   "burp": [
+    "Here comes another flurry!"
+   ],
+   "spill": [
+    "Oh, it's drifting! It's drifting!"
+   ],
+   "good": [
+    "The thaw's come. I only got the one run in."
+   ],
+   "okay": [
+    "There's a bit left in the corner. I've made it into a small man."
+   ],
+   "bad": [
+    "We're snowed in, I'm afraid. Do you play cards?"
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "i was squeezing the bottle and a really good song came on",
+    "it says one squirt. it doesnt say how LONG a squirt is boss"
+   ],
+   "burp": [
+    "thats the second verse coming out"
+   ],
+   "spill": [
+    "whoa. ok. that was the guitar solo"
+   ],
+   "good": [
+    "so one squirt. not one song. ok"
+   ],
+   "okay": [
+    "next time ill pick a shorter song"
+   ],
+   "bad": [
+    "it was a really long song boss"
+   ]
+  },
+  "feather": {
+   "start": [
+    "i said dont. he said watch this",
+    "lonnie said watch this. so i got a chair"
+   ],
+   "burp": [
+    "there it is. watch this"
+   ],
+   "spill": [
+    "i saw that coming. i moved my shoes"
+   ],
+   "good": [
+    "all gone. he wants to do it again. i want to watch"
+   ],
+   "okay": [
+    "ok good enough. hes doing the rest with a spoon"
+   ],
+   "bad": [
+    "he can sleep in it"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "The ferns have little HATS on! Look! LOOK!",
+    "It's on the counter! It's on the cactus! The cactus looks like a CUPCAKE!"
+   ],
+   "burp": [
+    "More hats! Everybody's getting a hat!"
+   ],
+   "spill": [
+    "That's okay! That can have a hat, too!"
+   ],
+   "good": [
+    "Hats off, everybody! Oh, you're all so shiny!"
+   ],
+   "okay": [
+    "It's mostly gone! I'm letting the cactus keep his!"
+   ],
+   "bad": [
+    "There's enough here for the orchid to have a whole outfit!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, people pay twenty dollars to dance in this.",
+    "Truthfully, all this kitchen needs is music and somebody to check coats."
+   ],
+   "burp": [
+    "Truthfully, here it comes! If I'm being honest, hands UP!"
+   ],
+   "spill": [
+    "If I'm being honest, that always happens by the speakers."
+   ],
+   "good": [
+    "Truthfully, I hate when they turn the lights on."
+   ],
+   "okay": [
+    "If I'm being honest, one more song."
+   ],
+   "bad": [
+    "Truthfully, I'm never going home."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "The WHOLE KITCHEN'S soap! It's ALL soap! I did this!",
+    "I used the wrong soap! I've never been so happy in my life!"
+   ],
+   "burp": [
+    "There's MORE! There's MORE of it!"
+   ],
+   "spill": [
+    "It got that, too! That was next on my list!"
+   ],
+   "good": [
+    "Look at that floor! Take your shoes off! FEEL it!"
+   ],
+   "okay": [
+    "There's a little left! Don't touch it! I'm saving it!"
+   ],
+   "bad": [
+    "It's still going! I'm going to go get the curtains!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Everybody's home in ten minutes, and I TOLD them not to touch that soap, baby!",
+    "I said, 'Nobody uses that soap but me!' And then I used it! LOOK at it!"
+   ],
+   "burp": [
+    "Oh no. Oh no! Baby, I hear a car!"
+   ],
+   "spill": [
+    "Kick it under something! Can you kick it under something?"
+   ],
+   "good": [
+    "It's gone! We never saw a thing! Look natural! Hold this plate!"
+   ],
+   "okay": [
+    "Good enough! You stand in front of that part, baby!"
+   ],
+   "bad": [
+    "Okay. Okay! We'll say it was Bear!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "I had ONE thing on my list today. 'Run the dishwasher.' ONE thing.",
+    "My niece says it's the best day of her life. She's four. I can only see her hat."
+   ],
+   "burp": [
+    "Now that's two things.",
+    "Hear that giggling? Follow that! No, wait, it moved!"
+   ],
+   "spill": [
+    "Does that dry? How fast does that dry? Say 'fast.'",
+    "She says do that AGAIN!"
+   ],
+   "good": [
+    "It's done! I'm crossing it OFF! Look at me cross it off!",
+    "She wants it back. ...How much did I put in?"
+   ],
+   "okay": [
+    "That's done! Mostly! I'm crossing off MOST of it!",
+    "She's keeping the last bit in a cup. It's her pet now."
+   ],
+   "bad": [
+    "I'm just going to write 'mop' and call it a new list.",
+    "She wants to have her birthday in there."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The kitchen's still a bubble bath.",
+    "It ran dry, but the floor didn't."
+   ],
+   "D": [
+    "You can see the floor again. Parts of it."
+   ],
+   "C": [
+    "Mopped up. Somebody's hidden the soap.",
+    "The rug got a wash too.",
+    "Mopped up. The walls got some."
+   ],
+   "B": [
+    "Down the drain. The kitchen smells like lemons.",
+    "All gone, in the end. It took some mopping."
+   ],
+   "A": [
+    "All down the drain, and a shiny floor."
+   ],
+   "S": [
+    "Dry floor, and the plates are clean too.",
+    "The rug never got a drop."
+   ]
+  },
+  "only": {
+   "It ran dry, but the floor didn't.": "left",
+   "The rug got a wash too.": "rug",
+   "Mopped up. The walls got some.": "wall",
+   "All gone, in the end. It took some mopping.": "slow",
+   "The rug never got a drop.": "clean"
+  }
+ },
+ "sock": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "thats not my sock. i dont know WHOSE sock that is. ive been scared to ask",
+    "ok so i own five socks and none of them are that"
+   ],
+   "snag": [
+    "its holding on to something. it doesnt want to meet us"
+   ],
+   "long": [
+    "how far back does it GO. does it go to the street"
+   ],
+   "rip": [
+    "it made a noise. it made a NOISE"
+   ],
+   "good": [
+    "ok its out. hi. ...do you think somebodys looking for it"
+   ],
+   "okay": [
+    "its out. if anyone comes looking for it i wasnt home"
+   ],
+   "bad": [
+    "ok it lives there now. ill just say goodnight to it"
+   ]
+  },
+  "dot": {
+   "start": [
+    "THAT'S MY SOCK! I SLEEP IN IT! ALL OF ME!",
+    "IT'S ONE SOCK! IT GOES UP TO MY NECK! SAVES ON PAJAMAS!"
+   ],
+   "snag": [
+    "THAT'S THE KNEE! GO AROUND THE KNEE!"
+   ],
+   "long": [
+    "THAT'S ONLY UP TO THE BELT! KEEP PULLING!"
+   ],
+   "rip": [
+    "WELL, NOW IT'S GOT AN ARMHOLE!"
+   ],
+   "good": [
+    "GIVE IT HERE! I'M GOING TO BED!"
+   ],
+   "okay": [
+    "IT STRETCHED! GOOD! NOW IT'LL COVER MY HEAD!"
+   ],
+   "bad": [
+    "WHAT AM I SUPPOSED TO SLEEP IN, PAJAMAS?!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "It's a gift from my pen pal. We've never met. She'd heard I was tall.",
+    "My pen pal knitted it. I'd told her I was 'rather tall.' She took it to heart."
+   ],
+   "snag": [
+    "Gently! She does ask after it!"
+   ],
+   "long": [
+    "She'd heard I was VERY tall!"
+   ],
+   "rip": [
+    "Oh dear. I'll tell her it was moths. Tall ones."
+   ],
+   "good": [
+    "It's out! I'll wear it Sunday, and stand on something."
+   ],
+   "okay": [
+    "It's come out longer. I'll have to tell her I've grown."
+   ],
+   "bad": [
+    "I'll write and say it was loved to bits."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "its merch boss. i ordered forty socks for the band and they sent ONE",
+    "it was supposed to be forty socks. i think i got one forty foot sock"
+   ],
+   "snag": [
+    "easy boss. thats the whole tour budget"
+   ],
+   "long": [
+    "yeah thats sock nineteen. keep going"
+   ],
+   "rip": [
+    "ok thats fine. now we got two socks"
+   ],
+   "good": [
+    "one sock. basically new. you want it? twelve bucks"
+   ],
+   "okay": [
+    "its kinda stretched. thats vintage. fifteen bucks"
+   ],
+   "bad": [
+    "half off then. cause its half"
+   ]
+  },
+  "feather": {
+   "start": [
+    "its for both of us. i take one end",
+    "me and lonnie share it. he gets the toe"
+   ],
+   "snag": [
+    "thats where he stepped on it"
+   ],
+   "long": [
+    "thats the middle. thats where we meet"
+   ],
+   "rip": [
+    "uh oh. thats his half"
+   ],
+   "good": [
+    "good. movie night"
+   ],
+   "okay": [
+    "it stretched. now he can get to the kitchen"
+   ],
+   "bad": [
+    "fine. we get our own socks. like strangers"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "The beans climb up it! They were doing SO well! I just wanted it clean for them!",
+    "It's the beans' sock! It goes from the pot to the ROOF!"
+   ],
+   "snag": [
+    "That's a knot! I tied those for the little ones!"
+   ],
+   "long": [
+    "I told you! All the way to the roof! They're AMBITIOUS!"
+   ],
+   "rip": [
+    "That's okay! That's a foothold!"
+   ],
+   "good": [
+    "It's out! It's clean! Okay, beans! UP you go!"
+   ],
+   "okay": [
+    "It stretched! Even better! Now it goes PAST the roof!"
+   ],
+   "bad": [
+    "That's okay! They can have the curtains!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I've never seen the end of that sock.",
+    "Truthfully, I've had it four years, and I've never met the toe."
+   ],
+   "snag": [
+    "If I'm being honest, that's about where I give up, too."
+   ],
+   "long": [
+    "Truthfully, I'm nervous. If I'm being honest, what if I don't like the toe?"
+   ],
+   "rip": [
+    "If I'm being honest, was that the toe?!"
+   ],
+   "good": [
+    "Truthfully, THERE'S the toe. If I'm being honest, wow."
+   ],
+   "okay": [
+    "If I'm being honest, the toe and I need a minute."
+   ],
+   "bad": [
+    "Truthfully, I'll always wonder about the toe."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "That's my duster! I put my whole arm in and do the ceiling!",
+    "It does the whole stairs in ONE go! That's the best sock I've ever had!"
+   ],
+   "snag": [
+    "That's the bumpy part! That's what gets the corners!"
+   ],
+   "long": [
+    "It does both sides of the hall at ONCE!"
+   ],
+   "rip": [
+    "That's okay! I needed a place for my thumb!"
+   ],
+   "good": [
+    "It's so CLEAN! I can't wait to get it filthy!"
+   ],
+   "okay": [
+    "It's all stretched out! Now it'll reach the GUTTERS!"
+   ],
+   "bad": [
+    "That's okay! I've got two arms and a rag! Let's GO!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "That's not a sock, baby, that's the TAIL! I'm making a dragon!",
+    "Everybody's out, so I'm sewing a dragon! It's a surprise! That's all the tail I've got!"
+   ],
+   "snag": [
+    "Easy! That's where the spikes go!"
+   ],
+   "long": [
+    "It's a BIG dragon, baby!"
+   ],
+   "rip": [
+    "That's okay! He's been in a fight! Dragons fight!"
+   ],
+   "good": [
+    "He's got a TAIL! Here, you're the head! Let me hear you ROAR!"
+   ],
+   "okay": [
+    "It came out all stretchy! That's okay! LONGER DRAGON!"
+   ],
+   "bad": [
+    "That's all right! Now it's a bear! Bears have little tails!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "I won it at the fair. I could've had the goldfish.",
+    "I knit that. I never learned how to finish one, so I've just been going."
+   ],
+   "snag": [
+    "The guy did say it 'goes on a bit.' He was standing in front of the goldfish.",
+    "That's where the phone rang. It's a little tight there."
+   ],
+   "long": [
+    "And I walked right past that goldfish. He LOOKED at me.",
+    "Oh, I remember this part! I was at the dentist!"
+   ],
+   "rip": [
+    "You know who wouldn't have done that?",
+    "That's okay! That's LESS sock! I've been trying to get less sock!"
+   ],
+   "good": [
+    "It's out! I'm going back for the goldfish!",
+    "It's out! Do YOU know how you stop one of these?"
+   ],
+   "okay": [
+    "It's out. A goldfish would've come when I called it.",
+    "It's out, and it's LONGER! How is it LONGER?!"
+   ],
+   "bad": [
+    "I could've had a goldfish.",
+    "It's over? It's really over? What do I do with my hands?"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "Still jammed. The laundry's going next door tonight.",
+    "The pump kept half of it."
+   ],
+   "D": [
+    "It drains, and it coughs up a thread now and then."
+   ],
+   "C": [
+    "It drains again. Give it an hour.",
+    "It's out. It's mostly holes."
+   ],
+   "B": [
+    "Out, and it goes twice around the clothesline.",
+    "Out, with a few loose stitches.",
+    "Out, one slow inch at a time."
+   ],
+   "A": [
+    "One sock. It takes two people to fold it."
+   ],
+   "S": [
+    "It came out whole, and it won't fit in the drawer.",
+    "Not one stitch lost."
+   ]
+  },
+  "only": {
+   "The pump kept half of it.": "torn",
+   "It's out. It's mostly holes.": "rips",
+   "Out, with a few loose stitches.": "rips",
+   "Out, one slow inch at a time.": "slow",
+   "Not one stitch lost.": "clean"
+  }
+ },
+ "disposal": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "thats dots spoon. its his ONLY spoon. i borrowed it",
+    "i borrowed a spoon from dot and the sink ate it. he just texted 'SPOON?'"
+   ],
+   "off": [
+    "ok good idea. also be quiet. he can hear us"
+   ],
+   "loose": [
+    "its moving!! hurry he has cereal at 9"
+   ],
+   "hit": [
+    "SHHH. he knows what his spoon sounds like"
+   ],
+   "good": [
+    "ok wipe it off. it was never down there. hi dot!!"
+   ],
+   "okay": [
+    "its got a scratch. ill say it was like that"
+   ],
+   "bad": [
+    "ok. i live in the woods now"
+   ],
+   "more": [
+    "ok whose is THAT one"
+   ]
+  },
+  "dot": {
+   "start": [
+    "THAT'S MY SPOON DOWN THERE! I'VE HAD HER FORTY YEARS!",
+    "THAT'S MY GOOD SPOON! I'VE BEEN EATING CEREAL WITH A SHOEHORN!"
+   ],
+   "off": [
+    "GOOD! DON'T LET IT CHEW ON HER!"
+   ],
+   "loose": [
+    "EASY! EASY! SHE'S NOT A YOUNG SPOON!"
+   ],
+   "hit": [
+    "HEY! THAT'S FORTY YEARS OF CHILI YOU'RE BANGING AROUND!"
+   ],
+   "good": [
+    "THERE SHE IS! GET THE CEREAL! PULL UP A CHAIR!"
+   ],
+   "okay": [
+    "SHE'S GOT A FEW DENTS NOW. WE MATCH."
+   ],
+   "bad": [
+    "WELL. BACK TO THE SHOEHORN."
+   ],
+   "more": [
+    "THERE'S TWO? I COULD'VE HAD SOMEBODY OVER!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "It growled at me, so I growled back. We haven't spoken since.",
+    "We've had words, the sink and I. Mostly 'grrr.'"
+   ],
+   "off": [
+    "Oh, for YOU it's quiet!"
+   ],
+   "loose": [
+    "Careful! It's only pretending to be asleep!"
+   ],
+   "hit": [
+    "Did you hear that? Such language!"
+   ],
+   "good": [
+    "It's purring! Do tell it I'm sorry."
+   ],
+   "okay": [
+    "It's muttering, but it's civil."
+   ],
+   "bad": [
+    "Still not speaking. I'll wash up in the bath."
+   ],
+   "more": [
+    "ANOTHER one? Well, no wonder it was cross!"
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "its a magic trick boss. i made feathers spoon disappear. i just dont know the second half",
+    "i was showing feather a trick. the first part went great"
+   ],
+   "off": [
+    "right. yes. the assistant turns off the sink"
+   ],
+   "loose": [
+    "ok nobody tell feather how its done"
+   ],
+   "hit": [
+    "thats what a trick sounds like up close"
+   ],
+   "good": [
+    "TADA. feather. FEATHER. come look"
+   ],
+   "okay": [
+    "tada. its bent. thats a whole different trick. thats two"
+   ],
+   "bad": [
+    "so its just gone. thats still half a trick"
+   ],
+   "more": [
+    "...i didnt even DO that one. whoa"
+   ]
+  },
+  "feather": {
+   "start": [
+    "lonnie did a magic trick. that was my good spoon",
+    "he said pick a spoon any spoon. so i did"
+   ],
+   "off": [
+    "good. he was gonna saw it in half"
+   ],
+   "loose": [
+    "hes behind the door in a cape"
+   ],
+   "hit": [
+    "he gasped"
+   ],
+   "good": [
+    "fine. ta da"
+   ],
+   "okay": [
+    "its bent. hes calling it part two"
+   ],
+   "bad": [
+    "where is it lonnie. he doesnt know"
+   ],
+   "more": [
+    "he doesnt know how he did that one"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "That's my PLANTING spoon! It's done every seedling in this house!",
+    "I was rinsing it off, and it went! There's a whole tray of sprouts waiting on that spoon!"
+   ],
+   "off": [
+    "Good! Okay! Nice and gentle, like you're moving a sprout!"
+   ],
+   "loose": [
+    "It's moving! It's coming up! I LOVE when things come up!"
+   ],
+   "hit": [
+    "That's okay! It's hit rocks before!"
+   ],
+   "good": [
+    "My SPOON! Okay, everybody line up! Smallest first!"
+   ],
+   "okay": [
+    "It's a little bent! It'll scoop BETTER!"
+   ],
+   "bad": [
+    "That's okay! I've got thumbs! Two of them! GREEN ones!"
+   ],
+   "more": [
+    "Another one?! I blamed Nibbler for that one!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, that's my coffee spoon. Truthfully, I've been stirring it with a comb.",
+    "Truthfully, I haven't had my coffee. If I'm being honest, be careful with me."
+   ],
+   "off": [
+    "Truthfully, I was about to do that. If I'm being honest, I wasn't."
+   ],
+   "loose": [
+    "If I'm being honest, I can almost taste it."
+   ],
+   "hit": [
+    "Truthfully, that's what my head sounds like."
+   ],
+   "good": [
+    "Truthfully, don't even wash it. If I'm being honest, wash it."
+   ],
+   "okay": [
+    "If I'm being honest, I love it even more scratched."
+   ],
+   "bad": [
+    "Truthfully, it's me and the comb now."
+   ],
+   "more": [
+    "If I'm being honest, that's the sugar spoon. Truthfully, I'd stopped hoping."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "I was cleaning the spoon, and then I was cleaning the drain, and they MET!",
+    "I polished it so shiny, it shot right out of my hand!"
+   ],
+   "off": [
+    "Good thinking! Now we can really get IN there!"
+   ],
+   "loose": [
+    "What's it look like down there? Is it greasy? Tell me it's greasy!"
+   ],
+   "hit": [
+    "That's the side! I'll scrub the sides next!"
+   ],
+   "good": [
+    "I can see my face in it! Both sides! Look!"
+   ],
+   "okay": [
+    "It's got a scratch! I know JUST the polish!"
+   ],
+   "bad": [
+    "Then I'll clean it where it is! I've got a really long brush!"
+   ],
+   "more": [
+    "There's MORE stuff in there? This is the best sink!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "I was doing the dishes and dancing, baby, and I got to the big finish!",
+    "I threw my hands up, and the spoon was IN one of them!"
+   ],
+   "off": [
+    "Okay, sink's off! Music's still on! Don't mind me!"
+   ],
+   "loose": [
+    "That's it! Rock it, baby! Side to side!"
+   ],
+   "hit": [
+    "Ooh! Right on the beat!"
+   ],
+   "good": [
+    "You got it! Now spin! Come on, SPIN!"
+   ],
+   "okay": [
+    "It's bent! That spoon's got MOVES now!"
+   ],
+   "bad": [
+    "Leave it, baby! I've got a ladle, and this next one's GOOD!"
+   ],
+   "more": [
+    "Another one?! That must be from LAST week's song!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My aunt gave me that set, she's coming to dinner, and she COUNTS.",
+    "My brother says I dropped it down there. I did. Don't tell him I did."
+   ],
+   "off": [
+    "Good. Quiet. She might be early.",
+    "Good. If he walks in, you dropped it."
+   ],
+   "loose": [
+    "I've got eleven on the table. Come on, twelve.",
+    "It's coming! Look innocent!"
+   ],
+   "hit": [
+    "Careful! She can hear a scratch from the CAR!",
+    "He's going to hear that! ...IT'S NOTHING! WE'RE FINE IN HERE!"
+   ],
+   "good": [
+    "Twelve! Put it out! Put it where she can SEE it!",
+    "Got it! Back in the drawer! We were never here!"
+   ],
+   "okay": [
+    "Twelve! That one's mine. I'll keep my hand over it.",
+    "It's bent. Okay. That's always been HIS spoon."
+   ],
+   "bad": [
+    "We're having pizza. Nobody needs a spoon for pizza.",
+    "Fine. I'll tell him. ...I'll tell him it was you."
+   ],
+   "more": [
+    "THIRTEEN?! She only gave me twelve! Whose IS that?!",
+    "That one was HIM! HA! Get that one! Get that one FIRST!"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "It's still down there. Leave the switch off.",
+    "Everybody's stirring with forks tonight."
+   ],
+   "D": [
+    "It turns. It sounds like it's chewing gravel."
+   ],
+   "C": [
+    "It turns. Nobody's in a hurry to try it twice.",
+    "It's out, and it rang like a bell all the way up."
+   ],
+   "B": [
+    "Out, rinsed, and back in the drawer.",
+    "Out. A bump here and there.",
+    "Out, nice and slow. Very slow."
+   ],
+   "A": [
+    "Drawer's full, sink's draining."
+   ],
+   "S": [
+    "Off first, and up it came.",
+    "Never touched the sides."
+   ]
+  },
+  "only": {
+   "It's out, and it rang like a bell all the way up.": "hits",
+   "Out. A bump here and there.": "hits",
+   "Out, nice and slow. Very slow.": "slow",
+   "Never touched the sides.": "clean"
+  }
+ },
+ "roaches": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "one of them waved at me. i waved back. now its a whole thing",
+    "theres a big one. hes there every night. we nod"
+   ],
+   "lots": [
+    "oh hes got KIDS"
+   ],
+   "miss": [
+    "he saw that. he looked right at me"
+   ],
+   "dark": [
+    "hes back. i can feel him nodding"
+   ],
+   "good": [
+    "bye!! bye big guy!! its a really nice yard!!"
+   ],
+   "okay": [
+    "he stayed. he just nodded at me"
+   ],
+   "bad": [
+    "ok hes staying. i should probably get his name"
+   ]
+  },
+  "dot": {
+   "start": [
+    "THEY'VE GOT THE PANTRY! WE'VE STILL GOT THE HALL!",
+    "GET DOWN! WE LOST THE PANTRY LAST NIGHT, BUT I'M TAKING IT BACK!"
+   ],
+   "lots": [
+    "THEY'VE CALLED IN HELP!"
+   ],
+   "miss": [
+    "HE DUCKED! THAT'S THEIR BEST MAN!"
+   ],
+   "dark": [
+    "HOLD! ...HOLD! ...I CAN HEAR THEM PLANNING!"
+   ],
+   "good": [
+    "PANTRY'S OURS! I'M IN IT RIGHT NOW! I'M HAVING A CRACKER!"
+   ],
+   "okay": [
+    "WE GOT THE TOP SHELF BACK! THAT'S THE COOKIES!"
+   ],
+   "bad": [
+    "THEY SENT TERMS. I KEEP THE SINK."
+   ]
+  },
+  "gerald": {
+   "start": [
+    "One came by, and I said, 'Bring your friends!' It's only a figure of speech!",
+    "I left one a crumb. It seemed polite. He's told people."
+   ],
+   "lots": [
+    "Good heavens, he DID bring his friends!"
+   ],
+   "miss": [
+    "Sorry! So sorry! Do excuse us!"
+   ],
+   "dark": [
+    "They've gone quiet. I believe it's my turn to say something."
+   ],
+   "good": [
+    "Lovely having you! Mind the step! Don't write!"
+   ],
+   "okay": [
+    "One or two are staying for breakfast, I gather."
+   ],
+   "bad": [
+    "Well. I'll lay a few more places."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "i played one song in the dark and when the light came on it was PACKED",
+    "best crowd we ever had boss. nobody left till the lights came on"
+   ],
+   "lots": [
+    "SOLD OUT"
+   ],
+   "miss": [
+    "whoa whoa. let him dance"
+   ],
+   "dark": [
+    "house lights down. here they come"
+   ],
+   "good": [
+    "goodnight everybody!! drive safe!!"
+   ],
+   "okay": [
+    "some of em want an encore"
+   ],
+   "bad": [
+    "theyre still here. ok. this ones called hash browns"
+   ]
+  },
+  "feather": {
+   "start": [
+    "i just dont turn that light on. problem solved",
+    "if its dark i dont know about it. dont tell me"
+   ],
+   "lots": [
+    "now i know about it"
+   ],
+   "miss": [
+    "he was fast. good for him"
+   ],
+   "dark": [
+    "good. thats better"
+   ],
+   "good": [
+    "ok. i can have a lamp now"
+   ],
+   "okay": [
+    "less. ill still walk loud"
+   ],
+   "bad": [
+    "dark it is"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My nephew's doing a report on them. He says he needs at least six.",
+    "I screamed so loud, the neighbors came over. Then THEY screamed."
+   ],
+   "lots": [
+    "That's eleven! He says that's extra credit!",
+    "AAAH! Sorry! Keep going! AAAH!"
+   ],
+   "miss": [
+    "He says that one's a sprinter. He wrote it down.",
+    "Where'd he go?! Is he coming THIS way?!"
+   ],
+   "dark": [
+    "He says hold still. He says this is the good part.",
+    "Why would you turn it OFF?!"
+   ],
+   "good": [
+    "They're all outside! So's he! He took his notebook!",
+    "They're gone? ALL of them? Okay. Help me off this counter."
+   ],
+   "okay": [
+    "There's two left. He says they're 'shy.' He's got a page on it.",
+    "I'm good up here on the counter. Go ahead. I've got snacks."
+   ],
+   "bad": [
+    "He says that's fine. He's not on the last page yet.",
+    "Hand me a pillow. I live on the counter now."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The light's on and nobody's caught.",
+    "They went back to what they were doing."
+   ],
+   "D": [
+    "A few went out. A few came back in."
+   ],
+   "C": [
+    "Quieter. Nobody's going barefoot yet.",
+    "Some of them are outside now. Some."
+   ],
+   "B": [
+    "All outside. Nobody's ever drinking out of that cup again.",
+    "Out in the grass. It took a few cups.",
+    "Out in the grass, after a few tries at the light."
+   ],
+   "A": [
+    "All out in the grass, and you can leave the light on."
+   ],
+   "S": [
+    "They're outside. They have a whole yard.",
+    "Not one cup wasted."
+   ]
+  },
+  "only": {
+   "Some of them are outside now. Some.": "left",
+   "Out in the grass. It took a few cups.": "miss",
+   "Out in the grass, after a few tries at the light.": "nights",
+   "Not one cup wasted.": "clean"
+  }
+ },
+ "mice": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "theres a mouse and he has my hair tie. ive seen him wearing it. like a belt",
+    "im not even mad. i just want the hair tie back. it looks so good on him"
+   ],
+   "out": [
+    "THERE HE GOES. HES WEARING IT"
+   ],
+   "shut": [
+    "wait he needs a way out. people have to see the belt"
+   ],
+   "next": [
+    "ANOTHER one?? whats HE wearing"
+   ],
+   "good": [
+    "byeee. ok keep it. it looks better on you"
+   ],
+   "okay": [
+    "one of thems still in there. my scrunchies gone"
+   ],
+   "bad": [
+    "he did a little spin. he KNOWS"
+   ]
+  },
+  "dot": {
+   "start": [
+    "HE COMES OUT AT NINE, WHEN MY PROGRAM'S ON. WE DON'T TALK. WE JUST WATCH.",
+    "THERE'S A MOUSE WATCHES TV WITH ME. HE'S GOT TO GO. ...IS HE WARM ENOUGH?"
+   ],
+   "out": [
+    "HE'S HEADED FOR THE TV! IT'S NOT NINE YET!"
+   ],
+   "shut": [
+    "LEAVE HIM A DOOR! HE'S NOT A PRISONER! HE'S COMPANY!"
+   ],
+   "next": [
+    "THERE'S TWO?! WHO'S BEEN SITTING ON MY SIDE?"
+   ],
+   "good": [
+    "PROGRAM'S AT NINE! YOU CAN SEE IT FROM THE GRASS!"
+   ],
+   "okay": [
+    "ONE STAYED. HE WANTS TO SEE HOW IT ENDS."
+   ],
+   "bad": [
+    "STILL HERE?! GOOD! I MEAN, BAD! SIT DOWN, IT'S STARTING!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "I've a lodger. He's never paid, but he's ever so quiet.",
+    "He's been here since autumn, and he's never once wiped his feet."
+   ],
+   "out": [
+    "There he goes! He's forgotten his cheese!"
+   ],
+   "shut": [
+    "Oh, we can't lock the poor chap in! He must be able to leave!"
+   ],
+   "next": [
+    "Another one? He never said he was subletting!"
+   ],
+   "good": [
+    "Safe travels! You'll have your deposit back by post!"
+   ],
+   "okay": [
+    "One's asked if he can stay till the end of the month."
+   ],
+   "bad": [
+    "Well, he does know the house better than I do."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "i dropped ONE fry boss. now hes a regular",
+    "he comes in at nine and gets the crumbs. he leaves a button. he TIPS"
+   ],
+   "out": [
+    "sir. SIR. you forgot your button"
+   ],
+   "shut": [
+    "no no leave him a door. thats fire code"
+   ],
+   "next": [
+    "theres a LINE?? ok. one at a time"
+   ],
+   "good": [
+    "were closed!! thank you!! tell your friends. no. dont"
+   ],
+   "okay": [
+    "last call. theres a few still eating"
+   ],
+   "bad": [
+    "fine. were open late then"
+   ]
+  },
+  "feather": {
+   "start": [
+    "he chews lonnies drumsticks. i dont hate him",
+    "i was gonna keep him. hes on his second drumstick"
+   ],
+   "out": [
+    "run"
+   ],
+   "shut": [
+    "no. leave him a door. hes on my side"
+   ],
+   "next": [
+    "lonnies got more enemies"
+   ],
+   "good": [
+    "bye. you did good work"
+   ],
+   "okay": [
+    "one stayed. good. theres one drumstick left"
+   ],
+   "bad": [
+    "crunch crunch. hear that. beautiful"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My niece named him Mister Cheese. He's got a chair at the table. It's a thimble.",
+    "I exercise at six, and he comes out and WATCHES. I can't do a sit-up like that."
+   ],
+   "out": [
+    "He's headed for her room! He knows the way! He's got a BED in there!",
+    "Where's HE going? I'm only on number two!"
+   ],
+   "shut": [
+    "Leave him a door! I'd never hear the end of it!",
+    "Don't shut him in! He'll have nothing to do but watch!"
+   ],
+   "next": [
+    "There's ANOTHER one? Don't tell her. I'm out of thimbles.",
+    "There's TWO of them? So they've been TALKING about it!"
+   ],
+   "good": [
+    "Everybody wave! ...Yes, he can keep the thimble.",
+    "He's gone! Nobody's watching! ...I still don't want to."
+   ],
+   "okay": [
+    "There's one left. She's already named it.",
+    "One's still watching. He brought a snack."
+   ],
+   "bad": [
+    "He's back in the chair.",
+    "Fine. You can stay. But you're COUNTING."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The cheese is gone. So is he.",
+    "He knows every door in the place."
+   ],
+   "D": [
+    "One's in the grass. The rest are in the hall."
+   ],
+   "C": [
+    "They got moved out. So did most of the crackers.",
+    "Quieter in there. Not empty.",
+    "Some are outside. Somebody's still in the pantry."
+   ],
+   "B": [
+    "All out in the grass, and the box can go in the recycling.",
+    "All out. One of them saw the whole house first.",
+    "All of them, after a good long think."
+   ],
+   "A": [
+    "Out in the grass, with a bit of cheese to go."
+   ],
+   "S": [
+    "Every one of them walked right into the box.",
+    "They never saw another way out."
+   ]
+  },
+  "only": {
+   "Quieter in there. Not empty.": "left",
+   "Some are outside. Somebody's still in the pantry.": "left",
+   "All out. One of them saw the whole house first.": "outs",
+   "All of them, after a good long think.": "slow",
+   "They never saw another way out.": "clean"
+  }
+ },
+ "wasps": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "ive been going out the window. a lady saw me and i said 'im allowed'",
+    "theyre over the door so i go out the window now. im getting really good at it"
+   ],
+   "spot": [
+    "theyre looking. be a box. BE A BOX"
+   ],
+   "there": [
+    "ok lift it. gently. youre a box with arms now"
+   ],
+   "good": [
+    "i used the DOOR. i went in and out like four times"
+   ],
+   "okay": [
+    "theyre in the tree!! ill still run past it though"
+   ],
+   "bad": [
+    "its ok. me and the window have a system"
+   ]
+  },
+  "dot": {
+   "start": [
+    "THEY WON'T LET ME OUT THE DOOR TILL I BRING JAM! I'M NOT JOKING! LOOK AT THEM!",
+    "I'VE BEEN PAYING THEM IN JAM! I'M DOWN TO THE MARMALADE!"
+   ],
+   "spot": [
+    "THEY SEE YOU! HAVE YOU GOT ANY JAM ON YOU?"
+   ],
+   "there": [
+    "THAT'S IT! LIFT! DON'T LOOK THEM IN THE EYE!"
+   ],
+   "good": [
+    "THE JAM'S ALL MINE! COME IN! WE'RE HAVING TOAST!"
+   ],
+   "okay": [
+    "THEY'RE GONE! I'LL LEAVE A JAR OUT, SO THERE'S NO HARD FEELINGS!"
+   ],
+   "bad": [
+    "WELL, THAT'S IT. GET ME THE MARMALADE."
+   ]
+  },
+  "gerald": {
+   "start": [
+    "I went up dressed as a shrub. They weren't fooled. I'd got the shoes wrong.",
+    "I've been up there as a shrub. A BOX! Why didn't I think of a box?"
+   ],
+   "spot": [
+    "They've spotted you! Rustle! No, that's shrubs! DON'T rustle!"
+   ],
+   "there": [
+    "You're there! Oh, it's a marvelous box!"
+   ],
+   "good": [
+    "Not one of them suspected! I'll put the shrub away."
+   ],
+   "okay": [
+    "They're in the tree! I nearly went as that tree!"
+   ],
+   "bad": [
+    "They know about boxes now. Have you got a lampshade?"
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "ok the code word is accordion. if i yell accordion you run",
+    "im lookout boss. if i yell accordion, run. if i yell anything else im just excited"
+   ],
+   "spot": [
+    "ACCORDION. no wait thats a leaf. no ACCORDION"
+   ],
+   "there": [
+    "youre there. nobody say accordion. i didnt mean it that time"
+   ],
+   "good": [
+    "YOU DID IT!! ACCORDION!! no. wait. GOOD accordion"
+   ],
+   "okay": [
+    "they moved. sorry i yelled so much. a lot of it was leaves"
+   ],
+   "bad": [
+    "good running boss. nobody ever listens to me like that"
+   ]
+  },
+  "feather": {
+   "start": [
+    "nobodys knocked in a week. its so nice",
+    "i like them. they hate visitors too"
+   ],
+   "spot": [
+    "they see you. good wasps"
+   ],
+   "there": [
+    "ok. be nice to them"
+   ],
+   "good": [
+    "great. now people can come over"
+   ],
+   "okay": [
+    "theyre in the tree. ill wave"
+   ],
+   "bad": [
+    "good. lonnies cousins were coming"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "They've been visiting my porch flowers! They're so polite! They just don't like ME!",
+    "I can't get to the porch pots! They're guarding the petunias!"
+   ],
+   "spot": [
+    "Hold still! You're a planter! You're a nice empty planter!"
+   ],
+   "there": [
+    "You're there! Lift it like it's a seedling!"
+   ],
+   "good": [
+    "They got the good tree! It's got FLOWERS! I picked it out!"
+   ],
+   "okay": [
+    "They moved! One came back to check on the petunias!"
+   ],
+   "bad": [
+    "That's okay! I'll water from here! I've got a good arm!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I said they could stay till Friday. Truthfully, that was a month ago.",
+    "Truthfully, I knock before I go out."
+   ],
+   "spot": [
+    "Truthfully, they saw that. If I'm being honest, so did I."
+   ],
+   "there": [
+    "If I'm being honest, that's the best box I've ever seen anybody be."
+   ],
+   "good": [
+    "Truthfully, I used my own door! If I'm being honest, twice!"
+   ],
+   "okay": [
+    "If I'm being honest, I told them it was your idea."
+   ],
+   "bad": [
+    "Truthfully, I'll give them till NEXT Friday."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "There's a whole porch full of leaves out there, and it's all for ME!",
+    "I've got the broom! I've got the bucket! Get them down, and I'm out that door!"
+   ],
+   "spot": [
+    "Don't move! Hey, that's a really clean box!"
+   ],
+   "there": [
+    "You're there! There's a cobweb by your hand! Get that, too!"
+   ],
+   "good": [
+    "I've got the porch! I'VE GOT THE PORCH! Watch your feet!"
+   ],
+   "okay": [
+    "They're in the tree! I wonder if anybody's ever dusted a tree!"
+   ],
+   "bad": [
+    "That's okay! I'll do the BACK steps! Twice!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Baby, I ordered a pizza, and the man won't come up the steps!",
+    "He's been at the end of the walk ten minutes! He opened the box so I could SEE it!"
+   ],
+   "spot": [
+    "Don't move, baby! Pizza man, don't YOU move! Nobody MOVE!"
+   ],
+   "there": [
+    "You're there! Easy! I can SMELL it from here!"
+   ],
+   "good": [
+    "Come on up, honey! It's safe! Baby, get a plate!"
+   ],
+   "okay": [
+    "They're in the tree! He THREW it, and I CAUGHT it!"
+   ],
+   "bad": [
+    "Okay! He's going to slide it! Back up, baby! Back UP!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "The movers wouldn't go past that nest. My couch has been out in the yard all week.",
+    "I told my whole family they're 'just bees.' We're having a picnic there at two."
+   ],
+   "spot": [
+    "They see you! I can see them seeing you! I'm on the couch!",
+    "It's FINE, everybody! They're just... waving! Bees do that!"
+   ],
+   "there": [
+    "You're there! I'm standing up! I'm standing up off the couch!",
+    "That's it! Now take the 'bees' to the tree!"
+   ],
+   "good": [
+    "The couch can come IN! ...Are you any good with a couch?",
+    "They're gone! Who wants potato salad?"
+   ],
+   "okay": [
+    "Which tree did you put them in? ...The one by my couch?",
+    "They moved! They're watching! Everybody eat FAST!"
+   ],
+   "bad": [
+    "That's all right. I've got a lamp out here now.",
+    "New plan! We're having the picnic in the CAR!"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The nest stays. Everybody's using the back door."
+   ],
+   "D": [
+    "The nest moved. So did everybody else. Fast."
+   ],
+   "C": [
+    "Moved. Nobody's walking under that tree for a while.",
+    "Moved. They'll know that box anywhere.",
+    "Moved, at the speed of a box."
+   ],
+   "B": [
+    "Up a tree, and people can knock again.",
+    "Up a tree, after a lot of standing very still.",
+    "Up a tree. The box took its time."
+   ],
+   "A": [
+    "New tree, same nest, and the front door opens."
+   ],
+   "S": [
+    "The front door's wide open, and nobody's running.",
+    "As far as they know, a box did it."
+   ]
+  },
+  "only": {
+   "Moved. They'll know that box anywhere.": "spots",
+   "Up a tree, after a lot of standing very still.": "spots",
+   "Moved, at the speed of a box.": "slow",
+   "Up a tree. The box took its time.": "slow",
+   "As far as they know, a box did it.": "clean"
+  }
+ },
+ "garage": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "sorry can you not look at me while i drive. i get weird",
+    "im gonna be so slow im so sorry. can you hold it for like an hour"
+   ],
+   "go": [
+    "ok im going. is this going. am i going"
+   ],
+   "wait": [
+    "one sec. i need a song. i cant drive with no song"
+   ],
+   "bonk": [
+    "SORRY. sorry. was that me or the door"
+   ],
+   "good": [
+    "i did it!! ok. now i have to come BACK"
+   ],
+   "okay": [
+    "im out!! ok. i think wherever i was going is closed now"
+   ],
+   "bad": [
+    "its ok. i didnt really want to go anywhere"
+   ]
+  },
+  "dot": {
+   "start": [
+    "I'VE GOT A DATE! SHUT UP! HOLD THE DOOR!",
+    "DO I SMELL ALL RIGHT? NEVER MIND! HOLD THE DOOR!"
+   ],
+   "go": [
+    "HERE I GO! HOW'S MY HAIR?"
+   ],
+   "wait": [
+    "HOLD IT! WHERE'S THE FLOWERS? ...I'M SITTING ON THEM!"
+   ],
+   "bonk": [
+    "WATCH IT! I JUST COMBED THAT!"
+   ],
+   "good": [
+    "DON'T WAIT UP! ...YOU CAN WAIT UP A LITTLE!"
+   ],
+   "okay": [
+    "I'M LATE! SHE'LL THINK I GOT A BETTER OFFER!"
+   ],
+   "bad": [
+    "CALL HER! ASK HER IF SHE LIKES GARAGES!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "Remind me, which side do we drive on? I do like to check.",
+    "Is it left or right? Don't tell me! It's right! ...Is it right?"
+   ],
+   "go": [
+    "Off we go! On the right, Gerald! On the RIGHT!"
+   ],
+   "wait": [
+    "One moment. I've got in the wrong side again. There's no wheel."
+   ],
+   "bonk": [
+    "Ah! Was that a left?"
+   ],
+   "good": [
+    "I'm out! Now, which way's the town?"
+   ],
+   "okay": [
+    "I'm out! The door and I took turns, I think."
+   ],
+   "bad": [
+    "Never mind! I'll take the bus. He knows which side."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "were on at 8 boss. what time is it. dont tell me",
+    "hold it up boss i got a show at 8. its 9"
+   ],
+   "go": [
+    "GO GO GO GO GO"
+   ],
+   "wait": [
+    "hang on wheres my sticks. oh. theyre in my hair"
+   ],
+   "bonk": [
+    "OW. i dont know why i said ow"
+   ],
+   "good": [
+    "TELL THEM IM ON THE WAY. TELL THEM IM ALREADY THERE"
+   ],
+   "okay": [
+    "ok its 9:30. we can still do the encore"
+   ],
+   "bad": [
+    "ok we play here then. thats the curtain. do the curtain"
+   ]
+  },
+  "feather": {
+   "start": [
+    "lonnies asleep. im getting tacos. be quiet",
+    "quiet. if lonnie wakes up its six tacos. i want two"
+   ],
+   "go": [
+    "good. quiet"
+   ],
+   "wait": [
+    "wait. i think hes up"
+   ],
+   "bonk": [
+    "great. now hes up"
+   ],
+   "good": [
+    "free. you want one"
+   ],
+   "okay": [
+    "he heard. hes in the back seat. in a blanket"
+   ],
+   "bad": [
+    "he wants six"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "I'm taking the big fern for a drive! He's never seen a LAKE!",
+    "He's buckled in! He's got the window! Okay, hold the door!"
+   ],
+   "go": [
+    "Here we go! Wave, everybody! They're all in the window!"
+   ],
+   "wait": [
+    "One second! He's got a frond in the gearshift!"
+   ],
+   "bonk": [
+    "It's okay! He loved it! He wants to do it again!"
+   ],
+   "good": [
+    "We're out! Bye! We're going to see a LAKE!"
+   ],
+   "okay": [
+    "We're out! It's late! Okay, maybe just a POND today!"
+   ],
+   "bad": [
+    "That's okay! We'll sit in here, and I'll tell him about it!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "Truthfully, I'm only going to the mailbox. If I'm being honest, I packed a bag.",
+    "If I'm being honest, it's forty feet. Truthfully, I made a playlist."
+   ],
+   "go": [
+    "Truthfully, I love the open road!"
+   ],
+   "wait": [
+    "If I'm being honest, I'm already hungry."
+   ],
+   "bonk": [
+    "Truthfully, I knew this trip had risks."
+   ],
+   "good": [
+    "If I'm being honest, I can see the mailbox from here!"
+   ],
+   "okay": [
+    "Truthfully, that took so long, I ate all my road snacks."
+   ],
+   "bad": [
+    "If I'm being honest, I'll have it mailed to me."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "I'm taking it to the car wash! I washed it first, so it'd look nice!",
+    "It's car wash day! I got the deluxe! I've been up since FOUR!"
+   ],
+   "go": [
+    "Here it comes! Look how it SHINES!"
+   ],
+   "wait": [
+    "One second! There's a smudge! Got it! Go!"
+   ],
+   "bonk": [
+    "That's okay! Now they'll have something to DO!"
+   ],
+   "good": [
+    "I'm out! I'm getting the wax! And the one with the FOAM!"
+   ],
+   "okay": [
+    "I'm out! It got dusty just sitting there! This is PERFECT!"
+   ],
+   "bad": [
+    "That's okay! I'll wash it in here! And then the garage!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "There's a yard sale, baby, and I saw a LAMP! Hold it up! Hold it UP!",
+    "I drove past it once! I've been thinking about that lamp all DAY!"
+   ],
+   "go": [
+    "I'm coming, lamp!"
+   ],
+   "wait": [
+    "Hold on, baby! Where's my purse? It's on my ARM!"
+   ],
+   "bonk": [
+    "Leave it! LEAVE it! Somebody's looking at my lamp right now!"
+   ],
+   "good": [
+    "I'm out! If I come home with two lamps, don't say a word!"
+   ],
+   "okay": [
+    "I'm out! If somebody bought it, I'm following them HOME!"
+   ],
+   "bad": [
+    "Go without me, baby! It's blue! It's got a fringe! RUN!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My mother's plane lands in twenty minutes. I've known about it for a month.",
+    "I've been stuck in here since lunch. I've organized the glove box."
+   ],
+   "go": [
+    "Okay! If I hit every green light, I'm only forty minutes late!",
+    "Daylight! I forgot how much of it there IS!"
+   ],
+   "wait": [
+    "Hang on. That's her calling. ...I'm not answering that.",
+    "One sec. I just want to say bye to the rake."
+   ],
+   "bonk": [
+    "Great! Now she'll ask about THAT, too!",
+    "It doesn't want me to go!"
+   ],
+   "good": [
+    "I'm out! If she calls you, I left an HOUR ago!",
+    "I'm out! What'd I miss? What YEAR is it?"
+   ],
+   "okay": [
+    "I'm out! If she calls, I'm 'five minutes away'!",
+    "I'm out! Tell the rake I'll write!"
+   ],
+   "bad": [
+    "Can YOU go get her? She'll have a big hat. She'll be mad.",
+    "It's okay. The rake and I were in the middle of something."
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The car lives in there now."
+   ],
+   "D": [
+    "The car's out. The door got a few words in."
+   ],
+   "C": [
+    "Out. Somebody's parking on the street from now on.",
+    "Out. The door and the roof have met.",
+    "Out, about a song and a half later."
+   ],
+   "B": [
+    "Out, and only a little late.",
+    "Out, with a tap on the way by.",
+    "Out. Slow, but nobody was honking."
+   ],
+   "A": [
+    "Out and gone, and you can put your arms down."
+   ],
+   "S": [
+    "Out in one go. You got a wave.",
+    "Not a scratch on it."
+   ]
+  },
+  "only": {
+   "Out. The door and the roof have met.": "bonks",
+   "Out, about a song and a half later.": "slow",
+   "Out, with a tap on the way by.": "bonks",
+   "Out. Slow, but nobody was honking.": "slow",
+   "Not a scratch on it.": "clean"
+  }
+ },
+ "thaw": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "thats my hair dryer and my hairs still wet. its kinda crunchy now",
+    "sorry could you point it at me for one sec. i only got the left side done"
+   ],
+   "crack": [
+    "not that close!! thats how i lost my bangs"
+   ],
+   "half": [
+    "its dripping!! so am i!!"
+   ],
+   "good": [
+    "its running!! ok my turn. do the back"
+   ],
+   "okay": [
+    "close enough. gimme. my hair clinks"
+   ],
+   "bad": [
+    "ok its still frozen. we match"
+   ]
+  },
+  "dot": {
+   "start": [
+    "I MADE COFFEE OUT OF AN ICICLE THIS MORNING! IT TASTED LIKE ROOF!",
+    "HURRY UP! I'M ON MY SECOND CUP OF ICICLE!"
+   ],
+   "crack": [
+    "EASY! YOU'RE THAWING IT, NOT FRYING IT!"
+   ],
+   "half": [
+    "IT'S DRIPPING! GET A CUP UNDER THAT! THAT'S COFFEE!"
+   ],
+   "good": [
+    "SIT DOWN! REAL COFFEE! NO ROOF IN IT!"
+   ],
+   "okay": [
+    "IT'S A TRICKLE! WE'LL HAVE TWO SMALL ONES!"
+   ],
+   "bad": [
+    "GET THE LADDER. THERE'S A GOOD ONE OVER THE GUTTER."
+   ]
+  },
+  "gerald": {
+   "start": [
+    "I was told to warm it slowly, so I've been reading to it. We're on chapter nine.",
+    "It's a mystery. I do all the voices. I think it's softening."
+   ],
+   "crack": [
+    "Not so fast! You'll spoil the ending!"
+   ],
+   "half": [
+    "It's weeping! It must be the bit with the horse!"
+   ],
+   "good": [
+    "It's running! And we never found out who did it!"
+   ],
+   "okay": [
+    "Only a trickle. It's been like that since the horse."
+   ],
+   "bad": [
+    "Nothing. It's guessed the butler."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "at work if somethings frozen you run it under the sink. but its the SINK",
+    "boss what if we leave it on the counter overnight. like a turkey"
+   ],
+   "crack": [
+    "thats too hot. now its burnt outside and frozen in the middle. ive seen it"
+   ],
+   "half": [
+    "ok its medium rare"
+   ],
+   "good": [
+    "ORDER UP. let it rest five minutes boss"
+   ],
+   "okay": [
+    "still a little frozen in the middle but ill serve it"
+   ],
+   "bad": [
+    "its still frozen. ok. salads"
+   ]
+  },
+  "feather": {
+   "start": [
+    "hurry up. lonnie wants to lick it",
+    "i told lonnie dont lick it. now its all he thinks about"
+   ],
+   "crack": [
+    "that clicked. lonnie BACK"
+   ],
+   "half": [
+    "its dripping. hes so sad"
+   ],
+   "good": [
+    "ok its safe. hes looking at the mailbox now"
+   ],
+   "okay": [
+    "mostly thawed. keep an eye on him"
+   ],
+   "bad": [
+    "its still frozen. lonnie NO"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "It's bath day! Everybody's lined up by the tub! There's no WATER!",
+    "They're all in the hall with their little saucers! They've been SO patient!"
+   ],
+   "crack": [
+    "Not so hot! Pretend it's a baby leaf!"
+   ],
+   "half": [
+    "It's dripping! Nobody push! There's going to be enough!"
+   ],
+   "good": [
+    "It's running! BATH DAY! Biggest first! No, smallest!"
+   ],
+   "okay": [
+    "It's a trickle! Okay! Little ones first!"
+   ],
+   "bad": [
+    "That's okay! I'll go get the good bottled water! They LOVE that!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I've been doing the dishes in sparkling water.",
+    "Truthfully, my forks have never felt so fancy."
+   ],
+   "crack": [
+    "Truthfully, that tick did NOT sound fancy."
+   ],
+   "half": [
+    "If I'm being honest, that's just regular water. Truthfully, don't tell the forks."
+   ],
+   "good": [
+    "Truthfully, it's back! If I'm being honest, no bubbles?"
+   ],
+   "okay": [
+    "Truthfully, it's sputtering, and that's KIND of bubbles."
+   ],
+   "bad": [
+    "Truthfully, I'm going to need more limes."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "I found ice on the pipe, so I polished the ICE! Look at it!",
+    "I've been scrubbing the pots with snow! It's so CRUNCHY!"
+   ],
+   "crack": [
+    "Easy! I just shined that part!"
+   ],
+   "half": [
+    "It's dripping! I've got a rag! I've got a rag READY!"
+   ],
+   "good": [
+    "HOT WATER! Everybody bring me something dirty! ANYTHING!"
+   ],
+   "okay": [
+    "It's a trickle! That's enough for one fork! Hand me a fork!"
+   ],
+   "bad": [
+    "That's okay! I've still got all this SNOW!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "I filled every pot we own, baby, and now THEY'RE frozen!",
+    "Don't mind the pots, baby! I thought I was being SMART!"
+   ],
+   "crack": [
+    "Easy! Nice and gentle, like you're drying a puppy!"
+   ],
+   "half": [
+    "It's dripping! Get a pot! Not THAT pot, that one's full of ice!"
+   ],
+   "good": [
+    "It's running! Get the pots! I'm filling them all up again!"
+   ],
+   "okay": [
+    "It's a trickle! That's one pot by supper!"
+   ],
+   "bad": [
+    "That's okay! Get a hammer, baby! We've got ALL these pots of water!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "My nephews are staying over. They think if the water's off, school's off.",
+    "I poured my hot chocolate on it. It didn't work, and now I don't have a hot chocolate."
+   ],
+   "crack": [
+    "I just heard them cheer. That's not good, is it?",
+    "Easy! That's where the marshmallows are!"
+   ],
+   "half": [
+    "It's dripping! And there's somebody in there yelling 'NOOO!'",
+    "It's dripping! It smells AMAZING!"
+   ],
+   "good": [
+    "It's running! Boys! Go get your BACKPACKS!",
+    "It's running! I'm making another one! You want one?"
+   ],
+   "okay": [
+    "It's kind of running. So that's a half day.",
+    "It's a trickle! That's half a cup! I'll take it!"
+   ],
+   "bad": [
+    "Fine! No school! Somebody get the sled!",
+    "Okay. What if we try it with whipped cream?"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "Still frozen. The dryer needs a rest."
+   ],
+   "D": [
+    "It runs. It also drips where it shouldn't."
+   ],
+   "C": [
+    "Water's on. There's a towel tied around the pipe, just in case.",
+    "Water's on. So is the bucket.",
+    "It thawed. Eventually."
+   ],
+   "B": [
+    "Running, and somebody's already doing the dishes.",
+    "Running, with a tick or two along the way.",
+    "Running, in its own good time."
+   ],
+   "A": [
+    "Warm pipe, full sink, no fuss."
+   ],
+   "S": [
+    "Water's on, and somebody gets their hair dryer back.",
+    "Not a tick out of it."
+   ]
+  },
+  "only": {
+   "Water's on. So is the bucket.": "cracks",
+   "It thawed. Eventually.": "slow",
+   "Running, with a tick or two along the way.": "cracks",
+   "Running, in its own good time.": "slow",
+   "Not a tick out of it.": "clean"
+  }
+ },
+ "chimney": {
+  "stories": true,
+  "roni": {
+   "start": [
+    "a brick went past my window at 3am. i said hi. i thought it was you",
+    "they were going past my window one at a time. i thought somebody was moving out"
+   ],
+   "half": [
+    "wow its so tall. can you see dots house. is he up"
+   ],
+   "dried": [
+    "that ones crooked. i like him. hes looking around"
+   ],
+   "good": [
+    "its all up. wow. now i feel bad about my bookshelf"
+   ],
+   "okay": [
+    "its up!! im still gonna sleep on the other side though"
+   ],
+   "bad": [
+    "ok if one goes past tonight ill just wave"
+   ]
+  },
+  "dot": {
+   "start": [
+    "GO ON UP! I'VE GOT A LAWN CHAIR AND A LEMONADE! I'LL TELL YOU WHEN IT'S CROOKED!",
+    "I'LL BE RIGHT DOWN HERE TELLING YOU WHAT YOU DID WRONG!"
+   ],
+   "half": [
+    "LEFT! YOUR OTHER LEFT! NO, YOU WERE RIGHT!"
+   ],
+   "dried": [
+    "CROOKED! THAT'S ONE! I'M KEEPING SCORE!"
+   ],
+   "good": [
+    "COME ON DOWN! I BROUGHT YOU A CHAIR!"
+   ],
+   "okay": [
+    "THE LEMONADE GOT WARM! COME SIT DOWN ANYWAY!"
+   ],
+   "bad": [
+    "THAT'S ALL RIGHT! COME BACK TOMORROW! I'LL BE OUT HERE!"
+   ]
+  },
+  "gerald": {
+   "start": [
+    "There's a bird waiting for it. He's been stood there with a twig since eight.",
+    "Do hurry, if you can. He's brought his own twig and everything."
+   ],
+   "half": [
+    "He's looking it over! He's gone and got a second twig!"
+   ],
+   "dried": [
+    "He saw that. He's put his twig down."
+   ],
+   "good": [
+    "He's moved in! He didn't even let it dry!"
+   ],
+   "okay": [
+    "He says it'll do. He's asked for something off the rent."
+   ],
+   "bad": [
+    "He's taken his twig to look at Dot's."
+   ]
+  },
+  "lonnie": {
+   "start": [
+    "boss i do this all day. its just a burger. the mortars the cheese",
+    "ok so brick, cheese, brick, cheese. dont overthink it"
+   ],
+   "half": [
+    "looking good!! thats a quadruple"
+   ],
+   "dried": [
+    "yeah the cheese set. thats just how that one comes now"
+   ],
+   "good": [
+    "ORDER UP. thats the best burger i ever saw"
+   ],
+   "okay": [
+    "its up. put a toothpick in it just in case"
+   ],
+   "bad": [
+    "ok thats a salad"
+   ]
+  },
+  "feather": {
+   "start": [
+    "bricks came down the chimney. lonnie thought it was santa",
+    "lonnie left out cookies for the bricks"
+   ],
+   "half": [
+    "he hung up a sock"
+   ],
+   "dried": [
+    "crooked. he says santa wont fit. he measured"
+   ],
+   "good": [
+    "good. hes in bed. hes trying to fall asleep"
+   ],
+   "okay": [
+    "its up. he only put out one cookie. hes not sure"
+   ],
+   "bad": [
+    "hes writing him a letter about it"
+   ]
+  },
+  "hannah": {
+   "start": [
+    "The ivy was holding it up! I trimmed ONE leaf!",
+    "I gave the ivy a haircut, and the whole chimney came down! It was HOLDING it!"
+   ],
+   "half": [
+    "The ivy's already on the first row! It's helping!"
+   ],
+   "dried": [
+    "That one's crooked! The ivy'll love it! That's a step!"
+   ],
+   "good": [
+    "It's UP! Okay, ivy! It's all yours!"
+   ],
+   "okay": [
+    "It's up! The ivy's going to give it a hug, just in case!"
+   ],
+   "bad": [
+    "That's okay! I'll plant MORE ivy!"
+   ]
+  },
+  "alexis": {
+   "start": [
+    "If I'm being honest, I can't watch. Truthfully, I'm watching.",
+    "Truthfully, I've got my hands over my eyes. If I'm being honest, I'm peeking."
+   ],
+   "half": [
+    "Truthfully, I peeked. If I'm being honest, WOW."
+   ],
+   "dried": [
+    "If I'm being honest, I picked a bad time to peek."
+   ],
+   "good": [
+    "Truthfully, I'm using BOTH eyes!"
+   ],
+   "okay": [
+    "If I'm being honest, it looks great through my fingers."
+   ],
+   "bad": [
+    "Truthfully, I'm putting my hands back."
+   ]
+  },
+  "pablo": {
+   "start": [
+    "Soot came down on EVERYTHING! The couch! The lamps! I don't know where to START!",
+    "There's soot on the CEILING! I get to do the CEILING!"
+   ],
+   "half": [
+    "You're doing great! I've done one whole lamp!"
+   ],
+   "dried": [
+    "A crooked one! I bet soot comes out right there! Good thinking!"
+   ],
+   "good": [
+    "It's up! It's so clean! Nobody light it! Let me look at it!"
+   ],
+   "okay": [
+    "It's up! It still puffs a little! I love it!"
+   ],
+   "bad": [
+    "More soot? Good! I was almost done!"
+   ]
+  },
+  "dez": {
+   "start": [
+    "Did you eat? You can't be up on a roof if you didn't EAT, baby!",
+    "I can't look at you up there! Just keep talking to me! What'd you have for lunch?"
+   ],
+   "half": [
+    "You're so HIGH, baby! I made you a plate! It's got foil on it!"
+   ],
+   "dried": [
+    "It's crooked? Who cares! Are YOU okay?"
+   ],
+   "good": [
+    "It's beautiful! Now get down here and EAT!"
+   ],
+   "okay": [
+    "It's up! It looks tired! YOU look tired! Come and EAT!"
+   ],
+   "bad": [
+    "The bricks can wait, baby! This is hot NOW!"
+   ]
+  },
+  "neighbor": {
+   "start": [
+    "One of those bricks landed on the trampoline. It came back UP.",
+    "The guy across the street's got sixteen rows. I counted. We need seventeen."
+   ],
+   "half": [
+    "That's the one! That's the trampoline one! I'd know it anywhere!",
+    "He's at his window! He's counting! KEEP GOING!"
+   ],
+   "dried": [
+    "That's the trampoline one. That one does what it wants.",
+    "He saw that! He's waving! It's a MEAN wave!"
+   ],
+   "good": [
+    "They're all up there! Now nobody touch that trampoline!",
+    "He shut his curtains! Oh, that's a BEAUTIFUL chimney!"
+   ],
+   "okay": [
+    "They're up. I'm leaving the trampoline out, just in case.",
+    "It's up! Is it taller? It LOOKS taller. Say it's taller!"
+   ],
+   "bad": [
+    "I'm going to go move the trampoline.",
+    "He's laughing. Okay. How tall can you get a mailbox?"
+   ]
+  },
+  "stamp": {
+   "F": [
+    "The bricks are up there. That's about it."
+   ],
+   "D": [
+    "It's a chimney if you squint."
+   ],
+   "C": [
+    "It stands. Nobody's parking under it.",
+    "It stands. It looks best from the front.",
+    "It stands. People are going to tilt their heads at it."
+   ],
+   "B": [
+    "Up, and the smoke's coming out the right end.",
+    "Up, with a brick or two poking out.",
+    "Up, with one end higher than it should be.",
+    "Up. That mortar was just about done waiting."
+   ],
+   "A": [
+    "Stacked, set and smoking."
+   ],
+   "S": [
+    "You could hang a picture on it.",
+    "Every brick flat, every edge in line."
+   ]
+  },
+  "only": {
+   "It stands. It looks best from the front.": "off",
+   "It stands. People are going to tilt their heads at it.": "tilt",
+   "Up, with a brick or two poking out.": "off",
+   "Up, with one end higher than it should be.": "tilt",
+   "Up. That mortar was just about done waiting.": "slow",
+   "Every brick flat, every edge in line.": "clean"
+  }
+ }
+}

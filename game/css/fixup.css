@@ -1,0 +1,122 @@
+/* Fix It Up (round 4, Kip): the room chip, the Fix it up card, the paper picker, the house report */
+.gS { background: #c8901e; } .gSp { background: #9b5de5; }
+.fixchip { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 6; display: flex; align-items: center; gap: 4px; white-space: nowrap; font-size: var(--f2); }
+.fixchip.hidden { display: none; }
+
+.fixcard, .fixreport { width: auto; min-width: 0; }
+.fixcard h2, .fixreport h2 { margin: 0; }
+.fxtabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+.fxtab { flex: 1 1 30%; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 4px; font: inherit; font-size: var(--f1); line-height: 16px; padding: 4px 5px 3px; border: 2px solid var(--ink); border-bottom-width: 4px; background: #fff; color: var(--ink); cursor: pointer; }
+.fxtab span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fxtab.on { background: #f5c542; border-bottom-width: 2px; transform: translateY(2px); }
+.fxtab.more { justify-content: center; background: #eee7d4; }
+.fxtab .grade { min-width: 22px; height: 18px; line-height: 19px; font-size: var(--f1); text-align: center; color: #fff; }
+.fxpart { display: flex; align-items: center; gap: 8px; margin: 4px 0 6px; }
+.grade.big { min-width: 46px; height: 42px; line-height: 44px; font-size: var(--f4); text-align: center; color: #fff; }
+.fxpart .name, .fxrow .name { font-size: var(--f3); line-height: 22px; }
+.fxrow { display: flex; align-items: center; gap: 6px; padding: 6px 6px 5px; margin-top: 4px; background: #fffaf0; border: 2px solid #d8c9a6; }
+.fxrow.me { background: #f1f8e8; border-color: #a9cf8d; }
+.fxrow.off { opacity: .75; }
+.fxrow .price { font-size: var(--f2); color: #2f7f3a; margin-left: 4px; }
+.fxrow .sub { font-size: var(--f1); line-height: 17px; }
+.fxrow .sub.best { color: #2f6a8f; }
+.fxrow .odds { font-size: var(--f1); line-height: 17px; color: #6a5a7a; }
+.fxrow .btn { flex: none; white-space: nowrap; }
+.fxbtns { display: flex; flex-direction: column; gap: 4px; flex: none; }
+.fxnote { margin: 6px 0; padding: 6px 8px; background: #eef7e6; border: 2px solid #a9cf8d; font-size: var(--f2); line-height: 20px; }
+
+/* the paper picker sits at the bottom, so the room above shows the paper */
+#overlay.fxpick { align-items: flex-end; }
+#overlay.fxpick::before { background: transparent; }
+.fxpicker { width: 100%; }
+.fxsw { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; max-height: 172px; overflow-y: auto; margin: 6px 0; }
+.fxsw .fxs { font: inherit; font-size: 14px; line-height: 15px; padding: 3px 2px 2px; border: 2px solid var(--ink); background: #fff; color: var(--ink); display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; min-height: 52px; }
+.fxsw .fxs canvas { width: 48px; height: 36px; image-rendering: pixelated; border: 1px solid var(--ink); }
+.fxsw .fxs.on { background: #f5c542; }
+
+/* a round of one of Sawyer's games, over the whole app. In the game a round is one a day, so his "Go again" isn't shown here */
+#fixroot { position: absolute; inset: 0; z-index: 60; background: #22285a; }
+
+.rpic { display: block; width: 100%; max-width: 360px; height: auto; margin: 6px auto 4px; image-rendering: pixelated; border: 2px solid var(--ink); }
+.rpworth { text-align: center; }
+.rplist { display: grid; gap: 3px; margin: 6px 0; }
+.rprow { display: flex; align-items: center; gap: 6px; font: inherit; font-size: var(--f2); line-height: 18px; padding: 3px 5px 2px; border: 2px solid #d8c9a6; background: #fffaf0; color: var(--ink); text-align: left; cursor: pointer; }
+.rprow .grade { min-width: 26px; height: 20px; line-height: 21px; font-size: var(--f1); text-align: center; color: #fff; }
+.rprow .sub { font-size: var(--f1); white-space: nowrap; }
+
+/* part 2: the odds as one thin bar (tap it for the numbers), no-bad-surprise notes, special crews, things left behind */
+.oddbar { display: flex; width: 100%; max-width: 220px; height: 18px; margin: 3px 0 1px; padding: 0; border: 2px solid var(--ink); background: var(--ink); gap: 1px; cursor: pointer; overflow: hidden; }
+.oddbar i { display: block; min-width: 3px; font-style: normal; font-size: 14px; line-height: 15px; color: #fff; text-align: center; overflow: hidden; white-space: nowrap; text-shadow: 0 1px 0 rgba(0,0,0,.35); }
+.oddnum { display: none; }
+.numbers > .oddnum { display: block; }
+.fxrow .sub.warn { color: #a5462c; }
+.fxrow.dim { opacity: .62; }
+.fxrow.special { background: #fff4d6; border-color: #e2b62c; }
+.fxrow .spline { font-style: italic; color: #6a4a1a; }
+.fxrow.haul { background: #f3ecff; border-color: #b9a2e6; margin-bottom: 6px; }
+
+.fxrow.special .oddbar { max-width: none; }
+
+/* honor: the street page (Kip, round 5 step 2) */
+.hstreet { display: flex; flex-direction: column; gap: 8px; }
+.hstreet h2 { margin: 0; }
+.hstep { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.hstep .hname { font-weight: bold; font-size: 1.1em; }
+.hpips { display: flex; gap: 3px; }
+.hpip { font-style: normal; min-width: 24px; padding: 2px 3px; text-align: center; border: 2px solid #2b2233; border-radius: 4px; background: #e8e4ee; color: #6d6a78; font-size: .8em; }
+.hpip.bad { background: #f1ddd6; } .hpip.good { background: #dcefd8; }
+.hpip.on { background: #ffd23f; color: #2b2233; transform: scale(1.15); }
+.hpip.on.bad { background: #e2593f; color: #fff; } .hpip.on.good { background: #3fb35a; color: #fff; }
+.htrend { opacity: .85; }
+.hlist { background: rgba(0,0,0,.05); border-radius: 6px; padding: 6px 8px; display: flex; flex-direction: column; gap: 2px; }
+.hlist b { font-size: .85em; opacity: .8; }
+.hnext { font-style: italic; }
+.hstreet .btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.hstreet .btn small { display: block; font-size: .75em; opacity: .85; }
+.hwhy { font-size: .85em; opacity: .8; }
+.hname-in { font: inherit; padding: 8px; border: 2px solid #2b2233; border-radius: 6px; width: 100%; box-sizing: border-box; }
+
+/* honor step 3 (Kip): selling and squatters */
+.hsell .hoffer { border-top: 2px dashed rgba(43,35,64,.15); margin-top: 6px; padding-top: 6px; }
+.hsell .price { font-weight: bold; color: #2f7f3a; }
+.hsay { font-size: .92em; margin: 3px 0; color: #3a3046; }
+.hsquat .name { color: #8a3fa0; }
+.hsqcard .hsec { margin-top: 10px; padding-top: 6px; border-top: 2px dashed rgba(43,35,64,.15); }
+.hsqcard .btns4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 4px; }
+.hsqcard .hopts { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
+.hsellon { padding-top: 6px; padding-bottom: 6px; }
+.hsellon .hoffer { margin-top: 3px; padding-top: 3px; }
+.hsellon .hsay { font-size: .82em; margin: 1px 0 0; line-height: 1.15; }
+.hsellon .btn.tiny { padding: 1px 10px 0 !important; line-height: 18px !important; margin-left: 4px; }
+.hsellon .hoffer b { font-size: .95em; }
+.hsellon .row { align-items: center; }
+
+/* Kip, honor step 4: the level-up slot machine (js/fix/slot.js) */
+.slotov { position: absolute; inset: 0; z-index: 95; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: max(8px, env(safe-area-inset-top)); background: radial-gradient(ellipse at 50% 34%, #7a2a5c 0%, #3a1838 45%, #1c0f22 100%); animation: slotIn .25s ease-out both; touch-action: none; }
+.slotov.out { animation: slotOut .25s ease-in both; }
+.slotov canvas { image-rendering: pixelated; flex: none; }
+.slotov .slotwords { text-align: center; padding: 4px 18px 0; max-width: 360px; opacity: 0; transform: translateY(12px); transition: opacity .3s, transform .35s cubic-bezier(.3,1.6,.5,1); }
+.slotov .slotwords.on { opacity: 1; transform: none; }
+.slotov .big { font-size: var(--f6); line-height: 1.1; color: #fff; text-shadow: 0 4px 0 var(--ink), 3px 0 0 var(--ink), -3px 0 0 var(--ink), 0 -3px 0 var(--ink); }
+.slotov .joke { margin-top: 6px; color: #fff1d6; font-size: var(--f2); line-height: 1.35; }
+.slotov .unl { margin-top: 8px; display: inline-block; text-align: left; padding: 5px 12px 3px; background: var(--navy); color: var(--gold); border: 3px solid var(--ink); border-radius: 8px; font-size: var(--f1); line-height: 1.4; }
+.slotov .unl:empty { display: none; }
+.slotov .tapon { margin-top: 10px; color: #c9a8c4; font-size: var(--f1); animation: slotBlink 1.6s 1s ease-in-out infinite; }
+@keyframes slotIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slotOut { to { opacity: 0; } }
+@keyframes slotBlink { 50% { opacity: .35; } }
+html.still .slotov, html.still .slotov.out { animation: none; }
+html.still .slotov .tapon { animation: none; }
+
+/* Kip, honor step 4: Grandma on the basement stairs (js/fix/opening.js) */
+.opintro { position: absolute; inset: 0; z-index: 96; background: #14101c; touch-action: none; }
+.opintro.out { animation: slotOut .25s ease-in both; }
+.opintro canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.opintro .opbox { position: absolute; left: 10px; right: 10px; bottom: max(14px, env(safe-area-inset-bottom)); min-height: 132px; padding: 12px 14px 10px; background: rgba(16,12,22,.92); border: 3px solid var(--ink); border-radius: 10px; box-shadow: 0 0 0 2px #3c3150 inset; }
+.opintro .optext { font-size: var(--f2); line-height: 1.45; color: #f4efe6; }
+.opintro .optext.say { color: #fff; font-weight: bold; }
+.opintro .optext.narr { color: #a9a0b8; font-style: italic; }
+.opintro .optap { margin-top: 8px; text-align: right; color: #7d7490; font-size: var(--f1); animation: slotBlink 1.6s ease-in-out infinite; }
+.opintro .opready { display: block; margin: 12px auto 2px; animation: inUp .3s both; }
+.opintro .opskip { position: absolute; top: max(10px, env(safe-area-inset-top)); right: 10px; font: inherit; font-size: var(--f1); color: #a9a0b8; background: rgba(0,0,0,.35); border: 2px solid #3c3150; border-radius: 6px; padding: 3px 10px 1px; }
+html.still .opintro, html.still .opintro .optap { animation: none; }

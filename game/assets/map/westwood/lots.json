@@ -1,0 +1,12100 @@
+{
+ "world": {
+  "w": 1100,
+  "h": 1140
+ },
+ "tile_note": "1 map pixel = 1 game pixel; x,y top-left, w,h footprint (roof to ground line); door = where people walk in (ground line); street_point = where the lot's path meets its sidewalk; windows = [x,y,w,h] of each pane of glass (the same in all four seasons); walks = lines people can walk on: kind 'walk' is a sidewalk, 'court' a parking court, 'lane' an alley or gravel lane, 'path' a park path. Where a 'walk' line crosses a road there is a painted crossing.",
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "map_files": "map_<season>.png",
+ "lots": [
+  {
+   "id": "ww_sunset_1",
+   "address": "1 Sunset Blvd",
+   "x": 1,
+   "y": 453,
+   "w": 43,
+   "h": 31,
+   "door": [
+    22,
+    484
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    22,
+    499
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     7,
+     472,
+     6,
+     5
+    ],
+    [
+     33,
+     472,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_2",
+   "address": "2 Sunset Blvd",
+   "x": 1,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    20,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    23,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     7,
+     567,
+     4,
+     6
+    ],
+    [
+     11,
+     555,
+     3,
+     2
+    ],
+    [
+     27,
+     555,
+     3,
+     2
+    ],
+    [
+     31,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_3",
+   "address": "3 Sunset Blvd",
+   "x": 46,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    50,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    50,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     50,
+     461,
+     4,
+     6
+    ],
+    [
+     61,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_4",
+   "address": "4 Sunset Blvd",
+   "x": 43,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    49,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    60,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     47,
+     554,
+     4,
+     6
+    ],
+    [
+     57,
+     568,
+     8,
+     4
+    ],
+    [
+     58,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_5",
+   "address": "5 Sunset Blvd",
+   "x": 73,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    77,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    77,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     77,
+     461,
+     4,
+     6
+    ],
+    [
+     88,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_6",
+   "address": "6 Sunset Blvd",
+   "x": 69,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    75,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    83,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     73,
+     554,
+     4,
+     6
+    ],
+    [
+     83,
+     568,
+     8,
+     4
+    ],
+    [
+     84,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_7",
+   "address": "7 Sunset Blvd",
+   "x": 99,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    103,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    103,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     103,
+     461,
+     4,
+     6
+    ],
+    [
+     114,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_8",
+   "address": "8 Sunset Blvd",
+   "x": 94,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    113,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 97000,
+   "rent": 720,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    119,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     100,
+     567,
+     4,
+     6
+    ],
+    [
+     104,
+     555,
+     3,
+     2
+    ],
+    [
+     120,
+     555,
+     3,
+     2
+    ],
+    [
+     124,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_9",
+   "address": "9 Sunset Blvd",
+   "x": 125,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    129,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 74000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    129,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     129,
+     461,
+     4,
+     6
+    ],
+    [
+     140,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_10",
+   "address": "10 Sunset Blvd",
+   "x": 136,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    142,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    141,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     140,
+     554,
+     4,
+     6
+    ],
+    [
+     150,
+     568,
+     8,
+     4
+    ],
+    [
+     151,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_11",
+   "address": "11 Sunset Blvd",
+   "x": 152,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    156,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    156,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     156,
+     461,
+     4,
+     6
+    ],
+    [
+     167,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_12",
+   "address": "12 Sunset Blvd",
+   "x": 162,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    168,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 74000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    171,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     166,
+     554,
+     4,
+     6
+    ],
+    [
+     176,
+     568,
+     8,
+     4
+    ],
+    [
+     177,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_13",
+   "address": "13 Sunset Blvd",
+   "x": 177,
+   "y": 451,
+   "w": 47,
+   "h": 33,
+   "door": [
+    201,
+    484
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 119000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    201,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     183,
+     465,
+     11,
+     5
+    ],
+    [
+     184,
+     477,
+     3,
+     2
+    ],
+    [
+     192,
+     477,
+     3,
+     2
+    ],
+    [
+     211,
+     465,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_14",
+   "address": "14 Sunset Blvd",
+   "x": 188,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    194,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    197,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     192,
+     554,
+     4,
+     6
+    ],
+    [
+     202,
+     568,
+     8,
+     4
+    ],
+    [
+     203,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_15",
+   "address": "15 Sunset Blvd",
+   "x": 226,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    230,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    230,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     230,
+     461,
+     4,
+     6
+    ],
+    [
+     241,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_16",
+   "address": "16 Sunset Blvd",
+   "x": 215,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    221,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    232,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     219,
+     554,
+     4,
+     6
+    ],
+    [
+     229,
+     568,
+     8,
+     4
+    ],
+    [
+     230,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_17",
+   "address": "17 Sunset Blvd",
+   "x": 253,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    257,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    257,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     257,
+     461,
+     4,
+     6
+    ],
+    [
+     268,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_18",
+   "address": "18 Sunset Blvd",
+   "x": 273,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    279,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    278,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     288,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_19",
+   "address": "19 Sunset Blvd",
+   "x": 278,
+   "y": 451,
+   "w": 47,
+   "h": 33,
+   "door": [
+    302,
+    484
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 66000,
+   "rent": 490,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    302,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     284,
+     465,
+     11,
+     5
+    ],
+    [
+     285,
+     477,
+     3,
+     2
+    ],
+    [
+     293,
+     477,
+     3,
+     2
+    ],
+    [
+     312,
+     465,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_20",
+   "address": "20 Sunset Blvd",
+   "x": 299,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    305,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 74000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    308,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     303,
+     554,
+     4,
+     6
+    ],
+    [
+     313,
+     568,
+     8,
+     4
+    ],
+    [
+     314,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_21",
+   "address": "21 Sunset Blvd",
+   "x": 358,
+   "y": 449,
+   "w": 39,
+   "h": 35,
+   "door": [
+    378,
+    484
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    378,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     364,
+     475,
+     4,
+     6
+    ],
+    [
+     369,
+     463,
+     3,
+     2
+    ],
+    [
+     385,
+     463,
+     3,
+     2
+    ],
+    [
+     388,
+     475,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_22",
+   "address": "22 Sunset Blvd",
+   "x": 324,
+   "y": 541,
+   "w": 43,
+   "h": 31,
+   "door": [
+    346,
+    572
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 124000,
+   "rent": 925,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    339,
+    530
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     330,
+     560,
+     6,
+     5
+    ],
+    [
+     356,
+     560,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_23",
+   "address": "23 Sunset Blvd",
+   "x": 399,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    403,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 74000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    403,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     403,
+     461,
+     4,
+     6
+    ],
+    [
+     414,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_24",
+   "address": "24 Sunset Blvd",
+   "x": 369,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    375,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    383,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     373,
+     554,
+     4,
+     6
+    ],
+    [
+     383,
+     568,
+     8,
+     4
+    ],
+    [
+     384,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_25",
+   "address": "25 Sunset Blvd",
+   "x": 425,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    429,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    429,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     429,
+     461,
+     4,
+     6
+    ],
+    [
+     440,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_26",
+   "address": "26 Sunset Blvd",
+   "x": 395,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    401,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    412,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     399,
+     554,
+     4,
+     6
+    ],
+    [
+     409,
+     568,
+     8,
+     4
+    ],
+    [
+     410,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_27",
+   "address": "27 Sunset Blvd",
+   "x": 450,
+   "y": 449,
+   "w": 39,
+   "h": 35,
+   "door": [
+    470,
+    484
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    470,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     456,
+     475,
+     4,
+     6
+    ],
+    [
+     461,
+     463,
+     3,
+     2
+    ],
+    [
+     477,
+     463,
+     3,
+     2
+    ],
+    [
+     480,
+     475,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_28",
+   "address": "28 Sunset Blvd",
+   "x": 421,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    427,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    430,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     436,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_29",
+   "address": "29 Sunset Blvd",
+   "x": 490,
+   "y": 451,
+   "w": 47,
+   "h": 33,
+   "door": [
+    513,
+    484
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 41000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    513,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     500,
+     465,
+     4,
+     6
+    ],
+    [
+     520,
+     477,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_30",
+   "address": "30 Sunset Blvd",
+   "x": 447,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    453,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    461,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     451,
+     554,
+     4,
+     6
+    ],
+    [
+     461,
+     568,
+     8,
+     4
+    ],
+    [
+     462,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_31",
+   "address": "31 Sunset Blvd",
+   "x": 900,
+   "y": 453,
+   "w": 43,
+   "h": 31,
+   "door": [
+    922,
+    484
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    922,
+    499
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     906,
+     472,
+     6,
+     5
+    ],
+    [
+     932,
+     472,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_32",
+   "address": "32 Sunset Blvd",
+   "x": 473,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    479,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    490,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     488,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_33",
+   "address": "33 Sunset Blvd",
+   "x": 945,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    949,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    949,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     949,
+     461,
+     4,
+     6
+    ],
+    [
+     960,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_34",
+   "address": "34 Sunset Blvd",
+   "x": 498,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    518,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    511,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     504,
+     567,
+     4,
+     6
+    ],
+    [
+     509,
+     555,
+     3,
+     2
+    ],
+    [
+     525,
+     555,
+     3,
+     2
+    ],
+    [
+     528,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_35",
+   "address": "35 Sunset Blvd",
+   "x": 971,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    975,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    975,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     975,
+     461,
+     4,
+     6
+    ],
+    [
+     986,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_36",
+   "address": "36 Sunset Blvd",
+   "x": 571,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    577,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    585,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     575,
+     554,
+     4,
+     6
+    ],
+    [
+     585,
+     568,
+     8,
+     4
+    ],
+    [
+     586,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_37",
+   "address": "37 Sunset Blvd",
+   "x": 997,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1001,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1001,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1001,
+     461,
+     4,
+     6
+    ],
+    [
+     1012,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_38",
+   "address": "38 Sunset Blvd",
+   "x": 597,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    603,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    611,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     612,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_39",
+   "address": "39 Sunset Blvd",
+   "x": 1023,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1027,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1027,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1027,
+     461,
+     4,
+     6
+    ],
+    [
+     1038,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_40",
+   "address": "40 Sunset Blvd",
+   "x": 622,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    642,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    644,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     628,
+     567,
+     4,
+     6
+    ],
+    [
+     633,
+     555,
+     3,
+     2
+    ],
+    [
+     649,
+     555,
+     3,
+     2
+    ],
+    [
+     652,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_41",
+   "address": "41 Sunset Blvd",
+   "x": 1049,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1053,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1053,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1053,
+     461,
+     4,
+     6
+    ],
+    [
+     1064,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_42",
+   "address": "42 Sunset Blvd",
+   "x": 663,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    669,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    680,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     667,
+     554,
+     4,
+     6
+    ],
+    [
+     677,
+     568,
+     8,
+     4
+    ],
+    [
+     678,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_43",
+   "address": "43 Sunset Blvd",
+   "x": 1075,
+   "y": 448,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1079,
+    484
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1079,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1079,
+     461,
+     4,
+     6
+    ],
+    [
+     1090,
+     461,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_44",
+   "address": "44 Sunset Blvd",
+   "x": 689,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    695,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    694,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     693,
+     554,
+     4,
+     6
+    ],
+    [
+     703,
+     568,
+     8,
+     4
+    ],
+    [
+     704,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_46",
+   "address": "46 Sunset Blvd",
+   "x": 715,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    721,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    720,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     719,
+     554,
+     4,
+     6
+    ],
+    [
+     729,
+     568,
+     8,
+     4
+    ],
+    [
+     730,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_48",
+   "address": "48 Sunset Blvd",
+   "x": 740,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    759,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 54000,
+   "rent": 400,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    762,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     746,
+     567,
+     4,
+     6
+    ],
+    [
+     750,
+     555,
+     3,
+     2
+    ],
+    [
+     766,
+     555,
+     3,
+     2
+    ],
+    [
+     770,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_50",
+   "address": "50 Sunset Blvd",
+   "x": 813,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    819,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    827,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     828,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_52",
+   "address": "52 Sunset Blvd",
+   "x": 839,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    845,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    856,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     843,
+     554,
+     4,
+     6
+    ],
+    [
+     853,
+     568,
+     8,
+     4
+    ],
+    [
+     854,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_54",
+   "address": "54 Sunset Blvd",
+   "x": 865,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    871,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    874,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     869,
+     554,
+     4,
+     6
+    ],
+    [
+     879,
+     568,
+     8,
+     4
+    ],
+    [
+     880,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_56",
+   "address": "56 Sunset Blvd",
+   "x": 890,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    909,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 79000,
+   "rent": 580,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    912,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     896,
+     567,
+     4,
+     6
+    ],
+    [
+     900,
+     555,
+     3,
+     2
+    ],
+    [
+     916,
+     555,
+     3,
+     2
+    ],
+    [
+     920,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_58",
+   "address": "58 Sunset Blvd",
+   "x": 931,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    937,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    948,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     935,
+     554,
+     4,
+     6
+    ],
+    [
+     945,
+     568,
+     8,
+     4
+    ],
+    [
+     946,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_60",
+   "address": "60 Sunset Blvd",
+   "x": 957,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    963,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    966,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     961,
+     554,
+     4,
+     6
+    ],
+    [
+     971,
+     568,
+     8,
+     4
+    ],
+    [
+     972,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_62",
+   "address": "62 Sunset Blvd",
+   "x": 983,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    989,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 74000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    988,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     987,
+     554,
+     4,
+     6
+    ],
+    [
+     997,
+     568,
+     8,
+     4
+    ],
+    [
+     998,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_64",
+   "address": "64 Sunset Blvd",
+   "x": 1009,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1015,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 2,
+   "price": 41000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1018,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1013,
+     554,
+     4,
+     6
+    ],
+    [
+     1023,
+     568,
+     8,
+     4
+    ],
+    [
+     1024,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_66",
+   "address": "66 Sunset Blvd",
+   "x": 1035,
+   "y": 541,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1041,
+    577
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 59000,
+   "rent": 435,
+   "kind": "apartment",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1044,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1039,
+     554,
+     4,
+     6
+    ],
+    [
+     1049,
+     568,
+     8,
+     4
+    ],
+    [
+     1050,
+     554,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_sunset_68",
+   "address": "68 Sunset Blvd",
+   "x": 1060,
+   "y": 541,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1080,
+    576
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "sunset",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 34000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Sunset Blvd",
+   "street_point": [
+    1077,
+    530
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1087,
+     555,
+     3,
+     2
+    ],
+    [
+     1090,
+     567,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_1",
+   "address": "1 Orchard Ln",
+   "x": 348,
+   "y": 82,
+   "w": 59,
+   "h": 27,
+   "door": [
+    373,
+    109
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    373,
+    124
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     380,
+     98,
+     4,
+     6
+    ],
+    [
+     391,
+     99,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_2",
+   "address": "2 Orchard Ln",
+   "x": 348,
+   "y": 160,
+   "w": 45,
+   "h": 23,
+   "door": [
+    372,
+    183
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    368,
+    151
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     354,
+     174,
+     11,
+     5
+    ],
+    [
+     381,
+     174,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_3",
+   "address": "3 Orchard Ln",
+   "x": 408,
+   "y": 74,
+   "w": 39,
+   "h": 35,
+   "door": [
+    428,
+    109
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 57000,
+   "rent": 425,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    428,
+    124
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     414,
+     100,
+     4,
+     6
+    ],
+    [
+     419,
+     88,
+     3,
+     2
+    ],
+    [
+     435,
+     88,
+     3,
+     2
+    ],
+    [
+     438,
+     100,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_4",
+   "address": "4 Orchard Ln",
+   "x": 394,
+   "y": 160,
+   "w": 59,
+   "h": 27,
+   "door": [
+    417,
+    187
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    429,
+    151
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     402,
+     177,
+     3,
+     2
+    ],
+    [
+     426,
+     177,
+     3,
+     2
+    ],
+    [
+     439,
+     176,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_5",
+   "address": "5 Orchard Ln",
+   "x": 448,
+   "y": 78,
+   "w": 43,
+   "h": 31,
+   "door": [
+    455,
+    109
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 124000,
+   "rent": 925,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    455,
+    124
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     453,
+     92,
+     3,
+     2
+    ],
+    [
+     461,
+     92,
+     8,
+     4
+    ],
+    [
+     465,
+     102,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_6",
+   "address": "6 Orchard Ln",
+   "x": 454,
+   "y": 160,
+   "w": 39,
+   "h": 43,
+   "door": [
+    473,
+    203
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 87000,
+   "rent": 645,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    476,
+    151
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     461,
+     180,
+     4,
+     6
+    ],
+    [
+     461,
+     193,
+     4,
+     6
+    ],
+    [
+     472,
+     180,
+     4,
+     6
+    ],
+    [
+     483,
+     180,
+     4,
+     6
+    ],
+    [
+     483,
+     193,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_orchard_7",
+   "address": "7 Orchard Ln",
+   "x": 492,
+   "y": 86,
+   "w": 45,
+   "h": 23,
+   "door": [
+    516,
+    109
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "orchard side",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 39000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    516,
+    124
+   ],
+   "facing": "front",
+   "windows": []
+  },
+  {
+   "id": "ww_orchard_8",
+   "address": "8 Orchard Ln",
+   "x": 494,
+   "y": 160,
+   "w": 43,
+   "h": 31,
+   "door": [
+    501,
+    191
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 124000,
+   "rent": 925,
+   "kind": "house",
+   "street": "Orchard Ln",
+   "street_point": [
+    521,
+    151
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     499,
+     174,
+     3,
+     2
+    ],
+    [
+     507,
+     174,
+     8,
+     4
+    ],
+    [
+     511,
+     184,
+     3,
+     2
+    ],
+    [
+     524,
+     184,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_1",
+   "address": "1 Pinewood Dr",
+   "x": 348,
+   "y": 260,
+   "w": 39,
+   "h": 35,
+   "door": [
+    376,
+    295
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    376,
+    310
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     353,
+     284,
+     11,
+     5
+    ],
+    [
+     359,
+     271,
+     2,
+     6
+    ],
+    [
+     381,
+     285,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_2",
+   "address": "2 Pinewood Dr",
+   "x": 1,
+   "y": 346,
+   "w": 43,
+   "h": 31,
+   "door": [
+    37,
+    377
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 124000,
+   "rent": 925,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    25,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     9,
+     370,
+     6,
+     5
+    ],
+    [
+     24,
+     360,
+     8,
+     4
+    ],
+    [
+     25,
+     370,
+     3,
+     2
+    ],
+    [
+     37,
+     360,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_3",
+   "address": "3 Pinewood Dr",
+   "x": 388,
+   "y": 272,
+   "w": 45,
+   "h": 23,
+   "door": [
+    412,
+    295
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    412,
+    310
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     394,
+     286,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_4",
+   "address": "4 Pinewood Dr",
+   "x": 45,
+   "y": 346,
+   "w": 59,
+   "h": 27,
+   "door": [
+    81,
+    373
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    68,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     52,
+     362,
+     8,
+     4
+    ],
+    [
+     70,
+     363,
+     3,
+     2
+    ],
+    [
+     94,
+     363,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_5",
+   "address": "5 Pinewood Dr",
+   "x": 434,
+   "y": 268,
+   "w": 59,
+   "h": 27,
+   "door": [
+    459,
+    295
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    459,
+    310
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     466,
+     284,
+     4,
+     6
+    ],
+    [
+     477,
+     285,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_6",
+   "address": "6 Pinewood Dr",
+   "x": 105,
+   "y": 346,
+   "w": 53,
+   "h": 40,
+   "door": [
+    131,
+    386
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "orchard side",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 126000,
+   "rent": 930,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    134,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     111,
+     364,
+     4,
+     6
+    ],
+    [
+     112,
+     377,
+     8,
+     4
+    ],
+    [
+     122,
+     364,
+     4,
+     6
+    ],
+    [
+     133,
+     364,
+     4,
+     6
+    ],
+    [
+     147,
+     377,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_7",
+   "address": "7 Pinewood Dr",
+   "x": 494,
+   "y": 264,
+   "w": 43,
+   "h": 31,
+   "door": [
+    530,
+    295
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 124000,
+   "rent": 925,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    530,
+    310
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     517,
+     278,
+     8,
+     4
+    ],
+    [
+     518,
+     288,
+     3,
+     2
+    ],
+    [
+     530,
+     278,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_8",
+   "address": "8 Pinewood Dr",
+   "x": 160,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    179,
+    381
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    173,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     167,
+     370,
+     6,
+     5
+    ],
+    [
+     187,
+     370,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_10",
+   "address": "10 Pinewood Dr",
+   "x": 200,
+   "y": 346,
+   "w": 45,
+   "h": 23,
+   "door": [
+    224,
+    369
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    228,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     206,
+     360,
+     11,
+     5
+    ],
+    [
+     233,
+     360,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_12",
+   "address": "12 Pinewood Dr",
+   "x": 246,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    265,
+    381
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    268,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     252,
+     372,
+     4,
+     6
+    ],
+    [
+     256,
+     360,
+     3,
+     2
+    ],
+    [
+     272,
+     360,
+     3,
+     2
+    ],
+    [
+     276,
+     372,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_14",
+   "address": "14 Pinewood Dr",
+   "x": 286,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    305,
+    381
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    299,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     293,
+     370,
+     6,
+     5
+    ],
+    [
+     313,
+     370,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_16",
+   "address": "16 Pinewood Dr",
+   "x": 358,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    378,
+    381
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 57000,
+   "rent": 425,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    380,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     364,
+     372,
+     4,
+     6
+    ],
+    [
+     369,
+     360,
+     3,
+     2
+    ],
+    [
+     385,
+     360,
+     3,
+     2
+    ],
+    [
+     388,
+     372,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_18",
+   "address": "18 Pinewood Dr",
+   "x": 398,
+   "y": 346,
+   "w": 59,
+   "h": 27,
+   "door": [
+    434,
+    373
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "orchard side",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    425,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     405,
+     362,
+     8,
+     4
+    ],
+    [
+     423,
+     363,
+     3,
+     2
+    ],
+    [
+     447,
+     363,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_20",
+   "address": "20 Pinewood Dr",
+   "x": 458,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    478,
+    381
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    475,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     465,
+     370,
+     6,
+     5
+    ],
+    [
+     485,
+     370,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_pinewood_22",
+   "address": "22 Pinewood Dr",
+   "x": 498,
+   "y": 346,
+   "w": 39,
+   "h": 35,
+   "door": [
+    517,
+    381
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "orchard side",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Pinewood Dr",
+   "street_point": [
+    511,
+    337
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     504,
+     372,
+     4,
+     6
+    ],
+    [
+     508,
+     360,
+     3,
+     2
+    ],
+    [
+     524,
+     360,
+     3,
+     2
+    ],
+    [
+     528,
+     372,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_1",
+   "address": "1 Westwood Dr",
+   "x": 570,
+   "y": 34,
+   "w": 39,
+   "h": 43,
+   "door": [
+    590,
+    77
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    590,
+    92
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     577,
+     54,
+     4,
+     6
+    ],
+    [
+     577,
+     67,
+     4,
+     6
+    ],
+    [
+     588,
+     54,
+     4,
+     6
+    ],
+    [
+     599,
+     54,
+     4,
+     6
+    ],
+    [
+     599,
+     67,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_2",
+   "address": "2 Westwood Dr",
+   "x": 570,
+   "y": 128,
+   "w": 39,
+   "h": 35,
+   "door": [
+    590,
+    163
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    583,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     577,
+     152,
+     6,
+     5
+    ],
+    [
+     597,
+     152,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_3",
+   "address": "3 Westwood Dr",
+   "x": 610,
+   "y": 37,
+   "w": 53,
+   "h": 40,
+   "door": [
+    628,
+    77
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 3,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    628,
+    92
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     616,
+     55,
+     4,
+     6
+    ],
+    [
+     616,
+     67,
+     4,
+     6
+    ],
+    [
+     627,
+     55,
+     4,
+     6
+    ],
+    [
+     637,
+     67,
+     4,
+     6
+    ],
+    [
+     638,
+     55,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_4",
+   "address": "4 Westwood Dr",
+   "x": 610,
+   "y": 128,
+   "w": 53,
+   "h": 40,
+   "door": [
+    636,
+    168
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    630,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     616,
+     146,
+     4,
+     6
+    ],
+    [
+     617,
+     159,
+     8,
+     4
+    ],
+    [
+     627,
+     146,
+     4,
+     6
+    ],
+    [
+     638,
+     146,
+     4,
+     6
+    ],
+    [
+     652,
+     159,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_5",
+   "address": "5 Westwood Dr",
+   "x": 664,
+   "y": 44,
+   "w": 47,
+   "h": 33,
+   "door": [
+    687,
+    77
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 143000,
+   "rent": 1060,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    687,
+    92
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     674,
+     58,
+     4,
+     6
+    ],
+    [
+     694,
+     70,
+     3,
+     2
+    ],
+    [
+     695,
+     58,
+     11,
+     5
+    ],
+    [
+     702,
+     70,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_6",
+   "address": "6 Westwood Dr",
+   "x": 664,
+   "y": 128,
+   "w": 59,
+   "h": 27,
+   "door": [
+    687,
+    155
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    696,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     672,
+     145,
+     3,
+     2
+    ],
+    [
+     696,
+     145,
+     3,
+     2
+    ],
+    [
+     709,
+     144,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_7",
+   "address": "7 Westwood Dr",
+   "x": 712,
+   "y": 37,
+   "w": 53,
+   "h": 40,
+   "door": [
+    747,
+    77
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 3,
+   "price": 180000,
+   "rent": 1335,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    747,
+    92
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     734,
+     55,
+     4,
+     6
+    ],
+    [
+     735,
+     67,
+     4,
+     6
+    ],
+    [
+     745,
+     55,
+     4,
+     6
+    ],
+    [
+     756,
+     55,
+     4,
+     6
+    ],
+    [
+     756,
+     67,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_8",
+   "address": "8 Westwood Dr",
+   "x": 724,
+   "y": 128,
+   "w": 53,
+   "h": 40,
+   "door": [
+    751,
+    168
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    753,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     733,
+     159,
+     3,
+     2
+    ],
+    [
+     746,
+     146,
+     4,
+     6
+    ],
+    [
+     757,
+     146,
+     4,
+     6
+    ],
+    [
+     763,
+     159,
+     8,
+     4
+    ],
+    [
+     768,
+     146,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_9",
+   "address": "9 Westwood Dr",
+   "x": 766,
+   "y": 50,
+   "w": 59,
+   "h": 27,
+   "door": [
+    800,
+    77
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 127000,
+   "rent": 940,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    800,
+    92
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     772,
+     67,
+     11,
+     5
+    ],
+    [
+     790,
+     66,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_10",
+   "address": "10 Westwood Dr",
+   "x": 778,
+   "y": 128,
+   "w": 47,
+   "h": 33,
+   "door": [
+    801,
+    161
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 114000,
+   "rent": 845,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    804,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     785,
+     142,
+     4,
+     6
+    ],
+    [
+     785,
+     154,
+     3,
+     2
+    ],
+    [
+     811,
+     142,
+     8,
+     4
+    ],
+    [
+     815,
+     154,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_12",
+   "address": "12 Westwood Dr",
+   "x": 858,
+   "y": 128,
+   "w": 59,
+   "h": 27,
+   "door": [
+    894,
+    155
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    885,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     865,
+     144,
+     8,
+     4
+    ],
+    [
+     883,
+     145,
+     3,
+     2
+    ],
+    [
+     907,
+     145,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_14",
+   "address": "14 Westwood Dr",
+   "x": 918,
+   "y": 128,
+   "w": 39,
+   "h": 35,
+   "door": [
+    938,
+    163
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    940,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     925,
+     152,
+     6,
+     5
+    ],
+    [
+     945,
+     152,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_16",
+   "address": "16 Westwood Dr",
+   "x": 958,
+   "y": 128,
+   "w": 39,
+   "h": 43,
+   "door": [
+    977,
+    171
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    980,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     965,
+     148,
+     4,
+     6
+    ],
+    [
+     965,
+     161,
+     4,
+     6
+    ],
+    [
+     976,
+     148,
+     4,
+     6
+    ],
+    [
+     987,
+     148,
+     4,
+     6
+    ],
+    [
+     987,
+     161,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_18",
+   "address": "18 Westwood Dr",
+   "x": 998,
+   "y": 128,
+   "w": 53,
+   "h": 40,
+   "door": [
+    1025,
+    168
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    1027,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1007,
+     159,
+     3,
+     2
+    ],
+    [
+     1020,
+     146,
+     4,
+     6
+    ],
+    [
+     1031,
+     146,
+     4,
+     6
+    ],
+    [
+     1037,
+     159,
+     8,
+     4
+    ],
+    [
+     1042,
+     146,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_westwood_20",
+   "address": "20 Westwood Dr",
+   "x": 1052,
+   "y": 128,
+   "w": 47,
+   "h": 33,
+   "door": [
+    1076,
+    161
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 143000,
+   "rent": 1060,
+   "kind": "house",
+   "street": "Westwood Dr",
+   "street_point": [
+    1081,
+    119
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1059,
+     142,
+     8,
+     4
+    ],
+    [
+     1060,
+     154,
+     3,
+     2
+    ],
+    [
+     1089,
+     142,
+     4,
+     6
+    ],
+    [
+     1090,
+     154,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_1",
+   "address": "1 Oak Hill Rd",
+   "x": 570,
+   "y": 236,
+   "w": 59,
+   "h": 27,
+   "door": [
+    595,
+    263
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 127000,
+   "rent": 940,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    595,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     602,
+     252,
+     4,
+     6
+    ],
+    [
+     613,
+     253,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_2",
+   "address": "2 Oak Hill Rd",
+   "x": 570,
+   "y": 314,
+   "w": 39,
+   "h": 35,
+   "door": [
+    589,
+    349
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    587,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     577,
+     338,
+     6,
+     5
+    ],
+    [
+     597,
+     338,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_3",
+   "address": "3 Oak Hill Rd",
+   "x": 630,
+   "y": 216,
+   "w": 41,
+   "h": 47,
+   "door": [
+    650,
+    263
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 197000,
+   "rent": 1460,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    650,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     636,
+     239,
+     6,
+     7
+    ],
+    [
+     636,
+     253,
+     6,
+     7
+    ],
+    [
+     647,
+     241,
+     4,
+     6
+    ],
+    [
+     662,
+     235,
+     3,
+     3
+    ],
+    [
+     662,
+     242,
+     4,
+     6
+    ],
+    [
+     662,
+     253,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_4",
+   "address": "4 Oak Hill Rd",
+   "x": 610,
+   "y": 320,
+   "w": 41,
+   "h": 47,
+   "door": [
+    630,
+    367
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 157000,
+   "rent": 1165,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    636,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     616,
+     343,
+     6,
+     7
+    ],
+    [
+     616,
+     357,
+     6,
+     7
+    ],
+    [
+     627,
+     345,
+     4,
+     6
+    ],
+    [
+     642,
+     339,
+     3,
+     3
+    ],
+    [
+     642,
+     346,
+     4,
+     6
+    ],
+    [
+     642,
+     357,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_5",
+   "address": "5 Oak Hill Rd",
+   "x": 672,
+   "y": 223,
+   "w": 53,
+   "h": 40,
+   "door": [
+    690,
+    263
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 3,
+   "price": 180000,
+   "rent": 1335,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    690,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     678,
+     241,
+     4,
+     6
+    ],
+    [
+     678,
+     253,
+     4,
+     6
+    ],
+    [
+     689,
+     241,
+     4,
+     6
+    ],
+    [
+     699,
+     253,
+     4,
+     6
+    ],
+    [
+     700,
+     241,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_6",
+   "address": "6 Oak Hill Rd",
+   "x": 652,
+   "y": 314,
+   "w": 59,
+   "h": 27,
+   "door": [
+    688,
+    341
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    675,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     659,
+     330,
+     8,
+     4
+    ],
+    [
+     677,
+     331,
+     3,
+     2
+    ],
+    [
+     701,
+     331,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_7",
+   "address": "7 Oak Hill Rd",
+   "x": 726,
+   "y": 236,
+   "w": 59,
+   "h": 27,
+   "door": [
+    760,
+    263
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    760,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     732,
+     253,
+     11,
+     5
+    ],
+    [
+     750,
+     252,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_8",
+   "address": "8 Oak Hill Rd",
+   "x": 712,
+   "y": 314,
+   "w": 53,
+   "h": 40,
+   "door": [
+    739,
+    354
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 3,
+   "price": 180000,
+   "rent": 1335,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    744,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     721,
+     345,
+     3,
+     2
+    ],
+    [
+     734,
+     332,
+     4,
+     6
+    ],
+    [
+     745,
+     332,
+     4,
+     6
+    ],
+    [
+     751,
+     345,
+     8,
+     4
+    ],
+    [
+     756,
+     332,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_9",
+   "address": "9 Oak Hill Rd",
+   "x": 786,
+   "y": 228,
+   "w": 39,
+   "h": 35,
+   "door": [
+    797,
+    263
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 119000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    797,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     790,
+     253,
+     3,
+     2
+    ],
+    [
+     810,
+     252,
+     11,
+     5
+    ],
+    [
+     813,
+     239,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_10",
+   "address": "10 Oak Hill Rd",
+   "x": 766,
+   "y": 314,
+   "w": 59,
+   "h": 27,
+   "door": [
+    789,
+    341
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 127000,
+   "rent": 940,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    793,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     774,
+     331,
+     3,
+     2
+    ],
+    [
+     798,
+     331,
+     3,
+     2
+    ],
+    [
+     811,
+     330,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_11",
+   "address": "11 Oak Hill Rd",
+   "x": 858,
+   "y": 223,
+   "w": 53,
+   "h": 40,
+   "door": [
+    876,
+    263
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    876,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     864,
+     241,
+     4,
+     6
+    ],
+    [
+     864,
+     253,
+     4,
+     6
+    ],
+    [
+     875,
+     241,
+     4,
+     6
+    ],
+    [
+     885,
+     253,
+     4,
+     6
+    ],
+    [
+     886,
+     241,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_12",
+   "address": "12 Oak Hill Rd",
+   "x": 858,
+   "y": 314,
+   "w": 39,
+   "h": 35,
+   "door": [
+    877,
+    349
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    871,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     865,
+     338,
+     6,
+     5
+    ],
+    [
+     885,
+     338,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_13",
+   "address": "13 Oak Hill Rd",
+   "x": 913,
+   "y": 216,
+   "w": 41,
+   "h": 47,
+   "door": [
+    934,
+    263
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 157000,
+   "rent": 1165,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    934,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     919,
+     242,
+     4,
+     6
+    ],
+    [
+     919,
+     253,
+     4,
+     6
+    ],
+    [
+     920,
+     235,
+     3,
+     3
+    ],
+    [
+     934,
+     241,
+     4,
+     6
+    ],
+    [
+     943,
+     239,
+     6,
+     7
+    ],
+    [
+     943,
+     253,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_14",
+   "address": "14 Oak Hill Rd",
+   "x": 899,
+   "y": 314,
+   "w": 39,
+   "h": 43,
+   "door": [
+    919,
+    357
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    924,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     906,
+     334,
+     4,
+     6
+    ],
+    [
+     906,
+     347,
+     4,
+     6
+    ],
+    [
+     917,
+     334,
+     4,
+     6
+    ],
+    [
+     928,
+     334,
+     4,
+     6
+    ],
+    [
+     928,
+     347,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_15",
+   "address": "15 Oak Hill Rd",
+   "x": 955,
+   "y": 220,
+   "w": 39,
+   "h": 43,
+   "door": [
+    974,
+    263
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "oak hill",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 144000,
+   "rent": 1070,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    974,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     962,
+     240,
+     4,
+     6
+    ],
+    [
+     962,
+     253,
+     4,
+     6
+    ],
+    [
+     973,
+     240,
+     4,
+     6
+    ],
+    [
+     984,
+     240,
+     4,
+     6
+    ],
+    [
+     984,
+     253,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_16",
+   "address": "16 Oak Hill Rd",
+   "x": 939,
+   "y": 320,
+   "w": 41,
+   "h": 47,
+   "door": [
+    960,
+    367
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 197000,
+   "rent": 1460,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    957,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     945,
+     346,
+     4,
+     6
+    ],
+    [
+     945,
+     357,
+     4,
+     6
+    ],
+    [
+     946,
+     339,
+     3,
+     3
+    ],
+    [
+     960,
+     345,
+     4,
+     6
+    ],
+    [
+     969,
+     343,
+     6,
+     7
+    ],
+    [
+     969,
+     357,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_17",
+   "address": "17 Oak Hill Rd",
+   "x": 995,
+   "y": 216,
+   "w": 41,
+   "h": 47,
+   "door": [
+    1016,
+    263
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    1016,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1001,
+     242,
+     4,
+     6
+    ],
+    [
+     1001,
+     253,
+     4,
+     6
+    ],
+    [
+     1002,
+     235,
+     3,
+     3
+    ],
+    [
+     1016,
+     241,
+     4,
+     6
+    ],
+    [
+     1025,
+     239,
+     6,
+     7
+    ],
+    [
+     1025,
+     253,
+     6,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_18",
+   "address": "18 Oak Hill Rd",
+   "x": 981,
+   "y": 314,
+   "w": 53,
+   "h": 40,
+   "door": [
+    1008,
+    354
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 3,
+   "price": 180000,
+   "rent": 1335,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    1005,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     990,
+     345,
+     3,
+     2
+    ],
+    [
+     1003,
+     332,
+     4,
+     6
+    ],
+    [
+     1014,
+     332,
+     4,
+     6
+    ],
+    [
+     1020,
+     345,
+     8,
+     4
+    ],
+    [
+     1025,
+     332,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_19",
+   "address": "19 Oak Hill Rd",
+   "x": 1038,
+   "y": 228,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1049,
+    263
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "oak hill",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 66000,
+   "rent": 490,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    1049,
+    278
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1042,
+     253,
+     3,
+     2
+    ],
+    [
+     1062,
+     252,
+     11,
+     5
+    ],
+    [
+     1065,
+     239,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_oak_hill_20",
+   "address": "20 Oak Hill Rd",
+   "x": 1036,
+   "y": 320,
+   "w": 41,
+   "h": 47,
+   "door": [
+    1056,
+    367
+   ],
+   "type": "victorian",
+   "style": "victorian",
+   "district": "oak hill",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 197000,
+   "rent": 1460,
+   "kind": "house",
+   "street": "Oak Hill Rd",
+   "street_point": [
+    1054,
+    305
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1042,
+     343,
+     6,
+     7
+    ],
+    [
+     1042,
+     357,
+     6,
+     7
+    ],
+    [
+     1053,
+     345,
+     4,
+     6
+    ],
+    [
+     1068,
+     339,
+     3,
+     3
+    ],
+    [
+     1068,
+     346,
+     4,
+     6
+    ],
+    [
+     1068,
+     357,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_1",
+   "address": "1 Garden Way",
+   "x": 1,
+   "y": 644,
+   "w": 47,
+   "h": 33,
+   "door": [
+    24,
+    677
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 675,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    24,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     11,
+     658,
+     4,
+     6
+    ],
+    [
+     31,
+     670,
+     3,
+     2
+    ],
+    [
+     32,
+     658,
+     11,
+     5
+    ],
+    [
+     39,
+     670,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_2",
+   "address": "2 Garden Way",
+   "x": 1,
+   "y": 728,
+   "w": 45,
+   "h": 23,
+   "door": [
+    22,
+    751
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 56000,
+   "rent": 410,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    17,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     8,
+     742,
+     6,
+     5
+    ],
+    [
+     30,
+     742,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_3",
+   "address": "3 Garden Way",
+   "x": 49,
+   "y": 654,
+   "w": 45,
+   "h": 23,
+   "door": [
+    70,
+    677
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 56000,
+   "rent": 410,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    70,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     78,
+     668,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_4",
+   "address": "4 Garden Way",
+   "x": 47,
+   "y": 728,
+   "w": 47,
+   "h": 33,
+   "door": [
+    70,
+    761
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 64000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    73,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     54,
+     742,
+     4,
+     6
+    ],
+    [
+     54,
+     754,
+     3,
+     2
+    ],
+    [
+     80,
+     742,
+     8,
+     4
+    ],
+    [
+     84,
+     754,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_5",
+   "address": "5 Garden Way",
+   "x": 96,
+   "y": 650,
+   "w": 59,
+   "h": 27,
+   "door": [
+    130,
+    677
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 81000,
+   "rent": 605,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    130,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     102,
+     667,
+     11,
+     5
+    ],
+    [
+     120,
+     666,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_6",
+   "address": "6 Garden Way",
+   "x": 96,
+   "y": 728,
+   "w": 23,
+   "h": 36,
+   "door": [
+    102,
+    764
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    101,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     100,
+     741,
+     4,
+     6
+    ],
+    [
+     110,
+     755,
+     8,
+     4
+    ],
+    [
+     111,
+     741,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_7",
+   "address": "7 Garden Way",
+   "x": 156,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    177,
+    677
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 121000,
+   "rent": 900,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    177,
+    692
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     162,
+     665,
+     6,
+     5
+    ],
+    [
+     188,
+     665,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_8",
+   "address": "8 Garden Way",
+   "x": 123,
+   "y": 728,
+   "w": 23,
+   "h": 36,
+   "door": [
+    129,
+    764
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    137,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     127,
+     741,
+     4,
+     6
+    ],
+    [
+     137,
+     755,
+     8,
+     4
+    ],
+    [
+     138,
+     741,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_9",
+   "address": "9 Garden Way",
+   "x": 200,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    220,
+    677
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "garden",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 34000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    220,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     227,
+     656,
+     3,
+     2
+    ],
+    [
+     230,
+     668,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_10",
+   "address": "10 Garden Way",
+   "x": 148,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    170,
+    759
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 97000,
+   "rent": 720,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    163,
+    719
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     154,
+     747,
+     6,
+     5
+    ],
+    [
+     180,
+     747,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_11",
+   "address": "11 Garden Way",
+   "x": 272,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    308,
+    677
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 675,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    308,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     295,
+     660,
+     8,
+     4
+    ],
+    [
+     296,
+     670,
+     3,
+     2
+    ],
+    [
+     308,
+     660,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_12",
+   "address": "12 Garden Way",
+   "x": 192,
+   "y": 728,
+   "w": 47,
+   "h": 33,
+   "door": [
+    216,
+    761
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 675,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    218,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     199,
+     742,
+     8,
+     4
+    ],
+    [
+     200,
+     754,
+     3,
+     2
+    ],
+    [
+     229,
+     742,
+     4,
+     6
+    ],
+    [
+     230,
+     754,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_13",
+   "address": "13 Garden Way",
+   "x": 316,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    344,
+    677
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    344,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     321,
+     666,
+     11,
+     5
+    ],
+    [
+     327,
+     653,
+     2,
+     6
+    ],
+    [
+     349,
+     667,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_14",
+   "address": "14 Garden Way",
+   "x": 272,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    293,
+    759
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 121000,
+   "rent": 900,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    296,
+    719
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     278,
+     747,
+     6,
+     5
+    ],
+    [
+     304,
+     747,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_15",
+   "address": "15 Garden Way",
+   "x": 356,
+   "y": 644,
+   "w": 47,
+   "h": 33,
+   "door": [
+    379,
+    677
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 114000,
+   "rent": 845,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    379,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     366,
+     658,
+     4,
+     6
+    ],
+    [
+     386,
+     670,
+     3,
+     2
+    ],
+    [
+     387,
+     658,
+     11,
+     5
+    ],
+    [
+     394,
+     670,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_16",
+   "address": "16 Garden Way",
+   "x": 316,
+   "y": 728,
+   "w": 45,
+   "h": 23,
+   "door": [
+    340,
+    751
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 605,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    344,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     322,
+     742,
+     11,
+     5
+    ],
+    [
+     349,
+     742,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_17",
+   "address": "17 Garden Way",
+   "x": 404,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    426,
+    677
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 121000,
+   "rent": 900,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    426,
+    692
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     410,
+     665,
+     6,
+     5
+    ],
+    [
+     436,
+     665,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_18",
+   "address": "18 Garden Way",
+   "x": 362,
+   "y": 728,
+   "w": 47,
+   "h": 33,
+   "door": [
+    386,
+    761
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 114000,
+   "rent": 845,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    383,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     369,
+     742,
+     8,
+     4
+    ],
+    [
+     370,
+     754,
+     3,
+     2
+    ],
+    [
+     399,
+     742,
+     4,
+     6
+    ],
+    [
+     400,
+     754,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_19",
+   "address": "19 Garden Way",
+   "x": 448,
+   "y": 654,
+   "w": 45,
+   "h": 23,
+   "door": [
+    469,
+    677
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 56000,
+   "rent": 410,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    469,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     477,
+     668,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_20",
+   "address": "20 Garden Way",
+   "x": 410,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    431,
+    759
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 43000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    429,
+    719
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     416,
+     747,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_21",
+   "address": "21 Garden Way",
+   "x": 494,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    530,
+    677
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 114000,
+   "rent": 845,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    530,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     517,
+     660,
+     8,
+     4
+    ],
+    [
+     518,
+     670,
+     3,
+     2
+    ],
+    [
+     530,
+     660,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_22",
+   "address": "22 Garden Way",
+   "x": 454,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    490,
+    759
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 675,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    481,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     462,
+     752,
+     6,
+     5
+    ],
+    [
+     477,
+     742,
+     8,
+     4
+    ],
+    [
+     478,
+     752,
+     3,
+     2
+    ],
+    [
+     490,
+     742,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_23",
+   "address": "23 Garden Way",
+   "x": 570,
+   "y": 654,
+   "w": 45,
+   "h": 23,
+   "door": [
+    594,
+    677
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    594,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     576,
+     668,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_24",
+   "address": "24 Garden Way",
+   "x": 498,
+   "y": 728,
+   "w": 39,
+   "h": 35,
+   "door": [
+    518,
+    763
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    523,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     504,
+     754,
+     4,
+     6
+    ],
+    [
+     509,
+     742,
+     3,
+     2
+    ],
+    [
+     525,
+     742,
+     3,
+     2
+    ],
+    [
+     528,
+     754,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_25",
+   "address": "25 Garden Way",
+   "x": 616,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    635,
+    677
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 53000,
+   "rent": 395,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    635,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     622,
+     668,
+     4,
+     6
+    ],
+    [
+     626,
+     656,
+     3,
+     2
+    ],
+    [
+     642,
+     656,
+     3,
+     2
+    ],
+    [
+     646,
+     668,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_26",
+   "address": "26 Garden Way",
+   "x": 570,
+   "y": 728,
+   "w": 59,
+   "h": 27,
+   "door": [
+    593,
+    755
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    593,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     578,
+     745,
+     3,
+     2
+    ],
+    [
+     602,
+     745,
+     3,
+     2
+    ],
+    [
+     615,
+     744,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_27",
+   "address": "27 Garden Way",
+   "x": 656,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    684,
+    677
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 94000,
+   "rent": 700,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    684,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     661,
+     666,
+     11,
+     5
+    ],
+    [
+     667,
+     653,
+     2,
+     6
+    ],
+    [
+     689,
+     667,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_28",
+   "address": "28 Garden Way",
+   "x": 632,
+   "y": 728,
+   "w": 47,
+   "h": 33,
+   "door": [
+    656,
+    761
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 114000,
+   "rent": 845,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    658,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     639,
+     742,
+     8,
+     4
+    ],
+    [
+     640,
+     754,
+     3,
+     2
+    ],
+    [
+     669,
+     742,
+     4,
+     6
+    ],
+    [
+     670,
+     754,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_29",
+   "address": "29 Garden Way",
+   "x": 696,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    718,
+    677
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 67000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    718,
+    692
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     702,
+     665,
+     6,
+     5
+    ],
+    [
+     728,
+     665,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_30",
+   "address": "30 Garden Way",
+   "x": 712,
+   "y": 728,
+   "w": 39,
+   "h": 35,
+   "door": [
+    731,
+    763
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 76000,
+   "rent": 560,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    729,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     719,
+     752,
+     6,
+     5
+    ],
+    [
+     739,
+     752,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_31",
+   "address": "31 Garden Way",
+   "x": 740,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    768,
+    677
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 76000,
+   "rent": 560,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    768,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     745,
+     666,
+     11,
+     5
+    ],
+    [
+     751,
+     653,
+     2,
+     6
+    ],
+    [
+     773,
+     667,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_32",
+   "address": "32 Garden Way",
+   "x": 752,
+   "y": 728,
+   "w": 47,
+   "h": 33,
+   "door": [
+    775,
+    761
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 64000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    778,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     759,
+     742,
+     4,
+     6
+    ],
+    [
+     759,
+     754,
+     3,
+     2
+    ],
+    [
+     785,
+     742,
+     8,
+     4
+    ],
+    [
+     789,
+     754,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_33",
+   "address": "33 Garden Way",
+   "x": 812,
+   "y": 654,
+   "w": 45,
+   "h": 23,
+   "door": [
+    836,
+    677
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 81000,
+   "rent": 605,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    836,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     818,
+     668,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_34",
+   "address": "34 Garden Way",
+   "x": 800,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    822,
+    759
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 67000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    824,
+    719
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     806,
+     747,
+     6,
+     5
+    ],
+    [
+     832,
+     747,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_35",
+   "address": "35 Garden Way",
+   "x": 858,
+   "y": 642,
+   "w": 39,
+   "h": 35,
+   "door": [
+    878,
+    677
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 53000,
+   "rent": 395,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    878,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     864,
+     668,
+     4,
+     6
+    ],
+    [
+     869,
+     656,
+     3,
+     2
+    ],
+    [
+     885,
+     656,
+     3,
+     2
+    ],
+    [
+     888,
+     668,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_36",
+   "address": "36 Garden Way",
+   "x": 844,
+   "y": 728,
+   "w": 59,
+   "h": 27,
+   "door": [
+    867,
+    755
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "garden",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 36000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    879,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     876,
+     745,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_37",
+   "address": "37 Garden Way",
+   "x": 898,
+   "y": 654,
+   "w": 45,
+   "h": 23,
+   "door": [
+    919,
+    677
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    919,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     927,
+     668,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_38",
+   "address": "38 Garden Way",
+   "x": 904,
+   "y": 728,
+   "w": 39,
+   "h": 35,
+   "door": [
+    923,
+    763
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 53000,
+   "rent": 395,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    917,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     910,
+     754,
+     4,
+     6
+    ],
+    [
+     914,
+     742,
+     3,
+     2
+    ],
+    [
+     930,
+     742,
+     3,
+     2
+    ],
+    [
+     934,
+     754,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_39",
+   "address": "39 Garden Way",
+   "x": 944,
+   "y": 646,
+   "w": 43,
+   "h": 31,
+   "door": [
+    951,
+    677
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "garden",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 64000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    951,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     949,
+     660,
+     3,
+     2
+    ],
+    [
+     957,
+     660,
+     8,
+     4
+    ],
+    [
+     961,
+     670,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_40",
+   "address": "40 Garden Way",
+   "x": 944,
+   "y": 728,
+   "w": 59,
+   "h": 27,
+   "door": [
+    967,
+    755
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 81000,
+   "rent": 605,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    971,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     952,
+     745,
+     3,
+     2
+    ],
+    [
+     976,
+     745,
+     3,
+     2
+    ],
+    [
+     989,
+     744,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_41",
+   "address": "41 Garden Way",
+   "x": 988,
+   "y": 650,
+   "w": 59,
+   "h": 27,
+   "door": [
+    1022,
+    677
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 101000,
+   "rent": 755,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    1022,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     994,
+     667,
+     11,
+     5
+    ],
+    [
+     1012,
+     666,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_42",
+   "address": "42 Garden Way",
+   "x": 1005,
+   "y": 728,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1011,
+    764
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    1019,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1009,
+     741,
+     4,
+     6
+    ],
+    [
+     1019,
+     755,
+     8,
+     4
+    ],
+    [
+     1020,
+     741,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_43",
+   "address": "43 Garden Way",
+   "x": 1049,
+   "y": 641,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1053,
+    677
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 2,
+   "price": 26000,
+   "rent": 0,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    1053,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1064,
+     654,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_44",
+   "address": "44 Garden Way",
+   "x": 1031,
+   "y": 728,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1037,
+    764
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 2,
+   "price": 57000,
+   "rent": 425,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    1036,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1035,
+     741,
+     4,
+     6
+    ],
+    [
+     1045,
+     755,
+     8,
+     4
+    ],
+    [
+     1046,
+     741,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_45",
+   "address": "45 Garden Way",
+   "x": 1075,
+   "y": 641,
+   "w": 23,
+   "h": 36,
+   "door": [
+    1079,
+    677
+   ],
+   "type": "rowhouse",
+   "style": "townhouse",
+   "district": "garden",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 2,
+   "price": 71000,
+   "rent": 530,
+   "kind": "apartment",
+   "street": "Garden Way",
+   "street_point": [
+    1079,
+    692
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1079,
+     654,
+     4,
+     6
+    ],
+    [
+     1090,
+     654,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_garden_46",
+   "address": "46 Garden Way",
+   "x": 1056,
+   "y": 728,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1092,
+    759
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "garden",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 91000,
+   "rent": 675,
+   "kind": "house",
+   "street": "Garden Way",
+   "street_point": [
+    1075,
+    719
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1064,
+     752,
+     6,
+     5
+    ],
+    [
+     1079,
+     742,
+     8,
+     4
+    ],
+    [
+     1080,
+     752,
+     3,
+     2
+    ],
+    [
+     1092,
+     742,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_1",
+   "address": "1 Clover Dr",
+   "x": 1,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    29,
+    863
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    29,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     6,
+     852,
+     11,
+     5
+    ],
+    [
+     12,
+     839,
+     2,
+     6
+    ],
+    [
+     34,
+     853,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_2",
+   "address": "2 Clover Dr",
+   "x": 1,
+   "y": 914,
+   "w": 39,
+   "h": 35,
+   "door": [
+    20,
+    949
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    23,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     7,
+     940,
+     4,
+     6
+    ],
+    [
+     11,
+     928,
+     3,
+     2
+    ],
+    [
+     27,
+     928,
+     3,
+     2
+    ],
+    [
+     31,
+     940,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_3",
+   "address": "3 Clover Dr",
+   "x": 41,
+   "y": 836,
+   "w": 59,
+   "h": 27,
+   "door": [
+    75,
+    863
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    75,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     47,
+     853,
+     11,
+     5
+    ],
+    [
+     65,
+     852,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_4",
+   "address": "4 Clover Dr",
+   "x": 41,
+   "y": 914,
+   "w": 39,
+   "h": 43,
+   "door": [
+    60,
+    957
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 126000,
+   "rent": 930,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    54,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     48,
+     934,
+     4,
+     6
+    ],
+    [
+     48,
+     947,
+     4,
+     6
+    ],
+    [
+     59,
+     934,
+     4,
+     6
+    ],
+    [
+     70,
+     934,
+     4,
+     6
+    ],
+    [
+     70,
+     947,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_5",
+   "address": "5 Clover Dr",
+   "x": 102,
+   "y": 832,
+   "w": 43,
+   "h": 31,
+   "door": [
+    124,
+    863
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 131000,
+   "rent": 975,
+   "kind": "apartment",
+   "street": "Clover Dr",
+   "street_point": [
+    124,
+    878
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     108,
+     851,
+     6,
+     5
+    ],
+    [
+     134,
+     851,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_6",
+   "address": "6 Clover Dr",
+   "x": 81,
+   "y": 914,
+   "w": 59,
+   "h": 27,
+   "door": [
+    117,
+    941
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    104,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     88,
+     930,
+     8,
+     4
+    ],
+    [
+     106,
+     931,
+     3,
+     2
+    ],
+    [
+     130,
+     931,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_7",
+   "address": "7 Clover Dr",
+   "x": 146,
+   "y": 823,
+   "w": 53,
+   "h": 40,
+   "door": [
+    164,
+    863
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "clover",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 3,
+   "price": 56000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    164,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     152,
+     853,
+     4,
+     6
+    ],
+    [
+     163,
+     841,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_8",
+   "address": "8 Clover Dr",
+   "x": 141,
+   "y": 914,
+   "w": 47,
+   "h": 33,
+   "door": [
+    164,
+    947
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    170,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     148,
+     928,
+     4,
+     6
+    ],
+    [
+     148,
+     940,
+     3,
+     2
+    ],
+    [
+     174,
+     928,
+     8,
+     4
+    ],
+    [
+     178,
+     940,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_9",
+   "address": "9 Clover Dr",
+   "x": 200,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    228,
+    863
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    228,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     205,
+     852,
+     11,
+     5
+    ],
+    [
+     211,
+     839,
+     2,
+     6
+    ],
+    [
+     233,
+     853,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_10",
+   "address": "10 Clover Dr",
+   "x": 190,
+   "y": 914,
+   "w": 39,
+   "h": 35,
+   "door": [
+    210,
+    949
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 37000,
+   "rent": 0,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    215,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     197,
+     938,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_11",
+   "address": "11 Clover Dr",
+   "x": 272,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    300,
+    863
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    300,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     277,
+     852,
+     11,
+     5
+    ],
+    [
+     283,
+     839,
+     2,
+     6
+    ],
+    [
+     305,
+     853,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_12",
+   "address": "12 Clover Dr",
+   "x": 230,
+   "y": 914,
+   "w": 53,
+   "h": 40,
+   "door": [
+    257,
+    954
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 3,
+   "price": 87000,
+   "rent": 645,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    262,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     239,
+     945,
+     3,
+     2
+    ],
+    [
+     252,
+     932,
+     4,
+     6
+    ],
+    [
+     263,
+     932,
+     4,
+     6
+    ],
+    [
+     269,
+     945,
+     8,
+     4
+    ],
+    [
+     274,
+     932,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_13",
+   "address": "13 Clover Dr",
+   "x": 312,
+   "y": 830,
+   "w": 47,
+   "h": 33,
+   "door": [
+    335,
+    863
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    335,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     322,
+     844,
+     4,
+     6
+    ],
+    [
+     342,
+     856,
+     3,
+     2
+    ],
+    [
+     343,
+     844,
+     11,
+     5
+    ],
+    [
+     350,
+     856,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_14",
+   "address": "14 Clover Dr",
+   "x": 284,
+   "y": 914,
+   "w": 45,
+   "h": 23,
+   "door": [
+    305,
+    937
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    309,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     291,
+     928,
+     6,
+     5
+    ],
+    [
+     313,
+     928,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_15",
+   "address": "15 Clover Dr",
+   "x": 360,
+   "y": 820,
+   "w": 39,
+   "h": 43,
+   "door": [
+    379,
+    863
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 126000,
+   "rent": 930,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    379,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     367,
+     840,
+     4,
+     6
+    ],
+    [
+     367,
+     853,
+     4,
+     6
+    ],
+    [
+     378,
+     840,
+     4,
+     6
+    ],
+    [
+     389,
+     840,
+     4,
+     6
+    ],
+    [
+     389,
+     853,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_16",
+   "address": "16 Clover Dr",
+   "x": 330,
+   "y": 914,
+   "w": 39,
+   "h": 35,
+   "door": [
+    350,
+    949
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    355,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     337,
+     938,
+     6,
+     5
+    ],
+    [
+     357,
+     938,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_17",
+   "address": "17 Clover Dr",
+   "x": 400,
+   "y": 823,
+   "w": 53,
+   "h": 40,
+   "door": [
+    435,
+    863
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 3,
+   "price": 126000,
+   "rent": 930,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    435,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     422,
+     841,
+     4,
+     6
+    ],
+    [
+     423,
+     853,
+     4,
+     6
+    ],
+    [
+     433,
+     841,
+     4,
+     6
+    ],
+    [
+     444,
+     841,
+     4,
+     6
+    ],
+    [
+     444,
+     853,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_18",
+   "address": "18 Clover Dr",
+   "x": 402,
+   "y": 914,
+   "w": 43,
+   "h": 31,
+   "door": [
+    438,
+    945
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    426,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     410,
+     938,
+     6,
+     5
+    ],
+    [
+     425,
+     928,
+     8,
+     4
+    ],
+    [
+     426,
+     938,
+     3,
+     2
+    ],
+    [
+     438,
+     928,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_19",
+   "address": "19 Clover Dr",
+   "x": 454,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    473,
+    863
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    473,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     460,
+     854,
+     4,
+     6
+    ],
+    [
+     464,
+     842,
+     3,
+     2
+    ],
+    [
+     480,
+     842,
+     3,
+     2
+    ],
+    [
+     484,
+     854,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_20",
+   "address": "20 Clover Dr",
+   "x": 446,
+   "y": 914,
+   "w": 47,
+   "h": 33,
+   "door": [
+    470,
+    947
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    463,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     453,
+     928,
+     8,
+     4
+    ],
+    [
+     454,
+     940,
+     3,
+     2
+    ],
+    [
+     483,
+     928,
+     4,
+     6
+    ],
+    [
+     484,
+     940,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_21",
+   "address": "21 Clover Dr",
+   "x": 494,
+   "y": 832,
+   "w": 43,
+   "h": 31,
+   "door": [
+    530,
+    863
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    530,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     517,
+     846,
+     8,
+     4
+    ],
+    [
+     518,
+     856,
+     3,
+     2
+    ],
+    [
+     530,
+     846,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_22",
+   "address": "22 Clover Dr",
+   "x": 494,
+   "y": 914,
+   "w": 43,
+   "h": 31,
+   "door": [
+    516,
+    945
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 131000,
+   "rent": 975,
+   "kind": "apartment",
+   "street": "Clover Dr",
+   "street_point": [
+    513,
+    905
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     500,
+     933,
+     6,
+     5
+    ],
+    [
+     526,
+     933,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_23",
+   "address": "23 Clover Dr",
+   "x": 570,
+   "y": 836,
+   "w": 59,
+   "h": 27,
+   "door": [
+    604,
+    863
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    604,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     576,
+     853,
+     11,
+     5
+    ],
+    [
+     594,
+     852,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_24",
+   "address": "24 Clover Dr",
+   "x": 570,
+   "y": 914,
+   "w": 59,
+   "h": 27,
+   "door": [
+    606,
+    941
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    605,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     577,
+     930,
+     8,
+     4
+    ],
+    [
+     595,
+     931,
+     3,
+     2
+    ],
+    [
+     619,
+     931,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_25",
+   "address": "25 Clover Dr",
+   "x": 632,
+   "y": 830,
+   "w": 47,
+   "h": 33,
+   "door": [
+    656,
+    863
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    656,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     638,
+     844,
+     11,
+     5
+    ],
+    [
+     639,
+     856,
+     3,
+     2
+    ],
+    [
+     647,
+     856,
+     3,
+     2
+    ],
+    [
+     666,
+     844,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_26",
+   "address": "26 Clover Dr",
+   "x": 632,
+   "y": 914,
+   "w": 47,
+   "h": 33,
+   "door": [
+    655,
+    947
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 740,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    649,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     639,
+     928,
+     4,
+     6
+    ],
+    [
+     639,
+     940,
+     3,
+     2
+    ],
+    [
+     665,
+     928,
+     8,
+     4
+    ],
+    [
+     669,
+     940,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_27",
+   "address": "27 Clover Dr",
+   "x": 712,
+   "y": 836,
+   "w": 59,
+   "h": 27,
+   "door": [
+    737,
+    863
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    737,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     744,
+     852,
+     4,
+     6
+    ],
+    [
+     755,
+     853,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_28",
+   "address": "28 Clover Dr",
+   "x": 712,
+   "y": 914,
+   "w": 59,
+   "h": 27,
+   "door": [
+    735,
+    941
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 820,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    739,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     720,
+     931,
+     3,
+     2
+    ],
+    [
+     744,
+     931,
+     3,
+     2
+    ],
+    [
+     757,
+     930,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_29",
+   "address": "29 Clover Dr",
+   "x": 772,
+   "y": 832,
+   "w": 43,
+   "h": 31,
+   "door": [
+    793,
+    863
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 131000,
+   "rent": 975,
+   "kind": "apartment",
+   "street": "Clover Dr",
+   "street_point": [
+    793,
+    878
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     778,
+     851,
+     6,
+     5
+    ],
+    [
+     804,
+     851,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_30",
+   "address": "30 Clover Dr",
+   "x": 772,
+   "y": 914,
+   "w": 39,
+   "h": 35,
+   "door": [
+    791,
+    949
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 83000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    794,
+    905
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     778,
+     940,
+     4,
+     6
+    ],
+    [
+     782,
+     928,
+     3,
+     2
+    ],
+    [
+     798,
+     928,
+     3,
+     2
+    ],
+    [
+     802,
+     940,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_31",
+   "address": "31 Clover Dr",
+   "x": 816,
+   "y": 840,
+   "w": 45,
+   "h": 23,
+   "door": [
+    837,
+    863
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "clover",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 89000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    837,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     845,
+     854,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_33",
+   "address": "33 Clover Dr",
+   "x": 862,
+   "y": 823,
+   "w": 53,
+   "h": 40,
+   "door": [
+    880,
+    863
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "clover",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 3,
+   "price": 56000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    880,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     868,
+     853,
+     4,
+     6
+    ],
+    [
+     879,
+     841,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_35",
+   "address": "35 Clover Dr",
+   "x": 916,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    927,
+    863
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    927,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     920,
+     853,
+     3,
+     2
+    ],
+    [
+     940,
+     852,
+     11,
+     5
+    ],
+    [
+     943,
+     839,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_37",
+   "address": "37 Clover Dr",
+   "x": 956,
+   "y": 836,
+   "w": 59,
+   "h": 27,
+   "door": [
+    981,
+    863
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 61000,
+   "rent": 455,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    981,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     988,
+     852,
+     4,
+     6
+    ],
+    [
+     999,
+     853,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_39",
+   "address": "39 Clover Dr",
+   "x": 1016,
+   "y": 828,
+   "w": 39,
+   "h": 35,
+   "door": [
+    1036,
+    863
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "clover",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 103000,
+   "rent": 765,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    1036,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1022,
+     854,
+     4,
+     6
+    ],
+    [
+     1027,
+     842,
+     3,
+     2
+    ],
+    [
+     1043,
+     842,
+     3,
+     2
+    ],
+    [
+     1046,
+     854,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_clover_41",
+   "address": "41 Clover Dr",
+   "x": 1056,
+   "y": 832,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1092,
+    863
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "clover",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 520,
+   "kind": "house",
+   "street": "Clover Dr",
+   "street_point": [
+    1092,
+    878
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1079,
+     846,
+     8,
+     4
+    ],
+    [
+     1080,
+     856,
+     3,
+     2
+    ],
+    [
+     1092,
+     846,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_1",
+   "address": "1 Hillcrest Rd",
+   "x": 1,
+   "y": 1022,
+   "w": 59,
+   "h": 27,
+   "door": [
+    35,
+    1049
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "hillcrest",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 93000,
+   "rent": 690,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    35,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     7,
+     1039,
+     11,
+     5
+    ],
+    [
+     25,
+     1038,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_3",
+   "address": "3 Hillcrest Rd",
+   "x": 61,
+   "y": 1016,
+   "w": 47,
+   "h": 33,
+   "door": [
+    84,
+    1049
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 130000,
+   "rent": 965,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    84,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     71,
+     1030,
+     4,
+     6
+    ],
+    [
+     91,
+     1042,
+     3,
+     2
+    ],
+    [
+     92,
+     1030,
+     11,
+     5
+    ],
+    [
+     99,
+     1042,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_5",
+   "address": "5 Hillcrest Rd",
+   "x": 109,
+   "y": 1006,
+   "w": 39,
+   "h": 43,
+   "door": [
+    128,
+    1049
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 164000,
+   "rent": 1220,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    128,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     116,
+     1026,
+     4,
+     6
+    ],
+    [
+     116,
+     1039,
+     4,
+     6
+    ],
+    [
+     127,
+     1026,
+     4,
+     6
+    ],
+    [
+     138,
+     1026,
+     4,
+     6
+    ],
+    [
+     138,
+     1039,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_7",
+   "address": "7 Hillcrest Rd",
+   "x": 149,
+   "y": 1026,
+   "w": 45,
+   "h": 23,
+   "door": [
+    170,
+    1049
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "hillcrest",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 93000,
+   "rent": 690,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    170,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     178,
+     1040,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_9",
+   "address": "9 Hillcrest Rd",
+   "x": 196,
+   "y": 1014,
+   "w": 39,
+   "h": 35,
+   "door": [
+    215,
+    1049
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "hillcrest",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 60000,
+   "rent": 445,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    215,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     202,
+     1040,
+     4,
+     6
+    ],
+    [
+     206,
+     1028,
+     3,
+     2
+    ],
+    [
+     222,
+     1028,
+     3,
+     2
+    ],
+    [
+     226,
+     1040,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_11",
+   "address": "11 Hillcrest Rd",
+   "x": 236,
+   "y": 1009,
+   "w": 53,
+   "h": 40,
+   "door": [
+    271,
+    1049
+   ],
+   "type": "colonial",
+   "style": "garrison",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 3,
+   "price": 164000,
+   "rent": 1220,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    271,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     258,
+     1027,
+     4,
+     6
+    ],
+    [
+     259,
+     1039,
+     4,
+     6
+    ],
+    [
+     269,
+     1027,
+     4,
+     6
+    ],
+    [
+     280,
+     1027,
+     4,
+     6
+    ],
+    [
+     280,
+     1039,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_13",
+   "address": "13 Hillcrest Rd",
+   "x": 290,
+   "y": 1014,
+   "w": 39,
+   "h": 35,
+   "door": [
+    301,
+    1049
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 109000,
+   "rent": 805,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    301,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     294,
+     1039,
+     3,
+     2
+    ],
+    [
+     314,
+     1038,
+     11,
+     5
+    ],
+    [
+     317,
+     1025,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_15",
+   "address": "15 Hillcrest Rd",
+   "x": 330,
+   "y": 1014,
+   "w": 39,
+   "h": 35,
+   "door": [
+    350,
+    1049
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "hillcrest",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 86000,
+   "rent": 635,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    350,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     336,
+     1040,
+     4,
+     6
+    ],
+    [
+     341,
+     1028,
+     3,
+     2
+    ],
+    [
+     357,
+     1028,
+     3,
+     2
+    ],
+    [
+     360,
+     1040,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_17",
+   "address": "17 Hillcrest Rd",
+   "x": 402,
+   "y": 1026,
+   "w": 45,
+   "h": 23,
+   "door": [
+    423,
+    1049
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 116000,
+   "rent": 860,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    423,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     431,
+     1040,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_19",
+   "address": "19 Hillcrest Rd",
+   "x": 448,
+   "y": 1018,
+   "w": 43,
+   "h": 31,
+   "door": [
+    455,
+    1049
+   ],
+   "type": "splitlevel",
+   "style": "splitlevel",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 130000,
+   "rent": 965,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    455,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     453,
+     1032,
+     3,
+     2
+    ],
+    [
+     461,
+     1032,
+     8,
+     4
+    ],
+    [
+     465,
+     1042,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_21",
+   "address": "21 Hillcrest Rd",
+   "x": 492,
+   "y": 1026,
+   "w": 45,
+   "h": 23,
+   "door": [
+    516,
+    1049
+   ],
+   "type": "ranch",
+   "style": "ranch",
+   "district": "hillcrest",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 64000,
+   "rent": 475,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    516,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     498,
+     1040,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_23",
+   "address": "23 Hillcrest Rd",
+   "x": 570,
+   "y": 1022,
+   "w": 59,
+   "h": 27,
+   "door": [
+    604,
+    1049
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 116000,
+   "rent": 860,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    604,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     576,
+     1039,
+     11,
+     5
+    ],
+    [
+     594,
+     1038,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_25",
+   "address": "25 Hillcrest Rd",
+   "x": 632,
+   "y": 1016,
+   "w": 47,
+   "h": 33,
+   "door": [
+    655,
+    1049
+   ],
+   "type": "splitlevel",
+   "style": "bilevel",
+   "district": "hillcrest",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 104000,
+   "rent": 770,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    655,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     642,
+     1030,
+     4,
+     6
+    ],
+    [
+     662,
+     1042,
+     3,
+     2
+    ],
+    [
+     663,
+     1030,
+     11,
+     5
+    ],
+    [
+     670,
+     1042,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_27",
+   "address": "27 Hillcrest Rd",
+   "x": 712,
+   "y": 1022,
+   "w": 59,
+   "h": 27,
+   "door": [
+    737,
+    1049
+   ],
+   "type": "ranch",
+   "style": "rambler",
+   "district": "hillcrest",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 116000,
+   "rent": 860,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    737,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     744,
+     1038,
+     4,
+     6
+    ],
+    [
+     755,
+     1039,
+     11,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ww_hillcrest_29",
+   "address": "29 Hillcrest Rd",
+   "x": 772,
+   "y": 1014,
+   "w": 39,
+   "h": 35,
+   "door": [
+    800,
+    1049
+   ],
+   "type": "capecod",
+   "style": "tudor",
+   "district": "hillcrest",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 86000,
+   "rent": 635,
+   "kind": "house",
+   "street": "Hillcrest Rd",
+   "street_point": [
+    800,
+    1064
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     777,
+     1038,
+     11,
+     5
+    ],
+    [
+     783,
+     1025,
+     2,
+     6
+    ],
+    [
+     805,
+     1039,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_books",
+   "address": "Books",
+   "name": "Books",
+   "x": 570,
+   "y": 456,
+   "w": 36,
+   "h": 38,
+   "door": [
+    598,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    598,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     573,
+     478,
+     18,
+     13
+    ],
+    [
+     574,
+     479,
+     16,
+     11
+    ],
+    [
+     595,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_donuts",
+   "address": "Donuts",
+   "name": "Donuts",
+   "x": 858,
+   "y": 456,
+   "w": 40,
+   "h": 38,
+   "door": [
+    890,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    890,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     861,
+     481,
+     22,
+     10
+    ],
+    [
+     862,
+     482,
+     20,
+     8
+    ],
+    [
+     887,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_garden_center",
+   "address": "Garden Center",
+   "name": "Garden Center",
+   "x": 696,
+   "y": 456,
+   "w": 40,
+   "h": 38,
+   "door": [
+    728,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    728,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     699,
+     478,
+     22,
+     13
+    ],
+    [
+     700,
+     479,
+     20,
+     11
+    ],
+    [
+     725,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_ice_cream",
+   "address": "Ice Cream",
+   "name": "Ice Cream",
+   "x": 640,
+   "y": 456,
+   "w": 56,
+   "h": 38,
+   "door": [
+    688,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    688,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     643,
+     481,
+     38,
+     10
+    ],
+    [
+     644,
+     482,
+     36,
+     8
+    ],
+    [
+     685,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_pharmacy",
+   "address": "Pharmacy",
+   "name": "Pharmacy",
+   "x": 775,
+   "y": 456,
+   "w": 51,
+   "h": 38,
+   "door": [
+    818,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    818,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     778,
+     478,
+     33,
+     13
+    ],
+    [
+     779,
+     479,
+     31,
+     11
+    ],
+    [
+     815,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_shoes",
+   "address": "Shoes",
+   "name": "Shoes",
+   "x": 736,
+   "y": 456,
+   "w": 39,
+   "h": 38,
+   "door": [
+    767,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    767,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     739,
+     481,
+     21,
+     10
+    ],
+    [
+     740,
+     482,
+     19,
+     8
+    ],
+    [
+     764,
+     482,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ww_shop_toys",
+   "address": "Toys",
+   "name": "Toys",
+   "x": 606,
+   "y": 456,
+   "w": 34,
+   "h": 38,
+   "door": [
+    632,
+    494
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "sunset",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Sunset Blvd",
+   "street_point": [
+    632,
+    499
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     609,
+     481,
+     16,
+     10
+    ],
+    [
+     610,
+     482,
+     14,
+     8
+    ],
+    [
+     630,
+     482,
+     5,
+     6
+    ]
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "name": "Sunset Blvd",
+   "kind": "road",
+   "width": 22,
+   "x1": -10,
+   "y1": 514,
+   "x2": 1110,
+   "y2": 514,
+   "labels": [
+    [
+     120,
+     508
+    ],
+    [
+     440,
+     508
+    ],
+    [
+     690,
+     508
+    ],
+    [
+     980,
+     508
+    ]
+   ]
+  },
+  {
+   "name": "Orchard Ln",
+   "kind": "side",
+   "width": 12,
+   "x1": 348,
+   "y1": 138,
+   "x2": 559,
+   "y2": 138,
+   "labels": [
+    [
+     450,
+     133
+    ]
+   ]
+  },
+  {
+   "name": "Pinewood Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 324,
+   "x2": 559,
+   "y2": 324,
+   "labels": [
+    [
+     130,
+     319
+    ],
+    [
+     440,
+     319
+    ]
+   ]
+  },
+  {
+   "name": "Westwood Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": 548,
+   "y1": 106,
+   "x2": 1110,
+   "y2": 106,
+   "labels": [
+    [
+     690,
+     101
+    ],
+    [
+     980,
+     101
+    ]
+   ]
+  },
+  {
+   "name": "Oak Hill Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": 548,
+   "y1": 292,
+   "x2": 1071,
+   "y2": 292,
+   "labels": [
+    [
+     690,
+     287
+    ],
+    [
+     950,
+     287
+    ]
+   ]
+  },
+  {
+   "name": "Garden Way",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 706,
+   "x2": 1110,
+   "y2": 706,
+   "labels": [
+    [
+     120,
+     701
+    ],
+    [
+     400,
+     701
+    ],
+    [
+     670,
+     701
+    ],
+    [
+     950,
+     701
+    ]
+   ]
+  },
+  {
+   "name": "Clover Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 892,
+   "x2": 1110,
+   "y2": 892,
+   "labels": [
+    [
+     120,
+     887
+    ],
+    [
+     400,
+     887
+    ],
+    [
+     670,
+     887
+    ],
+    [
+     950,
+     887
+    ]
+   ]
+  },
+  {
+   "name": "Hillcrest Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": 16,
+   "y1": 1078,
+   "x2": 1110,
+   "y2": 1078,
+   "labels": [
+    [
+     130,
+     1073
+    ],
+    [
+     400,
+     1073
+    ],
+    [
+     670,
+     1073
+    ],
+    [
+     950,
+     1073
+    ]
+   ]
+  },
+  {
+   "name": "Pippin St",
+   "kind": "side",
+   "width": 12,
+   "x1": 554,
+   "y1": -10,
+   "x2": 554,
+   "y2": 1083,
+   "labels": [
+    [
+     554,
+     220
+    ],
+    [
+     554,
+     610
+    ],
+    [
+     554,
+     990
+    ]
+   ]
+  },
+  {
+   "name": "Russet St",
+   "kind": "side",
+   "width": 12,
+   "x1": 342,
+   "y1": 318,
+   "x2": 342,
+   "y2": 525,
+   "labels": [
+    [
+     342,
+     420
+    ]
+   ]
+  },
+  {
+   "name": "Blossom St",
+   "kind": "side",
+   "width": 12,
+   "x1": 256,
+   "y1": 504,
+   "x2": 256,
+   "y2": 897,
+   "labels": [
+    [
+     256,
+     610
+    ],
+    [
+     256,
+     800
+    ]
+   ]
+  },
+  {
+   "name": "Windfall St",
+   "kind": "side",
+   "width": 12,
+   "x1": 842,
+   "y1": 100,
+   "x2": 842,
+   "y2": 525,
+   "labels": [
+    [
+     842,
+     200
+    ],
+    [
+     842,
+     400
+    ]
+   ]
+  },
+  {
+   "name": "Winesap St",
+   "kind": "side",
+   "width": 12,
+   "x1": 796,
+   "y1": 504,
+   "x2": 796,
+   "y2": 711,
+   "labels": [
+    [
+     796,
+     610
+    ]
+   ]
+  },
+  {
+   "name": "Gala St",
+   "kind": "side",
+   "width": 12,
+   "x1": 696,
+   "y1": 700,
+   "x2": 696,
+   "y2": 1083,
+   "labels": [
+    [
+     696,
+     800
+    ],
+    [
+     696,
+     990
+    ]
+   ]
+  },
+  {
+   "name": "Cortland St",
+   "kind": "side",
+   "width": 12,
+   "x1": 386,
+   "y1": 886,
+   "x2": 386,
+   "y2": 1083,
+   "labels": [
+    [
+     386,
+     990
+    ]
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Old orchard",
+   "x": 170,
+   "y": 60,
+   "box": [
+    0,
+    0,
+    341,
+    306
+   ]
+  },
+  {
+   "name": "Cider barn",
+   "x": 243,
+   "y": 258,
+   "box": [
+    198,
+    226,
+    90,
+    60
+   ]
+  },
+  {
+   "name": "Duck pond",
+   "x": 150,
+   "y": 108,
+   "box": [
+    122,
+    95,
+    56,
+    26
+   ]
+  },
+  {
+   "name": "Pumpkin patch",
+   "x": 150,
+   "y": 265,
+   "box": [
+    114,
+    236,
+    72,
+    58
+   ]
+  },
+  {
+   "name": "Perfect lawn",
+   "x": 599,
+   "y": 255,
+   "box": [
+    570,
+    236,
+    59,
+    39
+   ]
+  },
+  {
+   "name": "Swim and tennis club",
+   "x": 944,
+   "y": 50,
+   "box": [
+    858,
+    0,
+    241,
+    88
+   ],
+   "windows": [
+    [
+     864,
+     74,
+     26,
+     6
+    ],
+    [
+     865,
+     75,
+     24,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Parking",
+   "x": 697,
+   "y": 422,
+   "box": [
+    570,
+    404,
+    255,
+    37
+   ]
+  },
+  {
+   "name": "Gnome house",
+   "x": 515,
+   "y": 667,
+   "box": [
+    493,
+    646,
+    44,
+    43
+   ]
+  },
+  {
+   "name": "School",
+   "x": 899,
+   "y": 1024,
+   "box": [
+    822,
+    1006,
+    166,
+    40
+   ],
+   "windows": [
+    [
+     829,
+     1027,
+     8,
+     7
+    ],
+    [
+     840,
+     1027,
+     8,
+     7
+    ],
+    [
+     851,
+     1027,
+     8,
+     7
+    ],
+    [
+     862,
+     1027,
+     8,
+     7
+    ],
+    [
+     873,
+     1027,
+     8,
+     7
+    ],
+    [
+     894,
+     1035,
+     3,
+     4
+    ],
+    [
+     901,
+     1035,
+     3,
+     4
+    ],
+    [
+     917,
+     1027,
+     8,
+     7
+    ],
+    [
+     928,
+     1027,
+     8,
+     7
+    ],
+    [
+     939,
+     1027,
+     8,
+     7
+    ],
+    [
+     950,
+     1027,
+     8,
+     7
+    ],
+    [
+     961,
+     1027,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "Running track",
+   "x": 1038,
+   "y": 948,
+   "box": [
+    982,
+    915,
+    112,
+    66
+   ]
+  },
+  {
+   "name": "Greenway",
+   "x": 300,
+   "y": 1118,
+   "box": [
+    0,
+    1096,
+    1099,
+    43
+   ]
+  }
+ ],
+ "districts": {
+  "orchard": {
+   "rects": [
+    [
+     0,
+     0,
+     1100,
+     1140
+    ]
+   ],
+   "grass": [
+    126,
+    184,
+    96
+   ]
+  },
+  "orchard side": {
+   "rects": [
+    [
+     342,
+     41,
+     570,
+     421
+    ],
+    [
+     0,
+     307,
+     570,
+     421
+    ]
+   ],
+   "grass": [
+    116,
+    196,
+    96
+   ]
+  },
+  "oak hill": {
+   "rects": [
+    [
+     560,
+     0,
+     1100,
+     401
+    ]
+   ],
+   "grass": [
+    110,
+    192,
+    98
+   ]
+  },
+  "sunset": {
+   "rects": [
+    [
+     0,
+     417,
+     1100,
+     613
+    ],
+    [
+     560,
+     401,
+     1100,
+     613
+    ]
+   ],
+   "grass": [
+    114,
+    192,
+    96
+   ]
+  },
+  "garden": {
+   "rects": [
+    [
+     0,
+     613,
+     1100,
+     799
+    ]
+   ],
+   "grass": [
+    116,
+    194,
+    96
+   ]
+  },
+  "clover": {
+   "rects": [
+    [
+     0,
+     799,
+     1100,
+     985
+    ]
+   ],
+   "grass": [
+    114,
+    194,
+    98
+   ]
+  },
+  "hillcrest": {
+   "rects": [
+    [
+     0,
+     985,
+     1100,
+     1095
+    ]
+   ],
+   "grass": [
+    114,
+    196,
+    96
+   ]
+  },
+  "park": {
+   "rects": [
+    [
+     0,
+     1095,
+     1100,
+     1140
+    ],
+    [
+     858,
+     0,
+     1100,
+     89
+    ],
+    [
+     812,
+     909,
+     1100,
+     1061
+    ]
+   ],
+   "grass": [
+    104,
+    192,
+    96
+   ]
+  }
+ },
+ "creek": [],
+ "rail_y": null,
+ "walks": [
+  {
+   "pts": [
+    [
+     362,
+     124
+    ],
+    [
+     569,
+     124
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     362,
+     152
+    ],
+    [
+     569,
+     152
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     310
+    ],
+    [
+     569,
+     310
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     338
+    ],
+    [
+     569,
+     338
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     538,
+     92
+    ],
+    [
+     1099,
+     92
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     538,
+     120
+    ],
+    [
+     1099,
+     120
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     538,
+     278
+    ],
+    [
+     1057,
+     278
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     538,
+     306
+    ],
+    [
+     1057,
+     306
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     692
+    ],
+    [
+     1099,
+     692
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     720
+    ],
+    [
+     1099,
+     720
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     878
+    ],
+    [
+     1099,
+     878
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     906
+    ],
+    [
+     1099,
+     906
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     30,
+     1064
+    ],
+    [
+     1099,
+     1064
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     30,
+     1092
+    ],
+    [
+     1099,
+     1092
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     499
+    ],
+    [
+     1099,
+     499
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     531
+    ],
+    [
+     1099,
+     531
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     541,
+     0
+    ],
+    [
+     541,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     567,
+     0
+    ],
+    [
+     567,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     329,
+     307
+    ],
+    [
+     329,
+     535
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     355,
+     307
+    ],
+    [
+     355,
+     535
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     243,
+     494
+    ],
+    [
+     243,
+     908
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     269,
+     494
+    ],
+    [
+     269,
+     908
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     829,
+     89
+    ],
+    [
+     829,
+     535
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     855,
+     89
+    ],
+    [
+     855,
+     535
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     783,
+     494
+    ],
+    [
+     783,
+     722
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     809,
+     494
+    ],
+    [
+     809,
+     722
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     683,
+     689
+    ],
+    [
+     683,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     709,
+     689
+    ],
+    [
+     709,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     373,
+     875
+    ],
+    [
+     373,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     399,
+     875
+    ],
+    [
+     399,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     345,
+     121
+    ],
+    [
+     345,
+     154
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     342,
+     124
+    ],
+    [
+     371,
+     124
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     342,
+     152
+    ],
+    [
+     371,
+     152
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     1075,
+     275
+    ],
+    [
+     1075,
+     308
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     1048,
+     278
+    ],
+    [
+     1077,
+     278
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     1048,
+     306
+    ],
+    [
+     1077,
+     306
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     13,
+     1061
+    ],
+    [
+     13,
+     1094
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     10,
+     1064
+    ],
+    [
+     39,
+     1064
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     10,
+     1092
+    ],
+    [
+     39,
+     1092
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     324,
+     20
+    ],
+    [
+     324,
+     309
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     4,
+     20
+    ],
+    [
+     534,
+     20
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     6,
+     20
+    ],
+    [
+     6,
+     180
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     6,
+     180
+    ],
+    [
+     324,
+     180
+    ]
+   ],
+   "kind": "lane"
+  },
+  {
+   "pts": [
+    [
+     196,
+     298
+    ],
+    [
+     337,
+     298
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     567,
+     422
+    ],
+    [
+     829,
+     422
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     570,
+     444
+    ],
+    [
+     825,
+     444
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     567,
+     443
+    ],
+    [
+     829,
+     443
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     1118
+    ],
+    [
+     1099,
+     1118
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     100,
+     1092
+    ],
+    [
+     100,
+     1118
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     554,
+     1092
+    ],
+    [
+     554,
+     1118
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     950,
+     1092
+    ],
+    [
+     950,
+     1118
+    ]
+   ],
+   "kind": "path"
+  }
+ ],
+ "crossings": [
+  [
+   240,
+   504,
+   245,
+   525
+  ],
+  [
+   240,
+   700,
+   245,
+   711
+  ],
+  [
+   240,
+   886,
+   245,
+   897
+  ],
+  [
+   250,
+   526,
+   261,
+   535
+  ],
+  [
+   250,
+   689,
+   261,
+   694
+  ],
+  [
+   250,
+   717,
+   261,
+   722
+  ],
+  [
+   250,
+   875,
+   261,
+   880
+  ],
+  [
+   266,
+   504,
+   271,
+   525
+  ],
+  [
+   266,
+   700,
+   271,
+   711
+  ],
+  [
+   266,
+   886,
+   271,
+   897
+  ],
+  [
+   326,
+   318,
+   331,
+   329
+  ],
+  [
+   326,
+   504,
+   331,
+   525
+  ],
+  [
+   336,
+   335,
+   347,
+   340
+  ],
+  [
+   336,
+   494,
+   347,
+   503
+  ],
+  [
+   352,
+   318,
+   357,
+   329
+  ],
+  [
+   352,
+   504,
+   357,
+   525
+  ],
+  [
+   370,
+   886,
+   375,
+   897
+  ],
+  [
+   370,
+   1072,
+   375,
+   1083
+  ],
+  [
+   380,
+   903,
+   391,
+   908
+  ],
+  [
+   380,
+   1061,
+   391,
+   1066
+  ],
+  [
+   396,
+   886,
+   401,
+   897
+  ],
+  [
+   396,
+   1072,
+   401,
+   1083
+  ],
+  [
+   538,
+   132,
+   543,
+   143
+  ],
+  [
+   538,
+   318,
+   543,
+   329
+  ],
+  [
+   538,
+   504,
+   543,
+   525
+  ],
+  [
+   538,
+   700,
+   543,
+   711
+  ],
+  [
+   538,
+   886,
+   543,
+   897
+  ],
+  [
+   538,
+   1072,
+   543,
+   1083
+  ],
+  [
+   548,
+   89,
+   559,
+   94
+  ],
+  [
+   548,
+   117,
+   559,
+   122
+  ],
+  [
+   548,
+   121,
+   559,
+   126
+  ],
+  [
+   548,
+   149,
+   559,
+   154
+  ],
+  [
+   548,
+   275,
+   559,
+   280
+  ],
+  [
+   548,
+   303,
+   559,
+   308
+  ],
+  [
+   548,
+   307,
+   559,
+   312
+  ],
+  [
+   548,
+   335,
+   559,
+   340
+  ],
+  [
+   548,
+   494,
+   559,
+   503
+  ],
+  [
+   548,
+   526,
+   559,
+   535
+  ],
+  [
+   548,
+   689,
+   559,
+   694
+  ],
+  [
+   548,
+   717,
+   559,
+   722
+  ],
+  [
+   548,
+   875,
+   559,
+   880
+  ],
+  [
+   548,
+   903,
+   559,
+   908
+  ],
+  [
+   548,
+   1061,
+   559,
+   1066
+  ],
+  [
+   564,
+   100,
+   569,
+   111
+  ],
+  [
+   564,
+   286,
+   569,
+   297
+  ],
+  [
+   564,
+   504,
+   569,
+   525
+  ],
+  [
+   564,
+   700,
+   569,
+   711
+  ],
+  [
+   564,
+   886,
+   569,
+   897
+  ],
+  [
+   564,
+   1072,
+   569,
+   1083
+  ],
+  [
+   680,
+   700,
+   685,
+   711
+  ],
+  [
+   680,
+   886,
+   685,
+   897
+  ],
+  [
+   680,
+   1072,
+   685,
+   1083
+  ],
+  [
+   690,
+   717,
+   701,
+   722
+  ],
+  [
+   690,
+   875,
+   701,
+   880
+  ],
+  [
+   690,
+   903,
+   701,
+   908
+  ],
+  [
+   690,
+   1061,
+   701,
+   1066
+  ],
+  [
+   706,
+   700,
+   711,
+   711
+  ],
+  [
+   706,
+   886,
+   711,
+   897
+  ],
+  [
+   706,
+   1072,
+   711,
+   1083
+  ],
+  [
+   780,
+   504,
+   785,
+   525
+  ],
+  [
+   780,
+   700,
+   785,
+   711
+  ],
+  [
+   790,
+   526,
+   801,
+   535
+  ],
+  [
+   790,
+   689,
+   801,
+   694
+  ],
+  [
+   806,
+   504,
+   811,
+   525
+  ],
+  [
+   806,
+   700,
+   811,
+   711
+  ],
+  [
+   826,
+   100,
+   831,
+   111
+  ],
+  [
+   826,
+   286,
+   831,
+   297
+  ],
+  [
+   826,
+   504,
+   831,
+   525
+  ],
+  [
+   836,
+   117,
+   847,
+   122
+  ],
+  [
+   836,
+   275,
+   847,
+   280
+  ],
+  [
+   836,
+   303,
+   847,
+   308
+  ],
+  [
+   836,
+   494,
+   847,
+   503
+  ],
+  [
+   852,
+   100,
+   857,
+   111
+  ],
+  [
+   852,
+   286,
+   857,
+   297
+  ],
+  [
+   852,
+   504,
+   857,
+   525
+  ]
+ ],
+ "story_view": {
+  "x": 440,
+  "y": 330,
+  "note": "a good first look: the cider barn and orchard, Pinewood Dr and Orchard Ln (Westwood has no story houses)"
+ }
+}

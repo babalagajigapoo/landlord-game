@@ -1,0 +1,3521 @@
+[
+ {
+  "id": "secret_pet",
+  "name": "A pet they don't have",
+  "book": "Has a rabbit named Junie. The lease says no pets. Junie doesn't care.",
+  "leans": {
+   "home:solo": 2,
+   "pack:sweetmenace": 2,
+   "pack:plantparent": 2,
+   "pack:apologizer": 2
+  },
+  "never": [
+   "pet:yes"
+  ],
+  "steps": [
+   {
+    "id": "secret_pet_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry I didn't hear you knock, I had the vacuum going. There's always so much fluff in here, and I think it's coming out of the carpet."
+    ],
+    "replies": [
+     {
+      "label": "It's a nice carpet",
+      "then": [
+       "It sheds more than any carpet I've ever had, which is why I vacuum twice a day."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "What's that noise?",
+      "then": [
+       "That thumping is the pipes. They do that in the evenings, I've noticed."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_pet_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Could you leave that closet shut? It's a terrible mess in there. And yes, that's lettuce on my shirt, because I eat a lot of lettuce lately."
+    ],
+    "replies": [
+     {
+      "label": "Lots of lettuce?",
+      "then": [
+       "Lettuce and carrots, mostly, for my health. I go through a head a day."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "I won't open it",
+      "then": [
+       "I'd be grateful. It really is the worst closet in the house."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Something moved",
+      "then": [
+       "It didn't, or if it did, can we please talk about something else for a minute?"
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_pet_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Her name is Junie, and she's a rabbit. She lives in the closet, but she's allowed out in the evenings, and I know exactly what the lease says.",
+     "Please don't make me give her up. She's cleaner than I am."
+    ],
+    "replies": [
+     {
+      "label": "Junie can stay",
+      "then": [
+       "She's going to want to meet you. She'll sniff your shoe for a long time and then ignore you completely."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_PET_KEEP"
+       ]
+      }
+     },
+     {
+      "label": "Pet deposit, then",
+      "then": [
+       "That's completely fair, and I'll pay it this week. She can put her name on the check with a paw print."
+      ],
+      "does": {
+       "cash": 100,
+       "hearts": 2,
+       "flags": [
+        "SECRET_PET_DEPOSIT"
+       ]
+      }
+     },
+     {
+      "label": "Can I hold her?",
+      "then": [
+       "Sit down on the floor first, because she kicks with her back feet when she's happy."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_PET_KEEP"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_roommate",
+  "name": "A roommate on the couch",
+  "book": "Their brother has been sleeping on their couch for a while now. Quite a while.",
+  "leans": {
+   "home:solo": 4,
+   "pack:apologizer": 2,
+   "pack:softgrump": 2,
+   "pack:overthinker": 1
+  },
+  "steps": [
+   {
+    "id": "secret_roommate_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry about all the shoes in the hall. They're mine, every pair. My feet are different sizes depending on the day."
+    ],
+    "replies": [
+     {
+      "label": "Two sizes?",
+      "then": [
+       "My feet swell up in the afternoons, so I keep a bigger pair by the door."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "No problem",
+      "then": [
+       "I'll line them up against the wall so nobody trips on them."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_roommate_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I know the water bill was high this month. I've been taking two long showers every morning, one right after the other."
+    ],
+    "replies": [
+     {
+      "label": "Two showers?",
+      "then": [
+       "I like to be very clean before work, and then clean again in case the first one didn't take."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Is someone here?",
+      "then": [
+       "Who would be here? It's just me in the house, the way it says on the lease."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "It's fine",
+      "then": [
+       "I'll keep them shorter from now on, and so will, I mean, so will I."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_roommate_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "My brother has been sleeping on my couch since his wife asked him to leave in the spring. It was supposed to be one week.",
+     "He's a good guy and he does the dishes without being asked. He says he's looking for a place, and he's mostly looking."
+    ],
+    "replies": [
+     {
+      "label": "He can stay a while",
+      "then": [
+       "He's going to want to shake your hand. Fair warning, he has a very strong handshake."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_ROOMMATE_STAY"
+       ]
+      }
+     },
+     {
+      "label": "Add him to the lease",
+      "then": [
+       "He'll pay his share, and I'll make sure of it. He has a job, more or less."
+      ],
+      "does": {
+       "cash": 50,
+       "hearts": 3,
+       "flags": [
+        "SECRET_ROOMMATE_LEASE"
+       ]
+      }
+     },
+     {
+      "label": "He needs a plan",
+      "then": [
+       "I'll sit him down at the kitchen table with the apartment listings this weekend."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "SECRET_ROOMMATE_PLAN"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ]
+ },
+ {
+  "id": "secret_haircuts",
+  "name": "A barbershop in the kitchen",
+  "book": "Cuts hair in their kitchen on weekends, five dollars a head. Half the street goes.",
+  "leans": {
+   "job:hands": 2,
+   "job:care": 2,
+   "pack:getrich": 3,
+   "pack:oversharer": 2,
+   "pack:partylegend": 1
+  },
+  "steps": [
+   {
+    "id": "secret_haircuts_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry about the hair on the porch. I swept it this morning, but it keeps blowing back from somewhere."
+    ],
+    "replies": [
+     {
+      "label": "That's a lot of hair",
+      "then": [
+       "I have very thick hair, and I lose a lot of it in the warm months."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Different colors?",
+      "then": [
+       "I've dyed it a lot of different colors over the years, so that would explain it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_haircuts_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you need a trim? I'm only asking because your ears look like they could use some air."
+    ],
+    "replies": [
+     {
+      "label": "Are you a barber?",
+      "then": [
+       "No, I just notice hair. I notice everybody's hair whether I want to or not."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "My ears are fine",
+      "then": [
+       "They're good ears, they're just a little covered up right now."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Is that a cape?",
+      "then": [
+       "It's a tablecloth I wear while I eat. I'm a very messy eater."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_haircuts_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I cut hair in my kitchen on weekends, five dollars a head. I've got a kitchen chair, a cushion for short people and a little radio.",
+     "It started with my neighbor and now it's half the street. I'll stop if you want me to."
+    ],
+    "replies": [
+     {
+      "label": "Keep going",
+      "then": [
+       "I'll sweep the porch properly after every customer from now on, I promise."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_HAIRCUTS_OK"
+       ]
+      }
+     },
+     {
+      "label": "Cut mine, then",
+      "then": [
+       "Sit down right here. The first one is always free, so hold still."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_HAIRCUTS_OK"
+       ]
+      }
+     },
+     {
+      "label": "Not in the kitchen",
+      "then": [
+       "I could do it out on the porch when it's warm, like a real barbershop with a view."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "SECRET_HAIRCUTS_PORCH"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_opera",
+  "name": "Sings opera",
+  "book": "Sings opera in the car with the windows up. Loud. Very good, actually.",
+  "leans": {
+   "job:music": 3,
+   "pack:indoors": 2,
+   "pack:deadpan": 3,
+   "pack:critic": 2,
+   "age:older": 1
+  },
+  "steps": [
+   {
+    "id": "secret_opera_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Excuse my voice, it's a little hoarse today. I was yelling at a ball game on the radio last night."
+    ],
+    "replies": [
+     {
+      "label": "Which team?",
+      "then": [
+       "The ones in blue, the home team. I yell at them every year."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Feel better",
+      "then": [
+       "Honey and lemon in hot water usually does the trick by the afternoon."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_opera_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Did you hear anything last night around ten? Something high and long, like somebody holding one note for a very long time?"
+    ],
+    "replies": [
+     {
+      "label": "A cat, I thought",
+      "then": [
+       "It must have been a big cat with a great deal of lung power."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "It was beautiful",
+      "then": [
+       "Was it really? I mean, for a cat, it must have been."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Was that you?",
+      "then": [
+       "I can barely carry a tune in the shower, so I doubt it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_opera_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "That was me. I sang with an opera company for years before I moved here, and I still sing every night in the car with the windows rolled up.",
+     "I don't tell people, because the minute they know, they want you at their weddings."
+    ],
+    "replies": [
+     {
+      "label": "Sing something",
+      "then": [
+       "Stand back a few steps, further than that. I'll just do the opening."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_OPERA_SANG"
+       ]
+      }
+     },
+     {
+      "label": "I won't tell",
+      "then": [
+       "You're welcome to listen, though. The garage door is very thin."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_OPERA_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Sing at the wedding",
+      "then": [
+       "Absolutely not. Although, out of curiosity, whose wedding?"
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_OPERA_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "secret_dancer",
+  "name": "A ballroom champion",
+  "book": "Won a ballroom dance title years ago. Still has the shoes. Still has the moves.",
+  "leans": {
+   "age:older": 3,
+   "age:middle": 1,
+   "pack:fadedstar": 4,
+   "pack:romantic": 2,
+   "job:show": 2
+  },
+  "steps": [
+   {
+    "id": "secret_dancer_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry, I'm a little out of breath. I've been moving the couch back and forth across the room a few times."
+    ],
+    "replies": [
+     {
+      "label": "Why move the couch?",
+      "then": [
+       "It looks better over there, and then it looks better back over here."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Need a hand?",
+      "then": [
+       "I like doing it myself, it's good exercise for the legs."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_dancer_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Mind the tape on the floor. Those squares are for measuring where the furniture goes."
+    ],
+    "replies": [
+     {
+      "label": "Squares for what?",
+      "then": [
+       "For furniture. I like to know where everything goes before I move it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Is that a trophy?",
+      "then": [
+       "That's a lamp. It just happens to look a lot like a trophy."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "It looks like steps",
+      "then": [
+       "Does it? I suppose if you squint, it does look a little like steps."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_dancer_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I won the regional ballroom title a long time ago, in the foxtrot. My partner moved to Florida, and I just stopped.",
+     "I still practice in the living room, and the tape is where my feet go. Please don't tell anyone, they'll want a demonstration."
+    ],
+    "replies": [
+     {
+      "label": "Show me one step",
+      "then": [
+       "Stand right there and be my partner, and try not to look down at your feet."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_DANCER_DANCED"
+       ]
+      }
+     },
+     {
+      "label": "Teach a class",
+      "then": [
+       "I'd need a bigger room and some people willing to try, but I've thought about it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_DANCER_CLASS"
+       ]
+      }
+     },
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "You can watch from the window. Half the street does already."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_DANCER_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "secret_broke",
+  "name": "Secretly broke",
+  "book": "Has been skipping meals to make rent. Too proud to say so.",
+  "leans": {
+   "pack:fadedstar": 2,
+   "pack:corporate": 2,
+   "pack:oneupper": 3,
+   "age:young": 1,
+   "age:middle": 1
+  },
+  "steps": [
+   {
+    "id": "secret_broke_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "No, thank you, I'm not hungry. I had a huge lunch at work, they put out a whole spread for us."
+    ],
+    "replies": [
+     {
+      "label": "Big lunch, huh?",
+      "then": [
+       "Three courses and a dessert, and I couldn't eat another thing."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Take one anyway",
+      "then": [
+       "Well, if you're going to insist, I'll have one. Maybe two."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_broke_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you know if the grocery on Oak does free samples on the weekends? I like to try things before I buy them."
+    ],
+    "replies": [
+     {
+      "label": "They do, I think",
+      "then": [
+       "That's good to know, for trying things."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Are you OK?",
+      "then": [
+       "I'm fine, I promise. Why would you ask me that?"
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Come to dinner",
+      "then": [
+       "If you're making it anyway, I'd like that very much."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_broke_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I'm sorry. Work cut my hours months ago, and I've been making the rent by not eating very much.",
+     "I didn't want anybody to know. I'm not asking for anything, I just didn't want to lie to you about that lunch anymore."
+    ],
+    "replies": [
+     {
+      "label": "Pay half for a while",
+      "then": [
+       "I'll pay you back every dollar, and I'm writing it down tonight so I don't forget."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_BROKE_HELPED"
+       ]
+      }
+     },
+     {
+      "label": "Eat with us",
+      "then": [
+       "I could do Thursdays, and I'd bring bread. I can always manage bread."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_BROKE_HELPED"
+       ]
+      }
+     },
+     {
+      "label": "I know a job",
+      "then": [
+       "I'll take anything at all, and I'll take two of them if there are two."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_BROKE_JOB"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "job:retired"
+  ],
+  "not_with": [
+   "want_run"
+  ]
+ },
+ {
+  "id": "secret_rich",
+  "name": "Secretly well off",
+  "book": "Has a great deal more money than you'd think. Still clips coupons.",
+  "leans": {
+   "pack:softgrump": 3,
+   "pack:deadpan": 2,
+   "pack:indoors": 2,
+   "age:older": 3,
+   "job:retired": 2
+  },
+  "steps": [
+   {
+    "id": "secret_rich_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "You wouldn't happen to have a coupon for bread, would you? I always ask, and you'd be surprised how often somebody does."
+    ],
+    "replies": [
+     {
+      "label": "I don't, sorry",
+      "then": [
+       "Then I'll pay full price this once. It won't kill me."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You save a lot?",
+      "then": [
+       "Every penny I can. They add up. Ask anybody who's got a lot of them."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_rich_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "A man from the bank came by in a very nice suit wanting to talk about my accounts. I told him I was busy."
+    ],
+    "replies": [
+     {
+      "label": "Accounts, plural?",
+      "then": [
+       "One of them is for bread, and the other one is for everything else."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "What did he want?",
+      "then": [
+       "He wanted to give me another calendar. I have six of their calendars now."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Nice suit?",
+      "then": [
+       "Much too nice for my porch, so I made him wipe his feet."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_rich_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "My father left me a good bit of money, more than a good bit, and I've never touched it. I like living small and using my coupons.",
+     "If people knew, they'd want things from me. You never asked me for anything, so I wanted you to know."
+    ],
+    "replies": [
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "I'll still pay on time, and I'll still use my coupons at the store."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_RICH_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Fix the roof, then?",
+      "then": [
+       "That's your roof and your problem, but I'll lend you my ladder."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_RICH_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Give some away?",
+      "then": [
+       "I do, but nobody knows. The food bank thinks I'm three different people."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_RICH_GIVES"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_age",
+  "name": "Lied about their age",
+  "book": "Is a good deal older than the application says. Moisturizes.",
+  "leans": {
+   "age:older": 5,
+   "age:middle": 2,
+   "pack:fadedstar": 3,
+   "pack:oneupper": 2
+  },
+  "never": [
+   "age:young"
+  ],
+  "steps": [
+   {
+    "id": "secret_age_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you remember when the drive-in on the highway was still open? No, you wouldn't, and neither would I. I've only heard people talk about it."
+    ],
+    "replies": [
+     {
+      "label": "You heard about it?",
+      "then": [
+       "From older people, like my parents. Much older people."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "I don't remember",
+      "then": [
+       "Neither do I, which is what I was saying."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_age_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "My birthday is coming up. If you make a cake, please leave the numbers off it, and the candles too, because fire is dangerous."
+    ],
+    "replies": [
+     {
+      "label": "How old?",
+      "then": [
+       "Whatever age it says on my application, that's how old."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "No candles, then",
+      "then": [
+       "One small candle would be fine, if it's a very small one."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Which birthday?",
+      "then": [
+       "Just a regular one in the middle somewhere. Can we talk about something else?"
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_age_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I took ten years off my age on the application. Twelve, actually. The last place said they were looking for somebody 'with energy.'",
+     "I have plenty of energy. I'm up at five every morning."
+    ],
+    "replies": [
+     {
+      "label": "Age doesn't matter",
+      "then": [
+       "Please don't tell the girl at the grocery store, she thinks I'm still in my thirties."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_AGE_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Fix the form",
+      "then": [
+       "I'll fix it, but you have to promise not to say the number out loud to anybody."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_AGE_FIXED"
+       ]
+      }
+     },
+     {
+      "label": "What's the secret?",
+      "then": [
+       "Cold showers and minding my own business, mostly."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_AGE_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_grandma",
+  "name": "Knows Grandma",
+  "book": "Grandma was their Sunday school teacher years ago. She still remembers what they did.",
+  "leans": {
+   "age:middle": 3,
+   "age:older": 1,
+   "pack:apologizer": 2,
+   "pack:sweetmenace": 2,
+   "pack:romantic": 1
+  },
+  "steps": [
+   {
+    "id": "secret_grandma_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Is that your grandmother up the street, the one with the binoculars? Does she ever talk about church, the old days at church?"
+    ],
+    "replies": [
+     {
+      "label": "All the time",
+      "then": [
+       "That's nice for her. I'm glad she has church."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Why do you ask?",
+      "then": [
+       "She looks like somebody I used to know, but lots of people look like somebody."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_grandma_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Your grandmother waved at me yesterday, and then she pointed right at me. What do you think that means?"
+    ],
+    "replies": [
+     {
+      "label": "She points at people",
+      "then": [
+       "That's a relief, if she does it to everybody."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "She knows you",
+      "then": [
+       "She couldn't. There's no way she'd remember me after all this time."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Go say hello",
+      "then": [
+       "I can't yet. I need to work up to it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_grandma_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "She was my Sunday school teacher a long time ago. I put a frog in the collection plate, and it was my idea, and I let Lenny Boyce take the blame for it.",
+     "She knew. She never said a word, she just looked at me for about two years."
+    ],
+    "replies": [
+     {
+      "label": "Go tell her",
+      "then": [
+       "I'll bring her a pie when I go. Definitely not a frog."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_GRANDMA_TOLD"
+       ]
+      }
+     },
+     {
+      "label": "She's forgiven you",
+      "then": [
+       "She pointed at me yesterday, and I don't know what pointing means."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_GRANDMA_TOLD"
+       ]
+      }
+     },
+     {
+      "label": "What about Lenny?",
+      "then": [
+       "Lenny's fine. He's an accountant now, and he took it very well when I told him."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_GRANDMA_TOLD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_grewup",
+  "name": "Grew up in this house",
+  "book": "Grew up in this exact house. Their height marks are still in the closet.",
+  "leans": {
+   "age:middle": 2,
+   "age:older": 2,
+   "pack:romantic": 2,
+   "pack:talltales": 2,
+   "home:solo": 1
+  },
+  "steps": [
+   {
+    "id": "secret_grewup_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "The third stair creaks if you step on the left side, so step on the right. I just guessed that, from experience with stairs."
+    ],
+    "replies": [
+     {
+      "label": "You guessed?",
+      "then": [
+       "Old stairs always creak on the left, I've found."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Good tip",
+      "then": [
+       "The fifth one's bad too, I'd guess."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_grewup_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Have you ever painted the inside of the hall closet? Please don't. Closets don't need paint, nobody ever sees them."
+    ],
+    "replies": [
+     {
+      "label": "Why not?",
+      "then": [
+       "Some closets are better left the way they are."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "What's in there?",
+      "then": [
+       "Your coats, I'd think. Just coats."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "I won't paint it",
+      "then": [
+       "I'm more grateful for that than I can tell you."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_grewup_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I grew up in this house, and that was my room. The pencil marks inside the closet door are me on every birthday until I was twelve. My mother did them.",
+     "When I saw it was for rent, I didn't tell anybody. I just wanted to sleep here again."
+    ],
+    "replies": [
+     {
+      "label": "They'll stay",
+      "then": [
+       "I check on them sometimes when I can't sleep, and they're still there."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_GREWUP_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Add one more mark",
+      "then": [
+       "At my age it would be the same as the twelve mark, maybe a hair shorter."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_GREWUP_MARK"
+       ]
+      }
+     },
+     {
+      "label": "Show me the house",
+      "then": [
+       "Sit down, then, because there's a story for every room, and the kitchen one is long."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_GREWUP_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "house:trailer"
+  ]
+ },
+ {
+  "id": "secret_letters",
+  "name": "Writes letters to the editor",
+  "book": "Writes letters to the paper under three different names. Argues with themselves.",
+  "leans": {
+   "pack:critic": 4,
+   "pack:knowitall": 3,
+   "pack:conspiracy": 2,
+   "job:words": 3,
+   "age:older": 2
+  },
+  "steps": [
+   {
+    "id": "secret_letters_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Did you see the letters page this week? A man named Thurman Mabry has some very strong opinions about the new stop sign on Oak."
+    ],
+    "replies": [
+     {
+      "label": "I didn't see it",
+      "then": [
+       "You should read it, he makes some excellent points."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Who's Thurman Mabry?",
+      "then": [
+       "Just a concerned reader. I've never met the man."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_letters_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "A woman named Dorrit Crane wrote in to say Thurman Mabry is wrong about the stop sign. She's rude, and she's completely wrong about it."
+    ],
+    "replies": [
+     {
+      "label": "You seem upset",
+      "then": [
+       "I'm not upset, I'm just reading it very closely, out loud."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Do you know her?",
+      "then": [
+       "Nobody knows her. Nobody's ever seen her in person."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Write in yourself",
+      "then": [
+       "I wouldn't dream of writing to the paper."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_letters_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I'm Thurman Mabry, and I'm also Dorrit Crane. There's a third one too, P. Dunleavy, who agrees with whoever is winning.",
+     "It's been going on for six years. The paper prints all three, and you're the only person who knows."
+    ],
+    "replies": [
+     {
+      "label": "Keep it going",
+      "then": [
+       "Dorrit has a good one coming about the parade route."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_LETTERS_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Who's right?",
+      "then": [
+       "Thurman, obviously, but don't tell Dorrit I said so."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_LETTERS_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Write one about me",
+      "then": [
+       "P. Dunleavy will write in to say that you fix things very nicely."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_LETTERS_ME"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_kindness",
+  "name": "Pays a neighbor's bill",
+  "book": "Has been paying an old neighbor's water bill for a year. The neighbor has no idea.",
+  "leans": {
+   "pack:sweetmenace": 3,
+   "pack:softgrump": 3,
+   "pack:deadpan": 2,
+   "age:older": 2,
+   "job:money": 2
+  },
+  "steps": [
+   {
+    "id": "secret_kindness_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you know roughly what the water bill is for a house like the one on the corner? I'm only curious."
+    ],
+    "replies": [
+     {
+      "label": "A bit more than yours",
+      "then": [
+       "That's about what I figured it would be."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Why do you ask?",
+      "then": [
+       "Bills interest me, that's all."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_kindness_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "If the lady on the corner ever asks you about her water bill, tell her the city started a new discount for older folks."
+    ],
+    "replies": [
+     {
+      "label": "Is that true?",
+      "then": [
+       "It's true for her, and that's the part that matters."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "What program?",
+      "then": [
+       "It's a city program with a very long name that nobody remembers."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "OK, I'll say that",
+      "then": [
+       "Say it like you're bored. She can tell when people are excited."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_kindness_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I pay her water bill. She got a shutoff notice last winter, and I saw it sticking out of her mailbox. I paid it the next morning.",
+     "I've paid it every month since, and she thinks it's the city. I'd like to keep it that way."
+    ],
+    "replies": [
+     {
+      "label": "That's kind",
+      "then": [
+       "It's only water, and everybody ought to have water."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_KINDNESS_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Let me split it",
+      "then": [
+       "Then the two of us can be the city program together."
+      ],
+      "does": {
+       "cash": -20,
+       "hearts": 5,
+       "flags": [
+        "SECRET_KINDNESS_SPLIT"
+       ]
+      }
+     },
+     {
+      "label": "I won't tell",
+      "then": [
+       "If she brings you cookies, eat every one, because she checks."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_KINDNESS_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_crush",
+  "name": "A crush on the man at Baek's",
+  "book": "Has a crush on the man at the counter at Baek's. Buys a lot of screws.",
+  "leans": {
+   "home:solo": 4,
+   "pack:romantic": 4,
+   "pack:overthinker": 2,
+   "pack:apologizer": 1
+  },
+  "steps": [
+   {
+    "id": "secret_crush_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I was at Baek's again this morning for screws. They have so many kinds that you end up having to go back for the right ones."
+    ],
+    "replies": [
+     {
+      "label": "You fix a lot?",
+      "then": [
+       "Things keep breaking around here, and every time something breaks I need a different screw."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Fixing what?",
+      "then": [
+       "A shelf in the hall. It's the same shelf every time, but it's a big shelf."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_crush_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you know the man at the counter at Baek's, tall, with glasses and a pencil behind his ear? I was wondering if he's married, or anything like that."
+    ],
+    "replies": [
+     {
+      "label": "I don't think so",
+      "then": [
+       "That's interesting. I mean, it's not interesting, it's just a thing I'm going to remember."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Why do you ask?",
+      "then": [
+       "He was very helpful about screws, more helpful than he needed to be."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "His name's Odell",
+      "then": [
+       "I'm not going to say it out loud. I just said it out loud in my head, though."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_crush_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I have eleven jars of screws and I don't need any of them. I go in to see Odell, and he explains the screws so patiently, and I just stand there and nod.",
+     "I'm a grown adult, and I'm buying screws for a man."
+    ],
+    "replies": [
+     {
+      "label": "Ask him to coffee",
+      "then": [
+       "I could return some screws first, so I have a reason to be there, and then ask him on the way out."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_CRUSH_ASK"
+       ]
+      }
+     },
+     {
+      "label": "Keep buying screws",
+      "then": [
+       "Then I'm going to have to build something with all of them, something big enough to explain eleven jars."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_CRUSH_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "I'll ask him for you",
+      "then": [
+       "Don't you dare. Although, if you happened to mention my name while you were in there anyway, I wouldn't stop you."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_CRUSH_ASK"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "home:couple"
+  ]
+ },
+ {
+  "id": "secret_advice",
+  "name": "Writes the advice column",
+  "book": "Writes the paper's advice column as Aunt Prue. Most of the letters come from this street.",
+  "leans": {
+   "pack:knowitall": 3,
+   "pack:lifecoach": 4,
+   "pack:oversharer": 2,
+   "job:words": 3,
+   "age:middle": 1
+  },
+  "steps": [
+   {
+    "id": "secret_advice_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Have you read Aunt Prue in the paper? This week a man wrote in about his neighbor's leaf blower, and I thought she was very fair to both of them."
+    ],
+    "replies": [
+     {
+      "label": "She's pretty good",
+      "then": [
+       "She's very sensible, which is more than I can say for the man with the leaf blower."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "I don't read it",
+      "then": [
+       "You should. It's on page six, under the weather, and it's the best thing in there."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_advice_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Did you write to Aunt Prue about the gutters last month, signed 'Wet on Dogwood'? It's only a guess."
+    ],
+    "replies": [
+     {
+      "label": "How'd you know?",
+      "then": [
+       "She mentioned the street in print, I think, and you're the only one on Dogwood who'd write in about gutters."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "No, I didn't",
+      "then": [
+       "Then somebody else on Dogwood has wet gutters, and I'd love to know who."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Are you Aunt Prue?",
+      "then": [
+       "Do I look like an Aunt Prue to you? I'm going to take that as a compliment either way."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_advice_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I'm Aunt Prue, and I have been for nine years. The paper pays me twenty dollars a week and gives me a free subscription.",
+     "Half the letters are from people I know. Last week I gave my own sister advice about me."
+    ],
+    "replies": [
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "If you ever have a problem, write in. I answer everybody, and I'd answer you too."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_ADVICE_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "What'd you tell her?",
+      "then": [
+       "To be patient with her sister. She never has been, but now it's in print, so she has to."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_ADVICE_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Prue needs a raise",
+      "then": [
+       "She does, and I'll write in about it under somebody else's name."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_ADVICE_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "secret_leaving",
+  "name": "Packed to leave",
+  "book": "Has had boxes packed in the closet for a year, in case.",
+  "leans": {
+   "pack:overthinker": 4,
+   "pack:conspiracy": 2,
+   "pack:spacecadet": 2,
+   "home:solo": 2
+  },
+  "steps": [
+   {
+    "id": "secret_leaving_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "How long is the notice on the lease, is it thirty days? I'm not going anywhere, I just like knowing where I stand."
+    ],
+    "replies": [
+     {
+      "label": "Thirty days",
+      "then": [
+       "That seems very fair to me. I'll put it in the back of my head where I keep things like that."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Are you leaving?",
+      "then": [
+       "I'm not, I promise. I just sleep better when I know how things work."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_leaving_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Watch the boxes, sorry. They're only in the hall for now, and they're full of things I don't use much."
+    ],
+    "replies": [
+     {
+      "label": "Moving out?",
+      "then": [
+       "I'm not moving. I just like to be ready. You never know what's going to happen."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "In case of what?",
+      "then": [
+       "A fire, or a better offer, or a worse one. Anything could come along."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Want help unpacking?",
+      "then": [
+       "That's kind of you, but they're fine where they are for the moment."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_leaving_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I've been packed for a year. Every place I've ever lived, something went wrong and I had to leave in a hurry, so I keep the boxes ready.",
+     "Nothing's gone wrong here yet, and it's making me nervous."
+    ],
+    "replies": [
+     {
+      "label": "Unpack one box",
+      "then": [
+       "I could start with the kitchen. I've been cooking in my one bad pan for a year, and I miss the good one."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_LEAVING_UNPACK"
+       ]
+      }
+     },
+     {
+      "label": "Nothing will go wrong",
+      "then": [
+       "You can't promise me that, but I like hearing it, so you can say it again if you want to."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_LEAVING_STAY"
+       ]
+      }
+     },
+     {
+      "label": "Keep them packed",
+      "then": [
+       "I'm grateful you're not making me. I'll unpack when I'm ready, and I think that's getting closer."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_LEAVING_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_canoe",
+  "name": "A canoe in the basement",
+  "book": "Has been building a canoe in the basement for two years. It won't fit through the door.",
+  "leans": {
+   "job:hands": 4,
+   "pack:spacecadet": 2,
+   "pack:scatterbrain": 3,
+   "pack:talltales": 1,
+   "age:older": 2
+  },
+  "steps": [
+   {
+    "id": "secret_canoe_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you happen to know how wide the basement door is, roughly, in inches? It's for a little project I've got going down there."
+    ],
+    "replies": [
+     {
+      "label": "Not offhand",
+      "then": [
+       "I'll measure it again, then. I've measured it a few times already."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "How little?",
+      "then": [
+       "Medium, I'd say, if I'm being honest about it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_canoe_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry about the sawdust on the step, and the smell. I'm varnishing something down in the basement, and it's a long something."
+    ],
+    "replies": [
+     {
+      "label": "How long?",
+      "then": [
+       "About fourteen feet, or fifteen if you count the pointy part."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Pointy part?",
+      "then": [
+       "It's pointy at both ends. That's just how they're made."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Open a window",
+      "then": [
+       "I'll open every window in the place, and I'm sorry about the smell."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_canoe_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I'm building a canoe in the basement, and I've been at it for two years. It's the best thing I've ever made with my hands.",
+     "It doesn't fit through the door. I measured before I started, and I measured wrong."
+    ],
+    "replies": [
+     {
+      "label": "We'll take the door off",
+      "then": [
+       "You'd take the door off for my canoe? I'll help you put it back on, and I'll do most of the lifting."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_CANOE_FREED"
+       ]
+      }
+     },
+     {
+      "label": "Keep it down there",
+      "then": [
+       "Then it's a basement canoe. I'll sit in it and read in it on my days off, and that's still something."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_CANOE_STAYS"
+       ]
+      }
+     },
+     {
+      "label": "Can I see it?",
+      "then": [
+       "Come on down and mind the step. Look at the grain on the side there, I sanded that by hand."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_CANOE_STAYS"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "house:trailer",
+   "house:apartment"
+  ]
+ },
+ {
+  "id": "secret_raccoon",
+  "name": "Feeds the raccoon",
+  "book": "Feeds the raccoon that gets into everybody's trash. Named him Mr. Ludlow.",
+  "leans": {
+   "pack:sweetmenace": 3,
+   "pack:plantparent": 2,
+   "pack:spacecadet": 2,
+   "job:animals": 4,
+   "job:night": 2
+  },
+  "steps": [
+   {
+    "id": "secret_raccoon_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Have you seen a big raccoon around, with a white spot on one ear? I was only wondering whether he's been by lately, and if he's doing all right."
+    ],
+    "replies": [
+     {
+      "label": "He got the trash",
+      "then": [
+       "That's bad for the trash, but I'm glad to hear he's getting around."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Is he yours?",
+      "then": [
+       "He isn't anybody's. He's a wild animal, and he'd tell you so himself."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_raccoon_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Did you leave cat food out on the porch? Somebody left a nice bowl out there, and it definitely wasn't one of mine with a duck on it."
+    ],
+    "replies": [
+     {
+      "label": "Duck bowl?",
+      "then": [
+       "I didn't get a close look at it, so I couldn't tell you if there was a duck."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "It wasn't me",
+      "then": [
+       "Some people just leave bowls out, I suppose."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "For the raccoon?",
+      "then": [
+       "You'd have to ask whoever put it there about that."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_raccoon_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's me. I feed him, and his name is Mr. Ludlow. He comes late every night, sits on the porch rail and eats like a gentleman, then does the trash.",
+     "He has a family, three little ones, and I've named them too."
+    ],
+    "replies": [
+     {
+      "label": "Feed him less",
+      "then": [
+       "I'll try, but you haven't seen the way he looks at me when the bowl's empty."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_RACCOON_LESS"
+       ]
+      }
+     },
+     {
+      "label": "Can I meet him?",
+      "then": [
+       "Come by late and bring a grape. Not a green one. He's particular."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_RACCOON_MET"
+       ]
+      }
+     },
+     {
+      "label": "Get a better lid",
+      "then": [
+       "I'll buy the good lid. Mr. Ludlow will be disappointed, but I'll explain it to him."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_RACCOON_LID"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_fixer",
+  "name": "The night fixer",
+  "book": "Fixes things around the street at night. Fixed the fence on the corner and never said.",
+  "leans": {
+   "job:hands": 4,
+   "job:night": 3,
+   "pack:deadpan": 2,
+   "pack:softgrump": 3
+  },
+  "steps": [
+   {
+    "id": "secret_fixer_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Somebody fixed the fence on the corner overnight, did you see? That's nice work, with good posts, whoever did it."
+    ],
+    "replies": [
+     {
+      "label": "Was it you?",
+      "then": [
+       "I was asleep, the way people are at night."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Very nice work",
+      "then": [
+       "Whoever did it took their time, you can tell from the posts."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_fixer_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "You've got paint on your shoe. No, wait, I've got paint on my shoe, the same green as the bench on Oak that just got painted."
+    ],
+    "replies": [
+     {
+      "label": "Big coincidence",
+      "then": [
+       "It's a very common green, and everybody uses it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Was that you?",
+      "then": [
+       "Who paints a bench in the middle of the night? That would be a strange thing to do."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Bench looks good",
+      "then": [
+       "It got two coats, and you can tell, can't you?"
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_fixer_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's me. I can't sleep, so I fix things: the fence, the bench, the drain on Oak and the mailbox on the corner. I've got a whole list.",
+     "I don't want anybody to know, because if they know they'll ask, and then it's a job."
+    ],
+    "replies": [
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "Your back step is loose, by the way, but it won't be by tomorrow."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_FIXER_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Can I help?",
+      "then": [
+       "You'd come out at night? Bring a flashlight, and don't talk much."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_FIXER_HELP"
+       ]
+      }
+     },
+     {
+      "label": "Let me pay you",
+      "then": [
+       "Money would ruin it. You can buy me a coffee sometime, though."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_FIXER_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_mascot",
+  "name": "Used to be the team mascot",
+  "book": "Spent six seasons inside the minor-league team's big bird suit. Still does the dance.",
+  "leans": {
+   "job:show": 3,
+   "job:sport": 3,
+   "pack:fadedstar": 3,
+   "pack:hype": 2,
+   "pack:partylegend": 2
+  },
+  "steps": [
+   {
+    "id": "secret_mascot_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Do you ever go to the minor-league ball games? There's a big blue bird that dances on the dugout, and I've always wondered what people think of him."
+    ],
+    "replies": [
+     {
+      "label": "The bird's great",
+      "then": [
+       "He was great for a long time. He's still all right, I'd say."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Never been",
+      "then": [
+       "You should go sometime, and watch the bird in the fifth inning."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_mascot_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry, I've got a crick in my neck from years of wearing a very heavy hat, the kind with a beak on it."
+    ],
+    "replies": [
+     {
+      "label": "A beak?",
+      "then": [
+       "I meant a brim. It had a heavy brim on the front of it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "What kind of hat?",
+      "then": [
+       "A tall blue one, with feathers, if you have to know."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You're the bird!",
+      "then": [
+       "Not so loud out here. Come inside and I'll tell you."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_mascot_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I was the bird for six seasons. They called me Big Blue, and I did the dance on the dugout every fifth inning.",
+     "A foul ball knocked me off the dugout once, and the crowd thought it was part of the act. They retired the costume, but I kept the head, and it's in my closet."
+    ],
+    "replies": [
+     {
+      "label": "Do the dance",
+      "then": [
+       "Right here in the kitchen? Stand back, then, because it needs room for the wings."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_MASCOT_DANCED"
+       ]
+      }
+     },
+     {
+      "label": "Show me the head",
+      "then": [
+       "Come and look, but don't put it on. It smells like six summers."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_MASCOT_HEAD"
+       ]
+      }
+     },
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "If anybody asks you about the bird, you've never heard of him."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_MASCOT_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_name",
+  "name": "Their real first name",
+  "book": "Goes by a nickname. Their real first name is Eustace, after an uncle nobody liked.",
+  "leans": {
+   "pack:deadpan": 2,
+   "pack:corporate": 2,
+   "pack:overthinker": 2,
+   "pack:oneupper": 2
+  },
+  "steps": [
+   {
+    "id": "secret_name_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "If somebody calls the house asking for E., that's me. My family has always called me E. on the phone."
+    ],
+    "replies": [
+     {
+      "label": "What's the E for?",
+      "then": [
+       "It's just an initial, a family thing that goes back a long way."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "I'll remember",
+      "then": [
+       "If they ever say the whole name, you can go ahead and hang up on them."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_name_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "My mother sent me a birthday card. Could you hand it over without reading the envelope? Just keep your thumb over the front."
+    ],
+    "replies": [
+     {
+      "label": "My thumb's over it",
+      "then": [
+       "Keep it there until I've got hold of it, please."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "What's on it?",
+      "then": [
+       "My name, the long one, written out in full the way she always does it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Too late, I read it",
+      "then": [
+       "You did not. If you did, please don't say it out loud."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_name_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "My real name is Eustace, after my mother's uncle, who nobody liked, including her. She says she was tired.",
+     "I've gone by something else since I was nine, and you're the first person here who knows."
+    ],
+    "replies": [
+     {
+      "label": "Eustace is fine",
+      "then": [
+       "It isn't fine, but I appreciate you saying it with a straight face."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_NAME_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "If you ever have to say it out loud, say it fast."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_NAME_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Can I call you E?",
+      "then": [
+       "You can call me E. It'll be just you and my mother."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_NAME_E"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_hairpiece",
+  "name": "Wears a hairpiece",
+  "book": "Wears a hairpiece. A good one. Has a backup for windy days.",
+  "leans": {
+   "age:middle": 2,
+   "age:older": 3,
+   "pack:fadedstar": 3,
+   "pack:oneupper": 2,
+   "pack:corporate": 2
+  },
+  "steps": [
+   {
+    "id": "secret_hairpiece_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's a bit windy out today, so I'm going to stay in. I don't like the wind, it gets into everything, mostly my hair."
+    ],
+    "replies": [
+     {
+      "label": "It's a nice day, though",
+      "then": [
+       "From the window, it's a wonderful day."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Wear a hat",
+      "then": [
+       "A hat is worse. A hat moves things around."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_hairpiece_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Did you see a small brown animal go over the fence, about this big and very soft? It might have come off a person."
+    ],
+    "replies": [
+     {
+      "label": "A squirrel?",
+      "then": [
+       "It must have been a squirrel, a very neat one."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Off a person?",
+      "then": [
+       "I said off a porch, I'm fairly sure."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "It's in the hedge",
+      "then": [
+       "Thank goodness. Don't touch it, I'll go and get it myself."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_hairpiece_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's a hairpiece. I've worn one for fifteen years, and it's a good one. The one in the hedge is my backup for windy days.",
+     "My own barber doesn't know. I go to him for my eyebrows."
+    ],
+    "replies": [
+     {
+      "label": "It looks great",
+      "then": [
+       "It does look great, doesn't it? I paid about what a used car costs."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_HAIRPIECE_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "If it ever goes sideways, just touch your own head and I'll know what you mean."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_HAIRPIECE_SIGNAL"
+       ]
+      }
+     },
+     {
+      "label": "Go without it",
+      "then": [
+       "Some day I might, on a calm day, inside the house first."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "SECRET_HAIRPIECE_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "secret_twin",
+  "name": "Has a twin",
+  "book": "Has an identical twin who covers their shifts. You've met the twin twice and didn't know.",
+  "leans": {
+   "pack:spacecadet": 2,
+   "pack:scatterbrain": 2,
+   "pack:sweetmenace": 3,
+   "pack:talltales": 2
+  },
+  "steps": [
+   {
+    "id": "secret_twin_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I waved at you at the bank yesterday? I wasn't at the bank yesterday. Well, somebody was, I suppose."
+    ],
+    "replies": [
+     {
+      "label": "It was you, though",
+      "then": [
+       "Then it must have been me, because I wave at everybody."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You wore a red hat",
+      "then": [
+       "I don't own a red hat, unless I do now and nobody told me."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_twin_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "Sorry about the other day when I didn't know your name. I was very tired, and tired people forget names, even good ones."
+    ],
+    "replies": [
+     {
+      "label": "You called me Augie",
+      "then": [
+       "I'm sorry about that, I really was very tired."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Is there two of you?",
+      "then": [
+       "That's a funny thing to say. One of me is plenty for most people."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "It's fine",
+      "then": [
+       "It won't happen again, though it might, now that I think about it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_twin_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I have an identical twin named Jody. Jody covers my shifts when I need a day, and sometimes comes over and pretends to be me to see if anybody notices.",
+     "You've met Jody twice, once at the bank, and once when your ladder got borrowed."
+    ],
+    "replies": [
+     {
+      "label": "I want my ladder",
+      "then": [
+       "Jody has it, and I'll get it back. My twin is going to be so annoyed you found out."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_TWIN_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Bring Jody over",
+      "then": [
+       "Both of us in the same room? You're going to get a headache."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_TWIN_MET"
+       ]
+      }
+     },
+     {
+      "label": "How do I tell?",
+      "then": [
+       "Jody's the nicer one, but don't ever repeat that."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_TWIN_KEPT"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "job:retired"
+  ]
+ },
+ {
+  "id": "secret_pies",
+  "name": "The porch pie person",
+  "book": "Leaves pies on porches at night when somebody's had a hard week. Never been caught.",
+  "leans": {
+   "job:food": 4,
+   "pack:sweetmenace": 3,
+   "pack:softgrump": 2,
+   "age:older": 2,
+   "job:night": 2
+  },
+  "steps": [
+   {
+    "id": "secret_pies_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "There was a cherry pie on a porch on Oak this morning, with no note. The lady who lives there had a rough week, and it's funny how that works out."
+    ],
+    "replies": [
+     {
+      "label": "Who left it?",
+      "then": [
+       "Nobody knows. Somebody nice, I'd guess, and somebody with an oven."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Lucky lady",
+      "then": [
+       "She deserved a pie, after the week she had."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_pies_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "You've got flour on your sleeve. No, sorry, I've got flour on my sleeve. I've been dusting the shelves with it. It's an old trick."
+    ],
+    "replies": [
+     {
+      "label": "Dusting with flour?",
+      "then": [
+       "It works on some things, like pie tins. I mean shelves, it works on shelves."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Smells like cherry",
+      "then": [
+       "That's my soap. It's cherry soap, they make that now."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You're the pie person",
+      "then": [
+       "Keep your voice down. Who told you that?"
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_pies_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's me. When I hear somebody's having a bad week, I bake them a pie and leave it on their porch at night, with no note. It's better if they don't know.",
+     "I've lost count of how many, and my oven never gets a rest. I'm sorry about the gas bill."
+    ],
+    "replies": [
+     {
+      "label": "I'll cover the gas",
+      "then": [
+       "Then you're half of the pie person now, and you'll have to keep it quiet too."
+      ],
+      "does": {
+       "cash": -20,
+       "hearts": 5,
+       "flags": [
+        "SECRET_PIES_HELP"
+       ]
+      }
+     },
+     {
+      "label": "Your secret's safe",
+      "then": [
+       "If you ever have a bad week, check your porch in the morning."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_PIES_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "Can I deliver one?",
+      "then": [
+       "At night, quietly, and don't run. People hear running."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_PIES_HELP"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true
+ },
+ {
+  "id": "secret_bear",
+  "name": "Still sleeps with the bear",
+  "book": "Still sleeps with the stuffed bear they've had since they were small. His name is Pockets.",
+  "leans": {
+   "pack:apologizer": 3,
+   "pack:romantic": 2,
+   "pack:indoors": 3,
+   "pack:deadpan": 1,
+   "home:solo": 2
+  },
+  "steps": [
+   {
+    "id": "secret_bear_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "If you ever need to fix something in the bedroom, would you give me a minute's notice first? I like to tidy up before anybody comes in."
+    ],
+    "replies": [
+     {
+      "label": "Sure thing",
+      "then": [
+       "It's only tidying, nothing else, but I appreciate it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Tidy what?",
+      "then": [
+       "The usual bedroom things, like pillows and that sort of thing."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_bear_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      3,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "When you came to look at the window, did you move anything on my bed? Something soft and brown, with one ear?"
+    ],
+    "replies": [
+     {
+      "label": "A bear?",
+      "then": [
+       "It's a pillow that happens to look a lot like a bear."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Put it on the chair",
+      "then": [
+       "That's fine, then, as long as he's on the chair. I just wanted to know where he went."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "I didn't touch it",
+      "then": [
+       "Good, because he's very old and his seams aren't what they were."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "secret_bear_3",
+    "after": 6,
+    "when": {
+     "hearts": [
+      4,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "His name is Pockets, and I've had him since I was three. He's been to every place I've ever lived. He's missing an ear because of a dog in 1991.",
+     "I know I'm a grown person, and I sleep fine without him, but I sleep better with him."
+    ],
+    "replies": [
+     {
+      "label": "Pockets stays",
+      "then": [
+       "He isn't going anywhere. He's very loyal, and so am I."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_BEAR_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "What about the ear?",
+      "then": [
+       "I sewed a button on where it was, so now he looks like he's listening on one side."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "SECRET_BEAR_KEPT"
+       ]
+      }
+     },
+     {
+      "label": "I have one too",
+      "then": [
+       "Do you really? What's his name? You don't have to tell me, but I'd like it if you did."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "SECRET_BEAR_TWO"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ }
+]

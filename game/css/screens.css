@@ -1,0 +1,361 @@
+/* The screen rework (Kip, round 7). Sizes and colours from Rook's mockup (new_buttons_mockup.png). */
+
+/* ---- the bottom bar: My Houses, For Sale | NEXT DAY | Crew, (Business) */
+#bottombar { display: flex; justify-content: space-between; overflow: visible; }
+#bottombar .side { flex: 1 1 0; display: flex; justify-content: space-evenly; align-items: stretch; min-width: 0; }
+#bottombar .tab { flex: 0 1 74px; min-width: 0; }
+#bottombar .tab.hidden { display: none; }
+#bottombar .mid { flex: 0 0 92px; position: relative; }
+#bottombar .tab .im { width: 32px; height: 32px; margin-top: -2px; image-rendering: pixelated; transition: transform .2s cubic-bezier(.3,1.8,.5,1); }
+#bottombar .tab .tl { overflow: hidden; text-overflow: clip; max-width: 100%; }
+.mnext { position: absolute; left: 50%; top: -17px; transform: translateX(-50%); width: 84px; height: 62px; border: 3px solid var(--ink); border-radius: 12px;
+  background: linear-gradient(#6fd07a 0 55%, #4fb35a 55%); color: #fff; font: inherit; font-size: var(--f2); line-height: 20px;
+  box-shadow: 0 4px 0 var(--ink), 0 0 0 3px #fdf3d8; text-shadow: 2px 2px 0 #1d5527; text-align: center; padding: 0; cursor: pointer; z-index: 6;
+  transition: transform .12s, box-shadow .12s; }
+.mnext:active { transform: translateX(-50%) translateY(3px); box-shadow: 0 1px 0 var(--ink), 0 0 0 3px #fdf3d8; }
+.mnext.night { background: linear-gradient(#5a63b8 0 55%, #3d4590 55%); text-shadow: 2px 2px 0 #1b1f4a; }
+.mnext.breathe { animation: ndBreathe 2.2s ease-in-out infinite; }
+@keyframes ndBreathe { 50% { box-shadow: 0 4px 0 var(--ink), 0 0 0 3px #fdf3d8, 0 0 14px 4px rgba(150,160,255,.7); } }
+/* the open menu's button: a red X that says Close */
+#bottombar .tab.xon > .ic, #bottombar .tab.xon > .im:not(.xmark) { display: none; }
+.tab .xmark { width: 32px; height: 32px; margin-top: -2px; image-rendering: pixelated; }
+/* a button that wants you: a warm glow around it */
+#bottombar .tab.glow::after { content: ""; position: absolute; inset: 1px; border: 3px solid #f5c542; border-radius: 8px; pointer-events: none;
+  box-shadow: 0 0 12px 4px #ffd84a, inset 0 0 10px 2px #ffe89a; animation: tabGlow 1.6s ease-in-out infinite; }
+@keyframes tabGlow { 50% { box-shadow: 0 0 6px 1px #ffd84a, inset 0 0 4px 1px #ffe89a; } }
+/* Next day's little choice when there's still energy */
+#ndPick { position: absolute; left: 50%; bottom: calc(66px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 45; display: flex; flex-direction: column; gap: 6px;
+  padding: 8px; background: #fdf3d8; border: 3px solid var(--ink); border-radius: 10px; box-shadow: 0 4px 0 var(--ink); width: max-content; }
+#ndPick.hidden { display: none; }
+#ndPick .btn { display: flex; align-items: center; justify-content: center; gap: 4px; min-height: 44px; }
+#ndPick .btn .is { margin: -3px 0 -1px; }
+
+/* ---- the map: the old corner buttons are gone (pinch zooms, Home is in My Houses, Wait is in Next day) */
+#zoomBtns, #btnWait, #btnHome { display: none !important; }
+#mapwrap #hood { position: absolute; left: 8px; top: 8px; z-index: 4; background: rgba(34,40,90,.9); color: #fff; border: 2px solid var(--ink); border-radius: 6px;
+  padding: 1px 8px 0; font-size: var(--f1); line-height: 22px; text-shadow: none; }
+#mapwrap #hood .pin { display: none; }
+.app-split #mapwrap #hood { display: none; }
+#rentTray { bottom: 24px; }
+
+/* ---- your face, top left */
+#meBtn { position: relative; z-index: 3; flex: 0 0 auto; width: 38px; height: 36px; padding: 0; margin: 2px 0 0; border: 2px solid var(--ink); border-radius: 8px;
+  background: #9fd3ee; overflow: hidden; box-shadow: 0 2px 0 var(--ink); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+#meBtn .face { width: 34px; height: 34px; border: 0; box-shadow: none; background: none; margin: 0; }
+#meBtn .face canvas { width: 34px !important; height: 34px !important; }
+#meBtn .ic { width: 32px; height: 28px; }
+#meBtn .xmark { position: absolute; inset: 1px; width: 32px; height: 32px; image-rendering: pixelated; display: none; }
+#meBtn.xon { background: var(--gold); }
+#meBtn.xon .xmark { display: block; }
+#meBtn.xon .face, #meBtn.xon .ic { visibility: hidden; }
+#topbar .chips { margin-left: auto; }
+
+/* ---- the floating phone: right side near the top */
+#phoneBtn { position: absolute; right: 6px; top: 86px; width: 52px; height: 58px; z-index: 20; padding: 0; border: 0; background: none; cursor: pointer;
+  transform: rotate(-8deg); transition: transform .25s cubic-bezier(.3,1.6,.5,1), opacity .2s; }
+#phoneBtn i { display: block; width: 64px; height: 64px; margin: -4px 0 0 -6px; background: url(../assets/ui/icons.png) -128px 0 / 1216px 64px; image-rendering: pixelated;
+  filter: drop-shadow(0 3px 0 rgba(43,35,64,.5)); pointer-events: none; }
+#phoneBtn b { position: absolute; right: -3px; top: -8px; min-width: 24px; height: 24px; padding: 0 4px; border-radius: 12px; background: #e0453f; color: #fff; border: 2px solid var(--ink);
+  text-align: center; font-size: var(--f1); line-height: 22px; font-weight: normal; transform: rotate(8deg); }
+#phoneBtn b.hidden { display: none; }
+#phoneBtn s { position: absolute; width: 7px; height: 20px; border: 3px solid #fff; border-width: 0 0 0 3px; border-radius: 50%; left: -9px; top: 18px; opacity: 0; pointer-events: none; }
+#phoneBtn s + s { left: auto; right: -13px; transform: scaleX(-1); }
+#phoneBtn.ring { animation: phoneRing .13s linear 8; }
+#phoneBtn.ring s { opacity: 1; }
+@keyframes phoneRing { 0%, 100% { transform: rotate(-8deg); } 25% { transform: rotate(-16deg) translateX(-2px); } 75% { transform: rotate(0deg) translateX(2px); } }
+#phoneBtn.tucked { transform: rotate(-8deg) scale(.5); opacity: 0; pointer-events: none; }
+#phoneBtn.xon i { background: url(../assets/ui/r7/red_x.png) center / 32px 32px no-repeat; filter: none; }
+#phoneBtn.xon { transform: none; }
+#phoneBtn.xon b, #phoneBtn .xmark { display: none; }
+#phoneBtn.xon::after { content: "Close"; position: absolute; left: 0; right: 0; bottom: -6px; text-align: center; font-size: var(--f1); color: #fff; text-shadow: 0 2px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink); }
+/* the menus slide in over the stage; the phone stays above them only as its own Close */
+#listwrap { z-index: 12; }
+.over-house #housewrap { pointer-events: none; }
+
+/* ---- My Houses */
+.myhouses .htop { display: flex; gap: 6px; margin: -2px 0 6px; }
+.myhouses .htop .btn { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 3px; min-height: 40px; }
+.myhouses .htop .btn .is { margin: -3px 0 -1px; }
+.hrow .go { color: #8b8494; font-size: var(--f1); }
+.hrow.needs { background: rgba(245,197,66,.16); }
+.hrow .grade { font-size: var(--f1); line-height: 16px; min-width: 20px; display: inline-block; text-align: center; }
+.hneeds { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.hneeds .nd { font-size: var(--f1); line-height: 16px; padding: 1px 5px 0; border: 2px solid var(--ink); border-radius: 5px; background: #fff; color: var(--ink); }
+.hneeds .nd-squat, .hneeds .nd-prob { background: #f6d2cf; color: #9a2620; }
+.hneeds .nd-rent { background: #dff1d2; color: #24622f; }
+.hneeds .nd-apps { background: #dfe6fb; color: #2b3c8a; }
+.hoodhead { font-size: var(--f1); color: #6d6a78; text-transform: uppercase; letter-spacing: 1px; padding: 8px 8px 2px; }
+.ptitle { font-size: var(--f3); text-align: center; margin: -2px 0 6px; }
+#ndPick:not(.hidden) { animation: ndPop .18s cubic-bezier(.3,1.6,.5,1); }
+@keyframes ndPop { from { transform: translateX(-50%) translateY(14px) scale(.9); } to { transform: translateX(-50%); } }
+body.still #ndPick, .still #ndPick { animation: none; }
+/* Messages: the phone's Close gets its own strip on the right, clear of the list */
+.screen-messages #listPanel, .screen-thread #listPanel { right: 54px; }
+.screen-messages #phoneBtn, .screen-thread #phoneBtn { top: 8px; }
+.tab .xmark { display: block; }
+#bottombar .tab:not(.xon) > .xmark { display: none; }   /* closed again: only its own picture (it stayed on, 2026-12-23) */
+#bottombar .tab .tl { overflow: visible; }
+@media (max-width: 359px) { #bottombar .tab .tl { letter-spacing: -1px; } #bottombar .mid { flex-basis: 88px; } }
+/* (Rook's step 1 notes) the X always on top, the word under it, as tall as the other icons; Next day whole over a menu; a clear glow */
+#bottombar { z-index: 16; }
+#bottombar .tab .xmark { order: -1; width: 28px; height: 28px; margin: 0 0 0; flex: 0 0 auto; }
+#bottombar .tab.glow::after { border-width: 3px; animation: tabGlow2 1.1s ease-in-out infinite; }
+@keyframes tabGlow2 { 0%, 100% { box-shadow: 0 0 4px 1px #ffd84a, inset 0 0 4px 1px #ffe89a; border-color: #f5c542; } 50% { box-shadow: 0 0 18px 8px #ffd84a, inset 0 0 14px 4px #fff2b0; border-color: #fff3a8; } }
+#bottombar .tab.glow { background: rgba(255,216,74,.22); border-radius: 8px; }
+#bottombar .tab.glow > .ic, #bottombar .tab.glow > .im { animation: glowHop 1.1s ease-in-out infinite; }
+@keyframes glowHop { 50% { transform: translateY(-3px); } }
+.hoodhead.fold { cursor: pointer; }
+.hoodhead .n { text-transform: none; letter-spacing: 0; }
+@media (max-width: 359px) { #bottombar .side { justify-content: space-around; } #bottombar .tab { flex: 0 1 64px; } #bottombar .tab .tl { font-size: 12px; letter-spacing: -0.5px; } }
+/* Mabel's round 7 icons (2x, the arrow 3x) */
+#bottombar .tab .im { width: 32px; height: 32px; }
+#phoneBtn { width: 52px; height: 60px; }
+#phoneBtn i { width: 52px; height: 60px; margin: 0; background: url(../assets/ui/r7/phone_quiet.png) 0 0 / 52px 60px no-repeat; filter: drop-shadow(0 3px 0 rgba(43,35,64,.45)); }
+#phoneBtn.ring i { animation: phoneBuzz .16s steps(1) infinite; }
+@keyframes phoneBuzz { 0% { background-image: url(../assets/ui/r7/phone_buzz_0.png); } 50% { background-image: url(../assets/ui/r7/phone_buzz_1.png); } }
+#phoneBtn b { right: -8px; top: -8px; min-width: 22px; height: 22px; border-radius: 0; border: 0; background: url(../assets/ui/r7/phone_badge.png) center / 22px 22px no-repeat; line-height: 23px; padding: 0 3px; text-shadow: 1px 1px 0 #7a1f1a; }
+#phoneBtn s { display: none; }
+#phoneBtn.xon i { background: url(../assets/ui/r7/red_x.png) center / 32px 32px no-repeat; filter: none; animation: none; }
+#meBtn .xmark { inset: 2px; width: 32px; height: 32px; }
+
+/* ================================================================ step 2: the house view at full height, the arrow and its sheet */
+.screen-house #bottombar { display: none; }
+#housewrap { display: block; overflow: hidden; }
+#houseTop { height: 100%; border-bottom: 0; transition: height .28s cubic-bezier(.3,1,.4,1); }
+.still #houseTop, body.still #houseTop { transition: none; }
+#housewrap.decorating #houseTop { height: 58% !important; }
+#housewrap.decorating #houseSheet, #housewrap.decorating #houseBack { display: none; }
+#app.screen-house:has(#housewrap.decorating) #phoneBtn, #housewrap.decorating #houseZoom { display: none; }   /* they sat on top of the Done button (Rook) */
+.hback { position: absolute; left: 6px; top: 6px; z-index: 6; height: 32px; padding: 0 10px 0 8px; font: inherit; font-size: var(--f1); color: var(--ink);
+  border-style: solid; border-color: transparent; border-width: 4px 4px 8px; border-image: url(../assets/ui/btn_white.png) 2 2 4 fill / 4px 4px 8px; background: none; cursor: pointer; }
+.hback:active { transform: translateY(2px); }
+#housePanel .hp-head .backbtn { display: none; }
+/* the sheet: tucked below the screen, its arrow peeking up at the bottom; it holds the house panel */
+#houseSheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 8; display: flex; flex-direction: column; max-height: 64%;
+  background: #f6ecd2; border-top: 3px solid var(--ink); border-radius: 14px 14px 0 0; box-shadow: 0 -4px 0 rgba(43,35,64,.18);
+  padding-bottom: env(safe-area-inset-bottom); transform: translateY(100%); transition: transform .28s cubic-bezier(.3,1,.4,1); }
+#housewrap.sheet-open #houseSheet { transform: translateY(0); }
+.still #houseSheet, body.still #houseSheet { transition: none; }
+#houseSheet #housePanel { flex: 1 1 auto; min-height: 0; background: none; padding-top: 4px; }
+#houseArrow { position: absolute; left: 50%; top: calc(-154px - env(safe-area-inset-bottom)); width: 96px; height: 56px; margin-left: -48px; padding: 0; border: 0; background: none; cursor: pointer; pointer-events: none; }
+#houseArrow i { position: absolute; left: 9px; top: 4px; width: 78px; height: 48px; background: url(../assets/ui/r7/arrow_up.png) 0 0 / 78px 48px no-repeat; image-rendering: pixelated; filter: drop-shadow(0 3px 0 rgba(43,35,64,.5)); }
+#houseArrow.lit i { background-image: url(../assets/ui/r7/arrow_up_lit.png); animation: arrowBob 1.2s ease-in-out infinite; }
+@keyframes arrowBob { 50% { transform: translateY(-6px); } }
+/* open: the arrow sits on the sheet's top edge, points down, and is a plain button */
+#housewrap.sheet-open #houseArrow { top: -30px; height: 44px; pointer-events: auto; }
+#housewrap.sheet-open #houseArrow i { top: 6px; width: 52px; height: 32px; left: 22px; background-image: url(../assets/ui/r7/arrow_down.png); background-size: 52px 32px; animation: none;
+  filter: none; }
+#housewrap.sheet-open #houseArrow::before { content: ''; position: absolute; left: 14px; right: 14px; top: 0; bottom: 4px; background: #7fbf5a; border: 3px solid var(--ink); border-bottom: 0; border-radius: 12px 12px 0 0; }
+.still #houseArrow i, body.still #houseArrow i { animation: none; }
+/* the sheet's menu: what needs you first, then a few big buttons that open their own page */
+.sneeds:empty { display: none; }
+.sneeds > * + * { margin-top: 6px; }
+.sneed { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 6px 10px; margin-top: 6px; text-align: left; font: inherit; font-size: var(--f1); color: var(--ink);
+  background: #fff7e2; border: 3px solid var(--ink); border-radius: 8px; box-shadow: 0 3px 0 rgba(43,35,64,.35); cursor: pointer; }
+.sneed b { flex: 1 1 auto; font-weight: normal; }
+.sneed .go { color: #6a5a80; }
+.sbig { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 8px; }
+.sbig > button, .sbig > .btn { min-height: 46px; margin: 0; width: 100%; font-size: var(--f1); }
+.sbig > .wide2 { grid-column: 1 / -1; }
+.sbig .sgo { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 6px 12px; font: inherit; font-size: var(--f1); color: var(--ink); text-align: left;
+  background: #fffdf6; border: 3px solid var(--ink); border-radius: 8px; box-shadow: 0 3px 0 rgba(43,35,64,.35); cursor: pointer; }
+.sbig .sgo:active, .sneed:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(43,35,64,.35); }
+.sbig .sgo .go { color: #6a5a80; }
+.spage-head { display: flex; align-items: center; gap: 8px; margin: 2px 0 8px; }
+.spage-head b { font-size: var(--f2); font-weight: normal; }
+.spage.hidden, .smain.hidden { display: none; }
+.hback { font: 19px KP, monospace; height: 36px; }
+#houseZoom { left: auto; right: 6px; }
+.sbig .sgo, .sneed { font: 19px KP, monospace; }
+.sbig > .btn { font-size: 19px; }
+#housePanel .smain > .btns .btn { min-height: 44px; }
+#housePanel .sbig > .btn { font-size: 19px !important; }
+@media (max-height: 660px) { #houseSheet { max-height: 56%; } }
+/* (Rook's step 2 notes) nothing on the picture but the house and its people */
+#housewrap #housePrev, #housewrap #houseNext { display: none; }
+.screen-house #phoneBtn, .over-house #phoneBtn { top: 0; right: 4px; width: 40px; height: 46px; transform: rotate(-8deg); }
+.screen-house #phoneBtn i { width: 40px; height: 46px; background-size: 40px 46px; }
+.screen-house #phoneBtn b { right: -9px; top: -4px; }
+#houseZoom { right: 52px; top: 6px; width: 36px; padding: 0; font-size: 0 !important; }
+#houseZoom::before { content: '+'; font: 26px/24px KP, monospace; color: var(--ink); }
+#houseZoom.zout::before { content: '\2212'; }
+#housewrap.home #houseZoom { right: 52px; }
+.hp-head { align-items: center; }
+.hp-head .scyc { flex: 0 0 30px; align-self: stretch; padding: 0; font-size: 16px; color: var(--ink); border-style: solid; border-color: transparent; border-width: 4px 4px 8px;
+  border-image: url(../assets/ui/btn_white.png) 2 2 4 fill / 4px 4px 8px; background: none; cursor: pointer; }
+.hp-head .scyc:active { transform: translateY(2px); }
+#housePanel .sign { padding-bottom: 8px; touch-action: pan-y; }
+#housePanel .sign .nick { line-height: 22px; padding-bottom: 1px; }
+#housePanel .gradebox .gl { font-size: var(--f1); }
+/* ================================================================ step 3: the clouds */
+.clouds { position: absolute; inset: 0; z-index: 90; overflow: hidden; pointer-events: auto; touch-action: none; }
+.clouds .cloud { position: absolute; left: 0; top: 0; background-repeat: no-repeat; image-rendering: pixelated; will-change: transform; }
+.clouds.fade { background: #f4f1ea; opacity: 0; transition: opacity .13s linear; }
+.clouds.fade.evening { background: #f2d6c4; } .clouds.fade.night { background: #3a3d63; }
+.clouds.fade.on { opacity: 1; }
+/* ================================================================ step 4: the opening's hints and the glowing house */
+.ophint { position: absolute; left: 50%; z-index: 26; max-width: min(320px, 86%); padding: 7px 12px 8px; transform: translate(-50%, 6px); opacity: 0; pointer-events: none;
+  font: 19px/21px KP, monospace; color: var(--ink); text-align: center; background: #fff7e2; border: 3px solid var(--ink); border-radius: 10px; box-shadow: 0 3px 0 rgba(43,35,64,.35);
+  transition: opacity .25s, transform .25s; }
+.ophint.on { opacity: 1; transform: translate(-50%, 0); animation: hintBob 2.4s ease-in-out .3s infinite; }
+@keyframes hintBob { 50% { transform: translate(-50%, -3px); } }
+.ophint.at-top { top: 48px; }
+.ophint.at-arrow { bottom: calc(178px + env(safe-area-inset-bottom)); }
+.ophint.at-houses { bottom: 10px; left: 8px; transform: translate(0, 6px); max-width: 230px; text-align: left; }
+.ophint.at-houses.on { transform: none; animation: none; }
+.ophint.at-houses::after { content: ''; position: absolute; left: 26px; bottom: -11px; border: 8px solid transparent; border-top-color: var(--ink); border-bottom: 0; }
+.ophint.at-sale { bottom: 10px; left: 8px; transform: translate(0, 6px); max-width: 250px; text-align: left; }
+.ophint.at-sale.on { transform: none; animation: none; }
+.ophint.at-sale::after { content: ''; position: absolute; left: 26%; bottom: -11px; border: 8px solid transparent; border-top-color: var(--ink); border-bottom: 0; }
+.still .ophint.on { animation: none; }
+#lotGlow { position: absolute; z-index: 3; pointer-events: none; border: 3px solid #ffd84a; border-radius: 10px; box-shadow: 0 0 14px 5px rgba(255,216,74,.8), inset 0 0 10px 3px rgba(255,236,150,.6);
+  animation: lotPulse 1.1s ease-in-out infinite; }
+@keyframes lotPulse { 50% { box-shadow: 0 0 22px 10px rgba(255,216,74,.95), inset 0 0 14px 5px rgba(255,236,150,.75); } }
+.still #lotGlow { animation: none; }
+#lotGlow.hidden, .app-split #lotGlow { display: none; }
+/* Chet's menu */
+.chethead { padding: 2px 2px 6px; }
+.chethead .name { font-size: var(--f3); }
+.chethead .sub { margin-top: 2px; }
+.sbtn { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 48px; margin-top: 7px; padding: 6px 12px; font: 19px KP, monospace; color: #fff; text-align: left;
+  background: #4fae55; border: 3px solid var(--ink); border-radius: 8px; box-shadow: 0 3px 0 rgba(43,35,64,.35); cursor: pointer; text-shadow: 0 2px 0 rgba(0,0,0,.25); }
+.sbtn:active { transform: translateY(2px); box-shadow: 0 1px 0 rgba(43,35,64,.35); }
+.sgo.wide { width: 100%; margin-top: 7px; min-height: 46px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 12px; text-align: left; }
+.sgo[disabled] { background: #e9e2d2; color: #8a8094; border-color: #9a90a8; box-shadow: none; cursor: default; }
+.sgo[disabled] .go { font-size: var(--f1); color: #8a8094; }
+.opsay { margin: 6px 0 2px; padding: 6px 10px; background: #fff; border: 2px solid var(--ink); border-radius: 8px; font-size: var(--f1); line-height: 19px; }
+.oppay { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 8px; }
+.oppay .btn { min-height: 46px; font-size: 19px; }
+#houseArrow { display: block; }
+/* a tucked phone is gone, not just slid aside (nothing can tap or find it) */
+#phoneBtn.tucked { visibility: hidden; }
+/* the badge sits on the phone's corner without poking past the screen edge */
+#phoneBtn { right: 12px; }
+.screen-house #phoneBtn, .over-house #phoneBtn { right: 12px; }
+#phoneBtn b, .screen-house #phoneBtn b { right: -3px; }
+/* a hand held up for a high five under a button: the button fades and lets the tap through to the hand */
+#phoneBtn.yield, #houseBack.yield, #houseZoom.yield, #houseArrow.yield { opacity: .18 !important; pointer-events: none !important; transition: opacity .25s; }
+
+/* neighborhoods (Kip, the climb): the place name opens a small picker; For Sale switches between them */
+#mapwrap #hood { cursor: pointer; min-height: 26px; display: flex; align-items: center; gap: 4px; }
+#mapwrap #hood.many::after { content: "\25BE"; font-size: var(--f1); }
+#mapwrap #hood.alert::before { content: ""; position: absolute; right: -5px; top: -5px; width: 9px; height: 9px; border-radius: 50%; background: #e0453f; box-shadow: 0 0 0 2px var(--ink); }
+#hoodPick { position: absolute; left: 8px; top: 40px; z-index: 6; width: min(250px, calc(100% - 16px)); background: #fffbef; border: 3px solid var(--ink); border-radius: 8px;
+  box-shadow: 0 4px 0 rgba(43,35,64,.45); padding: 4px; display: flex; flex-direction: column; gap: 4px; }
+#hoodPick .hpk { position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 6px; text-align: left; font: inherit; color: var(--ink);
+  background: #fff; border: 2px solid #c9bfa8; border-radius: 6px; padding: 6px 10px; min-height: 48px; cursor: pointer; }
+#hoodPick .hpk b { grid-column: 1 / -1; font-size: var(--f2); font-weight: normal; }
+#hoodPick .hpk span { grid-column: 1 / -1; font-size: var(--f1); color: #6d6a78; }
+#hoodPick .hpk.here { border-color: var(--gold); background: #fff6d8; cursor: default; }
+#hoodPick .hpk.locked { background: #ece6d8; color: #8a8094; cursor: default; }
+#hoodPick .hpk .lock { position: absolute; right: 10px; top: 10px; width: 10px; height: 8px; background: #8a8094; border-radius: 2px; }
+#hoodPick .hpk .lock::before { content: ""; position: absolute; left: 2px; top: -6px; width: 6px; height: 6px; border: 2px solid #8a8094; border-bottom: 0; border-radius: 4px 4px 0 0; box-sizing: border-box; }
+#hoodPick .hpk .hdot { position: absolute; right: 10px; top: 10px; width: 9px; height: 9px; border-radius: 50%; background: #e0453f; }
+#hoodPick .hpk:not([disabled]):active { transform: translateY(2px); }
+.hoodsw { display: flex; gap: 4px; margin: 0 6px 4px; }
+.hoodsw button { flex: 1; font: inherit; font-size: var(--f1); min-height: 36px; border: 2px solid var(--ink); border-radius: 6px; background: #ece6d8; color: var(--ink); cursor: pointer; }
+.hoodsw button.on { background: #ffe27a; }
+.hoodsw button span { opacity: .7; }
+
+/* (Kip, neighborhoods batch) a glowing button: the glow stays outside its edge, the picture and the word stay at full strength */
+#bottombar .tab.glow { background: transparent; }
+#bottombar .tab.glow::after { inset: -2px; z-index: 0; animation: tabGlow3 1.1s ease-in-out infinite; }
+#bottombar .tab.glow > .ic, #bottombar .tab.glow > .im, #bottombar .tab.glow > .tl { position: relative; z-index: 1; }
+@keyframes tabGlow3 { 0%, 100% { box-shadow: 0 0 4px 1px #ffd84a; border-color: #f5c542; } 50% { box-shadow: 0 0 16px 7px #ffd84a; border-color: #fff3a8; } }
+#hoodPick .hpk.look { cursor: pointer; }
+#lookBar { position: absolute; left: 8px; right: 8px; bottom: 10px; z-index: 5; display: flex; align-items: center; gap: 8px; padding: 6px 8px; background: #fffbef; color: var(--ink); border: 3px solid var(--ink); border-radius: 8px; font-size: var(--f1); }
+#lookBar span { flex: 1; }
+
+/* ================================================================ the calmer screens (Basil 12-24; pictures Kelly said yes to). Colors mean one thing: green go or good,
+   red needs you or close, yellow for sale or new, gray back or not now; everything else is plain paper (js/calm.js) */
+.btn.plain { background: #fdf3d8 !important; color: var(--ink); border: 3px solid var(--ink); border-image: none; border-radius: 8px; box-shadow: 0 3px 0 var(--ink) !important; text-shadow: none; }
+.btn.small.plain { border-width: 2px; box-shadow: 0 2px 0 var(--ink) !important; }
+/* Detective Tingle: the magnifying glass on the map, bottom right, and its label */
+#tingle { position: absolute; right: 8px; bottom: 34px; width: 58px; height: 58px; padding: 0; border: 3px solid var(--ink); border-radius: 50%; background: #fdf3d8; box-shadow: 0 4px 0 var(--ink); z-index: 5; cursor: pointer; }
+#tingle canvas { display: block; width: 40px; height: 40px; margin: 7px 0 0 7px; image-rendering: pixelated; pointer-events: none; }
+#tingle.s1 { background: #43d65f; box-shadow: 0 4px 0 var(--ink), 0 0 0 5px rgba(67,214,95,.35); }
+#tingle.s2 { background: #ffd23f; box-shadow: 0 4px 0 var(--ink), 0 0 0 5px rgba(255,210,63,.35); }
+#tingle:active { transform: translateY(2px); }
+#tingleLab { position: absolute; right: 76px; bottom: 40px; padding: 2px 10px 4px; background: #22285a; color: #fff; border: 2px solid var(--ink); border-radius: 6px; font-size: var(--f2); line-height: 22px; text-align: right; z-index: 5; pointer-events: none; }
+#tingleLab small { display: block; font-size: var(--f1); line-height: 16px; color: #c9d2ff; }
+#tingleLab.hidden, .app-split #tingle, .app-split #tingleLab { display: none; }
+/* rent envelopes, or the opening talking: the label steps up over the button. "Just looking" along the bottom: both do */
+#mapwrap:has(.env) #tingleLab, #app:has(.ophint.on) #tingleLab { right: 8px; bottom: 104px; }
+#mapwrap:has(#lookBar) #tingle { bottom: 84px; } #mapwrap:has(#lookBar) #tingleLab { bottom: 90px; }
+#rentTray { left: 8px; right: 78px; }
+#rentTray .envs { max-width: 100%; } #rentTray .env { min-width: 0; }
+#mapHud #btnNextProblem { min-height: 44px; margin-top: -4px; }
+/* one plain list on paper: the house menu, Me, the To do list, who to send */
+.cl-paper { background: #fffaf0; border: 3px solid var(--ink); border-radius: 8px; box-shadow: 0 4px 0 rgba(43,35,64,.35); margin: 6px 4px; padding: 4px 10px; }
+.cl-row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 58px; margin: 0; padding: 8px; font: inherit; font-size: var(--f2); line-height: 23px; color: var(--ink); text-align: left; background: none; border: 0; border-bottom: 2px dashed #d8c9a4; cursor: pointer; }
+.cl-row:last-child { border-bottom: 0; }
+.cl-row:active { background: rgba(255,210,63,.18); }
+.cl-row[disabled] { opacity: .55; cursor: default; background: none; }
+.cl-row .t { flex: 1 1 auto; min-width: 0; } .cl-row .t > .name, .cl-row .t > .name + .sub { display: block; }
+.cl-row .go, .idcard .go { color: #8a7f9a; font-size: var(--f2); } .idcard .go { font-size: var(--f1); }
+.cl-dot { width: 14px; height: 14px; border: 2px solid var(--ink); flex: 0 0 auto; } .cl-dot.red { background: #f0483e; } .cl-dot.yellow { background: #ffd23f; }
+.cl-two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; } .cl-two .btn { min-height: 44px; padding-left: 4px; padding-right: 4px; font-size: var(--f3); white-space: nowrap; }
+@media (max-width: 379px) { .cl-two .btn { font-size: var(--f2); } }
+.cl-cost { margin-top: 6px; } .cl-cost .is, .cl-cost .ic { margin: -4px 0 -2px; }
+.sbig.cl-paper { display: block; margin: 8px 0 6px; } #housePanel .sbig.cl-paper > button { min-height: 58px; font-size: var(--f2); }
+#housePanel .smain > .btns { grid-template-columns: 1fr; }
+#housePanel .sneeds > .btns { grid-template-columns: 1fr; } #housePanel .sneeds > .btns .btn { min-height: 46px; font-size: 19px; }
+#housePanel .card.tcard .tbtns .btn { min-height: 44px; }
+.pghead { display: flex; align-items: center; gap: 8px; margin: 4px 6px 6px; } .pghead h2 { margin: 4px 2px 0; } .pghead .btn { min-height: 44px; }
+.xclose { position: relative; width: 52px; height: 48px; padding: 0; border: 0; background: none; font: inherit; font-size: var(--f1); line-height: 14px; color: var(--ink); cursor: pointer; } .xclose img { display: block; width: 32px; height: 32px; margin: 0 auto; image-rendering: pixelated; } .xclose span { display: block; }
+.todo .tdend { text-align: center; margin: 14px 10px; }
+/* the license: a button now (a tap opens the level list) */
+button.idcard { display: block; width: calc(100% - 8px); padding: 0; font: inherit; color: inherit; text-align: left; background: none; cursor: pointer; }
+button.idcard .top, button.idcard .barcode { display: block; } button.idcard .photo > .who { display: block; } .idcard .grow { min-width: 0; } .idcard .lvname { color: var(--ink); } .idcard .xpbar { display: block; margin: 6px 0; }
+.gohome { min-height: 52px; } .mebtns.cl-paper { margin-top: 10px; }
+/* a house's hidden bonus (js/perks.js, Basil): the card that turns over, and its line on the house's page */
+.pk-modal { width: 252px; max-width: 88%; text-align: center; } .pk-modal .btn.wide { min-height: 46px; } .pk-turn { height: 286px; perspective: 700px; cursor: pointer; margin: 2px 0 8px; }
+.pk-in { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.4,1.2,.5,1); } .pk-turn.on .pk-in { transform: rotateY(180deg); }
+.pk-face { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 8px 10px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.pk-front { transform: rotateY(180deg); background: #fffaf0; border: 3px solid var(--ink); border-radius: 8px; } .pk-front .name, .pk-say { font-size: var(--f2); line-height: 23px; }
+.pk-pic { display: block; flex: 0 0 auto; image-rendering: pixelated; }
+.pk-line { display: flex; align-items: center; gap: 10px; margin: 8px 8px 2px; padding: 2px 6px; line-height: 21px; } .pk-line .t { flex: 1 1 auto; min-width: 0; }
+html.still .pk-in { transition: none; }
+/* house rules and snooping (Basil, js/rules.js) */
+.rl-row { min-height: 56px; align-items: flex-start; } .rl-row[disabled] { opacity: 1; } .rl-box { flex: 0 0 auto; width: 20px; height: 20px; margin-top: 2px; border: 3px solid var(--ink); border-radius: 4px; background: #fff; box-sizing: border-box; }
+.rl-row.on .rl-box { background: var(--ink); box-shadow: inset 0 0 0 2px #fffaf0; } .rl-row.on { background: rgba(255,210,63,.18); } .rl-row .t > .rl-how { display: inline-block; margin: 0 6px 0 0; padding: 0 6px; border-radius: 4px; background: #e7e2d2; } .rl-row .t > .rl-how.broken { background: #f7cdbf; }
+.rl-who { margin: 6px 4px 0; } .rl-line { margin: 4px 0; } .rl-know { cursor: default; } .rl-know:active { background: none; } .cl-row.rl-know .t > .sub { display: block; } .rl-know.bad .name { text-decoration: line-through; }
+.rl-can { display: flex; flex-direction: column; align-items: center; margin: 6px 0; } .rl-things { display: flex; gap: 8px; margin-bottom: -10px; position: relative; } .rl-things button { width: 88px; min-height: 78px; padding: 6px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; background: none; border: 3px solid transparent; border-radius: 8px; font: inherit; color: var(--ink); cursor: pointer; }
+.rl-things button.over .pk-pic { transform: rotate(180deg); } .rl-things button.now { border-color: var(--ink); background: #fffaf0; } .rl-tag { margin-top: 4px; padding: 1px 4px; background: #fff6a8; border: 2px solid var(--ink); font-size: var(--f2); line-height: 1.05; text-align: center; }
+.rl-can.onto .rl-things { align-items: flex-start; margin-bottom: 8px; } .rl-can.onto .rl-things button { justify-content: flex-start; cursor: default; }
+.rl-out { min-height: 74px; padding: 6px 8px; line-height: 23px; font-size: var(--f2); } .rl-mail { position: relative; width: 220px; height: 180px; margin: 8px auto; } .rl-mail > .pk-pic { position: absolute; right: 0; top: 0; } .rl-end { position: absolute; left: 22px; top: 36px; }
+/* ================================================================ one thing at a time, and the small ones from the first playtest (Basil) */
+#app:has(#notifs > .notif) .ophint, #app:has(#peek.on) .ophint, #app:has(#notifs > .notif) #houseHint { visibility: hidden; }
+#housePanel .sbig [data-rlset] .sub { display: block; }
+#app.screen-map #peek { bottom: 214px; }                                 /* clear of the rent */
+#housewrap .fixchip { bottom: calc(162px + env(safe-area-inset-bottom)); } #housewrap.sheet-open .fixchip { bottom: 38px; }      /* above the arrow, menu shut or open */
+.fxtab span { white-space: normal; text-align: left; }                    /* "Heating and air" whole */
+.paper .pnav button { position: relative; }
+.paper .pnav button::before { content: ''; position: absolute; inset: -14px -8px -6px; }      /* easier to hit, drawn the same */
+.opintro .opskip::before { content: ''; position: absolute; inset: -12px -12px -18px -16px; }
+/* a heart that fills or empties a little, no number */
+.hmove { position: relative; display: inline-block; flex: none; width: 20px; height: 20px; vertical-align: middle; } .hmove .is { position: absolute; left: 0; top: 0; }
+.hmove .is-heart { clip-path: inset(calc(86% - var(--b) * .72%) 0 0 0); animation: hmove .7s steps(6) .35s both; }      /* the heart itself is the middle of its square */
+.hmove.big { width: 40px; height: 40px; margin-right: 6px; } .hmove.big .is { transform: scale(2); transform-origin: 0 0; }
+@keyframes hmove { from { clip-path: inset(calc(86% - var(--a) * .72%) 0 0 0); } }
+.still .hmove, .still .hmove .is-heart, body.still .hmove, body.still .hmove .is-heart { animation: none; }
+/* extras (Wilder, js/extras.js): the list and the card */
+.xt-row { align-items: flex-start; min-height: 62px; } .xt-row .pk-pic { margin-top: 2px; } .xt-row[disabled] { opacity: 1; } .xt-row[disabled] .pk-pic, .xt-row[disabled] .name, .xt-row[disabled] .cost { opacity: .5; } .cl-row.xt-row .t > .sub { display: block; }
+.xt-adds { color: #2e7d3c; } .xt-no { color: #8a4a3a; } .xt-card { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; } .xt-card h2 { margin: 2px 0 0; } .xt-facts { width: 100%; box-sizing: border-box; margin: 8px 0; padding: 8px 10px; font-size: var(--f2); line-height: 23px; }
+
+/* a menu ends above the raised Next day button, so the last thing in a list is never under it (Rook 2026-12-24) */
+#listPanel .obj { bottom: 24px; }
+
+/* ---- the notebook under the phone (Kelly, 2026-12-25): for notes while testing. It goes wherever the phone goes, and tucks away with it */
+#noteBtn { position: absolute; right: 6px; top: 154px; width: 52px; height: 56px; z-index: 11; padding: 0; border: 0; background: none; cursor: pointer; transform: rotate(5deg); transition: transform .25s cubic-bezier(.3,1.6,.5,1), opacity .2s; }
+#noteBtn i { display: block; width: 48px; height: 52px; margin: 2px auto 0; background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAaCAYAAACtv5zzAAABCklEQVR4nGNgoDfQVXb6D8Lk8tEBE7rAys0LKOKjAxYYA90V5PIv393HiCzOiKxgs9JfBt97zGA+iA0CpPBBbHQLMIKI2oAFXQDmMnL5eC248PwjA2VACL8F/tu8KDK+1vEEhhjN44CJFobqImU+jEgGgelTjhBtWGaODYbhh+NDwGyBun3YLUDXRAo4nP6LgV/tGINe8TPqBpGe4wmo4QpwwykKokwkX2IzHJajKQ4iPTyGUxxEegQMJymIMtF8hSvM0QFZQaSHxfBL+y3A4kRZQAhcOtnGoGdexcDAgDAcFyDZAj2wKxEuxWc4WRZcImAgXgseX7vAQG3AxEBjwILM8c7+QWv7qA8AyyKQOxc4F6IAAAAASUVORK5CYII=) 0 0 / 48px 52px no-repeat; image-rendering: pixelated; filter: drop-shadow(0 3px 0 rgba(43,35,64,.45)); pointer-events: none; }
+#noteBtn:active { transform: rotate(5deg) translateY(2px); }
+#phoneBtn.tucked + #noteBtn, #phoneBtn.xon + #noteBtn { opacity: 0; pointer-events: none; transform: rotate(5deg) scale(.5); }
+#phoneBtn.hidden + #noteBtn, #app.screen-house:has(#housewrap.decorating) #noteBtn, .biz-helping #noteBtn, #noteBtn.off { display: none; }
+.screen-house #noteBtn, .screen-biz #noteBtn { top: 52px; width: 44px; height: 48px; right: 10px; }
+.screen-house #noteBtn i, .screen-biz #noteBtn i { width: 36px; height: 39px; background-size: 36px 39px; }
+#noteBtn.yield { opacity: .25; }
+#overlay.notes { align-items: flex-start; padding-top: 48px; }
+#overlay.notes textarea { min-height: 120px; }
+.notelist { max-height: 24vh; overflow-y: auto; margin-top: 10px; border-top: 2px solid rgba(43,35,64,.2); }
+.notelist div { padding: 6px 2px; border-bottom: 1px solid rgba(43,35,64,.12); overflow-wrap: anywhere; }

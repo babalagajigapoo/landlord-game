@@ -1,0 +1,13668 @@
+{
+ "world": {
+  "w": 1100,
+  "h": 1140
+ },
+ "tile_note": "1 map pixel = 1 game pixel; x,y top-left, w,h footprint (roof to ground line); door = where people walk in (ground line); street_point = where the lot's path meets its sidewalk; windows = [x,y,w,h] of each pane of glass (the same in all four seasons); walks = lines people can walk on: kind 'walk' is a sidewalk, 'court' a parking court, 'lane' an alley or gravel lane, 'path' a park path. Where a 'walk' line crosses a road there is a painted crossing.",
+ "seasons": [
+  "spring",
+  "summer",
+  "fall",
+  "winter"
+ ],
+ "map_files": "map_<season>.png",
+ "lots": [
+  {
+   "id": "rv_brook_1",
+   "address": "1 Brook Lane",
+   "x": 2,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    23,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    23,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     8,
+     30,
+     4,
+     6
+    ],
+    [
+     8,
+     40,
+     4,
+     6
+    ],
+    [
+     17,
+     30,
+     4,
+     6
+    ],
+    [
+     27,
+     30,
+     4,
+     6
+    ],
+    [
+     36,
+     30,
+     4,
+     6
+    ],
+    [
+     36,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_2",
+   "address": "2 Brook Lane",
+   "x": 1,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    29,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    22,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     9,
+     116,
+     4,
+     6
+    ],
+    [
+     9,
+     127,
+     8,
+     4
+    ],
+    [
+     23,
+     116,
+     4,
+     6
+    ],
+    [
+     37,
+     116,
+     4,
+     6
+    ],
+    [
+     38,
+     128,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_3",
+   "address": "3 Brook Lane",
+   "x": 49,
+   "y": 9,
+   "w": 21,
+   "h": 40,
+   "door": [
+    54,
+    49
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 785,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    54,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     53,
+     22,
+     4,
+     6
+    ],
+    [
+     53,
+     31,
+     4,
+     6
+    ],
+    [
+     60,
+     42,
+     8,
+     4
+    ],
+    [
+     63,
+     22,
+     4,
+     6
+    ],
+    [
+     63,
+     31,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_4",
+   "address": "4 Brook Lane",
+   "x": 51,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    57,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 785,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    67,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     55,
+     102,
+     4,
+     6
+    ],
+    [
+     64,
+     111,
+     3,
+     2
+    ],
+    [
+     64,
+     121,
+     4,
+     6
+    ],
+    [
+     65,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_5",
+   "address": "5 Brook Lane",
+   "x": 74,
+   "y": 9,
+   "w": 21,
+   "h": 40,
+   "door": [
+    79,
+    49
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    79,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     78,
+     22,
+     4,
+     6
+    ],
+    [
+     78,
+     31,
+     4,
+     6
+    ],
+    [
+     85,
+     42,
+     8,
+     4
+    ],
+    [
+     88,
+     22,
+     4,
+     6
+    ],
+    [
+     88,
+     31,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_6",
+   "address": "6 Brook Lane",
+   "x": 76,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    82,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    84,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     80,
+     102,
+     4,
+     6
+    ],
+    [
+     89,
+     111,
+     3,
+     2
+    ],
+    [
+     89,
+     121,
+     4,
+     6
+    ],
+    [
+     90,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_7",
+   "address": "7 Brook Lane",
+   "x": 99,
+   "y": 2,
+   "w": 47,
+   "h": 47,
+   "door": [
+    122,
+    49
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 5,
+   "baths": 3,
+   "price": 86000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    122,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     106,
+     28,
+     4,
+     6
+    ],
+    [
+     106,
+     39,
+     4,
+     6
+    ],
+    [
+     126,
+     28,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_8",
+   "address": "8 Brook Lane",
+   "x": 100,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    119,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    117,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     108,
+     116,
+     4,
+     6
+    ],
+    [
+     108,
+     128,
+     3,
+     2
+    ],
+    [
+     122,
+     116,
+     4,
+     6
+    ],
+    [
+     132,
+     127,
+     8,
+     4
+    ],
+    [
+     136,
+     116,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_9",
+   "address": "9 Brook Lane",
+   "x": 180,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    201,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    201,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     186,
+     30,
+     4,
+     6
+    ],
+    [
+     186,
+     40,
+     4,
+     6
+    ],
+    [
+     195,
+     30,
+     4,
+     6
+    ],
+    [
+     205,
+     30,
+     4,
+     6
+    ],
+    [
+     214,
+     30,
+     4,
+     6
+    ],
+    [
+     214,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_10",
+   "address": "10 Brook Lane",
+   "x": 180,
+   "y": 88,
+   "w": 39,
+   "h": 35,
+   "door": [
+    200,
+    123
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 144000,
+   "rent": 1030,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    197,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     186,
+     114,
+     4,
+     6
+    ],
+    [
+     191,
+     102,
+     3,
+     2
+    ],
+    [
+     207,
+     102,
+     3,
+     2
+    ],
+    [
+     210,
+     114,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_11",
+   "address": "11 Brook Lane",
+   "x": 225,
+   "y": 14,
+   "w": 39,
+   "h": 35,
+   "door": [
+    244,
+    49
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 144000,
+   "rent": 1030,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    244,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     231,
+     40,
+     4,
+     6
+    ],
+    [
+     235,
+     28,
+     3,
+     2
+    ],
+    [
+     251,
+     28,
+     3,
+     2
+    ],
+    [
+     255,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_12",
+   "address": "12 Brook Lane",
+   "x": 220,
+   "y": 88,
+   "w": 39,
+   "h": 43,
+   "door": [
+    239,
+    131
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    233,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     227,
+     108,
+     4,
+     6
+    ],
+    [
+     227,
+     121,
+     4,
+     6
+    ],
+    [
+     238,
+     108,
+     4,
+     6
+    ],
+    [
+     249,
+     108,
+     4,
+     6
+    ],
+    [
+     249,
+     121,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_13",
+   "address": "13 Brook Lane",
+   "x": 265,
+   "y": 6,
+   "w": 39,
+   "h": 43,
+   "door": [
+    284,
+    49
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    284,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     272,
+     26,
+     4,
+     6
+    ],
+    [
+     272,
+     39,
+     4,
+     6
+    ],
+    [
+     283,
+     26,
+     4,
+     6
+    ],
+    [
+     294,
+     26,
+     4,
+     6
+    ],
+    [
+     294,
+     39,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_14",
+   "address": "14 Brook Lane",
+   "x": 260,
+   "y": 88,
+   "w": 39,
+   "h": 35,
+   "door": [
+    280,
+    123
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 144000,
+   "rent": 1030,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    282,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     266,
+     114,
+     4,
+     6
+    ],
+    [
+     271,
+     102,
+     3,
+     2
+    ],
+    [
+     287,
+     102,
+     3,
+     2
+    ],
+    [
+     290,
+     114,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_15",
+   "address": "15 Brook Lane",
+   "x": 306,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    327,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    327,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     312,
+     30,
+     4,
+     6
+    ],
+    [
+     312,
+     40,
+     4,
+     6
+    ],
+    [
+     321,
+     30,
+     4,
+     6
+    ],
+    [
+     331,
+     30,
+     4,
+     6
+    ],
+    [
+     340,
+     30,
+     4,
+     6
+    ],
+    [
+     340,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_16",
+   "address": "16 Brook Lane",
+   "x": 302,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    308,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    306,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     306,
+     102,
+     4,
+     6
+    ],
+    [
+     315,
+     111,
+     3,
+     2
+    ],
+    [
+     315,
+     121,
+     4,
+     6
+    ],
+    [
+     316,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_17",
+   "address": "17 Brook Lane",
+   "x": 421,
+   "y": 14,
+   "w": 39,
+   "h": 35,
+   "door": [
+    441,
+    49
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 80000,
+   "rent": 570,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    441,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     427,
+     40,
+     4,
+     6
+    ],
+    [
+     432,
+     28,
+     3,
+     2
+    ],
+    [
+     448,
+     28,
+     3,
+     2
+    ],
+    [
+     451,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_18",
+   "address": "18 Brook Lane",
+   "x": 326,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    332,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    342,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     330,
+     102,
+     4,
+     6
+    ],
+    [
+     339,
+     111,
+     3,
+     2
+    ],
+    [
+     339,
+     121,
+     4,
+     6
+    ],
+    [
+     340,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_19",
+   "address": "19 Brook Lane",
+   "x": 462,
+   "y": 9,
+   "w": 21,
+   "h": 40,
+   "door": [
+    467,
+    49
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 38000,
+   "rent": 325,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    467,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     476,
+     22,
+     4,
+     6
+    ],
+    [
+     476,
+     31,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_20",
+   "address": "20 Brook Lane",
+   "x": 350,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    356,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 38000,
+   "rent": 325,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    354,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     363,
+     121,
+     4,
+     6
+    ],
+    [
+     364,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_21",
+   "address": "21 Brook Lane",
+   "x": 486,
+   "y": 9,
+   "w": 21,
+   "h": 40,
+   "door": [
+    491,
+    49
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    491,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     490,
+     22,
+     4,
+     6
+    ],
+    [
+     490,
+     31,
+     4,
+     6
+    ],
+    [
+     497,
+     42,
+     8,
+     4
+    ],
+    [
+     500,
+     22,
+     4,
+     6
+    ],
+    [
+     500,
+     31,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_22",
+   "address": "22 Brook Lane",
+   "x": 399,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    422,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    426,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     406,
+     118,
+     8,
+     4
+    ],
+    [
+     432,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_23",
+   "address": "23 Brook Lane",
+   "x": 510,
+   "y": 9,
+   "w": 21,
+   "h": 40,
+   "door": [
+    515,
+    49
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 88000,
+   "rent": 625,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    515,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     514,
+     22,
+     4,
+     6
+    ],
+    [
+     514,
+     31,
+     4,
+     6
+    ],
+    [
+     521,
+     42,
+     8,
+     4
+    ],
+    [
+     524,
+     22,
+     4,
+     6
+    ],
+    [
+     524,
+     31,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_24",
+   "address": "24 Brook Lane",
+   "x": 444,
+   "y": 88,
+   "w": 43,
+   "h": 31,
+   "door": [
+    466,
+    119
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 148000,
+   "rent": 1055,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    471,
+    79
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     450,
+     107,
+     6,
+     5
+    ],
+    [
+     476,
+     107,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_25",
+   "address": "25 Brook Lane",
+   "x": 567,
+   "y": 14,
+   "w": 39,
+   "h": 35,
+   "door": [
+    587,
+    49
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 116000,
+   "rent": 825,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    587,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     573,
+     40,
+     4,
+     6
+    ],
+    [
+     578,
+     28,
+     3,
+     2
+    ],
+    [
+     594,
+     28,
+     3,
+     2
+    ],
+    [
+     597,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_26",
+   "address": "26 Brook Lane",
+   "x": 489,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    512,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    513,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     496,
+     118,
+     8,
+     4
+    ],
+    [
+     522,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_27",
+   "address": "27 Brook Lane",
+   "x": 607,
+   "y": 18,
+   "w": 43,
+   "h": 31,
+   "door": [
+    628,
+    49
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 148000,
+   "rent": 1055,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    628,
+    60
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     613,
+     37,
+     6,
+     5
+    ],
+    [
+     639,
+     37,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_28",
+   "address": "28 Brook Lane",
+   "x": 567,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    590,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    586,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     574,
+     118,
+     8,
+     4
+    ],
+    [
+     600,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_29",
+   "address": "29 Brook Lane",
+   "x": 651,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    673,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    673,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     657,
+     30,
+     4,
+     6
+    ],
+    [
+     657,
+     40,
+     4,
+     6
+    ],
+    [
+     666,
+     30,
+     4,
+     6
+    ],
+    [
+     676,
+     30,
+     4,
+     6
+    ],
+    [
+     685,
+     30,
+     4,
+     6
+    ],
+    [
+     685,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_30",
+   "address": "30 Brook Lane",
+   "x": 611,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    630,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    640,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     619,
+     116,
+     4,
+     6
+    ],
+    [
+     619,
+     128,
+     3,
+     2
+    ],
+    [
+     633,
+     116,
+     4,
+     6
+    ],
+    [
+     643,
+     127,
+     8,
+     4
+    ],
+    [
+     647,
+     116,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_31",
+   "address": "31 Brook Lane",
+   "x": 695,
+   "y": 2,
+   "w": 47,
+   "h": 47,
+   "door": [
+    718,
+    49
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    718,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     702,
+     28,
+     4,
+     6
+    ],
+    [
+     702,
+     39,
+     4,
+     6
+    ],
+    [
+     712,
+     28,
+     4,
+     6
+    ],
+    [
+     722,
+     28,
+     4,
+     6
+    ],
+    [
+     732,
+     28,
+     4,
+     6
+    ],
+    [
+     732,
+     39,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_32",
+   "address": "32 Brook Lane",
+   "x": 660,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    666,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    673,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     664,
+     102,
+     4,
+     6
+    ],
+    [
+     673,
+     111,
+     3,
+     2
+    ],
+    [
+     673,
+     121,
+     4,
+     6
+    ],
+    [
+     674,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_33",
+   "address": "33 Brook Lane",
+   "x": 743,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    764,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    764,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     749,
+     30,
+     4,
+     6
+    ],
+    [
+     749,
+     40,
+     4,
+     6
+    ],
+    [
+     758,
+     30,
+     4,
+     6
+    ],
+    [
+     768,
+     30,
+     4,
+     6
+    ],
+    [
+     777,
+     30,
+     4,
+     6
+    ],
+    [
+     777,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_34",
+   "address": "34 Brook Lane",
+   "x": 684,
+   "y": 89,
+   "w": 21,
+   "h": 40,
+   "door": [
+    690,
+    129
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 60000,
+   "rent": 430,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    688,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     688,
+     102,
+     4,
+     6
+    ],
+    [
+     697,
+     111,
+     3,
+     2
+    ],
+    [
+     697,
+     121,
+     4,
+     6
+    ],
+    [
+     698,
+     102,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_35",
+   "address": "35 Brook Lane",
+   "x": 787,
+   "y": 18,
+   "w": 43,
+   "h": 31,
+   "door": [
+    808,
+    49
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 102000,
+   "rent": 730,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    808,
+    60
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     793,
+     37,
+     6,
+     5
+    ],
+    [
+     819,
+     37,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_36",
+   "address": "36 Brook Lane",
+   "x": 707,
+   "y": 88,
+   "w": 43,
+   "h": 31,
+   "door": [
+    728,
+    119
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 184000,
+   "rent": 1320,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    734,
+    79
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     713,
+     107,
+     6,
+     5
+    ],
+    [
+     739,
+     107,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_37",
+   "address": "37 Brook Lane",
+   "x": 832,
+   "y": 2,
+   "w": 47,
+   "h": 47,
+   "door": [
+    855,
+    49
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    855,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     839,
+     28,
+     4,
+     6
+    ],
+    [
+     839,
+     39,
+     4,
+     6
+    ],
+    [
+     849,
+     28,
+     4,
+     6
+    ],
+    [
+     859,
+     28,
+     4,
+     6
+    ],
+    [
+     869,
+     28,
+     4,
+     6
+    ],
+    [
+     869,
+     39,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_38",
+   "address": "38 Brook Lane",
+   "x": 751,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    770,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    777,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     759,
+     116,
+     4,
+     6
+    ],
+    [
+     759,
+     128,
+     3,
+     2
+    ],
+    [
+     773,
+     116,
+     4,
+     6
+    ],
+    [
+     783,
+     127,
+     8,
+     4
+    ],
+    [
+     787,
+     116,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_39",
+   "address": "39 Brook Lane",
+   "x": 880,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    901,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    901,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     886,
+     30,
+     4,
+     6
+    ],
+    [
+     886,
+     40,
+     4,
+     6
+    ],
+    [
+     895,
+     30,
+     4,
+     6
+    ],
+    [
+     905,
+     30,
+     4,
+     6
+    ],
+    [
+     914,
+     30,
+     4,
+     6
+    ],
+    [
+     914,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_40",
+   "address": "40 Brook Lane",
+   "x": 826,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    849,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    841,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     833,
+     118,
+     8,
+     4
+    ],
+    [
+     859,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_41",
+   "address": "41 Brook Lane",
+   "x": 924,
+   "y": 2,
+   "w": 47,
+   "h": 47,
+   "door": [
+    947,
+    49
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 240000,
+   "rent": 1715,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    947,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     931,
+     28,
+     4,
+     6
+    ],
+    [
+     931,
+     39,
+     4,
+     6
+    ],
+    [
+     941,
+     28,
+     4,
+     6
+    ],
+    [
+     951,
+     28,
+     4,
+     6
+    ],
+    [
+     961,
+     28,
+     4,
+     6
+    ],
+    [
+     961,
+     39,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_42",
+   "address": "42 Brook Lane",
+   "x": 871,
+   "y": 88,
+   "w": 39,
+   "h": 35,
+   "door": [
+    891,
+    123
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 144000,
+   "rent": 1030,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    884,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     877,
+     114,
+     4,
+     6
+    ],
+    [
+     882,
+     102,
+     3,
+     2
+    ],
+    [
+     898,
+     102,
+     3,
+     2
+    ],
+    [
+     901,
+     114,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_43",
+   "address": "43 Brook Lane",
+   "x": 972,
+   "y": 14,
+   "w": 39,
+   "h": 35,
+   "door": [
+    992,
+    49
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 80000,
+   "rent": 570,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    992,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     978,
+     40,
+     4,
+     6
+    ],
+    [
+     983,
+     28,
+     3,
+     2
+    ],
+    [
+     999,
+     28,
+     3,
+     2
+    ],
+    [
+     1002,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_44",
+   "address": "44 Brook Lane",
+   "x": 912,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    935,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    927,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     919,
+     118,
+     8,
+     4
+    ],
+    [
+     945,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_45",
+   "address": "45 Brook Lane",
+   "x": 1012,
+   "y": 18,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1033,
+    49
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 184000,
+   "rent": 1320,
+   "kind": "apartment",
+   "street": "Brook Lane",
+   "street_point": [
+    1033,
+    60
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     1018,
+     37,
+     6,
+     5
+    ],
+    [
+     1044,
+     37,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_46",
+   "address": "46 Brook Lane",
+   "x": 957,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    985,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    986,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     965,
+     116,
+     4,
+     6
+    ],
+    [
+     965,
+     127,
+     8,
+     4
+    ],
+    [
+     979,
+     116,
+     4,
+     6
+    ],
+    [
+     993,
+     116,
+     4,
+     6
+    ],
+    [
+     994,
+     128,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_47",
+   "address": "47 Brook Lane",
+   "x": 1056,
+   "y": 12,
+   "w": 43,
+   "h": 37,
+   "door": [
+    1077,
+    49
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    1077,
+    60
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1062,
+     30,
+     4,
+     6
+    ],
+    [
+     1062,
+     40,
+     4,
+     6
+    ],
+    [
+     1071,
+     30,
+     4,
+     6
+    ],
+    [
+     1081,
+     30,
+     4,
+     6
+    ],
+    [
+     1090,
+     30,
+     4,
+     6
+    ],
+    [
+     1090,
+     40,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_48",
+   "address": "48 Brook Lane",
+   "x": 1006,
+   "y": 89,
+   "w": 43,
+   "h": 37,
+   "door": [
+    1029,
+    126
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    1033,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1013,
+     118,
+     8,
+     4
+    ],
+    [
+     1039,
+     119,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_brook_50",
+   "address": "50 Brook Lane",
+   "x": 1051,
+   "y": 89,
+   "w": 47,
+   "h": 47,
+   "door": [
+    1070,
+    136
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Brook Lane",
+   "street_point": [
+    1077,
+    79
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1059,
+     116,
+     4,
+     6
+    ],
+    [
+     1059,
+     128,
+     3,
+     2
+    ],
+    [
+     1073,
+     116,
+     4,
+     6
+    ],
+    [
+     1083,
+     127,
+     8,
+     4
+    ],
+    [
+     1087,
+     116,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_1",
+   "address": "1 Willow Lane",
+   "x": 2,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    25,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 240000,
+   "rent": 1715,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    25,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     9,
+     188,
+     4,
+     6
+    ],
+    [
+     9,
+     199,
+     4,
+     6
+    ],
+    [
+     19,
+     188,
+     4,
+     6
+    ],
+    [
+     29,
+     188,
+     4,
+     6
+    ],
+    [
+     39,
+     188,
+     4,
+     6
+    ],
+    [
+     39,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_2",
+   "address": "2 Willow Lane",
+   "x": 2,
+   "y": 249,
+   "w": 47,
+   "h": 47,
+   "door": [
+    21,
+    296
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    31,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     10,
+     276,
+     4,
+     6
+    ],
+    [
+     10,
+     288,
+     3,
+     2
+    ],
+    [
+     24,
+     276,
+     4,
+     6
+    ],
+    [
+     34,
+     287,
+     8,
+     4
+    ],
+    [
+     38,
+     276,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_3",
+   "address": "3 Willow Lane",
+   "x": 52,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    73,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    73,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     58,
+     190,
+     4,
+     6
+    ],
+    [
+     58,
+     200,
+     4,
+     6
+    ],
+    [
+     67,
+     190,
+     4,
+     6
+    ],
+    [
+     77,
+     190,
+     4,
+     6
+    ],
+    [
+     86,
+     190,
+     4,
+     6
+    ],
+    [
+     86,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_4",
+   "address": "4 Willow Lane",
+   "x": 52,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    75,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    71,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     59,
+     278,
+     8,
+     4
+    ],
+    [
+     85,
+     279,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_5",
+   "address": "5 Willow Lane",
+   "x": 99,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    122,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 5,
+   "baths": 3,
+   "price": 86000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    122,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     106,
+     188,
+     4,
+     6
+    ],
+    [
+     106,
+     199,
+     4,
+     6
+    ],
+    [
+     126,
+     188,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_6",
+   "address": "6 Willow Lane",
+   "x": 99,
+   "y": 249,
+   "w": 47,
+   "h": 47,
+   "door": [
+    118,
+    296
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    125,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     107,
+     276,
+     4,
+     6
+    ],
+    [
+     107,
+     288,
+     3,
+     2
+    ],
+    [
+     121,
+     276,
+     4,
+     6
+    ],
+    [
+     131,
+     287,
+     8,
+     4
+    ],
+    [
+     135,
+     276,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_7",
+   "address": "7 Willow Lane",
+   "x": 180,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    204,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 240000,
+   "rent": 1715,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    204,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     187,
+     188,
+     4,
+     6
+    ],
+    [
+     187,
+     199,
+     4,
+     6
+    ],
+    [
+     197,
+     188,
+     4,
+     6
+    ],
+    [
+     207,
+     188,
+     4,
+     6
+    ],
+    [
+     217,
+     188,
+     4,
+     6
+    ],
+    [
+     217,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_8",
+   "address": "8 Willow Lane",
+   "x": 180,
+   "y": 248,
+   "w": 39,
+   "h": 35,
+   "door": [
+    199,
+    283
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 116000,
+   "rent": 825,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    193,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     186,
+     274,
+     4,
+     6
+    ],
+    [
+     190,
+     262,
+     3,
+     2
+    ],
+    [
+     206,
+     262,
+     3,
+     2
+    ],
+    [
+     210,
+     274,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_9",
+   "address": "9 Willow Lane",
+   "x": 230,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    252,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    252,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     236,
+     190,
+     4,
+     6
+    ],
+    [
+     236,
+     200,
+     4,
+     6
+    ],
+    [
+     245,
+     190,
+     4,
+     6
+    ],
+    [
+     255,
+     190,
+     4,
+     6
+    ],
+    [
+     264,
+     190,
+     4,
+     6
+    ],
+    [
+     264,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_10",
+   "address": "10 Willow Lane",
+   "x": 221,
+   "y": 249,
+   "w": 21,
+   "h": 40,
+   "door": [
+    227,
+    289
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 38000,
+   "rent": 325,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    229,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     234,
+     281,
+     4,
+     6
+    ],
+    [
+     235,
+     262,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_11",
+   "address": "11 Willow Lane",
+   "x": 274,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    297,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    297,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     281,
+     188,
+     4,
+     6
+    ],
+    [
+     281,
+     199,
+     4,
+     6
+    ],
+    [
+     291,
+     188,
+     4,
+     6
+    ],
+    [
+     301,
+     188,
+     4,
+     6
+    ],
+    [
+     311,
+     188,
+     4,
+     6
+    ],
+    [
+     311,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_12",
+   "address": "12 Willow Lane",
+   "x": 246,
+   "y": 249,
+   "w": 21,
+   "h": 40,
+   "door": [
+    252,
+    289
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 88000,
+   "rent": 625,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    254,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     250,
+     262,
+     4,
+     6
+    ],
+    [
+     259,
+     271,
+     3,
+     2
+    ],
+    [
+     259,
+     281,
+     4,
+     6
+    ],
+    [
+     260,
+     262,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_13",
+   "address": "13 Willow Lane",
+   "x": 325,
+   "y": 169,
+   "w": 21,
+   "h": 40,
+   "door": [
+    330,
+    209
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 785,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    330,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     329,
+     182,
+     4,
+     6
+    ],
+    [
+     329,
+     191,
+     4,
+     6
+    ],
+    [
+     336,
+     202,
+     8,
+     4
+    ],
+    [
+     339,
+     182,
+     4,
+     6
+    ],
+    [
+     339,
+     191,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_14",
+   "address": "14 Willow Lane",
+   "x": 270,
+   "y": 249,
+   "w": 21,
+   "h": 40,
+   "door": [
+    276,
+    289
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 38000,
+   "rent": 325,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    283,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     283,
+     281,
+     4,
+     6
+    ],
+    [
+     284,
+     262,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_15",
+   "address": "15 Willow Lane",
+   "x": 349,
+   "y": 169,
+   "w": 21,
+   "h": 40,
+   "door": [
+    354,
+    209
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 110000,
+   "rent": 785,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    354,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     353,
+     182,
+     4,
+     6
+    ],
+    [
+     353,
+     191,
+     4,
+     6
+    ],
+    [
+     360,
+     202,
+     8,
+     4
+    ],
+    [
+     363,
+     182,
+     4,
+     6
+    ],
+    [
+     363,
+     191,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_16",
+   "address": "16 Willow Lane",
+   "x": 319,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    342,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    343,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     326,
+     278,
+     8,
+     4
+    ],
+    [
+     352,
+     279,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_17",
+   "address": "17 Willow Lane",
+   "x": 399,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    421,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    421,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     405,
+     190,
+     4,
+     6
+    ],
+    [
+     405,
+     200,
+     4,
+     6
+    ],
+    [
+     414,
+     190,
+     4,
+     6
+    ],
+    [
+     424,
+     190,
+     4,
+     6
+    ],
+    [
+     433,
+     190,
+     4,
+     6
+    ],
+    [
+     433,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_18",
+   "address": "18 Willow Lane",
+   "x": 364,
+   "y": 248,
+   "w": 39,
+   "h": 35,
+   "door": [
+    383,
+    283
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 80000,
+   "rent": 570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    381,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     370,
+     274,
+     4,
+     6
+    ],
+    [
+     374,
+     262,
+     3,
+     2
+    ],
+    [
+     390,
+     262,
+     3,
+     2
+    ],
+    [
+     394,
+     274,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_19",
+   "address": "19 Willow Lane",
+   "x": 444,
+   "y": 178,
+   "w": 43,
+   "h": 31,
+   "door": [
+    465,
+    209
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 102000,
+   "rent": 730,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    465,
+    220
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     450,
+     197,
+     6,
+     5
+    ],
+    [
+     476,
+     197,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_20",
+   "address": "20 Willow Lane",
+   "x": 404,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    427,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    428,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     411,
+     278,
+     8,
+     4
+    ],
+    [
+     437,
+     279,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_21",
+   "address": "21 Willow Lane",
+   "x": 489,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    511,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    511,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     495,
+     190,
+     4,
+     6
+    ],
+    [
+     495,
+     200,
+     4,
+     6
+    ],
+    [
+     504,
+     190,
+     4,
+     6
+    ],
+    [
+     514,
+     190,
+     4,
+     6
+    ],
+    [
+     523,
+     190,
+     4,
+     6
+    ],
+    [
+     523,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_22",
+   "address": "22 Willow Lane",
+   "x": 448,
+   "y": 248,
+   "w": 39,
+   "h": 35,
+   "door": [
+    468,
+    283
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 144000,
+   "rent": 1030,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    461,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     454,
+     274,
+     4,
+     6
+    ],
+    [
+     459,
+     262,
+     3,
+     2
+    ],
+    [
+     475,
+     262,
+     3,
+     2
+    ],
+    [
+     478,
+     274,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_23",
+   "address": "23 Willow Lane",
+   "x": 567,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    589,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    589,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     573,
+     190,
+     4,
+     6
+    ],
+    [
+     573,
+     200,
+     4,
+     6
+    ],
+    [
+     582,
+     190,
+     4,
+     6
+    ],
+    [
+     592,
+     190,
+     4,
+     6
+    ],
+    [
+     601,
+     190,
+     4,
+     6
+    ],
+    [
+     601,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_24",
+   "address": "24 Willow Lane",
+   "x": 489,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    509,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    516,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     497,
+     279,
+     3,
+     2
+    ],
+    [
+     518,
+     278,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_25",
+   "address": "25 Willow Lane",
+   "x": 612,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    635,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "wreck",
+   "beds": 5,
+   "baths": 3,
+   "price": 86000,
+   "rent": 730,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    635,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     619,
+     188,
+     4,
+     6
+    ],
+    [
+     619,
+     199,
+     4,
+     6
+    ],
+    [
+     639,
+     188,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_26",
+   "address": "26 Willow Lane",
+   "x": 567,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    590,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    582,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     574,
+     278,
+     8,
+     4
+    ],
+    [
+     600,
+     279,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_27",
+   "address": "27 Willow Lane",
+   "x": 661,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    683,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 176000,
+   "rent": 1255,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    683,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     667,
+     190,
+     4,
+     6
+    ],
+    [
+     667,
+     200,
+     4,
+     6
+    ],
+    [
+     676,
+     190,
+     4,
+     6
+    ],
+    [
+     686,
+     190,
+     4,
+     6
+    ],
+    [
+     695,
+     190,
+     4,
+     6
+    ],
+    [
+     695,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_28",
+   "address": "28 Willow Lane",
+   "x": 612,
+   "y": 248,
+   "w": 43,
+   "h": 31,
+   "door": [
+    634,
+    279
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 102000,
+   "rent": 730,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    631,
+    239
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     618,
+     267,
+     6,
+     5
+    ],
+    [
+     644,
+     267,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_29",
+   "address": "29 Willow Lane",
+   "x": 706,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    729,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    729,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     713,
+     188,
+     4,
+     6
+    ],
+    [
+     713,
+     199,
+     4,
+     6
+    ],
+    [
+     723,
+     188,
+     4,
+     6
+    ],
+    [
+     733,
+     188,
+     4,
+     6
+    ],
+    [
+     743,
+     188,
+     4,
+     6
+    ],
+    [
+     743,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_30",
+   "address": "30 Willow Lane",
+   "x": 657,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    680,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    684,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     664,
+     278,
+     8,
+     4
+    ],
+    [
+     690,
+     279,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_31",
+   "address": "31 Willow Lane",
+   "x": 755,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    777,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    777,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     761,
+     190,
+     4,
+     6
+    ],
+    [
+     761,
+     200,
+     4,
+     6
+    ],
+    [
+     770,
+     190,
+     4,
+     6
+    ],
+    [
+     780,
+     190,
+     4,
+     6
+    ],
+    [
+     789,
+     190,
+     4,
+     6
+    ],
+    [
+     789,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_32",
+   "address": "32 Willow Lane",
+   "x": 701,
+   "y": 249,
+   "w": 37,
+   "h": 32,
+   "door": [
+    720,
+    281
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 92000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    725,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     708,
+     268,
+     3,
+     2
+    ],
+    [
+     725,
+     267,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_33",
+   "address": "33 Willow Lane",
+   "x": 825,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    846,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    846,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     831,
+     190,
+     4,
+     6
+    ],
+    [
+     831,
+     200,
+     4,
+     6
+    ],
+    [
+     840,
+     190,
+     4,
+     6
+    ],
+    [
+     850,
+     190,
+     4,
+     6
+    ],
+    [
+     859,
+     190,
+     4,
+     6
+    ],
+    [
+     859,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_34",
+   "address": "34 Willow Lane",
+   "x": 745,
+   "y": 249,
+   "w": 47,
+   "h": 47,
+   "door": [
+    764,
+    296
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    774,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     753,
+     276,
+     4,
+     6
+    ],
+    [
+     753,
+     288,
+     3,
+     2
+    ],
+    [
+     767,
+     276,
+     4,
+     6
+    ],
+    [
+     777,
+     287,
+     8,
+     4
+    ],
+    [
+     781,
+     276,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_35",
+   "address": "35 Willow Lane",
+   "x": 870,
+   "y": 178,
+   "w": 43,
+   "h": 31,
+   "door": [
+    892,
+    209
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 148000,
+   "rent": 1055,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    892,
+    220
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     876,
+     197,
+     6,
+     5
+    ],
+    [
+     902,
+     197,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_36",
+   "address": "36 Willow Lane",
+   "x": 825,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    845,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    844,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     833,
+     279,
+     3,
+     2
+    ],
+    [
+     854,
+     278,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_37",
+   "address": "37 Willow Lane",
+   "x": 914,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    937,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "tired",
+   "beds": 5,
+   "baths": 3,
+   "price": 192000,
+   "rent": 1375,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    937,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     921,
+     188,
+     4,
+     6
+    ],
+    [
+     921,
+     199,
+     4,
+     6
+    ],
+    [
+     931,
+     188,
+     4,
+     6
+    ],
+    [
+     941,
+     188,
+     4,
+     6
+    ],
+    [
+     951,
+     188,
+     4,
+     6
+    ],
+    [
+     951,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_38",
+   "address": "38 Willow Lane",
+   "x": 870,
+   "y": 249,
+   "w": 47,
+   "h": 47,
+   "door": [
+    889,
+    296
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 240000,
+   "rent": 1715,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    899,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     878,
+     276,
+     4,
+     6
+    ],
+    [
+     878,
+     288,
+     3,
+     2
+    ],
+    [
+     892,
+     276,
+     4,
+     6
+    ],
+    [
+     902,
+     287,
+     8,
+     4
+    ],
+    [
+     906,
+     276,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_39",
+   "address": "39 Willow Lane",
+   "x": 963,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    984,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    984,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     969,
+     190,
+     4,
+     6
+    ],
+    [
+     969,
+     200,
+     4,
+     6
+    ],
+    [
+     978,
+     190,
+     4,
+     6
+    ],
+    [
+     988,
+     190,
+     4,
+     6
+    ],
+    [
+     997,
+     190,
+     4,
+     6
+    ],
+    [
+     997,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_40",
+   "address": "40 Willow Lane",
+   "x": 918,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    938,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    937,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     926,
+     279,
+     3,
+     2
+    ],
+    [
+     947,
+     278,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_41",
+   "address": "41 Willow Lane",
+   "x": 1007,
+   "y": 162,
+   "w": 47,
+   "h": 47,
+   "door": [
+    1030,
+    209
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    1030,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1014,
+     188,
+     4,
+     6
+    ],
+    [
+     1014,
+     199,
+     4,
+     6
+    ],
+    [
+     1024,
+     188,
+     4,
+     6
+    ],
+    [
+     1034,
+     188,
+     4,
+     6
+    ],
+    [
+     1044,
+     188,
+     4,
+     6
+    ],
+    [
+     1044,
+     199,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_42",
+   "address": "42 Willow Lane",
+   "x": 963,
+   "y": 249,
+   "w": 47,
+   "h": 47,
+   "door": [
+    991,
+    296
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 134000,
+   "rent": 960,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    980,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     971,
+     276,
+     4,
+     6
+    ],
+    [
+     971,
+     287,
+     8,
+     4
+    ],
+    [
+     985,
+     276,
+     4,
+     6
+    ],
+    [
+     999,
+     276,
+     4,
+     6
+    ],
+    [
+     1000,
+     288,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_43",
+   "address": "43 Willow Lane",
+   "x": 1056,
+   "y": 172,
+   "w": 43,
+   "h": 37,
+   "door": [
+    1078,
+    209
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 220000,
+   "rent": 1570,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    1078,
+    220
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1062,
+     190,
+     4,
+     6
+    ],
+    [
+     1062,
+     200,
+     4,
+     6
+    ],
+    [
+     1071,
+     190,
+     4,
+     6
+    ],
+    [
+     1081,
+     190,
+     4,
+     6
+    ],
+    [
+     1090,
+     190,
+     4,
+     6
+    ],
+    [
+     1090,
+     200,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_44",
+   "address": "44 Willow Lane",
+   "x": 1011,
+   "y": 249,
+   "w": 43,
+   "h": 37,
+   "door": [
+    1031,
+    286
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 122000,
+   "rent": 875,
+   "kind": "house",
+   "street": "Willow Lane",
+   "street_point": [
+    1026,
+    239
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1019,
+     279,
+     3,
+     2
+    ],
+    [
+     1040,
+     278,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_willow_46",
+   "address": "46 Willow Lane",
+   "x": 1056,
+   "y": 248,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1077,
+    279
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "brookside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 102000,
+   "rent": 730,
+   "kind": "apartment",
+   "street": "Willow Lane",
+   "street_point": [
+    1075,
+    239
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     1062,
+     267,
+     6,
+     5
+    ],
+    [
+     1088,
+     267,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_1",
+   "address": "1 Riverside Dr",
+   "x": 2,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    28,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 78000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    28,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     27,
+     348,
+     2,
+     6
+    ],
+    [
+     27,
+     359,
+     2,
+     6
+    ],
+    [
+     40,
+     349,
+     8,
+     4
+    ],
+    [
+     40,
+     360,
+     8,
+     4
+    ],
+    [
+     40,
+     371,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_3",
+   "address": "3 Riverside Dr",
+   "x": 56,
+   "y": 332,
+   "w": 47,
+   "h": 47,
+   "door": [
+    79,
+    379
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "riverfront",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 288000,
+   "rent": 2055,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    79,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     63,
+     358,
+     4,
+     6
+    ],
+    [
+     63,
+     369,
+     4,
+     6
+    ],
+    [
+     73,
+     358,
+     4,
+     6
+    ],
+    [
+     83,
+     358,
+     4,
+     6
+    ],
+    [
+     93,
+     358,
+     4,
+     6
+    ],
+    [
+     93,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_5",
+   "address": "5 Riverside Dr",
+   "x": 104,
+   "y": 342,
+   "w": 43,
+   "h": 37,
+   "door": [
+    126,
+    379
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 146000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    126,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     110,
+     360,
+     4,
+     6
+    ],
+    [
+     110,
+     370,
+     4,
+     6
+    ],
+    [
+     119,
+     360,
+     4,
+     6
+    ],
+    [
+     129,
+     360,
+     4,
+     6
+    ],
+    [
+     138,
+     360,
+     4,
+     6
+    ],
+    [
+     138,
+     370,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_7",
+   "address": "7 Riverside Dr",
+   "x": 184,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    209,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 78000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    209,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     190,
+     349,
+     8,
+     4
+    ],
+    [
+     190,
+     360,
+     8,
+     4
+    ],
+    [
+     190,
+     371,
+     8,
+     4
+    ],
+    [
+     209,
+     348,
+     2,
+     6
+    ],
+    [
+     209,
+     359,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_9",
+   "address": "9 Riverside Dr",
+   "x": 242,
+   "y": 332,
+   "w": 47,
+   "h": 47,
+   "door": [
+    265,
+    379
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 160000,
+   "rent": 1145,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    265,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     249,
+     358,
+     4,
+     6
+    ],
+    [
+     249,
+     369,
+     4,
+     6
+    ],
+    [
+     259,
+     358,
+     4,
+     6
+    ],
+    [
+     269,
+     358,
+     4,
+     6
+    ],
+    [
+     279,
+     358,
+     4,
+     6
+    ],
+    [
+     279,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_11",
+   "address": "11 Riverside Dr",
+   "x": 321,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    346,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 78000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    346,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     327,
+     349,
+     8,
+     4
+    ],
+    [
+     327,
+     360,
+     8,
+     4
+    ],
+    [
+     327,
+     371,
+     8,
+     4
+    ],
+    [
+     346,
+     348,
+     2,
+     6
+    ],
+    [
+     346,
+     359,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_13",
+   "address": "13 Riverside Dr",
+   "x": 377,
+   "y": 332,
+   "w": 47,
+   "h": 47,
+   "door": [
+    400,
+    379
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 160000,
+   "rent": 1145,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    400,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     384,
+     358,
+     4,
+     6
+    ],
+    [
+     384,
+     369,
+     4,
+     6
+    ],
+    [
+     394,
+     358,
+     4,
+     6
+    ],
+    [
+     404,
+     358,
+     4,
+     6
+    ],
+    [
+     414,
+     358,
+     4,
+     6
+    ],
+    [
+     414,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_15",
+   "address": "15 Riverside Dr",
+   "x": 428,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    453,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 222000,
+   "rent": 1590,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    453,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     434,
+     349,
+     8,
+     4
+    ],
+    [
+     434,
+     360,
+     8,
+     4
+    ],
+    [
+     434,
+     371,
+     8,
+     4
+    ],
+    [
+     453,
+     348,
+     2,
+     6
+    ],
+    [
+     453,
+     359,
+     2,
+     6
+    ],
+    [
+     466,
+     349,
+     8,
+     4
+    ],
+    [
+     466,
+     360,
+     8,
+     4
+    ],
+    [
+     466,
+     371,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_17",
+   "address": "17 Riverside Dr",
+   "x": 484,
+   "y": 332,
+   "w": 47,
+   "h": 47,
+   "door": [
+    508,
+    379
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "riverfront",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 288000,
+   "rent": 2055,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    508,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     491,
+     358,
+     4,
+     6
+    ],
+    [
+     491,
+     369,
+     4,
+     6
+    ],
+    [
+     501,
+     358,
+     4,
+     6
+    ],
+    [
+     511,
+     358,
+     4,
+     6
+    ],
+    [
+     521,
+     358,
+     4,
+     6
+    ],
+    [
+     521,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_19",
+   "address": "19 Riverside Dr",
+   "x": 568,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    593,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 124000,
+   "rent": 890,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    593,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     574,
+     349,
+     8,
+     4
+    ],
+    [
+     574,
+     360,
+     8,
+     4
+    ],
+    [
+     574,
+     371,
+     8,
+     4
+    ],
+    [
+     593,
+     348,
+     2,
+     6
+    ],
+    [
+     593,
+     359,
+     2,
+     6
+    ],
+    [
+     606,
+     349,
+     8,
+     4
+    ],
+    [
+     606,
+     360,
+     8,
+     4
+    ],
+    [
+     606,
+     371,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_21",
+   "address": "21 Riverside Dr",
+   "x": 621,
+   "y": 336,
+   "w": 39,
+   "h": 43,
+   "door": [
+    641,
+    379
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 146000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    641,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     628,
+     356,
+     4,
+     6
+    ],
+    [
+     628,
+     369,
+     4,
+     6
+    ],
+    [
+     639,
+     356,
+     4,
+     6
+    ],
+    [
+     650,
+     356,
+     4,
+     6
+    ],
+    [
+     650,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_23",
+   "address": "23 Riverside Dr",
+   "x": 661,
+   "y": 342,
+   "w": 43,
+   "h": 37,
+   "door": [
+    683,
+    379
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "riverfront",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 146000,
+   "rent": 1040,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    683,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     667,
+     360,
+     4,
+     6
+    ],
+    [
+     667,
+     370,
+     4,
+     6
+    ],
+    [
+     676,
+     360,
+     4,
+     6
+    ],
+    [
+     686,
+     360,
+     4,
+     6
+    ],
+    [
+     695,
+     360,
+     4,
+     6
+    ],
+    [
+     695,
+     370,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_25",
+   "address": "25 Riverside Dr",
+   "x": 705,
+   "y": 336,
+   "w": 39,
+   "h": 43,
+   "door": [
+    725,
+    379
+   ],
+   "type": "colonial",
+   "style": "colonial",
+   "district": "riverfront",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 264000,
+   "rent": 1890,
+   "kind": "house",
+   "street": "Riverside Dr",
+   "street_point": [
+    725,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     712,
+     356,
+     4,
+     6
+    ],
+    [
+     712,
+     369,
+     4,
+     6
+    ],
+    [
+     723,
+     356,
+     4,
+     6
+    ],
+    [
+     734,
+     356,
+     4,
+     6
+    ],
+    [
+     734,
+     369,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_riverside_27",
+   "address": "27 Riverside Dr",
+   "x": 746,
+   "y": 336,
+   "w": 51,
+   "h": 43,
+   "door": [
+    771,
+    379
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "riverfront",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 78000,
+   "rent": 665,
+   "kind": "apartment",
+   "street": "Riverside Dr",
+   "street_point": [
+    771,
+    390
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     752,
+     349,
+     8,
+     4
+    ],
+    [
+     752,
+     360,
+     8,
+     4
+    ],
+    [
+     752,
+     371,
+     8,
+     4
+    ],
+    [
+     771,
+     348,
+     2,
+     6
+    ],
+    [
+     771,
+     359,
+     2,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_1",
+   "address": "1 Cove Dr",
+   "x": 65,
+   "y": 602,
+   "w": 47,
+   "h": 47,
+   "door": [
+    88,
+    649
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 276000,
+   "rent": 1970,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    88,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     72,
+     628,
+     4,
+     6
+    ],
+    [
+     72,
+     639,
+     4,
+     6
+    ],
+    [
+     82,
+     628,
+     4,
+     6
+    ],
+    [
+     92,
+     628,
+     4,
+     6
+    ],
+    [
+     102,
+     628,
+     4,
+     6
+    ],
+    [
+     102,
+     639,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_2",
+   "address": "2 Cove Dr",
+   "x": 1,
+   "y": 689,
+   "w": 37,
+   "h": 32,
+   "door": [
+    20,
+    721
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 46000,
+   "rent": 390,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    13,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     8,
+     708,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_3",
+   "address": "3 Cove Dr",
+   "x": 117,
+   "y": 606,
+   "w": 51,
+   "h": 43,
+   "door": [
+    143,
+    649
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 212000,
+   "rent": 1515,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    143,
+    660
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     123,
+     619,
+     8,
+     4
+    ],
+    [
+     123,
+     630,
+     8,
+     4
+    ],
+    [
+     123,
+     641,
+     8,
+     4
+    ],
+    [
+     142,
+     618,
+     2,
+     6
+    ],
+    [
+     142,
+     629,
+     2,
+     6
+    ],
+    [
+     155,
+     619,
+     8,
+     4
+    ],
+    [
+     155,
+     630,
+     8,
+     4
+    ],
+    [
+     155,
+     641,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_4",
+   "address": "4 Cove Dr",
+   "x": 40,
+   "y": 689,
+   "w": 21,
+   "h": 40,
+   "door": [
+    46,
+    729
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 100000,
+   "rent": 715,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    56,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     44,
+     702,
+     4,
+     6
+    ],
+    [
+     53,
+     711,
+     3,
+     2
+    ],
+    [
+     53,
+     721,
+     4,
+     6
+    ],
+    [
+     54,
+     702,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_5",
+   "address": "5 Cove Dr",
+   "x": 173,
+   "y": 612,
+   "w": 43,
+   "h": 37,
+   "door": [
+    195,
+    649
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 202000,
+   "rent": 1445,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    195,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     179,
+     630,
+     4,
+     6
+    ],
+    [
+     179,
+     640,
+     4,
+     6
+    ],
+    [
+     188,
+     630,
+     4,
+     6
+    ],
+    [
+     198,
+     630,
+     4,
+     6
+    ],
+    [
+     207,
+     630,
+     4,
+     6
+    ],
+    [
+     207,
+     640,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_6",
+   "address": "6 Cove Dr",
+   "x": 64,
+   "y": 689,
+   "w": 21,
+   "h": 40,
+   "door": [
+    70,
+    729
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 126000,
+   "rent": 895,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    68,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     68,
+     702,
+     4,
+     6
+    ],
+    [
+     77,
+     711,
+     3,
+     2
+    ],
+    [
+     77,
+     721,
+     4,
+     6
+    ],
+    [
+     78,
+     702,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_7",
+   "address": "7 Cove Dr",
+   "x": 220,
+   "y": 602,
+   "w": 47,
+   "h": 47,
+   "door": [
+    244,
+    649
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 276000,
+   "rent": 1970,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    244,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     227,
+     628,
+     4,
+     6
+    ],
+    [
+     227,
+     639,
+     4,
+     6
+    ],
+    [
+     237,
+     628,
+     4,
+     6
+    ],
+    [
+     247,
+     628,
+     4,
+     6
+    ],
+    [
+     257,
+     628,
+     4,
+     6
+    ],
+    [
+     257,
+     639,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_8",
+   "address": "8 Cove Dr",
+   "x": 88,
+   "y": 689,
+   "w": 21,
+   "h": 40,
+   "door": [
+    94,
+    729
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 70000,
+   "rent": 500,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    101,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     92,
+     702,
+     4,
+     6
+    ],
+    [
+     101,
+     711,
+     3,
+     2
+    ],
+    [
+     101,
+     721,
+     4,
+     6
+    ],
+    [
+     102,
+     702,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_9",
+   "address": "9 Cove Dr",
+   "x": 269,
+   "y": 617,
+   "w": 37,
+   "h": 32,
+   "door": [
+    287,
+    649
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 74000,
+   "rent": 530,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    287,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     275,
+     634,
+     6,
+     5
+    ],
+    [
+     295,
+     634,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_10",
+   "address": "10 Cove Dr",
+   "x": 111,
+   "y": 689,
+   "w": 37,
+   "h": 32,
+   "door": [
+    129,
+    721
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 46000,
+   "rent": 390,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    132,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     139,
+     708,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_11",
+   "address": "11 Cove Dr",
+   "x": 307,
+   "y": 602,
+   "w": 47,
+   "h": 47,
+   "door": [
+    330,
+    649
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 5,
+   "baths": 3,
+   "price": 276000,
+   "rent": 1970,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    330,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     314,
+     628,
+     4,
+     6
+    ],
+    [
+     314,
+     639,
+     4,
+     6
+    ],
+    [
+     324,
+     628,
+     4,
+     6
+    ],
+    [
+     334,
+     628,
+     4,
+     6
+    ],
+    [
+     344,
+     628,
+     4,
+     6
+    ],
+    [
+     344,
+     639,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_12",
+   "address": "12 Cove Dr",
+   "x": 149,
+   "y": 688,
+   "w": 39,
+   "h": 35,
+   "door": [
+    168,
+    723
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    174,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     155,
+     714,
+     4,
+     6
+    ],
+    [
+     159,
+     702,
+     3,
+     2
+    ],
+    [
+     175,
+     702,
+     3,
+     2
+    ],
+    [
+     179,
+     714,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_13",
+   "address": "13 Cove Dr",
+   "x": 355,
+   "y": 617,
+   "w": 37,
+   "h": 32,
+   "door": [
+    374,
+    649
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 104000,
+   "rent": 745,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    374,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     361,
+     634,
+     6,
+     5
+    ],
+    [
+     381,
+     634,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_14",
+   "address": "14 Cove Dr",
+   "x": 190,
+   "y": 689,
+   "w": 51,
+   "h": 43,
+   "door": [
+    208,
+    732
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 170000,
+   "rent": 1215,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    218,
+    679
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     196,
+     702,
+     4,
+     6
+    ],
+    [
+     196,
+     713,
+     4,
+     6
+    ],
+    [
+     196,
+     724,
+     4,
+     6
+    ],
+    [
+     207,
+     702,
+     4,
+     6
+    ],
+    [
+     207,
+     713,
+     4,
+     6
+    ],
+    [
+     221,
+     702,
+     4,
+     6
+    ],
+    [
+     221,
+     713,
+     4,
+     6
+    ],
+    [
+     221,
+     724,
+     4,
+     6
+    ],
+    [
+     232,
+     702,
+     4,
+     6
+    ],
+    [
+     232,
+     713,
+     4,
+     6
+    ],
+    [
+     232,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_15",
+   "address": "15 Cove Dr",
+   "x": 393,
+   "y": 602,
+   "w": 47,
+   "h": 47,
+   "door": [
+    416,
+    649
+   ],
+   "type": "victorian",
+   "style": "captain",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 5,
+   "baths": 3,
+   "price": 154000,
+   "rent": 1105,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    416,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     400,
+     628,
+     4,
+     6
+    ],
+    [
+     400,
+     639,
+     4,
+     6
+    ],
+    [
+     410,
+     628,
+     4,
+     6
+    ],
+    [
+     420,
+     628,
+     4,
+     6
+    ],
+    [
+     430,
+     628,
+     4,
+     6
+    ],
+    [
+     430,
+     639,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_16",
+   "address": "16 Cove Dr",
+   "x": 269,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    289,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    288,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     277,
+     719,
+     3,
+     2
+    ],
+    [
+     298,
+     718,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_17",
+   "address": "17 Cove Dr",
+   "x": 442,
+   "y": 606,
+   "w": 51,
+   "h": 43,
+   "door": [
+    468,
+    649
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 212000,
+   "rent": 1515,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    468,
+    660
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     448,
+     619,
+     8,
+     4
+    ],
+    [
+     448,
+     630,
+     8,
+     4
+    ],
+    [
+     448,
+     641,
+     8,
+     4
+    ],
+    [
+     467,
+     618,
+     2,
+     6
+    ],
+    [
+     467,
+     629,
+     2,
+     6
+    ],
+    [
+     480,
+     619,
+     8,
+     4
+    ],
+    [
+     480,
+     630,
+     8,
+     4
+    ],
+    [
+     480,
+     641,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_18",
+   "address": "18 Cove Dr",
+   "x": 313,
+   "y": 689,
+   "w": 37,
+   "h": 32,
+   "door": [
+    332,
+    721
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 132000,
+   "rent": 945,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    334,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     320,
+     708,
+     3,
+     2
+    ],
+    [
+     337,
+     707,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_19",
+   "address": "19 Cove Dr",
+   "x": 495,
+   "y": 617,
+   "w": 37,
+   "h": 32,
+   "door": [
+    514,
+    649
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 74000,
+   "rent": 530,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    514,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     501,
+     634,
+     6,
+     5
+    ],
+    [
+     521,
+     634,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_20",
+   "address": "20 Cove Dr",
+   "x": 351,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    371,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    378,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     359,
+     719,
+     3,
+     2
+    ],
+    [
+     380,
+     718,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_21",
+   "address": "21 Cove Dr",
+   "x": 567,
+   "y": 612,
+   "w": 43,
+   "h": 37,
+   "door": [
+    588,
+    649
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 252000,
+   "rent": 1805,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    588,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     573,
+     630,
+     4,
+     6
+    ],
+    [
+     573,
+     640,
+     4,
+     6
+    ],
+    [
+     582,
+     630,
+     4,
+     6
+    ],
+    [
+     592,
+     630,
+     4,
+     6
+    ],
+    [
+     601,
+     630,
+     4,
+     6
+    ],
+    [
+     601,
+     640,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_22",
+   "address": "22 Cove Dr",
+   "x": 396,
+   "y": 689,
+   "w": 51,
+   "h": 43,
+   "door": [
+    414,
+    732
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 170000,
+   "rent": 1215,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    427,
+    679
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     402,
+     702,
+     4,
+     6
+    ],
+    [
+     402,
+     713,
+     4,
+     6
+    ],
+    [
+     402,
+     724,
+     4,
+     6
+    ],
+    [
+     413,
+     702,
+     4,
+     6
+    ],
+    [
+     413,
+     713,
+     4,
+     6
+    ],
+    [
+     427,
+     702,
+     4,
+     6
+    ],
+    [
+     427,
+     713,
+     4,
+     6
+    ],
+    [
+     427,
+     724,
+     4,
+     6
+    ],
+    [
+     438,
+     702,
+     4,
+     6
+    ],
+    [
+     438,
+     713,
+     4,
+     6
+    ],
+    [
+     438,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_23",
+   "address": "23 Cove Dr",
+   "x": 612,
+   "y": 617,
+   "w": 37,
+   "h": 32,
+   "door": [
+    630,
+    649
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 132000,
+   "rent": 945,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    630,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     618,
+     634,
+     6,
+     5
+    ],
+    [
+     638,
+     634,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_24",
+   "address": "24 Cove Dr",
+   "x": 449,
+   "y": 688,
+   "w": 39,
+   "h": 35,
+   "door": [
+    469,
+    723
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 92000,
+   "rent": 660,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    474,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     455,
+     714,
+     4,
+     6
+    ],
+    [
+     460,
+     702,
+     3,
+     2
+    ],
+    [
+     476,
+     702,
+     3,
+     2
+    ],
+    [
+     479,
+     714,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_25",
+   "address": "25 Cove Dr",
+   "x": 650,
+   "y": 614,
+   "w": 39,
+   "h": 35,
+   "door": [
+    669,
+    649
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    669,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     656,
+     640,
+     4,
+     6
+    ],
+    [
+     660,
+     628,
+     3,
+     2
+    ],
+    [
+     676,
+     628,
+     3,
+     2
+    ],
+    [
+     680,
+     640,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_26",
+   "address": "26 Cove Dr",
+   "x": 489,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    512,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 252000,
+   "rent": 1805,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    504,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     496,
+     718,
+     8,
+     4
+    ],
+    [
+     522,
+     719,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_27",
+   "address": "27 Cove Dr",
+   "x": 691,
+   "y": 617,
+   "w": 37,
+   "h": 32,
+   "door": [
+    709,
+    649
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 104000,
+   "rent": 745,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    709,
+    660
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     697,
+     634,
+     6,
+     5
+    ],
+    [
+     717,
+     634,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_28",
+   "address": "28 Cove Dr",
+   "x": 567,
+   "y": 688,
+   "w": 39,
+   "h": 35,
+   "door": [
+    587,
+    723
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 132000,
+   "rent": 945,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    589,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     573,
+     714,
+     4,
+     6
+    ],
+    [
+     578,
+     702,
+     3,
+     2
+    ],
+    [
+     594,
+     702,
+     3,
+     2
+    ],
+    [
+     597,
+     714,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_30",
+   "address": "30 Cove Dr",
+   "x": 607,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    630,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 252000,
+   "rent": 1805,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    631,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     614,
+     718,
+     8,
+     4
+    ],
+    [
+     640,
+     719,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_32",
+   "address": "32 Cove Dr",
+   "x": 651,
+   "y": 688,
+   "w": 39,
+   "h": 35,
+   "door": [
+    671,
+    723
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "cove",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 132000,
+   "rent": 945,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    673,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     657,
+     714,
+     4,
+     6
+    ],
+    [
+     662,
+     702,
+     3,
+     2
+    ],
+    [
+     678,
+     702,
+     3,
+     2
+    ],
+    [
+     681,
+     714,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_34",
+   "address": "34 Cove Dr",
+   "x": 692,
+   "y": 689,
+   "w": 51,
+   "h": 43,
+   "door": [
+    710,
+    732
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 212000,
+   "rent": 1515,
+   "kind": "apartment",
+   "street": "Cove Dr",
+   "street_point": [
+    723,
+    679
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     698,
+     702,
+     4,
+     6
+    ],
+    [
+     698,
+     713,
+     4,
+     6
+    ],
+    [
+     698,
+     724,
+     4,
+     6
+    ],
+    [
+     709,
+     702,
+     4,
+     6
+    ],
+    [
+     709,
+     713,
+     4,
+     6
+    ],
+    [
+     723,
+     702,
+     4,
+     6
+    ],
+    [
+     723,
+     713,
+     4,
+     6
+    ],
+    [
+     723,
+     724,
+     4,
+     6
+    ],
+    [
+     734,
+     702,
+     4,
+     6
+    ],
+    [
+     734,
+     713,
+     4,
+     6
+    ],
+    [
+     734,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_cove_36",
+   "address": "36 Cove Dr",
+   "x": 745,
+   "y": 689,
+   "w": 37,
+   "h": 32,
+   "door": [
+    763,
+    721
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 132000,
+   "rent": 945,
+   "kind": "house",
+   "street": "Cove Dr",
+   "street_point": [
+    757,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     751,
+     707,
+     8,
+     4
+    ],
+    [
+     773,
+     708,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_bluff_2",
+   "address": "2 Bluff Rd",
+   "x": 809,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    832,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 252000,
+   "rent": 1805,
+   "kind": "house",
+   "street": "Bluff Rd",
+   "street_point": [
+    824,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     816,
+     718,
+     8,
+     4
+    ],
+    [
+     842,
+     719,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_bluff_4",
+   "address": "4 Bluff Rd",
+   "x": 853,
+   "y": 689,
+   "w": 37,
+   "h": 32,
+   "door": [
+    871,
+    721
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 74000,
+   "rent": 530,
+   "kind": "house",
+   "street": "Bluff Rd",
+   "street_point": [
+    874,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     859,
+     707,
+     8,
+     4
+    ],
+    [
+     881,
+     708,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_bluff_6",
+   "address": "6 Bluff Rd",
+   "x": 891,
+   "y": 689,
+   "w": 43,
+   "h": 37,
+   "door": [
+    911,
+    726
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "house",
+   "street": "Bluff Rd",
+   "street_point": [
+    915,
+    679
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     899,
+     719,
+     3,
+     2
+    ],
+    [
+     920,
+     718,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_bluff_8",
+   "address": "8 Bluff Rd",
+   "x": 936,
+   "y": 689,
+   "w": 51,
+   "h": 43,
+   "door": [
+    969,
+    732
+   ],
+   "type": "duplex",
+   "style": "condo",
+   "district": "cove",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 118000,
+   "rent": 840,
+   "kind": "apartment",
+   "street": "Bluff Rd",
+   "street_point": [
+    959,
+    679
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     942,
+     702,
+     4,
+     6
+    ],
+    [
+     942,
+     713,
+     4,
+     6
+    ],
+    [
+     942,
+     724,
+     4,
+     6
+    ],
+    [
+     953,
+     702,
+     4,
+     6
+    ],
+    [
+     953,
+     713,
+     4,
+     6
+    ],
+    [
+     953,
+     724,
+     4,
+     6
+    ],
+    [
+     967,
+     702,
+     4,
+     6
+    ],
+    [
+     967,
+     713,
+     4,
+     6
+    ],
+    [
+     978,
+     702,
+     4,
+     6
+    ],
+    [
+     978,
+     713,
+     4,
+     6
+    ],
+    [
+     978,
+     724,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_1",
+   "address": "1 Tide Rd",
+   "x": 1,
+   "y": 778,
+   "w": 43,
+   "h": 31,
+   "door": [
+    22,
+    809
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 98000,
+   "rent": 700,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    22,
+    820
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     7,
+     797,
+     6,
+     5
+    ],
+    [
+     33,
+     797,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_2",
+   "address": "2 Tide Rd",
+   "x": 1,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    24,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 208000,
+   "rent": 1485,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    25,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     8,
+     878,
+     8,
+     4
+    ],
+    [
+     34,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_3",
+   "address": "3 Tide Rd",
+   "x": 45,
+   "y": 772,
+   "w": 43,
+   "h": 37,
+   "door": [
+    66,
+    809
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    66,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     51,
+     790,
+     4,
+     6
+    ],
+    [
+     51,
+     800,
+     4,
+     6
+    ],
+    [
+     60,
+     790,
+     4,
+     6
+    ],
+    [
+     70,
+     790,
+     4,
+     6
+    ],
+    [
+     79,
+     790,
+     4,
+     6
+    ],
+    [
+     79,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_4",
+   "address": "4 Tide Rd",
+   "x": 46,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    52,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    54,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     50,
+     862,
+     4,
+     6
+    ],
+    [
+     59,
+     871,
+     3,
+     2
+    ],
+    [
+     59,
+     881,
+     4,
+     6
+    ],
+    [
+     60,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_5",
+   "address": "5 Tide Rd",
+   "x": 89,
+   "y": 777,
+   "w": 37,
+   "h": 32,
+   "door": [
+    107,
+    809
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 108000,
+   "rent": 770,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    107,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     95,
+     794,
+     6,
+     5
+    ],
+    [
+     115,
+     794,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_6",
+   "address": "6 Tide Rd",
+   "x": 70,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    76,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 36000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    86,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     83,
+     881,
+     4,
+     6
+    ],
+    [
+     84,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_7",
+   "address": "7 Tide Rd",
+   "x": 128,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    133,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 58000,
+   "rent": 415,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    133,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     132,
+     782,
+     4,
+     6
+    ],
+    [
+     132,
+     791,
+     4,
+     6
+    ],
+    [
+     139,
+     802,
+     8,
+     4
+    ],
+    [
+     142,
+     782,
+     4,
+     6
+    ],
+    [
+     142,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_8",
+   "address": "8 Tide Rd",
+   "x": 94,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    100,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 58000,
+   "rent": 415,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    110,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     98,
+     862,
+     4,
+     6
+    ],
+    [
+     107,
+     871,
+     3,
+     2
+    ],
+    [
+     107,
+     881,
+     4,
+     6
+    ],
+    [
+     108,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_9",
+   "address": "9 Tide Rd",
+   "x": 152,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    157,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    157,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     156,
+     782,
+     4,
+     6
+    ],
+    [
+     156,
+     791,
+     4,
+     6
+    ],
+    [
+     163,
+     802,
+     8,
+     4
+    ],
+    [
+     166,
+     782,
+     4,
+     6
+    ],
+    [
+     166,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_10",
+   "address": "10 Tide Rd",
+   "x": 117,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    140,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    144,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     124,
+     878,
+     8,
+     4
+    ],
+    [
+     150,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_11",
+   "address": "11 Tide Rd",
+   "x": 176,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    181,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 104000,
+   "rent": 745,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    181,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     180,
+     782,
+     4,
+     6
+    ],
+    [
+     180,
+     791,
+     4,
+     6
+    ],
+    [
+     187,
+     802,
+     8,
+     4
+    ],
+    [
+     190,
+     782,
+     4,
+     6
+    ],
+    [
+     190,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_12",
+   "address": "12 Tide Rd",
+   "x": 161,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    180,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 86000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    173,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     168,
+     868,
+     3,
+     2
+    ],
+    [
+     185,
+     867,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_13",
+   "address": "13 Tide Rd",
+   "x": 199,
+   "y": 772,
+   "w": 43,
+   "h": 37,
+   "door": [
+    221,
+    809
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 116000,
+   "rent": 825,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    221,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     205,
+     790,
+     4,
+     6
+    ],
+    [
+     205,
+     800,
+     4,
+     6
+    ],
+    [
+     214,
+     790,
+     4,
+     6
+    ],
+    [
+     224,
+     790,
+     4,
+     6
+    ],
+    [
+     233,
+     790,
+     4,
+     6
+    ],
+    [
+     233,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_14",
+   "address": "14 Tide Rd",
+   "x": 199,
+   "y": 848,
+   "w": 43,
+   "h": 31,
+   "door": [
+    220,
+    879
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    223,
+    839
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     205,
+     867,
+     6,
+     5
+    ],
+    [
+     231,
+     867,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_15",
+   "address": "15 Tide Rd",
+   "x": 269,
+   "y": 778,
+   "w": 43,
+   "h": 31,
+   "door": [
+    290,
+    809
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    290,
+    820
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     275,
+     797,
+     6,
+     5
+    ],
+    [
+     301,
+     797,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_16",
+   "address": "16 Tide Rd",
+   "x": 269,
+   "y": 848,
+   "w": 43,
+   "h": 31,
+   "door": [
+    291,
+    879
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 98000,
+   "rent": 700,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    284,
+    839
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     275,
+     867,
+     6,
+     5
+    ],
+    [
+     301,
+     867,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_17",
+   "address": "17 Tide Rd",
+   "x": 314,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    319,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    319,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     318,
+     782,
+     4,
+     6
+    ],
+    [
+     318,
+     791,
+     4,
+     6
+    ],
+    [
+     325,
+     802,
+     8,
+     4
+    ],
+    [
+     328,
+     782,
+     4,
+     6
+    ],
+    [
+     328,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_18",
+   "address": "18 Tide Rd",
+   "x": 313,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    336,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    332,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     320,
+     878,
+     8,
+     4
+    ],
+    [
+     346,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_19",
+   "address": "19 Tide Rd",
+   "x": 338,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    343,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    343,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     342,
+     782,
+     4,
+     6
+    ],
+    [
+     342,
+     791,
+     4,
+     6
+    ],
+    [
+     349,
+     802,
+     8,
+     4
+    ],
+    [
+     352,
+     782,
+     4,
+     6
+    ],
+    [
+     352,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_20",
+   "address": "20 Tide Rd",
+   "x": 357,
+   "y": 848,
+   "w": 43,
+   "h": 31,
+   "door": [
+    378,
+    879
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    376,
+    839
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     363,
+     867,
+     6,
+     5
+    ],
+    [
+     389,
+     867,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_21",
+   "address": "21 Tide Rd",
+   "x": 361,
+   "y": 772,
+   "w": 43,
+   "h": 37,
+   "door": [
+    383,
+    809
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 116000,
+   "rent": 825,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    383,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     367,
+     790,
+     4,
+     6
+    ],
+    [
+     367,
+     800,
+     4,
+     6
+    ],
+    [
+     376,
+     790,
+     4,
+     6
+    ],
+    [
+     386,
+     790,
+     4,
+     6
+    ],
+    [
+     395,
+     790,
+     4,
+     6
+    ],
+    [
+     395,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_22",
+   "address": "22 Tide Rd",
+   "x": 402,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    408,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 2,
+   "price": 104000,
+   "rent": 745,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    410,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     406,
+     862,
+     4,
+     6
+    ],
+    [
+     415,
+     871,
+     3,
+     2
+    ],
+    [
+     415,
+     881,
+     4,
+     6
+    ],
+    [
+     416,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_23",
+   "address": "23 Tide Rd",
+   "x": 405,
+   "y": 778,
+   "w": 43,
+   "h": 31,
+   "door": [
+    426,
+    809
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 98000,
+   "rent": 700,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    426,
+    820
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     411,
+     797,
+     6,
+     5
+    ],
+    [
+     437,
+     797,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_24",
+   "address": "24 Tide Rd",
+   "x": 426,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    432,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    442,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     430,
+     862,
+     4,
+     6
+    ],
+    [
+     439,
+     871,
+     3,
+     2
+    ],
+    [
+     439,
+     881,
+     4,
+     6
+    ],
+    [
+     440,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_25",
+   "address": "25 Tide Rd",
+   "x": 449,
+   "y": 772,
+   "w": 43,
+   "h": 37,
+   "door": [
+    470,
+    809
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    470,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     455,
+     790,
+     4,
+     6
+    ],
+    [
+     455,
+     800,
+     4,
+     6
+    ],
+    [
+     464,
+     790,
+     4,
+     6
+    ],
+    [
+     474,
+     790,
+     4,
+     6
+    ],
+    [
+     483,
+     790,
+     4,
+     6
+    ],
+    [
+     483,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_26",
+   "address": "26 Tide Rd",
+   "x": 449,
+   "y": 848,
+   "w": 43,
+   "h": 31,
+   "door": [
+    471,
+    879
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 98000,
+   "rent": 700,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    476,
+    839
+   ],
+   "facing": "back",
+   "units": 2,
+   "windows": [
+    [
+     455,
+     867,
+     6,
+     5
+    ],
+    [
+     481,
+     867,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_27",
+   "address": "27 Tide Rd",
+   "x": 493,
+   "y": 774,
+   "w": 39,
+   "h": 35,
+   "door": [
+    513,
+    809
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 1,
+   "price": 76000,
+   "rent": 540,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    513,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     499,
+     800,
+     4,
+     6
+    ],
+    [
+     504,
+     788,
+     3,
+     2
+    ],
+    [
+     520,
+     788,
+     3,
+     2
+    ],
+    [
+     523,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_28",
+   "address": "28 Tide Rd",
+   "x": 493,
+   "y": 848,
+   "w": 39,
+   "h": 35,
+   "door": [
+    512,
+    883
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 48000,
+   "rent": 410,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    518,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     499,
+     874,
+     4,
+     6
+    ],
+    [
+     503,
+     862,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_29",
+   "address": "29 Tide Rd",
+   "x": 568,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    573,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    573,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     572,
+     782,
+     4,
+     6
+    ],
+    [
+     572,
+     791,
+     4,
+     6
+    ],
+    [
+     579,
+     802,
+     8,
+     4
+    ],
+    [
+     582,
+     782,
+     4,
+     6
+    ],
+    [
+     582,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_30",
+   "address": "30 Tide Rd",
+   "x": 567,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    587,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 630,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    586,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     575,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_31",
+   "address": "31 Tide Rd",
+   "x": 592,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    597,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 36000,
+   "rent": 305,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    597,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     606,
+     782,
+     4,
+     6
+    ],
+    [
+     606,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_32",
+   "address": "32 Tide Rd",
+   "x": 611,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    630,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 60000,
+   "rent": 430,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    632,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     618,
+     868,
+     3,
+     2
+    ],
+    [
+     635,
+     867,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_33",
+   "address": "33 Tide Rd",
+   "x": 615,
+   "y": 778,
+   "w": 43,
+   "h": 31,
+   "door": [
+    637,
+    809
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 140000,
+   "rent": 1000,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    637,
+    820
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     621,
+     797,
+     6,
+     5
+    ],
+    [
+     647,
+     797,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_34",
+   "address": "34 Tide Rd",
+   "x": 649,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    669,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    664,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     657,
+     879,
+     3,
+     2
+    ],
+    [
+     678,
+     878,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_35",
+   "address": "35 Tide Rd",
+   "x": 659,
+   "y": 774,
+   "w": 39,
+   "h": 35,
+   "door": [
+    678,
+    809
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 3,
+   "baths": 1,
+   "price": 136000,
+   "rent": 970,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    678,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     665,
+     800,
+     4,
+     6
+    ],
+    [
+     669,
+     788,
+     3,
+     2
+    ],
+    [
+     685,
+     788,
+     3,
+     2
+    ],
+    [
+     689,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_36",
+   "address": "36 Tide Rd",
+   "x": 693,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    712,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 86000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    709,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     700,
+     868,
+     3,
+     2
+    ],
+    [
+     717,
+     867,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_37",
+   "address": "37 Tide Rd",
+   "x": 810,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    815,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 58000,
+   "rent": 415,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    815,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     814,
+     782,
+     4,
+     6
+    ],
+    [
+     814,
+     791,
+     4,
+     6
+    ],
+    [
+     821,
+     802,
+     8,
+     4
+    ],
+    [
+     824,
+     782,
+     4,
+     6
+    ],
+    [
+     824,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_38",
+   "address": "38 Tide Rd",
+   "x": 732,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    738,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 58000,
+   "rent": 415,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    740,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     736,
+     862,
+     4,
+     6
+    ],
+    [
+     745,
+     871,
+     3,
+     2
+    ],
+    [
+     745,
+     881,
+     4,
+     6
+    ],
+    [
+     746,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_39",
+   "address": "39 Tide Rd",
+   "x": 834,
+   "y": 769,
+   "w": 21,
+   "h": 40,
+   "door": [
+    839,
+    809
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    839,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     838,
+     782,
+     4,
+     6
+    ],
+    [
+     838,
+     791,
+     4,
+     6
+    ],
+    [
+     845,
+     802,
+     8,
+     4
+    ],
+    [
+     848,
+     782,
+     4,
+     6
+    ],
+    [
+     848,
+     791,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_40",
+   "address": "40 Tide Rd",
+   "x": 756,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    762,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    769,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     760,
+     862,
+     4,
+     6
+    ],
+    [
+     769,
+     871,
+     3,
+     2
+    ],
+    [
+     769,
+     881,
+     4,
+     6
+    ],
+    [
+     770,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_41",
+   "address": "41 Tide Rd",
+   "x": 857,
+   "y": 772,
+   "w": 43,
+   "h": 37,
+   "door": [
+    878,
+    809
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 116000,
+   "rent": 825,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    878,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     863,
+     790,
+     4,
+     6
+    ],
+    [
+     863,
+     800,
+     4,
+     6
+    ],
+    [
+     872,
+     790,
+     4,
+     6
+    ],
+    [
+     882,
+     790,
+     4,
+     6
+    ],
+    [
+     891,
+     790,
+     4,
+     6
+    ],
+    [
+     891,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_42",
+   "address": "42 Tide Rd",
+   "x": 779,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    799,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 630,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    806,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     787,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_43",
+   "address": "43 Tide Rd",
+   "x": 901,
+   "y": 777,
+   "w": 37,
+   "h": 32,
+   "door": [
+    920,
+    809
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 38000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    920,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     907,
+     794,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_44",
+   "address": "44 Tide Rd",
+   "x": 823,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    842,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 108000,
+   "rent": 770,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    835,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     830,
+     868,
+     3,
+     2
+    ],
+    [
+     847,
+     867,
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_45",
+   "address": "45 Tide Rd",
+   "x": 940,
+   "y": 774,
+   "w": 39,
+   "h": 35,
+   "door": [
+    959,
+    809
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 1,
+   "price": 110000,
+   "rent": 785,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    959,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     946,
+     800,
+     4,
+     6
+    ],
+    [
+     950,
+     788,
+     3,
+     2
+    ],
+    [
+     966,
+     788,
+     3,
+     2
+    ],
+    [
+     970,
+     800,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_46",
+   "address": "46 Tide Rd",
+   "x": 887,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    907,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 630,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    906,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     895,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_47",
+   "address": "47 Tide Rd",
+   "x": 980,
+   "y": 777,
+   "w": 37,
+   "h": 32,
+   "door": [
+    998,
+    809
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 86000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    998,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     986,
+     794,
+     6,
+     5
+    ],
+    [
+     1006,
+     794,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_48",
+   "address": "48 Tide Rd",
+   "x": 931,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    949,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 86000,
+   "rent": 610,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    952,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     937,
+     867,
+     8,
+     4
+    ],
+    [
+     959,
+     868,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_49",
+   "address": "49 Tide Rd",
+   "x": 1018,
+   "y": 778,
+   "w": 43,
+   "h": 31,
+   "door": [
+    1039,
+    809
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 98000,
+   "rent": 700,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    1039,
+    820
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     1024,
+     797,
+     6,
+     5
+    ],
+    [
+     1050,
+     797,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_50",
+   "address": "50 Tide Rd",
+   "x": 970,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    976,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 82000,
+   "rent": 590,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    983,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     974,
+     862,
+     4,
+     6
+    ],
+    [
+     983,
+     871,
+     3,
+     2
+    ],
+    [
+     983,
+     881,
+     4,
+     6
+    ],
+    [
+     984,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_51",
+   "address": "51 Tide Rd",
+   "x": 1062,
+   "y": 777,
+   "w": 37,
+   "h": 32,
+   "door": [
+    1081,
+    809
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 38000,
+   "rent": 325,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    1081,
+    820
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1068,
+     794,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_52",
+   "address": "52 Tide Rd",
+   "x": 995,
+   "y": 849,
+   "w": 21,
+   "h": 40,
+   "door": [
+    1001,
+    889
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "tide",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 58000,
+   "rent": 415,
+   "kind": "apartment",
+   "street": "Tide Rd",
+   "street_point": [
+    1008,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     999,
+     862,
+     4,
+     6
+    ],
+    [
+     1008,
+     871,
+     3,
+     2
+    ],
+    [
+     1008,
+     881,
+     4,
+     6
+    ],
+    [
+     1009,
+     862,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_54",
+   "address": "54 Tide Rd",
+   "x": 1018,
+   "y": 849,
+   "w": 43,
+   "h": 37,
+   "door": [
+    1041,
+    886
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "tide",
+   "condition": "wreck",
+   "beds": 4,
+   "baths": 2,
+   "price": 74000,
+   "rent": 630,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    1033,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1051,
+     879,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_tide_56",
+   "address": "56 Tide Rd",
+   "x": 1062,
+   "y": 849,
+   "w": 37,
+   "h": 32,
+   "door": [
+    1080,
+    881
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "tide",
+   "condition": "decent",
+   "beds": 2,
+   "baths": 1,
+   "price": 108000,
+   "rent": 770,
+   "kind": "house",
+   "street": "Tide Rd",
+   "street_point": [
+    1083,
+    839
+   ],
+   "facing": "back",
+   "windows": [
+    [
+     1068,
+     867,
+     8,
+     4
+    ],
+    [
+     1090,
+     868,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_1",
+   "address": "1 Creekside Dr",
+   "x": 1,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    20,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 305,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    20,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     7,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_3",
+   "address": "3 Creekside Dr",
+   "x": 39,
+   "y": 934,
+   "w": 39,
+   "h": 35,
+   "door": [
+    58,
+    969
+   ],
+   "type": "capecod",
+   "style": "capecod",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 1,
+   "price": 46000,
+   "rent": 390,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    58,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     45,
+     960,
+     4,
+     6
+    ],
+    [
+     49,
+     948,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_5",
+   "address": "5 Creekside Dr",
+   "x": 79,
+   "y": 938,
+   "w": 43,
+   "h": 31,
+   "door": [
+    101,
+    969
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 132000,
+   "rent": 945,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    101,
+    980
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     85,
+     957,
+     6,
+     5
+    ],
+    [
+     111,
+     957,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_7",
+   "address": "7 Creekside Dr",
+   "x": 123,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    141,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 56000,
+   "rent": 395,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    141,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     129,
+     954,
+     6,
+     5
+    ],
+    [
+     149,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_9",
+   "address": "9 Creekside Dr",
+   "x": 161,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    182,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 198000,
+   "rent": 1415,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    182,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     167,
+     950,
+     4,
+     6
+    ],
+    [
+     167,
+     960,
+     4,
+     6
+    ],
+    [
+     176,
+     950,
+     4,
+     6
+    ],
+    [
+     186,
+     950,
+     4,
+     6
+    ],
+    [
+     195,
+     950,
+     4,
+     6
+    ],
+    [
+     195,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_11",
+   "address": "11 Creekside Dr",
+   "x": 205,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    223,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 305,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    223,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     231,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_13",
+   "address": "13 Creekside Dr",
+   "x": 269,
+   "y": 938,
+   "w": 43,
+   "h": 31,
+   "door": [
+    291,
+    969
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "creekside",
+   "condition": "decent",
+   "beds": 4,
+   "baths": 2,
+   "price": 166000,
+   "rent": 1185,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    291,
+    980
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     275,
+     957,
+     6,
+     5
+    ],
+    [
+     301,
+     957,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_15",
+   "address": "15 Creekside Dr",
+   "x": 313,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    331,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 305,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    331,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     339,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_17",
+   "address": "17 Creekside Dr",
+   "x": 353,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    358,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 54000,
+   "rent": 390,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    358,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     357,
+     942,
+     4,
+     6
+    ],
+    [
+     357,
+     951,
+     4,
+     6
+    ],
+    [
+     364,
+     962,
+     8,
+     4
+    ],
+    [
+     367,
+     942,
+     4,
+     6
+    ],
+    [
+     367,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_19",
+   "address": "19 Creekside Dr",
+   "x": 377,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    382,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 54000,
+   "rent": 390,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    382,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     381,
+     942,
+     4,
+     6
+    ],
+    [
+     381,
+     951,
+     4,
+     6
+    ],
+    [
+     388,
+     962,
+     8,
+     4
+    ],
+    [
+     391,
+     942,
+     4,
+     6
+    ],
+    [
+     391,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_21",
+   "address": "21 Creekside Dr",
+   "x": 400,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    421,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 158000,
+   "rent": 1130,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    421,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     406,
+     950,
+     4,
+     6
+    ],
+    [
+     406,
+     960,
+     4,
+     6
+    ],
+    [
+     415,
+     950,
+     4,
+     6
+    ],
+    [
+     425,
+     950,
+     4,
+     6
+    ],
+    [
+     434,
+     950,
+     4,
+     6
+    ],
+    [
+     434,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_23",
+   "address": "23 Creekside Dr",
+   "x": 445,
+   "y": 938,
+   "w": 43,
+   "h": 31,
+   "door": [
+    466,
+    969
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 92000,
+   "rent": 660,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    466,
+    980
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     451,
+     957,
+     6,
+     5
+    ],
+    [
+     477,
+     957,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_25",
+   "address": "25 Creekside Dr",
+   "x": 489,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    510,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 158000,
+   "rent": 1130,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    510,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     495,
+     950,
+     4,
+     6
+    ],
+    [
+     495,
+     960,
+     4,
+     6
+    ],
+    [
+     504,
+     950,
+     4,
+     6
+    ],
+    [
+     514,
+     950,
+     4,
+     6
+    ],
+    [
+     523,
+     950,
+     4,
+     6
+    ],
+    [
+     523,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_27",
+   "address": "27 Creekside Dr",
+   "x": 567,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    589,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 158000,
+   "rent": 1130,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    589,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     573,
+     950,
+     4,
+     6
+    ],
+    [
+     573,
+     960,
+     4,
+     6
+    ],
+    [
+     582,
+     950,
+     4,
+     6
+    ],
+    [
+     592,
+     950,
+     4,
+     6
+    ],
+    [
+     601,
+     950,
+     4,
+     6
+    ],
+    [
+     601,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_29",
+   "address": "29 Creekside Dr",
+   "x": 611,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    629,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 2,
+   "baths": 1,
+   "price": 56000,
+   "rent": 395,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    629,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     617,
+     954,
+     6,
+     5
+    ],
+    [
+     637,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_31",
+   "address": "31 Creekside Dr",
+   "x": 649,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    671,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 158000,
+   "rent": 1130,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    671,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     655,
+     950,
+     4,
+     6
+    ],
+    [
+     655,
+     960,
+     4,
+     6
+    ],
+    [
+     664,
+     950,
+     4,
+     6
+    ],
+    [
+     674,
+     950,
+     4,
+     6
+    ],
+    [
+     683,
+     950,
+     4,
+     6
+    ],
+    [
+     683,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_33",
+   "address": "33 Creekside Dr",
+   "x": 693,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    712,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 82000,
+   "rent": 590,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    712,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     699,
+     954,
+     6,
+     5
+    ],
+    [
+     719,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_35",
+   "address": "35 Creekside Dr",
+   "x": 731,
+   "y": 938,
+   "w": 43,
+   "h": 31,
+   "door": [
+    752,
+    969
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 92000,
+   "rent": 660,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    752,
+    980
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     737,
+     957,
+     6,
+     5
+    ],
+    [
+     763,
+     957,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_37",
+   "address": "37 Creekside Dr",
+   "x": 775,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    794,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 305,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    794,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     781,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_39",
+   "address": "39 Creekside Dr",
+   "x": 814,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    819,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 3,
+   "baths": 2,
+   "price": 34000,
+   "rent": 300,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    819,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     828,
+     942,
+     4,
+     6
+    ],
+    [
+     828,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_41",
+   "address": "41 Creekside Dr",
+   "x": 838,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    843,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 3,
+   "baths": 2,
+   "price": 54000,
+   "rent": 390,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    843,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     842,
+     942,
+     4,
+     6
+    ],
+    [
+     842,
+     951,
+     4,
+     6
+    ],
+    [
+     849,
+     962,
+     8,
+     4
+    ],
+    [
+     852,
+     942,
+     4,
+     6
+    ],
+    [
+     852,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_43",
+   "address": "43 Creekside Dr",
+   "x": 887,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    906,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 2,
+   "baths": 1,
+   "price": 82000,
+   "rent": 590,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    906,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     893,
+     954,
+     6,
+     5
+    ],
+    [
+     913,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_45",
+   "address": "45 Creekside Dr",
+   "x": 925,
+   "y": 938,
+   "w": 43,
+   "h": 31,
+   "door": [
+    947,
+    969
+   ],
+   "type": "duplex",
+   "style": "duplex",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 4,
+   "baths": 2,
+   "price": 132000,
+   "rent": 945,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    947,
+    980
+   ],
+   "facing": "front",
+   "units": 2,
+   "windows": [
+    [
+     931,
+     957,
+     6,
+     5
+    ],
+    [
+     957,
+     957,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_47",
+   "address": "47 Creekside Dr",
+   "x": 969,
+   "y": 932,
+   "w": 43,
+   "h": 37,
+   "door": [
+    991,
+    969
+   ],
+   "type": "colonial",
+   "style": "saltbox",
+   "district": "creekside",
+   "condition": "rough",
+   "beds": 4,
+   "baths": 2,
+   "price": 110000,
+   "rent": 785,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    991,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     975,
+     950,
+     4,
+     6
+    ],
+    [
+     975,
+     960,
+     4,
+     6
+    ],
+    [
+     984,
+     950,
+     4,
+     6
+    ],
+    [
+     994,
+     950,
+     4,
+     6
+    ],
+    [
+     1003,
+     950,
+     4,
+     6
+    ],
+    [
+     1003,
+     960,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_49",
+   "address": "49 Creekside Dr",
+   "x": 1014,
+   "y": 937,
+   "w": 37,
+   "h": 32,
+   "door": [
+    1033,
+    969
+   ],
+   "type": "bungalow",
+   "style": "stilt",
+   "district": "creekside",
+   "condition": "wreck",
+   "beds": 2,
+   "baths": 1,
+   "price": 36000,
+   "rent": 305,
+   "kind": "house",
+   "street": "Creekside Dr",
+   "street_point": [
+    1033,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1020,
+     954,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_51",
+   "address": "51 Creekside Dr",
+   "x": 1053,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    1058,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 78000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    1058,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1057,
+     942,
+     4,
+     6
+    ],
+    [
+     1057,
+     951,
+     4,
+     6
+    ],
+    [
+     1064,
+     962,
+     8,
+     4
+    ],
+    [
+     1067,
+     942,
+     4,
+     6
+    ],
+    [
+     1067,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_creekside_53",
+   "address": "53 Creekside Dr",
+   "x": 1077,
+   "y": 929,
+   "w": 21,
+   "h": 40,
+   "door": [
+    1082,
+    969
+   ],
+   "type": "rowhouse",
+   "style": "wharfhouse",
+   "district": "creekside",
+   "condition": "tired",
+   "beds": 3,
+   "baths": 2,
+   "price": 78000,
+   "rent": 555,
+   "kind": "apartment",
+   "street": "Creekside Dr",
+   "street_point": [
+    1082,
+    980
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1081,
+     942,
+     4,
+     6
+    ],
+    [
+     1081,
+     951,
+     4,
+     6
+    ],
+    [
+     1088,
+     962,
+     8,
+     4
+    ],
+    [
+     1091,
+     942,
+     4,
+     6
+    ],
+    [
+     1091,
+     951,
+     4,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_bait",
+   "address": "Bait",
+   "name": "Bait",
+   "x": 826,
+   "y": 349,
+   "w": 32,
+   "h": 38,
+   "door": [
+    850,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    850,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     829,
+     371,
+     14,
+     13
+    ],
+    [
+     830,
+     372,
+     12,
+     11
+    ],
+    [
+     847,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_chowder",
+   "address": "Chowder",
+   "name": "Chowder",
+   "x": 890,
+   "y": 349,
+   "w": 50,
+   "h": 38,
+   "door": [
+    932,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    932,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     893,
+     374,
+     32,
+     10
+    ],
+    [
+     894,
+     375,
+     30,
+     8
+    ],
+    [
+     929,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_fish_market",
+   "address": "Fish Market",
+   "name": "Fish Market",
+   "x": 858,
+   "y": 349,
+   "w": 32,
+   "h": 38,
+   "door": [
+    882,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    882,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     861,
+     374,
+     14,
+     10
+    ],
+    [
+     862,
+     375,
+     12,
+     8
+    ],
+    [
+     879,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_gallery",
+   "address": "Gallery",
+   "name": "Gallery",
+   "x": 979,
+   "y": 349,
+   "w": 44,
+   "h": 38,
+   "door": [
+    1015,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    1015,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     982,
+     371,
+     26,
+     13
+    ],
+    [
+     983,
+     372,
+     24,
+     11
+    ],
+    [
+     1012,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_kayaks",
+   "address": "Kayaks",
+   "name": "Kayaks",
+   "x": 1023,
+   "y": 349,
+   "w": 42,
+   "h": 38,
+   "door": [
+    1057,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    1057,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1026,
+     374,
+     24,
+     10
+    ],
+    [
+     1027,
+     375,
+     22,
+     8
+    ],
+    [
+     1054,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_sails",
+   "address": "Sails",
+   "name": "Sails",
+   "x": 1065,
+   "y": 349,
+   "w": 34,
+   "h": 38,
+   "door": [
+    1091,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    1091,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     1068,
+     371,
+     16,
+     13
+    ],
+    [
+     1069,
+     372,
+     14,
+     11
+    ],
+    [
+     1088,
+     375,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "id": "rv_shop_taffy",
+   "address": "Taffy",
+   "name": "Taffy",
+   "x": 940,
+   "y": 349,
+   "w": 39,
+   "h": 38,
+   "door": [
+    971,
+    387
+   ],
+   "type": "business",
+   "style": "shop",
+   "district": "harbor",
+   "condition": "tired",
+   "beds": 0,
+   "baths": 1,
+   "price": 0,
+   "rent": 0,
+   "kind": "shop",
+   "locked": true,
+   "street": "Harbor Rd",
+   "street_point": [
+    971,
+    390
+   ],
+   "facing": "front",
+   "windows": [
+    [
+     943,
+     374,
+     21,
+     10
+    ],
+    [
+     944,
+     375,
+     19,
+     8
+    ],
+    [
+     968,
+     375,
+     6,
+     6
+    ]
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "name": "Waterway Blvd",
+   "kind": "road",
+   "width": 18,
+   "x1": 550,
+   "y1": -10,
+   "x2": 550,
+   "y2": 1150,
+   "labels": [
+    [
+     550,
+     150
+    ],
+    [
+     550,
+     320
+    ],
+    [
+     550,
+     760
+    ],
+    [
+     550,
+     920
+    ]
+   ]
+  },
+  {
+   "name": "Brook Lane",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 70,
+   "x2": 1110,
+   "y2": 70,
+   "labels": [
+    [
+     60,
+     65
+    ],
+    [
+     300,
+     65
+    ],
+    [
+     690,
+     65
+    ],
+    [
+     960,
+     65
+    ]
+   ]
+  },
+  {
+   "name": "Willow Lane",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 230,
+   "x2": 1110,
+   "y2": 230,
+   "labels": [
+    [
+     60,
+     225
+    ],
+    [
+     250,
+     225
+    ],
+    [
+     690,
+     225
+    ],
+    [
+     960,
+     225
+    ]
+   ]
+  },
+  {
+   "name": "Riverside Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 400,
+   "x2": 805,
+   "y2": 400,
+   "labels": [
+    [
+     60,
+     395
+    ],
+    [
+     250,
+     395
+    ],
+    [
+     440,
+     395
+    ],
+    [
+     690,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Harbor Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": 806,
+   "y1": 400,
+   "x2": 1110,
+   "y2": 400,
+   "labels": [
+    [
+     960,
+     395
+    ]
+   ]
+  },
+  {
+   "name": "Cove Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 670,
+   "x2": 789,
+   "y2": 670,
+   "labels": [
+    [
+     120,
+     665
+    ],
+    [
+     400,
+     665
+    ],
+    [
+     680,
+     665
+    ]
+   ]
+  },
+  {
+   "name": "Bluff Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": 790,
+   "y1": 670,
+   "x2": 1110,
+   "y2": 670,
+   "labels": [
+    [
+     960,
+     665
+    ]
+   ]
+  },
+  {
+   "name": "Tide Rd",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 830,
+   "x2": 1110,
+   "y2": 830,
+   "labels": [
+    [
+     120,
+     825
+    ],
+    [
+     400,
+     825
+    ],
+    [
+     680,
+     825
+    ],
+    [
+     990,
+     825
+    ]
+   ]
+  },
+  {
+   "name": "Creekside Dr",
+   "kind": "side",
+   "width": 12,
+   "x1": -10,
+   "y1": 990,
+   "x2": 1110,
+   "y2": 990,
+   "labels": [
+    [
+     120,
+     985
+    ],
+    [
+     400,
+     985
+    ],
+    [
+     700,
+     985
+    ],
+    [
+     990,
+     985
+    ]
+   ]
+  },
+  {
+   "name": "Heron St",
+   "kind": "side",
+   "width": 12,
+   "x1": 386,
+   "y1": 64,
+   "x2": 386,
+   "y2": 235,
+   "labels": [
+    [
+     386,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Anchor St",
+   "kind": "side",
+   "width": 12,
+   "x1": 306,
+   "y1": 224,
+   "x2": 306,
+   "y2": 405,
+   "labels": [
+    [
+     306,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Bay St",
+   "kind": "side",
+   "width": 12,
+   "x1": 812,
+   "y1": 64,
+   "x2": 812,
+   "y2": 405,
+   "labels": [
+    [
+     812,
+     150
+    ],
+    [
+     812,
+     315
+    ]
+   ]
+  },
+  {
+   "name": "Pier St",
+   "kind": "side",
+   "width": 12,
+   "x1": 256,
+   "y1": 664,
+   "x2": 256,
+   "y2": 995,
+   "labels": [
+    [
+     256,
+     750
+    ],
+    [
+     256,
+     910
+    ]
+   ]
+  },
+  {
+   "name": "Ferry St",
+   "kind": "side",
+   "width": 12,
+   "x1": 796,
+   "y1": 664,
+   "x2": 796,
+   "y2": 835,
+   "labels": [
+    [
+     796,
+     750
+    ]
+   ]
+  },
+  {
+   "name": "Tern St",
+   "kind": "side",
+   "width": 12,
+   "x1": 874,
+   "y1": 824,
+   "x2": 874,
+   "y2": 995,
+   "labels": [
+    [
+     874,
+     910
+    ]
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "Iron bridge",
+   "x": 549,
+   "y": 496,
+   "box": [
+    522,
+    402,
+    55,
+    173
+   ]
+  },
+  {
+   "name": "Ferry landing",
+   "x": 736,
+   "y": 431,
+   "box": [
+    696,
+    406,
+    80,
+    51
+   ]
+  },
+  {
+   "name": "Willow islet",
+   "x": 96,
+   "y": 491,
+   "box": [
+    62,
+    474,
+    68,
+    34
+   ]
+  },
+  {
+   "name": "The brook",
+   "x": 163,
+   "y": 300,
+   "box": [
+    148,
+    84,
+    29,
+    302
+   ]
+  },
+  {
+   "name": "The big boat",
+   "x": 720,
+   "y": 295,
+   "box": [
+    697,
+    286,
+    46,
+    18
+   ]
+  },
+  {
+   "name": "Rowing club",
+   "x": 31,
+   "y": 594,
+   "box": [
+    2,
+    541,
+    58,
+    107
+   ]
+  },
+  {
+   "name": "Cove beach",
+   "x": 767,
+   "y": 608,
+   "box": [
+    734,
+    566,
+    66,
+    84
+   ]
+  },
+  {
+   "name": "Heron Green",
+   "x": 385,
+   "y": 32,
+   "box": [
+    352,
+    8,
+    66,
+    48
+   ]
+  },
+  {
+   "name": "Boat yard",
+   "x": 1044,
+   "y": 715,
+   "box": [
+    992,
+    684,
+    105,
+    62
+   ]
+  },
+  {
+   "name": "Anchor Green",
+   "x": 741,
+   "y": 784,
+   "box": [
+    701,
+    752,
+    81,
+    64
+   ]
+  },
+  {
+   "name": "Parking",
+   "x": 962,
+   "y": 331,
+   "box": [
+    828,
+    318,
+    268,
+    27
+   ]
+  },
+  {
+   "name": "The swan boat",
+   "x": 966,
+   "y": 464,
+   "box": [
+    958,
+    458,
+    16,
+    12
+   ]
+  },
+  {
+   "name": "Boat harbour",
+   "x": 960,
+   "y": 476,
+   "box": [
+    826,
+    426,
+    273,
+    96
+   ]
+  },
+  {
+   "name": "Lighthouse",
+   "x": 988,
+   "y": 596,
+   "box": [
+    976,
+    560,
+    50,
+    68
+   ],
+   "windows": [
+    [
+     1006,
+     617,
+     4,
+     4
+    ],
+    [
+     1020,
+     617,
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "The marsh",
+   "x": 280,
+   "y": 1076,
+   "box": [
+    0,
+    1003,
+    1099,
+    136
+   ]
+  }
+ ],
+ "districts": {
+  "brookside": {
+   "rects": [
+    [
+     0,
+     0,
+     1100,
+     319
+    ]
+   ],
+   "grass": [
+    112,
+    188,
+    126
+   ]
+  },
+  "riverfront": {
+   "rects": [
+    [
+     0,
+     319,
+     821,
+     426
+    ]
+   ],
+   "grass": [
+    108,
+    188,
+    130
+   ]
+  },
+  "harbor": {
+   "rects": [
+    [
+     821,
+     319,
+     1100,
+     426
+    ]
+   ],
+   "grass": [
+    112,
+    184,
+    130
+   ]
+  },
+  "cove": {
+   "rects": [
+    [
+     0,
+     426,
+     1100,
+     753
+    ]
+   ],
+   "grass": [
+    110,
+    186,
+    128
+   ]
+  },
+  "tide": {
+   "rects": [
+    [
+     0,
+     753,
+     1100,
+     913
+    ]
+   ],
+   "grass": [
+    112,
+    186,
+    128
+   ]
+  },
+  "creekside": {
+   "rects": [
+    [
+     0,
+     913,
+     1100,
+     1003
+    ]
+   ],
+   "grass": [
+    114,
+    184,
+    126
+   ]
+  },
+  "marsh": {
+   "rects": [
+    [
+     0,
+     1003,
+     1100,
+     1140
+    ]
+   ],
+   "grass": [
+    178,
+    172,
+    116
+   ]
+  },
+  "park": {
+   "rects": [
+    [
+     148,
+     0,
+     178,
+     387
+    ]
+   ],
+   "grass": [
+    104,
+    184,
+    124
+   ]
+  }
+ },
+ "creek": [],
+ "rail_y": null,
+ "walks": [
+  {
+   "pts": [
+    [
+     828,
+     332
+    ],
+    [
+     1096,
+     332
+    ]
+   ],
+   "kind": "court"
+  },
+  {
+   "pts": [
+    [
+     0,
+     60
+    ],
+    [
+     1099,
+     60
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     79
+    ],
+    [
+     1099,
+     79
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     220
+    ],
+    [
+     1099,
+     220
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     239
+    ],
+    [
+     1099,
+     239
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     390
+    ],
+    [
+     1099,
+     390
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     660
+    ],
+    [
+     1099,
+     660
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     679
+    ],
+    [
+     1099,
+     679
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     820
+    ],
+    [
+     1099,
+     820
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     839
+    ],
+    [
+     1099,
+     839
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     980
+    ],
+    [
+     1099,
+     980
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     999
+    ],
+    [
+     1099,
+     999
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     414
+    ],
+    [
+     1099,
+     414
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     376,
+     57
+    ],
+    [
+     376,
+     242
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     395,
+     57
+    ],
+    [
+     395,
+     242
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     296,
+     217
+    ],
+    [
+     296,
+     405
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     315,
+     217
+    ],
+    [
+     315,
+     405
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     802,
+     57
+    ],
+    [
+     802,
+     405
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     821,
+     57
+    ],
+    [
+     821,
+     405
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     246,
+     657
+    ],
+    [
+     246,
+     1002
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     265,
+     657
+    ],
+    [
+     265,
+     1002
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     786,
+     657
+    ],
+    [
+     786,
+     842
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     805,
+     657
+    ],
+    [
+     805,
+     842
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     864,
+     817
+    ],
+    [
+     864,
+     1002
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     883,
+     817
+    ],
+    [
+     883,
+     1002
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     537,
+     0
+    ],
+    [
+     537,
+     1139
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     563,
+     0
+    ],
+    [
+     563,
+     1139
+    ]
+   ],
+   "kind": "walk"
+  },
+  {
+   "pts": [
+    [
+     0,
+     1062
+    ],
+    [
+     1099,
+     1062
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     120,
+     999
+    ],
+    [
+     120,
+     1062
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     700,
+     999
+    ],
+    [
+     700,
+     1062
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     980,
+     999
+    ],
+    [
+     980,
+     1062
+    ]
+   ],
+   "kind": "path"
+  },
+  {
+   "pts": [
+    [
+     1000,
+     628
+    ],
+    [
+     1000,
+     660
+    ]
+   ],
+   "kind": "path"
+  }
+ ],
+ "crossings": [
+  [
+   243,
+   664,
+   249,
+   675
+  ],
+  [
+   243,
+   824,
+   249,
+   835
+  ],
+  [
+   243,
+   984,
+   249,
+   995
+  ],
+  [
+   250,
+   676,
+   261,
+   682
+  ],
+  [
+   250,
+   817,
+   261,
+   823
+  ],
+  [
+   250,
+   836,
+   261,
+   842
+  ],
+  [
+   250,
+   977,
+   261,
+   983
+  ],
+  [
+   262,
+   664,
+   268,
+   675
+  ],
+  [
+   262,
+   824,
+   268,
+   835
+  ],
+  [
+   262,
+   984,
+   268,
+   995
+  ],
+  [
+   293,
+   224,
+   299,
+   235
+  ],
+  [
+   293,
+   394,
+   299,
+   405
+  ],
+  [
+   300,
+   236,
+   311,
+   242
+  ],
+  [
+   300,
+   387,
+   311,
+   393
+  ],
+  [
+   312,
+   224,
+   318,
+   235
+  ],
+  [
+   312,
+   394,
+   318,
+   405
+  ],
+  [
+   373,
+   64,
+   379,
+   75
+  ],
+  [
+   373,
+   224,
+   379,
+   235
+  ],
+  [
+   380,
+   76,
+   391,
+   82
+  ],
+  [
+   380,
+   217,
+   391,
+   223
+  ],
+  [
+   392,
+   64,
+   398,
+   75
+  ],
+  [
+   392,
+   224,
+   398,
+   235
+  ],
+  [
+   533,
+   64,
+   540,
+   75
+  ],
+  [
+   533,
+   224,
+   540,
+   235
+  ],
+  [
+   533,
+   394,
+   540,
+   405
+  ],
+  [
+   533,
+   664,
+   540,
+   675
+  ],
+  [
+   533,
+   824,
+   540,
+   835
+  ],
+  [
+   533,
+   984,
+   540,
+   995
+  ],
+  [
+   541,
+   57,
+   558,
+   63
+  ],
+  [
+   541,
+   76,
+   558,
+   82
+  ],
+  [
+   541,
+   217,
+   558,
+   223
+  ],
+  [
+   541,
+   236,
+   558,
+   242
+  ],
+  [
+   541,
+   387,
+   558,
+   393
+  ],
+  [
+   541,
+   406,
+   558,
+   421
+  ],
+  [
+   541,
+   657,
+   558,
+   663
+  ],
+  [
+   541,
+   676,
+   558,
+   682
+  ],
+  [
+   541,
+   817,
+   558,
+   823
+  ],
+  [
+   541,
+   836,
+   558,
+   842
+  ],
+  [
+   541,
+   977,
+   558,
+   983
+  ],
+  [
+   541,
+   996,
+   558,
+   1002
+  ],
+  [
+   559,
+   64,
+   566,
+   75
+  ],
+  [
+   559,
+   224,
+   566,
+   235
+  ],
+  [
+   559,
+   394,
+   566,
+   405
+  ],
+  [
+   559,
+   664,
+   566,
+   675
+  ],
+  [
+   559,
+   824,
+   566,
+   835
+  ],
+  [
+   559,
+   984,
+   566,
+   995
+  ],
+  [
+   783,
+   664,
+   789,
+   675
+  ],
+  [
+   783,
+   824,
+   789,
+   835
+  ],
+  [
+   790,
+   676,
+   801,
+   682
+  ],
+  [
+   790,
+   817,
+   801,
+   823
+  ],
+  [
+   799,
+   64,
+   805,
+   75
+  ],
+  [
+   799,
+   224,
+   805,
+   235
+  ],
+  [
+   799,
+   394,
+   805,
+   405
+  ],
+  [
+   802,
+   664,
+   808,
+   675
+  ],
+  [
+   802,
+   824,
+   808,
+   835
+  ],
+  [
+   806,
+   76,
+   817,
+   82
+  ],
+  [
+   806,
+   217,
+   817,
+   223
+  ],
+  [
+   806,
+   236,
+   817,
+   242
+  ],
+  [
+   806,
+   387,
+   817,
+   393
+  ],
+  [
+   818,
+   64,
+   824,
+   75
+  ],
+  [
+   818,
+   224,
+   824,
+   235
+  ],
+  [
+   818,
+   394,
+   824,
+   405
+  ],
+  [
+   861,
+   824,
+   867,
+   835
+  ],
+  [
+   861,
+   984,
+   867,
+   995
+  ],
+  [
+   868,
+   836,
+   879,
+   842
+  ],
+  [
+   868,
+   977,
+   879,
+   983
+  ],
+  [
+   880,
+   824,
+   886,
+   835
+  ],
+  [
+   880,
+   984,
+   886,
+   995
+  ]
+ ],
+ "story_view": {
+  "x": 550,
+  "y": 470,
+  "note": "a good first look: the iron bridge, the promenade and the houses facing the river (Riverside has no story houses)"
+ },
+ "driving_streets": [
+  "Tide Rd",
+  "Creekside Dr"
+ ]
+}

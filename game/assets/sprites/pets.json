@@ -1,0 +1,8343 @@
+{
+ "image": "pets.png",
+ "frame_size": [
+  24,
+  24
+ ],
+ "anchor": "bottom-center",
+ "anchor_note": "Paws stand on row 22 of each frame (outline on row 23). Put the frame's bottom-centre (x = width/2, y 23) on the floor spot. Frames are 24x24, except dog_big_* and bear, which are 32x24: always use the width in the frame's rect. Draw the floor shadow yourself.",
+ "sets": [
+  [
+   "cat_calico",
+   "cat"
+  ],
+  [
+   "cat_black",
+   "cat"
+  ],
+  [
+   "cat_gray",
+   "cat"
+  ],
+  [
+   "cat_orange",
+   "cat"
+  ],
+  [
+   "cat_white",
+   "cat"
+  ],
+  [
+   "cat_tuxedo",
+   "cat"
+  ],
+  [
+   "cat_siamese",
+   "cat"
+  ],
+  [
+   "cat_brown",
+   "cat"
+  ],
+  [
+   "hannah_cat",
+   "cat"
+  ],
+  [
+   "dog_small_tan",
+   "dog"
+  ],
+  [
+   "dog_small_white",
+   "dog"
+  ],
+  [
+   "dog_small_black",
+   "dog"
+  ],
+  [
+   "dog_small_brown",
+   "dog"
+  ],
+  [
+   "dog_mid_gold",
+   "dog"
+  ],
+  [
+   "dog_mid_black",
+   "dog"
+  ],
+  [
+   "dog_mid_brown",
+   "dog"
+  ],
+  [
+   "dog_mid_spotted",
+   "dog"
+  ],
+  [
+   "dog_big_gray",
+   "dog"
+  ],
+  [
+   "dog_big_brown",
+   "dog"
+  ],
+  [
+   "bear",
+   "Bear, the Baileys' dog"
+  ]
+ ],
+ "frames": {
+  "cat_calico_idle_0": [
+   0,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_idle_1": [
+   24,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_sit_0": [
+   48,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_sit_1": [
+   72,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_sleep_0": [
+   96,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_sleep_1": [
+   120,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_right_0": [
+   144,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_right_1": [
+   168,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_right_2": [
+   192,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_right_3": [
+   216,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_left_0": [
+   240,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_left_1": [
+   264,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_left_2": [
+   288,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_left_3": [
+   312,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_up_0": [
+   336,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_up_1": [
+   360,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_up_2": [
+   384,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_up_3": [
+   408,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_down_0": [
+   432,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_down_1": [
+   456,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_down_2": [
+   480,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_walk_down_3": [
+   504,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_eat_0": [
+   528,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_eat_1": [
+   552,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_happy_0": [
+   576,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_happy_1": [
+   600,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_grumpy_0": [
+   624,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_grumpy_1": [
+   648,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_held_0": [
+   672,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_held_1": [
+   696,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_land_0": [
+   720,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_land_1": [
+   744,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_wash_0": [
+   768,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_wash_1": [
+   792,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_wash_2": [
+   816,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_wash_3": [
+   840,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stretch_0": [
+   864,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stretch_1": [
+   888,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stretch_2": [
+   912,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stare_0": [
+   936,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stare_1": [
+   960,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stare_2": [
+   984,
+   0,
+   24,
+   24
+  ],
+  "cat_calico_stare_3": [
+   0,
+   24,
+   24,
+   24
+  ],
+  "cat_calico_knock_0": [
+   24,
+   24,
+   24,
+   24
+  ],
+  "cat_calico_knock_1": [
+   48,
+   24,
+   24,
+   24
+  ],
+  "cat_calico_knock_2": [
+   72,
+   24,
+   24,
+   24
+  ],
+  "cat_calico_knock_3": [
+   96,
+   24,
+   24,
+   24
+  ],
+  "cat_black_idle_0": [
+   120,
+   24,
+   24,
+   24
+  ],
+  "cat_black_idle_1": [
+   144,
+   24,
+   24,
+   24
+  ],
+  "cat_black_sit_0": [
+   168,
+   24,
+   24,
+   24
+  ],
+  "cat_black_sit_1": [
+   192,
+   24,
+   24,
+   24
+  ],
+  "cat_black_sleep_0": [
+   216,
+   24,
+   24,
+   24
+  ],
+  "cat_black_sleep_1": [
+   240,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_right_0": [
+   264,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_right_1": [
+   288,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_right_2": [
+   312,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_right_3": [
+   336,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_left_0": [
+   360,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_left_1": [
+   384,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_left_2": [
+   408,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_left_3": [
+   432,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_up_0": [
+   456,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_up_1": [
+   480,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_up_2": [
+   504,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_up_3": [
+   528,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_down_0": [
+   552,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_down_1": [
+   576,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_down_2": [
+   600,
+   24,
+   24,
+   24
+  ],
+  "cat_black_walk_down_3": [
+   624,
+   24,
+   24,
+   24
+  ],
+  "cat_black_eat_0": [
+   648,
+   24,
+   24,
+   24
+  ],
+  "cat_black_eat_1": [
+   672,
+   24,
+   24,
+   24
+  ],
+  "cat_black_happy_0": [
+   696,
+   24,
+   24,
+   24
+  ],
+  "cat_black_happy_1": [
+   720,
+   24,
+   24,
+   24
+  ],
+  "cat_black_grumpy_0": [
+   744,
+   24,
+   24,
+   24
+  ],
+  "cat_black_grumpy_1": [
+   768,
+   24,
+   24,
+   24
+  ],
+  "cat_black_held_0": [
+   792,
+   24,
+   24,
+   24
+  ],
+  "cat_black_held_1": [
+   816,
+   24,
+   24,
+   24
+  ],
+  "cat_black_land_0": [
+   840,
+   24,
+   24,
+   24
+  ],
+  "cat_black_land_1": [
+   864,
+   24,
+   24,
+   24
+  ],
+  "cat_black_wash_0": [
+   888,
+   24,
+   24,
+   24
+  ],
+  "cat_black_wash_1": [
+   912,
+   24,
+   24,
+   24
+  ],
+  "cat_black_wash_2": [
+   936,
+   24,
+   24,
+   24
+  ],
+  "cat_black_wash_3": [
+   960,
+   24,
+   24,
+   24
+  ],
+  "cat_black_stretch_0": [
+   984,
+   24,
+   24,
+   24
+  ],
+  "cat_black_stretch_1": [
+   0,
+   48,
+   24,
+   24
+  ],
+  "cat_black_stretch_2": [
+   24,
+   48,
+   24,
+   24
+  ],
+  "cat_black_stare_0": [
+   48,
+   48,
+   24,
+   24
+  ],
+  "cat_black_stare_1": [
+   72,
+   48,
+   24,
+   24
+  ],
+  "cat_black_stare_2": [
+   96,
+   48,
+   24,
+   24
+  ],
+  "cat_black_stare_3": [
+   120,
+   48,
+   24,
+   24
+  ],
+  "cat_black_knock_0": [
+   144,
+   48,
+   24,
+   24
+  ],
+  "cat_black_knock_1": [
+   168,
+   48,
+   24,
+   24
+  ],
+  "cat_black_knock_2": [
+   192,
+   48,
+   24,
+   24
+  ],
+  "cat_black_knock_3": [
+   216,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_idle_0": [
+   240,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_idle_1": [
+   264,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_sit_0": [
+   288,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_sit_1": [
+   312,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_sleep_0": [
+   336,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_sleep_1": [
+   360,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_right_0": [
+   384,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_right_1": [
+   408,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_right_2": [
+   432,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_right_3": [
+   456,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_left_0": [
+   480,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_left_1": [
+   504,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_left_2": [
+   528,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_left_3": [
+   552,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_up_0": [
+   576,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_up_1": [
+   600,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_up_2": [
+   624,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_up_3": [
+   648,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_down_0": [
+   672,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_down_1": [
+   696,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_down_2": [
+   720,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_walk_down_3": [
+   744,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_eat_0": [
+   768,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_eat_1": [
+   792,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_happy_0": [
+   816,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_happy_1": [
+   840,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_grumpy_0": [
+   864,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_grumpy_1": [
+   888,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_held_0": [
+   912,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_held_1": [
+   936,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_land_0": [
+   960,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_land_1": [
+   984,
+   48,
+   24,
+   24
+  ],
+  "cat_gray_wash_0": [
+   0,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_wash_1": [
+   24,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_wash_2": [
+   48,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_wash_3": [
+   72,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stretch_0": [
+   96,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stretch_1": [
+   120,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stretch_2": [
+   144,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stare_0": [
+   168,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stare_1": [
+   192,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stare_2": [
+   216,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_stare_3": [
+   240,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_knock_0": [
+   264,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_knock_1": [
+   288,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_knock_2": [
+   312,
+   72,
+   24,
+   24
+  ],
+  "cat_gray_knock_3": [
+   336,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_idle_0": [
+   360,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_idle_1": [
+   384,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_sit_0": [
+   408,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_sit_1": [
+   432,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_sleep_0": [
+   456,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_sleep_1": [
+   480,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_right_0": [
+   504,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_right_1": [
+   528,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_right_2": [
+   552,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_right_3": [
+   576,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_left_0": [
+   600,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_left_1": [
+   624,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_left_2": [
+   648,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_left_3": [
+   672,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_up_0": [
+   696,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_up_1": [
+   720,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_up_2": [
+   744,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_up_3": [
+   768,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_down_0": [
+   792,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_down_1": [
+   816,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_down_2": [
+   840,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_walk_down_3": [
+   864,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_eat_0": [
+   888,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_eat_1": [
+   912,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_happy_0": [
+   936,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_happy_1": [
+   960,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_grumpy_0": [
+   984,
+   72,
+   24,
+   24
+  ],
+  "cat_orange_grumpy_1": [
+   0,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_held_0": [
+   24,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_held_1": [
+   48,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_land_0": [
+   72,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_land_1": [
+   96,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_wash_0": [
+   120,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_wash_1": [
+   144,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_wash_2": [
+   168,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_wash_3": [
+   192,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stretch_0": [
+   216,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stretch_1": [
+   240,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stretch_2": [
+   264,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stare_0": [
+   288,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stare_1": [
+   312,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stare_2": [
+   336,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_stare_3": [
+   360,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_knock_0": [
+   384,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_knock_1": [
+   408,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_knock_2": [
+   432,
+   96,
+   24,
+   24
+  ],
+  "cat_orange_knock_3": [
+   456,
+   96,
+   24,
+   24
+  ],
+  "cat_white_idle_0": [
+   480,
+   96,
+   24,
+   24
+  ],
+  "cat_white_idle_1": [
+   504,
+   96,
+   24,
+   24
+  ],
+  "cat_white_sit_0": [
+   528,
+   96,
+   24,
+   24
+  ],
+  "cat_white_sit_1": [
+   552,
+   96,
+   24,
+   24
+  ],
+  "cat_white_sleep_0": [
+   576,
+   96,
+   24,
+   24
+  ],
+  "cat_white_sleep_1": [
+   600,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_right_0": [
+   624,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_right_1": [
+   648,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_right_2": [
+   672,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_right_3": [
+   696,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_left_0": [
+   720,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_left_1": [
+   744,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_left_2": [
+   768,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_left_3": [
+   792,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_up_0": [
+   816,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_up_1": [
+   840,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_up_2": [
+   864,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_up_3": [
+   888,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_down_0": [
+   912,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_down_1": [
+   936,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_down_2": [
+   960,
+   96,
+   24,
+   24
+  ],
+  "cat_white_walk_down_3": [
+   984,
+   96,
+   24,
+   24
+  ],
+  "cat_white_eat_0": [
+   0,
+   120,
+   24,
+   24
+  ],
+  "cat_white_eat_1": [
+   24,
+   120,
+   24,
+   24
+  ],
+  "cat_white_happy_0": [
+   48,
+   120,
+   24,
+   24
+  ],
+  "cat_white_happy_1": [
+   72,
+   120,
+   24,
+   24
+  ],
+  "cat_white_grumpy_0": [
+   96,
+   120,
+   24,
+   24
+  ],
+  "cat_white_grumpy_1": [
+   120,
+   120,
+   24,
+   24
+  ],
+  "cat_white_held_0": [
+   144,
+   120,
+   24,
+   24
+  ],
+  "cat_white_held_1": [
+   168,
+   120,
+   24,
+   24
+  ],
+  "cat_white_land_0": [
+   192,
+   120,
+   24,
+   24
+  ],
+  "cat_white_land_1": [
+   216,
+   120,
+   24,
+   24
+  ],
+  "cat_white_wash_0": [
+   240,
+   120,
+   24,
+   24
+  ],
+  "cat_white_wash_1": [
+   264,
+   120,
+   24,
+   24
+  ],
+  "cat_white_wash_2": [
+   288,
+   120,
+   24,
+   24
+  ],
+  "cat_white_wash_3": [
+   312,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stretch_0": [
+   336,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stretch_1": [
+   360,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stretch_2": [
+   384,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stare_0": [
+   408,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stare_1": [
+   432,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stare_2": [
+   456,
+   120,
+   24,
+   24
+  ],
+  "cat_white_stare_3": [
+   480,
+   120,
+   24,
+   24
+  ],
+  "cat_white_knock_0": [
+   504,
+   120,
+   24,
+   24
+  ],
+  "cat_white_knock_1": [
+   528,
+   120,
+   24,
+   24
+  ],
+  "cat_white_knock_2": [
+   552,
+   120,
+   24,
+   24
+  ],
+  "cat_white_knock_3": [
+   576,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_idle_0": [
+   600,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_idle_1": [
+   624,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_sit_0": [
+   648,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_sit_1": [
+   672,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_sleep_0": [
+   696,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_sleep_1": [
+   720,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_right_0": [
+   744,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_right_1": [
+   768,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_right_2": [
+   792,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_right_3": [
+   816,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_left_0": [
+   840,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_left_1": [
+   864,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_left_2": [
+   888,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_left_3": [
+   912,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_up_0": [
+   936,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_up_1": [
+   960,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_up_2": [
+   984,
+   120,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_up_3": [
+   0,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_down_0": [
+   24,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_down_1": [
+   48,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_down_2": [
+   72,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_walk_down_3": [
+   96,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_eat_0": [
+   120,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_eat_1": [
+   144,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_happy_0": [
+   168,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_happy_1": [
+   192,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_grumpy_0": [
+   216,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_grumpy_1": [
+   240,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_held_0": [
+   264,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_held_1": [
+   288,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_land_0": [
+   312,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_land_1": [
+   336,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_wash_0": [
+   360,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_wash_1": [
+   384,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_wash_2": [
+   408,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_wash_3": [
+   432,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stretch_0": [
+   456,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stretch_1": [
+   480,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stretch_2": [
+   504,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stare_0": [
+   528,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stare_1": [
+   552,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stare_2": [
+   576,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_stare_3": [
+   600,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_knock_0": [
+   624,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_knock_1": [
+   648,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_knock_2": [
+   672,
+   144,
+   24,
+   24
+  ],
+  "cat_tuxedo_knock_3": [
+   696,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_idle_0": [
+   720,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_idle_1": [
+   744,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_sit_0": [
+   768,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_sit_1": [
+   792,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_sleep_0": [
+   816,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_sleep_1": [
+   840,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_right_0": [
+   864,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_right_1": [
+   888,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_right_2": [
+   912,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_right_3": [
+   936,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_left_0": [
+   960,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_left_1": [
+   984,
+   144,
+   24,
+   24
+  ],
+  "cat_siamese_walk_left_2": [
+   0,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_left_3": [
+   24,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_up_0": [
+   48,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_up_1": [
+   72,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_up_2": [
+   96,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_up_3": [
+   120,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_down_0": [
+   144,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_down_1": [
+   168,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_down_2": [
+   192,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_walk_down_3": [
+   216,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_eat_0": [
+   240,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_eat_1": [
+   264,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_happy_0": [
+   288,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_happy_1": [
+   312,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_grumpy_0": [
+   336,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_grumpy_1": [
+   360,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_held_0": [
+   384,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_held_1": [
+   408,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_land_0": [
+   432,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_land_1": [
+   456,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_wash_0": [
+   480,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_wash_1": [
+   504,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_wash_2": [
+   528,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_wash_3": [
+   552,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stretch_0": [
+   576,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stretch_1": [
+   600,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stretch_2": [
+   624,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stare_0": [
+   648,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stare_1": [
+   672,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stare_2": [
+   696,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_stare_3": [
+   720,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_knock_0": [
+   744,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_knock_1": [
+   768,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_knock_2": [
+   792,
+   168,
+   24,
+   24
+  ],
+  "cat_siamese_knock_3": [
+   816,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_idle_0": [
+   840,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_idle_1": [
+   864,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_sit_0": [
+   888,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_sit_1": [
+   912,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_sleep_0": [
+   936,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_sleep_1": [
+   960,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_walk_right_0": [
+   984,
+   168,
+   24,
+   24
+  ],
+  "cat_brown_walk_right_1": [
+   0,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_right_2": [
+   24,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_right_3": [
+   48,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_left_0": [
+   72,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_left_1": [
+   96,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_left_2": [
+   120,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_left_3": [
+   144,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_up_0": [
+   168,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_up_1": [
+   192,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_up_2": [
+   216,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_up_3": [
+   240,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_down_0": [
+   264,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_down_1": [
+   288,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_down_2": [
+   312,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_walk_down_3": [
+   336,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_eat_0": [
+   360,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_eat_1": [
+   384,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_happy_0": [
+   408,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_happy_1": [
+   432,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_grumpy_0": [
+   456,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_grumpy_1": [
+   480,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_held_0": [
+   504,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_held_1": [
+   528,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_land_0": [
+   552,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_land_1": [
+   576,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_wash_0": [
+   600,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_wash_1": [
+   624,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_wash_2": [
+   648,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_wash_3": [
+   672,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stretch_0": [
+   696,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stretch_1": [
+   720,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stretch_2": [
+   744,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stare_0": [
+   768,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stare_1": [
+   792,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stare_2": [
+   816,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_stare_3": [
+   840,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_knock_0": [
+   864,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_knock_1": [
+   888,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_knock_2": [
+   912,
+   192,
+   24,
+   24
+  ],
+  "cat_brown_knock_3": [
+   936,
+   192,
+   24,
+   24
+  ],
+  "hannah_cat_idle_0": [
+   960,
+   192,
+   24,
+   24
+  ],
+  "hannah_cat_idle_1": [
+   984,
+   192,
+   24,
+   24
+  ],
+  "hannah_cat_sit_0": [
+   0,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_sit_1": [
+   24,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_sleep_0": [
+   48,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_sleep_1": [
+   72,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_right_0": [
+   96,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_right_1": [
+   120,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_right_2": [
+   144,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_right_3": [
+   168,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_left_0": [
+   192,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_left_1": [
+   216,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_left_2": [
+   240,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_left_3": [
+   264,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_up_0": [
+   288,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_up_1": [
+   312,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_up_2": [
+   336,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_up_3": [
+   360,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_down_0": [
+   384,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_down_1": [
+   408,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_down_2": [
+   432,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_walk_down_3": [
+   456,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_eat_0": [
+   480,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_eat_1": [
+   504,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_happy_0": [
+   528,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_happy_1": [
+   552,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_grumpy_0": [
+   576,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_grumpy_1": [
+   600,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_held_0": [
+   624,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_held_1": [
+   648,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_land_0": [
+   672,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_land_1": [
+   696,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_wash_0": [
+   720,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_wash_1": [
+   744,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_wash_2": [
+   768,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_wash_3": [
+   792,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stretch_0": [
+   816,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stretch_1": [
+   840,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stretch_2": [
+   864,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stare_0": [
+   888,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stare_1": [
+   912,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stare_2": [
+   936,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_stare_3": [
+   960,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_knock_0": [
+   984,
+   216,
+   24,
+   24
+  ],
+  "hannah_cat_knock_1": [
+   0,
+   240,
+   24,
+   24
+  ],
+  "hannah_cat_knock_2": [
+   24,
+   240,
+   24,
+   24
+  ],
+  "hannah_cat_knock_3": [
+   48,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_idle_0": [
+   72,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_idle_1": [
+   96,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_sit_0": [
+   120,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_sit_1": [
+   144,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_sleep_0": [
+   168,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_sleep_1": [
+   192,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_right_0": [
+   216,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_right_1": [
+   240,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_right_2": [
+   264,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_right_3": [
+   288,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_left_0": [
+   312,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_left_1": [
+   336,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_left_2": [
+   360,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_left_3": [
+   384,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_up_0": [
+   408,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_up_1": [
+   432,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_up_2": [
+   456,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_up_3": [
+   480,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_down_0": [
+   504,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_down_1": [
+   528,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_down_2": [
+   552,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_walk_down_3": [
+   576,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_eat_0": [
+   600,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_eat_1": [
+   624,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_happy_0": [
+   648,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_happy_1": [
+   672,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_grumpy_0": [
+   696,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_grumpy_1": [
+   720,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_held_0": [
+   744,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_held_1": [
+   768,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_held_2": [
+   792,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_held_3": [
+   816,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_land_0": [
+   840,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_land_1": [
+   864,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_beg_0": [
+   888,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_beg_1": [
+   912,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_tailchase_0": [
+   936,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_tailchase_1": [
+   960,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_tailchase_2": [
+   984,
+   240,
+   24,
+   24
+  ],
+  "dog_small_tan_tailchase_3": [
+   0,
+   264,
+   24,
+   24
+  ],
+  "dog_small_tan_zoom_0": [
+   24,
+   264,
+   24,
+   24
+  ],
+  "dog_small_tan_zoom_1": [
+   48,
+   264,
+   24,
+   24
+  ],
+  "dog_small_tan_zoom_2": [
+   72,
+   264,
+   24,
+   24
+  ],
+  "dog_small_tan_zoom_3": [
+   96,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_idle_0": [
+   120,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_idle_1": [
+   144,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_sit_0": [
+   168,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_sit_1": [
+   192,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_sleep_0": [
+   216,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_sleep_1": [
+   240,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_right_0": [
+   264,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_right_1": [
+   288,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_right_2": [
+   312,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_right_3": [
+   336,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_left_0": [
+   360,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_left_1": [
+   384,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_left_2": [
+   408,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_left_3": [
+   432,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_up_0": [
+   456,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_up_1": [
+   480,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_up_2": [
+   504,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_up_3": [
+   528,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_down_0": [
+   552,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_down_1": [
+   576,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_down_2": [
+   600,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_walk_down_3": [
+   624,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_eat_0": [
+   648,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_eat_1": [
+   672,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_happy_0": [
+   696,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_happy_1": [
+   720,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_grumpy_0": [
+   744,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_grumpy_1": [
+   768,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_held_0": [
+   792,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_held_1": [
+   816,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_held_2": [
+   840,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_held_3": [
+   864,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_land_0": [
+   888,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_land_1": [
+   912,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_beg_0": [
+   936,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_beg_1": [
+   960,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_tailchase_0": [
+   984,
+   264,
+   24,
+   24
+  ],
+  "dog_small_white_tailchase_1": [
+   0,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_tailchase_2": [
+   24,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_tailchase_3": [
+   48,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_zoom_0": [
+   72,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_zoom_1": [
+   96,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_zoom_2": [
+   120,
+   288,
+   24,
+   24
+  ],
+  "dog_small_white_zoom_3": [
+   144,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_idle_0": [
+   168,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_idle_1": [
+   192,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_sit_0": [
+   216,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_sit_1": [
+   240,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_sleep_0": [
+   264,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_sleep_1": [
+   288,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_right_0": [
+   312,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_right_1": [
+   336,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_right_2": [
+   360,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_right_3": [
+   384,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_left_0": [
+   408,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_left_1": [
+   432,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_left_2": [
+   456,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_left_3": [
+   480,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_up_0": [
+   504,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_up_1": [
+   528,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_up_2": [
+   552,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_up_3": [
+   576,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_down_0": [
+   600,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_down_1": [
+   624,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_down_2": [
+   648,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_walk_down_3": [
+   672,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_eat_0": [
+   696,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_eat_1": [
+   720,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_happy_0": [
+   744,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_happy_1": [
+   768,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_grumpy_0": [
+   792,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_grumpy_1": [
+   816,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_held_0": [
+   840,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_held_1": [
+   864,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_held_2": [
+   888,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_held_3": [
+   912,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_land_0": [
+   936,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_land_1": [
+   960,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_beg_0": [
+   984,
+   288,
+   24,
+   24
+  ],
+  "dog_small_black_beg_1": [
+   0,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_tailchase_0": [
+   24,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_tailchase_1": [
+   48,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_tailchase_2": [
+   72,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_tailchase_3": [
+   96,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_zoom_0": [
+   120,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_zoom_1": [
+   144,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_zoom_2": [
+   168,
+   312,
+   24,
+   24
+  ],
+  "dog_small_black_zoom_3": [
+   192,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_idle_0": [
+   216,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_idle_1": [
+   240,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_sit_0": [
+   264,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_sit_1": [
+   288,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_sleep_0": [
+   312,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_sleep_1": [
+   336,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_right_0": [
+   360,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_right_1": [
+   384,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_right_2": [
+   408,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_right_3": [
+   432,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_left_0": [
+   456,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_left_1": [
+   480,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_left_2": [
+   504,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_left_3": [
+   528,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_up_0": [
+   552,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_up_1": [
+   576,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_up_2": [
+   600,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_up_3": [
+   624,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_down_0": [
+   648,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_down_1": [
+   672,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_down_2": [
+   696,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_walk_down_3": [
+   720,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_eat_0": [
+   744,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_eat_1": [
+   768,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_happy_0": [
+   792,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_happy_1": [
+   816,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_grumpy_0": [
+   840,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_grumpy_1": [
+   864,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_held_0": [
+   888,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_held_1": [
+   912,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_held_2": [
+   936,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_held_3": [
+   960,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_land_0": [
+   984,
+   312,
+   24,
+   24
+  ],
+  "dog_small_brown_land_1": [
+   0,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_beg_0": [
+   24,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_beg_1": [
+   48,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_tailchase_0": [
+   72,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_tailchase_1": [
+   96,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_tailchase_2": [
+   120,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_tailchase_3": [
+   144,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_zoom_0": [
+   168,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_zoom_1": [
+   192,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_zoom_2": [
+   216,
+   336,
+   24,
+   24
+  ],
+  "dog_small_brown_zoom_3": [
+   240,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_idle_0": [
+   264,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_idle_1": [
+   288,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_sit_0": [
+   312,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_sit_1": [
+   336,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_sleep_0": [
+   360,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_sleep_1": [
+   384,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_right_0": [
+   408,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_right_1": [
+   432,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_right_2": [
+   456,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_right_3": [
+   480,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_left_0": [
+   504,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_left_1": [
+   528,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_left_2": [
+   552,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_left_3": [
+   576,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_up_0": [
+   600,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_up_1": [
+   624,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_up_2": [
+   648,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_up_3": [
+   672,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_down_0": [
+   696,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_down_1": [
+   720,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_down_2": [
+   744,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_walk_down_3": [
+   768,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_eat_0": [
+   792,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_eat_1": [
+   816,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_happy_0": [
+   840,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_happy_1": [
+   864,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_grumpy_0": [
+   888,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_grumpy_1": [
+   912,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_held_0": [
+   936,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_held_1": [
+   960,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_held_2": [
+   984,
+   336,
+   24,
+   24
+  ],
+  "dog_mid_gold_held_3": [
+   0,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_land_0": [
+   24,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_land_1": [
+   48,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_beg_0": [
+   72,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_beg_1": [
+   96,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_tailchase_0": [
+   120,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_tailchase_1": [
+   144,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_tailchase_2": [
+   168,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_tailchase_3": [
+   192,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_zoom_0": [
+   216,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_zoom_1": [
+   240,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_zoom_2": [
+   264,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_gold_zoom_3": [
+   288,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_idle_0": [
+   312,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_idle_1": [
+   336,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_sit_0": [
+   360,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_sit_1": [
+   384,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_sleep_0": [
+   408,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_sleep_1": [
+   432,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_right_0": [
+   456,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_right_1": [
+   480,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_right_2": [
+   504,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_right_3": [
+   528,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_left_0": [
+   552,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_left_1": [
+   576,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_left_2": [
+   600,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_left_3": [
+   624,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_up_0": [
+   648,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_up_1": [
+   672,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_up_2": [
+   696,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_up_3": [
+   720,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_down_0": [
+   744,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_down_1": [
+   768,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_down_2": [
+   792,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_walk_down_3": [
+   816,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_eat_0": [
+   840,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_eat_1": [
+   864,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_happy_0": [
+   888,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_happy_1": [
+   912,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_grumpy_0": [
+   936,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_grumpy_1": [
+   960,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_held_0": [
+   984,
+   360,
+   24,
+   24
+  ],
+  "dog_mid_black_held_1": [
+   0,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_held_2": [
+   24,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_held_3": [
+   48,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_land_0": [
+   72,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_land_1": [
+   96,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_beg_0": [
+   120,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_beg_1": [
+   144,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_tailchase_0": [
+   168,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_tailchase_1": [
+   192,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_tailchase_2": [
+   216,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_tailchase_3": [
+   240,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_zoom_0": [
+   264,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_zoom_1": [
+   288,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_zoom_2": [
+   312,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_black_zoom_3": [
+   336,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_idle_0": [
+   360,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_idle_1": [
+   384,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_sit_0": [
+   408,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_sit_1": [
+   432,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_sleep_0": [
+   456,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_sleep_1": [
+   480,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_right_0": [
+   504,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_right_1": [
+   528,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_right_2": [
+   552,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_right_3": [
+   576,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_left_0": [
+   600,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_left_1": [
+   624,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_left_2": [
+   648,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_left_3": [
+   672,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_up_0": [
+   696,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_up_1": [
+   720,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_up_2": [
+   744,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_up_3": [
+   768,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_down_0": [
+   792,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_down_1": [
+   816,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_down_2": [
+   840,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_walk_down_3": [
+   864,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_eat_0": [
+   888,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_eat_1": [
+   912,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_happy_0": [
+   936,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_happy_1": [
+   960,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_grumpy_0": [
+   984,
+   384,
+   24,
+   24
+  ],
+  "dog_mid_brown_grumpy_1": [
+   0,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_held_0": [
+   24,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_held_1": [
+   48,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_held_2": [
+   72,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_held_3": [
+   96,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_land_0": [
+   120,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_land_1": [
+   144,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_beg_0": [
+   168,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_beg_1": [
+   192,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_tailchase_0": [
+   216,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_tailchase_1": [
+   240,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_tailchase_2": [
+   264,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_tailchase_3": [
+   288,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_zoom_0": [
+   312,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_zoom_1": [
+   336,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_zoom_2": [
+   360,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_brown_zoom_3": [
+   384,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_idle_0": [
+   408,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_idle_1": [
+   432,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_sit_0": [
+   456,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_sit_1": [
+   480,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_sleep_0": [
+   504,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_sleep_1": [
+   528,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_right_0": [
+   552,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_right_1": [
+   576,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_right_2": [
+   600,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_right_3": [
+   624,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_left_0": [
+   648,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_left_1": [
+   672,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_left_2": [
+   696,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_left_3": [
+   720,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_up_0": [
+   744,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_up_1": [
+   768,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_up_2": [
+   792,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_up_3": [
+   816,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_down_0": [
+   840,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_down_1": [
+   864,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_down_2": [
+   888,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_walk_down_3": [
+   912,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_eat_0": [
+   936,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_eat_1": [
+   960,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_happy_0": [
+   984,
+   408,
+   24,
+   24
+  ],
+  "dog_mid_spotted_happy_1": [
+   0,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_grumpy_0": [
+   24,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_grumpy_1": [
+   48,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_held_0": [
+   72,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_held_1": [
+   96,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_held_2": [
+   120,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_held_3": [
+   144,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_land_0": [
+   168,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_land_1": [
+   192,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_beg_0": [
+   216,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_beg_1": [
+   240,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_tailchase_0": [
+   264,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_tailchase_1": [
+   288,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_tailchase_2": [
+   312,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_tailchase_3": [
+   336,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_zoom_0": [
+   360,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_zoom_1": [
+   384,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_zoom_2": [
+   408,
+   432,
+   24,
+   24
+  ],
+  "dog_mid_spotted_zoom_3": [
+   432,
+   432,
+   24,
+   24
+  ],
+  "dog_big_gray_idle_0": [
+   456,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_idle_1": [
+   488,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_sit_0": [
+   520,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_sit_1": [
+   552,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_sleep_0": [
+   584,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_sleep_1": [
+   616,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_right_0": [
+   648,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_right_1": [
+   680,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_right_2": [
+   712,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_right_3": [
+   744,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_left_0": [
+   776,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_left_1": [
+   808,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_left_2": [
+   840,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_left_3": [
+   872,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_up_0": [
+   904,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_up_1": [
+   936,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_up_2": [
+   968,
+   432,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_up_3": [
+   0,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_down_0": [
+   32,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_down_1": [
+   64,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_down_2": [
+   96,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_walk_down_3": [
+   128,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_eat_0": [
+   160,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_eat_1": [
+   192,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_happy_0": [
+   224,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_happy_1": [
+   256,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_grumpy_0": [
+   288,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_grumpy_1": [
+   320,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_held_0": [
+   352,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_held_1": [
+   384,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_held_2": [
+   416,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_held_3": [
+   448,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_land_0": [
+   480,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_land_1": [
+   512,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_beg_0": [
+   544,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_beg_1": [
+   576,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_tailchase_0": [
+   608,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_tailchase_1": [
+   640,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_tailchase_2": [
+   672,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_tailchase_3": [
+   704,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_zoom_0": [
+   736,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_zoom_1": [
+   768,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_zoom_2": [
+   800,
+   456,
+   32,
+   24
+  ],
+  "dog_big_gray_zoom_3": [
+   832,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_idle_0": [
+   864,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_idle_1": [
+   896,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_sit_0": [
+   928,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_sit_1": [
+   960,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_sleep_0": [
+   992,
+   456,
+   32,
+   24
+  ],
+  "dog_big_brown_sleep_1": [
+   0,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_right_0": [
+   32,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_right_1": [
+   64,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_right_2": [
+   96,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_right_3": [
+   128,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_left_0": [
+   160,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_left_1": [
+   192,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_left_2": [
+   224,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_left_3": [
+   256,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_up_0": [
+   288,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_up_1": [
+   320,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_up_2": [
+   352,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_up_3": [
+   384,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_down_0": [
+   416,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_down_1": [
+   448,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_down_2": [
+   480,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_walk_down_3": [
+   512,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_eat_0": [
+   544,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_eat_1": [
+   576,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_happy_0": [
+   608,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_happy_1": [
+   640,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_grumpy_0": [
+   672,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_grumpy_1": [
+   704,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_held_0": [
+   736,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_held_1": [
+   768,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_held_2": [
+   800,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_held_3": [
+   832,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_land_0": [
+   864,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_land_1": [
+   896,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_beg_0": [
+   928,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_beg_1": [
+   960,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_tailchase_0": [
+   992,
+   480,
+   32,
+   24
+  ],
+  "dog_big_brown_tailchase_1": [
+   0,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_tailchase_2": [
+   32,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_tailchase_3": [
+   64,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_zoom_0": [
+   96,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_zoom_1": [
+   128,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_zoom_2": [
+   160,
+   504,
+   32,
+   24
+  ],
+  "dog_big_brown_zoom_3": [
+   192,
+   504,
+   32,
+   24
+  ],
+  "bear_idle_0": [
+   224,
+   504,
+   32,
+   24
+  ],
+  "bear_idle_1": [
+   256,
+   504,
+   32,
+   24
+  ],
+  "bear_sit_0": [
+   288,
+   504,
+   32,
+   24
+  ],
+  "bear_sit_1": [
+   320,
+   504,
+   32,
+   24
+  ],
+  "bear_sleep_0": [
+   352,
+   504,
+   32,
+   24
+  ],
+  "bear_sleep_1": [
+   384,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_right_0": [
+   416,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_right_1": [
+   448,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_right_2": [
+   480,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_right_3": [
+   512,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_left_0": [
+   544,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_left_1": [
+   576,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_left_2": [
+   608,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_left_3": [
+   640,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_up_0": [
+   672,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_up_1": [
+   704,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_up_2": [
+   736,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_up_3": [
+   768,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_down_0": [
+   800,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_down_1": [
+   832,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_down_2": [
+   864,
+   504,
+   32,
+   24
+  ],
+  "bear_walk_down_3": [
+   896,
+   504,
+   32,
+   24
+  ],
+  "bear_eat_0": [
+   928,
+   504,
+   32,
+   24
+  ],
+  "bear_eat_1": [
+   960,
+   504,
+   32,
+   24
+  ],
+  "bear_happy_0": [
+   992,
+   504,
+   32,
+   24
+  ],
+  "bear_happy_1": [
+   0,
+   528,
+   32,
+   24
+  ],
+  "bear_grumpy_0": [
+   32,
+   528,
+   32,
+   24
+  ],
+  "bear_grumpy_1": [
+   64,
+   528,
+   32,
+   24
+  ],
+  "bear_lean_0": [
+   96,
+   528,
+   32,
+   24
+  ],
+  "bear_lean_1": [
+   128,
+   528,
+   32,
+   24
+  ],
+  "bear_back_turned_0": [
+   160,
+   528,
+   32,
+   24
+  ],
+  "bear_back_turned_1": [
+   192,
+   528,
+   32,
+   24
+  ],
+  "bear_block_0": [
+   224,
+   528,
+   32,
+   24
+  ],
+  "bear_block_1": [
+   256,
+   528,
+   32,
+   24
+  ],
+  "bear_boof_0": [
+   288,
+   528,
+   32,
+   24
+  ],
+  "bear_boof_1": [
+   320,
+   528,
+   32,
+   24
+  ],
+  "bear_boof_2": [
+   352,
+   528,
+   32,
+   24
+  ],
+  "bear_wiggle_0": [
+   384,
+   528,
+   32,
+   24
+  ],
+  "bear_wiggle_1": [
+   416,
+   528,
+   32,
+   24
+  ],
+  "bear_wiggle_2": [
+   448,
+   528,
+   32,
+   24
+  ],
+  "bear_wiggle_3": [
+   480,
+   528,
+   32,
+   24
+  ]
+ },
+ "anims": {
+  "cat_calico_idle": {
+   "frames": [
+    "cat_calico_idle_0",
+    "cat_calico_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_calico_sit": {
+   "frames": [
+    "cat_calico_sit_0",
+    "cat_calico_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_calico_sleep": {
+   "frames": [
+    "cat_calico_sleep_0",
+    "cat_calico_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_calico_walk_right": {
+   "frames": [
+    "cat_calico_walk_right_0",
+    "cat_calico_walk_right_1",
+    "cat_calico_walk_right_2",
+    "cat_calico_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_walk_left": {
+   "frames": [
+    "cat_calico_walk_left_0",
+    "cat_calico_walk_left_1",
+    "cat_calico_walk_left_2",
+    "cat_calico_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_walk_up": {
+   "frames": [
+    "cat_calico_walk_up_0",
+    "cat_calico_walk_up_1",
+    "cat_calico_walk_up_2",
+    "cat_calico_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_walk_down": {
+   "frames": [
+    "cat_calico_walk_down_0",
+    "cat_calico_walk_down_1",
+    "cat_calico_walk_down_2",
+    "cat_calico_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_eat": {
+   "frames": [
+    "cat_calico_eat_0",
+    "cat_calico_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_calico_happy": {
+   "frames": [
+    "cat_calico_happy_0",
+    "cat_calico_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_grumpy": {
+   "frames": [
+    "cat_calico_grumpy_0",
+    "cat_calico_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_calico_held": {
+   "frames": [
+    "cat_calico_held_0",
+    "cat_calico_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_calico_land": {
+   "frames": [
+    "cat_calico_land_0",
+    "cat_calico_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_calico_wash": {
+   "frames": [
+    "cat_calico_wash_0",
+    "cat_calico_wash_1",
+    "cat_calico_wash_2",
+    "cat_calico_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_calico_stretch": {
+   "frames": [
+    "cat_calico_stretch_0",
+    "cat_calico_stretch_1",
+    "cat_calico_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_calico_stare": {
+   "frames": [
+    "cat_calico_stare_0",
+    "cat_calico_stare_1",
+    "cat_calico_stare_2",
+    "cat_calico_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_calico_knock": {
+   "frames": [
+    "cat_calico_knock_0",
+    "cat_calico_knock_1",
+    "cat_calico_knock_2",
+    "cat_calico_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_black_idle": {
+   "frames": [
+    "cat_black_idle_0",
+    "cat_black_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_black_sit": {
+   "frames": [
+    "cat_black_sit_0",
+    "cat_black_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_black_sleep": {
+   "frames": [
+    "cat_black_sleep_0",
+    "cat_black_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_black_walk_right": {
+   "frames": [
+    "cat_black_walk_right_0",
+    "cat_black_walk_right_1",
+    "cat_black_walk_right_2",
+    "cat_black_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_walk_left": {
+   "frames": [
+    "cat_black_walk_left_0",
+    "cat_black_walk_left_1",
+    "cat_black_walk_left_2",
+    "cat_black_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_walk_up": {
+   "frames": [
+    "cat_black_walk_up_0",
+    "cat_black_walk_up_1",
+    "cat_black_walk_up_2",
+    "cat_black_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_walk_down": {
+   "frames": [
+    "cat_black_walk_down_0",
+    "cat_black_walk_down_1",
+    "cat_black_walk_down_2",
+    "cat_black_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_eat": {
+   "frames": [
+    "cat_black_eat_0",
+    "cat_black_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_black_happy": {
+   "frames": [
+    "cat_black_happy_0",
+    "cat_black_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_grumpy": {
+   "frames": [
+    "cat_black_grumpy_0",
+    "cat_black_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_black_held": {
+   "frames": [
+    "cat_black_held_0",
+    "cat_black_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_black_land": {
+   "frames": [
+    "cat_black_land_0",
+    "cat_black_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_black_wash": {
+   "frames": [
+    "cat_black_wash_0",
+    "cat_black_wash_1",
+    "cat_black_wash_2",
+    "cat_black_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_black_stretch": {
+   "frames": [
+    "cat_black_stretch_0",
+    "cat_black_stretch_1",
+    "cat_black_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_black_stare": {
+   "frames": [
+    "cat_black_stare_0",
+    "cat_black_stare_1",
+    "cat_black_stare_2",
+    "cat_black_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_black_knock": {
+   "frames": [
+    "cat_black_knock_0",
+    "cat_black_knock_1",
+    "cat_black_knock_2",
+    "cat_black_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_gray_idle": {
+   "frames": [
+    "cat_gray_idle_0",
+    "cat_gray_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_gray_sit": {
+   "frames": [
+    "cat_gray_sit_0",
+    "cat_gray_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_gray_sleep": {
+   "frames": [
+    "cat_gray_sleep_0",
+    "cat_gray_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_gray_walk_right": {
+   "frames": [
+    "cat_gray_walk_right_0",
+    "cat_gray_walk_right_1",
+    "cat_gray_walk_right_2",
+    "cat_gray_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_walk_left": {
+   "frames": [
+    "cat_gray_walk_left_0",
+    "cat_gray_walk_left_1",
+    "cat_gray_walk_left_2",
+    "cat_gray_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_walk_up": {
+   "frames": [
+    "cat_gray_walk_up_0",
+    "cat_gray_walk_up_1",
+    "cat_gray_walk_up_2",
+    "cat_gray_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_walk_down": {
+   "frames": [
+    "cat_gray_walk_down_0",
+    "cat_gray_walk_down_1",
+    "cat_gray_walk_down_2",
+    "cat_gray_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_eat": {
+   "frames": [
+    "cat_gray_eat_0",
+    "cat_gray_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_gray_happy": {
+   "frames": [
+    "cat_gray_happy_0",
+    "cat_gray_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_grumpy": {
+   "frames": [
+    "cat_gray_grumpy_0",
+    "cat_gray_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_gray_held": {
+   "frames": [
+    "cat_gray_held_0",
+    "cat_gray_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_gray_land": {
+   "frames": [
+    "cat_gray_land_0",
+    "cat_gray_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_gray_wash": {
+   "frames": [
+    "cat_gray_wash_0",
+    "cat_gray_wash_1",
+    "cat_gray_wash_2",
+    "cat_gray_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_gray_stretch": {
+   "frames": [
+    "cat_gray_stretch_0",
+    "cat_gray_stretch_1",
+    "cat_gray_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_gray_stare": {
+   "frames": [
+    "cat_gray_stare_0",
+    "cat_gray_stare_1",
+    "cat_gray_stare_2",
+    "cat_gray_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_gray_knock": {
+   "frames": [
+    "cat_gray_knock_0",
+    "cat_gray_knock_1",
+    "cat_gray_knock_2",
+    "cat_gray_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_orange_idle": {
+   "frames": [
+    "cat_orange_idle_0",
+    "cat_orange_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_orange_sit": {
+   "frames": [
+    "cat_orange_sit_0",
+    "cat_orange_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_orange_sleep": {
+   "frames": [
+    "cat_orange_sleep_0",
+    "cat_orange_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_orange_walk_right": {
+   "frames": [
+    "cat_orange_walk_right_0",
+    "cat_orange_walk_right_1",
+    "cat_orange_walk_right_2",
+    "cat_orange_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_walk_left": {
+   "frames": [
+    "cat_orange_walk_left_0",
+    "cat_orange_walk_left_1",
+    "cat_orange_walk_left_2",
+    "cat_orange_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_walk_up": {
+   "frames": [
+    "cat_orange_walk_up_0",
+    "cat_orange_walk_up_1",
+    "cat_orange_walk_up_2",
+    "cat_orange_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_walk_down": {
+   "frames": [
+    "cat_orange_walk_down_0",
+    "cat_orange_walk_down_1",
+    "cat_orange_walk_down_2",
+    "cat_orange_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_eat": {
+   "frames": [
+    "cat_orange_eat_0",
+    "cat_orange_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_orange_happy": {
+   "frames": [
+    "cat_orange_happy_0",
+    "cat_orange_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_grumpy": {
+   "frames": [
+    "cat_orange_grumpy_0",
+    "cat_orange_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_orange_held": {
+   "frames": [
+    "cat_orange_held_0",
+    "cat_orange_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_orange_land": {
+   "frames": [
+    "cat_orange_land_0",
+    "cat_orange_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_orange_wash": {
+   "frames": [
+    "cat_orange_wash_0",
+    "cat_orange_wash_1",
+    "cat_orange_wash_2",
+    "cat_orange_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_orange_stretch": {
+   "frames": [
+    "cat_orange_stretch_0",
+    "cat_orange_stretch_1",
+    "cat_orange_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_orange_stare": {
+   "frames": [
+    "cat_orange_stare_0",
+    "cat_orange_stare_1",
+    "cat_orange_stare_2",
+    "cat_orange_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_orange_knock": {
+   "frames": [
+    "cat_orange_knock_0",
+    "cat_orange_knock_1",
+    "cat_orange_knock_2",
+    "cat_orange_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_white_idle": {
+   "frames": [
+    "cat_white_idle_0",
+    "cat_white_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_white_sit": {
+   "frames": [
+    "cat_white_sit_0",
+    "cat_white_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_white_sleep": {
+   "frames": [
+    "cat_white_sleep_0",
+    "cat_white_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_white_walk_right": {
+   "frames": [
+    "cat_white_walk_right_0",
+    "cat_white_walk_right_1",
+    "cat_white_walk_right_2",
+    "cat_white_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_walk_left": {
+   "frames": [
+    "cat_white_walk_left_0",
+    "cat_white_walk_left_1",
+    "cat_white_walk_left_2",
+    "cat_white_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_walk_up": {
+   "frames": [
+    "cat_white_walk_up_0",
+    "cat_white_walk_up_1",
+    "cat_white_walk_up_2",
+    "cat_white_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_walk_down": {
+   "frames": [
+    "cat_white_walk_down_0",
+    "cat_white_walk_down_1",
+    "cat_white_walk_down_2",
+    "cat_white_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_eat": {
+   "frames": [
+    "cat_white_eat_0",
+    "cat_white_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_white_happy": {
+   "frames": [
+    "cat_white_happy_0",
+    "cat_white_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_grumpy": {
+   "frames": [
+    "cat_white_grumpy_0",
+    "cat_white_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_white_held": {
+   "frames": [
+    "cat_white_held_0",
+    "cat_white_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_white_land": {
+   "frames": [
+    "cat_white_land_0",
+    "cat_white_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_white_wash": {
+   "frames": [
+    "cat_white_wash_0",
+    "cat_white_wash_1",
+    "cat_white_wash_2",
+    "cat_white_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_white_stretch": {
+   "frames": [
+    "cat_white_stretch_0",
+    "cat_white_stretch_1",
+    "cat_white_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_white_stare": {
+   "frames": [
+    "cat_white_stare_0",
+    "cat_white_stare_1",
+    "cat_white_stare_2",
+    "cat_white_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_white_knock": {
+   "frames": [
+    "cat_white_knock_0",
+    "cat_white_knock_1",
+    "cat_white_knock_2",
+    "cat_white_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_tuxedo_idle": {
+   "frames": [
+    "cat_tuxedo_idle_0",
+    "cat_tuxedo_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_tuxedo_sit": {
+   "frames": [
+    "cat_tuxedo_sit_0",
+    "cat_tuxedo_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_tuxedo_sleep": {
+   "frames": [
+    "cat_tuxedo_sleep_0",
+    "cat_tuxedo_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_tuxedo_walk_right": {
+   "frames": [
+    "cat_tuxedo_walk_right_0",
+    "cat_tuxedo_walk_right_1",
+    "cat_tuxedo_walk_right_2",
+    "cat_tuxedo_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_walk_left": {
+   "frames": [
+    "cat_tuxedo_walk_left_0",
+    "cat_tuxedo_walk_left_1",
+    "cat_tuxedo_walk_left_2",
+    "cat_tuxedo_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_walk_up": {
+   "frames": [
+    "cat_tuxedo_walk_up_0",
+    "cat_tuxedo_walk_up_1",
+    "cat_tuxedo_walk_up_2",
+    "cat_tuxedo_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_walk_down": {
+   "frames": [
+    "cat_tuxedo_walk_down_0",
+    "cat_tuxedo_walk_down_1",
+    "cat_tuxedo_walk_down_2",
+    "cat_tuxedo_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_eat": {
+   "frames": [
+    "cat_tuxedo_eat_0",
+    "cat_tuxedo_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_tuxedo_happy": {
+   "frames": [
+    "cat_tuxedo_happy_0",
+    "cat_tuxedo_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_grumpy": {
+   "frames": [
+    "cat_tuxedo_grumpy_0",
+    "cat_tuxedo_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_tuxedo_held": {
+   "frames": [
+    "cat_tuxedo_held_0",
+    "cat_tuxedo_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_tuxedo_land": {
+   "frames": [
+    "cat_tuxedo_land_0",
+    "cat_tuxedo_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_tuxedo_wash": {
+   "frames": [
+    "cat_tuxedo_wash_0",
+    "cat_tuxedo_wash_1",
+    "cat_tuxedo_wash_2",
+    "cat_tuxedo_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_tuxedo_stretch": {
+   "frames": [
+    "cat_tuxedo_stretch_0",
+    "cat_tuxedo_stretch_1",
+    "cat_tuxedo_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_tuxedo_stare": {
+   "frames": [
+    "cat_tuxedo_stare_0",
+    "cat_tuxedo_stare_1",
+    "cat_tuxedo_stare_2",
+    "cat_tuxedo_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_tuxedo_knock": {
+   "frames": [
+    "cat_tuxedo_knock_0",
+    "cat_tuxedo_knock_1",
+    "cat_tuxedo_knock_2",
+    "cat_tuxedo_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_siamese_idle": {
+   "frames": [
+    "cat_siamese_idle_0",
+    "cat_siamese_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_siamese_sit": {
+   "frames": [
+    "cat_siamese_sit_0",
+    "cat_siamese_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_siamese_sleep": {
+   "frames": [
+    "cat_siamese_sleep_0",
+    "cat_siamese_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_siamese_walk_right": {
+   "frames": [
+    "cat_siamese_walk_right_0",
+    "cat_siamese_walk_right_1",
+    "cat_siamese_walk_right_2",
+    "cat_siamese_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_walk_left": {
+   "frames": [
+    "cat_siamese_walk_left_0",
+    "cat_siamese_walk_left_1",
+    "cat_siamese_walk_left_2",
+    "cat_siamese_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_walk_up": {
+   "frames": [
+    "cat_siamese_walk_up_0",
+    "cat_siamese_walk_up_1",
+    "cat_siamese_walk_up_2",
+    "cat_siamese_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_walk_down": {
+   "frames": [
+    "cat_siamese_walk_down_0",
+    "cat_siamese_walk_down_1",
+    "cat_siamese_walk_down_2",
+    "cat_siamese_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_eat": {
+   "frames": [
+    "cat_siamese_eat_0",
+    "cat_siamese_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_siamese_happy": {
+   "frames": [
+    "cat_siamese_happy_0",
+    "cat_siamese_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_grumpy": {
+   "frames": [
+    "cat_siamese_grumpy_0",
+    "cat_siamese_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_siamese_held": {
+   "frames": [
+    "cat_siamese_held_0",
+    "cat_siamese_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_siamese_land": {
+   "frames": [
+    "cat_siamese_land_0",
+    "cat_siamese_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_siamese_wash": {
+   "frames": [
+    "cat_siamese_wash_0",
+    "cat_siamese_wash_1",
+    "cat_siamese_wash_2",
+    "cat_siamese_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_siamese_stretch": {
+   "frames": [
+    "cat_siamese_stretch_0",
+    "cat_siamese_stretch_1",
+    "cat_siamese_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_siamese_stare": {
+   "frames": [
+    "cat_siamese_stare_0",
+    "cat_siamese_stare_1",
+    "cat_siamese_stare_2",
+    "cat_siamese_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_siamese_knock": {
+   "frames": [
+    "cat_siamese_knock_0",
+    "cat_siamese_knock_1",
+    "cat_siamese_knock_2",
+    "cat_siamese_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "cat_brown_idle": {
+   "frames": [
+    "cat_brown_idle_0",
+    "cat_brown_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_brown_sit": {
+   "frames": [
+    "cat_brown_sit_0",
+    "cat_brown_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_brown_sleep": {
+   "frames": [
+    "cat_brown_sleep_0",
+    "cat_brown_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "cat_brown_walk_right": {
+   "frames": [
+    "cat_brown_walk_right_0",
+    "cat_brown_walk_right_1",
+    "cat_brown_walk_right_2",
+    "cat_brown_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_walk_left": {
+   "frames": [
+    "cat_brown_walk_left_0",
+    "cat_brown_walk_left_1",
+    "cat_brown_walk_left_2",
+    "cat_brown_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_walk_up": {
+   "frames": [
+    "cat_brown_walk_up_0",
+    "cat_brown_walk_up_1",
+    "cat_brown_walk_up_2",
+    "cat_brown_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_walk_down": {
+   "frames": [
+    "cat_brown_walk_down_0",
+    "cat_brown_walk_down_1",
+    "cat_brown_walk_down_2",
+    "cat_brown_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_eat": {
+   "frames": [
+    "cat_brown_eat_0",
+    "cat_brown_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_brown_happy": {
+   "frames": [
+    "cat_brown_happy_0",
+    "cat_brown_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_grumpy": {
+   "frames": [
+    "cat_brown_grumpy_0",
+    "cat_brown_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "cat_brown_held": {
+   "frames": [
+    "cat_brown_held_0",
+    "cat_brown_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "cat_brown_land": {
+   "frames": [
+    "cat_brown_land_0",
+    "cat_brown_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "cat_brown_wash": {
+   "frames": [
+    "cat_brown_wash_0",
+    "cat_brown_wash_1",
+    "cat_brown_wash_2",
+    "cat_brown_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "cat_brown_stretch": {
+   "frames": [
+    "cat_brown_stretch_0",
+    "cat_brown_stretch_1",
+    "cat_brown_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "cat_brown_stare": {
+   "frames": [
+    "cat_brown_stare_0",
+    "cat_brown_stare_1",
+    "cat_brown_stare_2",
+    "cat_brown_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "cat_brown_knock": {
+   "frames": [
+    "cat_brown_knock_0",
+    "cat_brown_knock_1",
+    "cat_brown_knock_2",
+    "cat_brown_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "hannah_cat_idle": {
+   "frames": [
+    "hannah_cat_idle_0",
+    "hannah_cat_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "hannah_cat_sit": {
+   "frames": [
+    "hannah_cat_sit_0",
+    "hannah_cat_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "hannah_cat_sleep": {
+   "frames": [
+    "hannah_cat_sleep_0",
+    "hannah_cat_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "hannah_cat_walk_right": {
+   "frames": [
+    "hannah_cat_walk_right_0",
+    "hannah_cat_walk_right_1",
+    "hannah_cat_walk_right_2",
+    "hannah_cat_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_walk_left": {
+   "frames": [
+    "hannah_cat_walk_left_0",
+    "hannah_cat_walk_left_1",
+    "hannah_cat_walk_left_2",
+    "hannah_cat_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_walk_up": {
+   "frames": [
+    "hannah_cat_walk_up_0",
+    "hannah_cat_walk_up_1",
+    "hannah_cat_walk_up_2",
+    "hannah_cat_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_walk_down": {
+   "frames": [
+    "hannah_cat_walk_down_0",
+    "hannah_cat_walk_down_1",
+    "hannah_cat_walk_down_2",
+    "hannah_cat_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_eat": {
+   "frames": [
+    "hannah_cat_eat_0",
+    "hannah_cat_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "hannah_cat_happy": {
+   "frames": [
+    "hannah_cat_happy_0",
+    "hannah_cat_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_grumpy": {
+   "frames": [
+    "hannah_cat_grumpy_0",
+    "hannah_cat_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "hannah_cat_held": {
+   "frames": [
+    "hannah_cat_held_0",
+    "hannah_cat_held_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "hannah_cat_land": {
+   "frames": [
+    "hannah_cat_land_0",
+    "hannah_cat_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "hannah_cat_wash": {
+   "frames": [
+    "hannah_cat_wash_0",
+    "hannah_cat_wash_1",
+    "hannah_cat_wash_2",
+    "hannah_cat_wash_3"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "hannah_cat_stretch": {
+   "frames": [
+    "hannah_cat_stretch_0",
+    "hannah_cat_stretch_1",
+    "hannah_cat_stretch_2"
+   ],
+   "fps": 2,
+   "loop": false
+  },
+  "hannah_cat_stare": {
+   "frames": [
+    "hannah_cat_stare_0",
+    "hannah_cat_stare_1",
+    "hannah_cat_stare_2",
+    "hannah_cat_stare_3"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "hannah_cat_knock": {
+   "frames": [
+    "hannah_cat_knock_0",
+    "hannah_cat_knock_1",
+    "hannah_cat_knock_2",
+    "hannah_cat_knock_3"
+   ],
+   "fps": 5,
+   "loop": false
+  },
+  "dog_small_tan_idle": {
+   "frames": [
+    "dog_small_tan_idle_0",
+    "dog_small_tan_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_tan_sit": {
+   "frames": [
+    "dog_small_tan_sit_0",
+    "dog_small_tan_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_tan_sleep": {
+   "frames": [
+    "dog_small_tan_sleep_0",
+    "dog_small_tan_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_small_tan_walk_right": {
+   "frames": [
+    "dog_small_tan_walk_right_0",
+    "dog_small_tan_walk_right_1",
+    "dog_small_tan_walk_right_2",
+    "dog_small_tan_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_walk_left": {
+   "frames": [
+    "dog_small_tan_walk_left_0",
+    "dog_small_tan_walk_left_1",
+    "dog_small_tan_walk_left_2",
+    "dog_small_tan_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_walk_up": {
+   "frames": [
+    "dog_small_tan_walk_up_0",
+    "dog_small_tan_walk_up_1",
+    "dog_small_tan_walk_up_2",
+    "dog_small_tan_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_walk_down": {
+   "frames": [
+    "dog_small_tan_walk_down_0",
+    "dog_small_tan_walk_down_1",
+    "dog_small_tan_walk_down_2",
+    "dog_small_tan_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_eat": {
+   "frames": [
+    "dog_small_tan_eat_0",
+    "dog_small_tan_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_tan_happy": {
+   "frames": [
+    "dog_small_tan_happy_0",
+    "dog_small_tan_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_grumpy": {
+   "frames": [
+    "dog_small_tan_grumpy_0",
+    "dog_small_tan_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_small_tan_held": {
+   "frames": [
+    "dog_small_tan_held_0",
+    "dog_small_tan_held_1",
+    "dog_small_tan_held_2",
+    "dog_small_tan_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_tan_land": {
+   "frames": [
+    "dog_small_tan_land_0",
+    "dog_small_tan_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_small_tan_beg": {
+   "frames": [
+    "dog_small_tan_beg_0",
+    "dog_small_tan_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_tan_tailchase": {
+   "frames": [
+    "dog_small_tan_tailchase_0",
+    "dog_small_tan_tailchase_1",
+    "dog_small_tan_tailchase_2",
+    "dog_small_tan_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_small_tan_zoom": {
+   "frames": [
+    "dog_small_tan_zoom_0",
+    "dog_small_tan_zoom_1",
+    "dog_small_tan_zoom_2",
+    "dog_small_tan_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_small_white_idle": {
+   "frames": [
+    "dog_small_white_idle_0",
+    "dog_small_white_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_white_sit": {
+   "frames": [
+    "dog_small_white_sit_0",
+    "dog_small_white_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_white_sleep": {
+   "frames": [
+    "dog_small_white_sleep_0",
+    "dog_small_white_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_small_white_walk_right": {
+   "frames": [
+    "dog_small_white_walk_right_0",
+    "dog_small_white_walk_right_1",
+    "dog_small_white_walk_right_2",
+    "dog_small_white_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_walk_left": {
+   "frames": [
+    "dog_small_white_walk_left_0",
+    "dog_small_white_walk_left_1",
+    "dog_small_white_walk_left_2",
+    "dog_small_white_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_walk_up": {
+   "frames": [
+    "dog_small_white_walk_up_0",
+    "dog_small_white_walk_up_1",
+    "dog_small_white_walk_up_2",
+    "dog_small_white_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_walk_down": {
+   "frames": [
+    "dog_small_white_walk_down_0",
+    "dog_small_white_walk_down_1",
+    "dog_small_white_walk_down_2",
+    "dog_small_white_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_eat": {
+   "frames": [
+    "dog_small_white_eat_0",
+    "dog_small_white_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_white_happy": {
+   "frames": [
+    "dog_small_white_happy_0",
+    "dog_small_white_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_grumpy": {
+   "frames": [
+    "dog_small_white_grumpy_0",
+    "dog_small_white_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_small_white_held": {
+   "frames": [
+    "dog_small_white_held_0",
+    "dog_small_white_held_1",
+    "dog_small_white_held_2",
+    "dog_small_white_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_white_land": {
+   "frames": [
+    "dog_small_white_land_0",
+    "dog_small_white_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_small_white_beg": {
+   "frames": [
+    "dog_small_white_beg_0",
+    "dog_small_white_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_white_tailchase": {
+   "frames": [
+    "dog_small_white_tailchase_0",
+    "dog_small_white_tailchase_1",
+    "dog_small_white_tailchase_2",
+    "dog_small_white_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_small_white_zoom": {
+   "frames": [
+    "dog_small_white_zoom_0",
+    "dog_small_white_zoom_1",
+    "dog_small_white_zoom_2",
+    "dog_small_white_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_small_black_idle": {
+   "frames": [
+    "dog_small_black_idle_0",
+    "dog_small_black_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_black_sit": {
+   "frames": [
+    "dog_small_black_sit_0",
+    "dog_small_black_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_black_sleep": {
+   "frames": [
+    "dog_small_black_sleep_0",
+    "dog_small_black_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_small_black_walk_right": {
+   "frames": [
+    "dog_small_black_walk_right_0",
+    "dog_small_black_walk_right_1",
+    "dog_small_black_walk_right_2",
+    "dog_small_black_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_walk_left": {
+   "frames": [
+    "dog_small_black_walk_left_0",
+    "dog_small_black_walk_left_1",
+    "dog_small_black_walk_left_2",
+    "dog_small_black_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_walk_up": {
+   "frames": [
+    "dog_small_black_walk_up_0",
+    "dog_small_black_walk_up_1",
+    "dog_small_black_walk_up_2",
+    "dog_small_black_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_walk_down": {
+   "frames": [
+    "dog_small_black_walk_down_0",
+    "dog_small_black_walk_down_1",
+    "dog_small_black_walk_down_2",
+    "dog_small_black_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_eat": {
+   "frames": [
+    "dog_small_black_eat_0",
+    "dog_small_black_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_black_happy": {
+   "frames": [
+    "dog_small_black_happy_0",
+    "dog_small_black_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_grumpy": {
+   "frames": [
+    "dog_small_black_grumpy_0",
+    "dog_small_black_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_small_black_held": {
+   "frames": [
+    "dog_small_black_held_0",
+    "dog_small_black_held_1",
+    "dog_small_black_held_2",
+    "dog_small_black_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_black_land": {
+   "frames": [
+    "dog_small_black_land_0",
+    "dog_small_black_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_small_black_beg": {
+   "frames": [
+    "dog_small_black_beg_0",
+    "dog_small_black_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_black_tailchase": {
+   "frames": [
+    "dog_small_black_tailchase_0",
+    "dog_small_black_tailchase_1",
+    "dog_small_black_tailchase_2",
+    "dog_small_black_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_small_black_zoom": {
+   "frames": [
+    "dog_small_black_zoom_0",
+    "dog_small_black_zoom_1",
+    "dog_small_black_zoom_2",
+    "dog_small_black_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_small_brown_idle": {
+   "frames": [
+    "dog_small_brown_idle_0",
+    "dog_small_brown_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_brown_sit": {
+   "frames": [
+    "dog_small_brown_sit_0",
+    "dog_small_brown_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_small_brown_sleep": {
+   "frames": [
+    "dog_small_brown_sleep_0",
+    "dog_small_brown_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_small_brown_walk_right": {
+   "frames": [
+    "dog_small_brown_walk_right_0",
+    "dog_small_brown_walk_right_1",
+    "dog_small_brown_walk_right_2",
+    "dog_small_brown_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_walk_left": {
+   "frames": [
+    "dog_small_brown_walk_left_0",
+    "dog_small_brown_walk_left_1",
+    "dog_small_brown_walk_left_2",
+    "dog_small_brown_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_walk_up": {
+   "frames": [
+    "dog_small_brown_walk_up_0",
+    "dog_small_brown_walk_up_1",
+    "dog_small_brown_walk_up_2",
+    "dog_small_brown_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_walk_down": {
+   "frames": [
+    "dog_small_brown_walk_down_0",
+    "dog_small_brown_walk_down_1",
+    "dog_small_brown_walk_down_2",
+    "dog_small_brown_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_eat": {
+   "frames": [
+    "dog_small_brown_eat_0",
+    "dog_small_brown_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_brown_happy": {
+   "frames": [
+    "dog_small_brown_happy_0",
+    "dog_small_brown_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_grumpy": {
+   "frames": [
+    "dog_small_brown_grumpy_0",
+    "dog_small_brown_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_small_brown_held": {
+   "frames": [
+    "dog_small_brown_held_0",
+    "dog_small_brown_held_1",
+    "dog_small_brown_held_2",
+    "dog_small_brown_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_small_brown_land": {
+   "frames": [
+    "dog_small_brown_land_0",
+    "dog_small_brown_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_small_brown_beg": {
+   "frames": [
+    "dog_small_brown_beg_0",
+    "dog_small_brown_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_small_brown_tailchase": {
+   "frames": [
+    "dog_small_brown_tailchase_0",
+    "dog_small_brown_tailchase_1",
+    "dog_small_brown_tailchase_2",
+    "dog_small_brown_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_small_brown_zoom": {
+   "frames": [
+    "dog_small_brown_zoom_0",
+    "dog_small_brown_zoom_1",
+    "dog_small_brown_zoom_2",
+    "dog_small_brown_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_mid_gold_idle": {
+   "frames": [
+    "dog_mid_gold_idle_0",
+    "dog_mid_gold_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_gold_sit": {
+   "frames": [
+    "dog_mid_gold_sit_0",
+    "dog_mid_gold_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_gold_sleep": {
+   "frames": [
+    "dog_mid_gold_sleep_0",
+    "dog_mid_gold_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_mid_gold_walk_right": {
+   "frames": [
+    "dog_mid_gold_walk_right_0",
+    "dog_mid_gold_walk_right_1",
+    "dog_mid_gold_walk_right_2",
+    "dog_mid_gold_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_walk_left": {
+   "frames": [
+    "dog_mid_gold_walk_left_0",
+    "dog_mid_gold_walk_left_1",
+    "dog_mid_gold_walk_left_2",
+    "dog_mid_gold_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_walk_up": {
+   "frames": [
+    "dog_mid_gold_walk_up_0",
+    "dog_mid_gold_walk_up_1",
+    "dog_mid_gold_walk_up_2",
+    "dog_mid_gold_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_walk_down": {
+   "frames": [
+    "dog_mid_gold_walk_down_0",
+    "dog_mid_gold_walk_down_1",
+    "dog_mid_gold_walk_down_2",
+    "dog_mid_gold_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_eat": {
+   "frames": [
+    "dog_mid_gold_eat_0",
+    "dog_mid_gold_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_gold_happy": {
+   "frames": [
+    "dog_mid_gold_happy_0",
+    "dog_mid_gold_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_grumpy": {
+   "frames": [
+    "dog_mid_gold_grumpy_0",
+    "dog_mid_gold_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_mid_gold_held": {
+   "frames": [
+    "dog_mid_gold_held_0",
+    "dog_mid_gold_held_1",
+    "dog_mid_gold_held_2",
+    "dog_mid_gold_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_gold_land": {
+   "frames": [
+    "dog_mid_gold_land_0",
+    "dog_mid_gold_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_mid_gold_beg": {
+   "frames": [
+    "dog_mid_gold_beg_0",
+    "dog_mid_gold_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_gold_tailchase": {
+   "frames": [
+    "dog_mid_gold_tailchase_0",
+    "dog_mid_gold_tailchase_1",
+    "dog_mid_gold_tailchase_2",
+    "dog_mid_gold_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_mid_gold_zoom": {
+   "frames": [
+    "dog_mid_gold_zoom_0",
+    "dog_mid_gold_zoom_1",
+    "dog_mid_gold_zoom_2",
+    "dog_mid_gold_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_mid_black_idle": {
+   "frames": [
+    "dog_mid_black_idle_0",
+    "dog_mid_black_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_black_sit": {
+   "frames": [
+    "dog_mid_black_sit_0",
+    "dog_mid_black_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_black_sleep": {
+   "frames": [
+    "dog_mid_black_sleep_0",
+    "dog_mid_black_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_mid_black_walk_right": {
+   "frames": [
+    "dog_mid_black_walk_right_0",
+    "dog_mid_black_walk_right_1",
+    "dog_mid_black_walk_right_2",
+    "dog_mid_black_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_walk_left": {
+   "frames": [
+    "dog_mid_black_walk_left_0",
+    "dog_mid_black_walk_left_1",
+    "dog_mid_black_walk_left_2",
+    "dog_mid_black_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_walk_up": {
+   "frames": [
+    "dog_mid_black_walk_up_0",
+    "dog_mid_black_walk_up_1",
+    "dog_mid_black_walk_up_2",
+    "dog_mid_black_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_walk_down": {
+   "frames": [
+    "dog_mid_black_walk_down_0",
+    "dog_mid_black_walk_down_1",
+    "dog_mid_black_walk_down_2",
+    "dog_mid_black_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_eat": {
+   "frames": [
+    "dog_mid_black_eat_0",
+    "dog_mid_black_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_black_happy": {
+   "frames": [
+    "dog_mid_black_happy_0",
+    "dog_mid_black_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_grumpy": {
+   "frames": [
+    "dog_mid_black_grumpy_0",
+    "dog_mid_black_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_mid_black_held": {
+   "frames": [
+    "dog_mid_black_held_0",
+    "dog_mid_black_held_1",
+    "dog_mid_black_held_2",
+    "dog_mid_black_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_black_land": {
+   "frames": [
+    "dog_mid_black_land_0",
+    "dog_mid_black_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_mid_black_beg": {
+   "frames": [
+    "dog_mid_black_beg_0",
+    "dog_mid_black_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_black_tailchase": {
+   "frames": [
+    "dog_mid_black_tailchase_0",
+    "dog_mid_black_tailchase_1",
+    "dog_mid_black_tailchase_2",
+    "dog_mid_black_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_mid_black_zoom": {
+   "frames": [
+    "dog_mid_black_zoom_0",
+    "dog_mid_black_zoom_1",
+    "dog_mid_black_zoom_2",
+    "dog_mid_black_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_mid_brown_idle": {
+   "frames": [
+    "dog_mid_brown_idle_0",
+    "dog_mid_brown_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_brown_sit": {
+   "frames": [
+    "dog_mid_brown_sit_0",
+    "dog_mid_brown_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_brown_sleep": {
+   "frames": [
+    "dog_mid_brown_sleep_0",
+    "dog_mid_brown_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_mid_brown_walk_right": {
+   "frames": [
+    "dog_mid_brown_walk_right_0",
+    "dog_mid_brown_walk_right_1",
+    "dog_mid_brown_walk_right_2",
+    "dog_mid_brown_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_walk_left": {
+   "frames": [
+    "dog_mid_brown_walk_left_0",
+    "dog_mid_brown_walk_left_1",
+    "dog_mid_brown_walk_left_2",
+    "dog_mid_brown_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_walk_up": {
+   "frames": [
+    "dog_mid_brown_walk_up_0",
+    "dog_mid_brown_walk_up_1",
+    "dog_mid_brown_walk_up_2",
+    "dog_mid_brown_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_walk_down": {
+   "frames": [
+    "dog_mid_brown_walk_down_0",
+    "dog_mid_brown_walk_down_1",
+    "dog_mid_brown_walk_down_2",
+    "dog_mid_brown_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_eat": {
+   "frames": [
+    "dog_mid_brown_eat_0",
+    "dog_mid_brown_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_brown_happy": {
+   "frames": [
+    "dog_mid_brown_happy_0",
+    "dog_mid_brown_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_grumpy": {
+   "frames": [
+    "dog_mid_brown_grumpy_0",
+    "dog_mid_brown_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_mid_brown_held": {
+   "frames": [
+    "dog_mid_brown_held_0",
+    "dog_mid_brown_held_1",
+    "dog_mid_brown_held_2",
+    "dog_mid_brown_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_brown_land": {
+   "frames": [
+    "dog_mid_brown_land_0",
+    "dog_mid_brown_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_mid_brown_beg": {
+   "frames": [
+    "dog_mid_brown_beg_0",
+    "dog_mid_brown_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_brown_tailchase": {
+   "frames": [
+    "dog_mid_brown_tailchase_0",
+    "dog_mid_brown_tailchase_1",
+    "dog_mid_brown_tailchase_2",
+    "dog_mid_brown_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_mid_brown_zoom": {
+   "frames": [
+    "dog_mid_brown_zoom_0",
+    "dog_mid_brown_zoom_1",
+    "dog_mid_brown_zoom_2",
+    "dog_mid_brown_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_mid_spotted_idle": {
+   "frames": [
+    "dog_mid_spotted_idle_0",
+    "dog_mid_spotted_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_spotted_sit": {
+   "frames": [
+    "dog_mid_spotted_sit_0",
+    "dog_mid_spotted_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_mid_spotted_sleep": {
+   "frames": [
+    "dog_mid_spotted_sleep_0",
+    "dog_mid_spotted_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_mid_spotted_walk_right": {
+   "frames": [
+    "dog_mid_spotted_walk_right_0",
+    "dog_mid_spotted_walk_right_1",
+    "dog_mid_spotted_walk_right_2",
+    "dog_mid_spotted_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_walk_left": {
+   "frames": [
+    "dog_mid_spotted_walk_left_0",
+    "dog_mid_spotted_walk_left_1",
+    "dog_mid_spotted_walk_left_2",
+    "dog_mid_spotted_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_walk_up": {
+   "frames": [
+    "dog_mid_spotted_walk_up_0",
+    "dog_mid_spotted_walk_up_1",
+    "dog_mid_spotted_walk_up_2",
+    "dog_mid_spotted_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_walk_down": {
+   "frames": [
+    "dog_mid_spotted_walk_down_0",
+    "dog_mid_spotted_walk_down_1",
+    "dog_mid_spotted_walk_down_2",
+    "dog_mid_spotted_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_eat": {
+   "frames": [
+    "dog_mid_spotted_eat_0",
+    "dog_mid_spotted_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_spotted_happy": {
+   "frames": [
+    "dog_mid_spotted_happy_0",
+    "dog_mid_spotted_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_grumpy": {
+   "frames": [
+    "dog_mid_spotted_grumpy_0",
+    "dog_mid_spotted_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_mid_spotted_held": {
+   "frames": [
+    "dog_mid_spotted_held_0",
+    "dog_mid_spotted_held_1",
+    "dog_mid_spotted_held_2",
+    "dog_mid_spotted_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_mid_spotted_land": {
+   "frames": [
+    "dog_mid_spotted_land_0",
+    "dog_mid_spotted_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_mid_spotted_beg": {
+   "frames": [
+    "dog_mid_spotted_beg_0",
+    "dog_mid_spotted_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_mid_spotted_tailchase": {
+   "frames": [
+    "dog_mid_spotted_tailchase_0",
+    "dog_mid_spotted_tailchase_1",
+    "dog_mid_spotted_tailchase_2",
+    "dog_mid_spotted_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_mid_spotted_zoom": {
+   "frames": [
+    "dog_mid_spotted_zoom_0",
+    "dog_mid_spotted_zoom_1",
+    "dog_mid_spotted_zoom_2",
+    "dog_mid_spotted_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_big_gray_idle": {
+   "frames": [
+    "dog_big_gray_idle_0",
+    "dog_big_gray_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_big_gray_sit": {
+   "frames": [
+    "dog_big_gray_sit_0",
+    "dog_big_gray_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_big_gray_sleep": {
+   "frames": [
+    "dog_big_gray_sleep_0",
+    "dog_big_gray_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_big_gray_walk_right": {
+   "frames": [
+    "dog_big_gray_walk_right_0",
+    "dog_big_gray_walk_right_1",
+    "dog_big_gray_walk_right_2",
+    "dog_big_gray_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_walk_left": {
+   "frames": [
+    "dog_big_gray_walk_left_0",
+    "dog_big_gray_walk_left_1",
+    "dog_big_gray_walk_left_2",
+    "dog_big_gray_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_walk_up": {
+   "frames": [
+    "dog_big_gray_walk_up_0",
+    "dog_big_gray_walk_up_1",
+    "dog_big_gray_walk_up_2",
+    "dog_big_gray_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_walk_down": {
+   "frames": [
+    "dog_big_gray_walk_down_0",
+    "dog_big_gray_walk_down_1",
+    "dog_big_gray_walk_down_2",
+    "dog_big_gray_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_eat": {
+   "frames": [
+    "dog_big_gray_eat_0",
+    "dog_big_gray_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_big_gray_happy": {
+   "frames": [
+    "dog_big_gray_happy_0",
+    "dog_big_gray_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_grumpy": {
+   "frames": [
+    "dog_big_gray_grumpy_0",
+    "dog_big_gray_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_big_gray_held": {
+   "frames": [
+    "dog_big_gray_held_0",
+    "dog_big_gray_held_1",
+    "dog_big_gray_held_2",
+    "dog_big_gray_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_gray_land": {
+   "frames": [
+    "dog_big_gray_land_0",
+    "dog_big_gray_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_big_gray_beg": {
+   "frames": [
+    "dog_big_gray_beg_0",
+    "dog_big_gray_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_big_gray_tailchase": {
+   "frames": [
+    "dog_big_gray_tailchase_0",
+    "dog_big_gray_tailchase_1",
+    "dog_big_gray_tailchase_2",
+    "dog_big_gray_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_big_gray_zoom": {
+   "frames": [
+    "dog_big_gray_zoom_0",
+    "dog_big_gray_zoom_1",
+    "dog_big_gray_zoom_2",
+    "dog_big_gray_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "dog_big_brown_idle": {
+   "frames": [
+    "dog_big_brown_idle_0",
+    "dog_big_brown_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_big_brown_sit": {
+   "frames": [
+    "dog_big_brown_sit_0",
+    "dog_big_brown_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "dog_big_brown_sleep": {
+   "frames": [
+    "dog_big_brown_sleep_0",
+    "dog_big_brown_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "dog_big_brown_walk_right": {
+   "frames": [
+    "dog_big_brown_walk_right_0",
+    "dog_big_brown_walk_right_1",
+    "dog_big_brown_walk_right_2",
+    "dog_big_brown_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_walk_left": {
+   "frames": [
+    "dog_big_brown_walk_left_0",
+    "dog_big_brown_walk_left_1",
+    "dog_big_brown_walk_left_2",
+    "dog_big_brown_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_walk_up": {
+   "frames": [
+    "dog_big_brown_walk_up_0",
+    "dog_big_brown_walk_up_1",
+    "dog_big_brown_walk_up_2",
+    "dog_big_brown_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_walk_down": {
+   "frames": [
+    "dog_big_brown_walk_down_0",
+    "dog_big_brown_walk_down_1",
+    "dog_big_brown_walk_down_2",
+    "dog_big_brown_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_eat": {
+   "frames": [
+    "dog_big_brown_eat_0",
+    "dog_big_brown_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_big_brown_happy": {
+   "frames": [
+    "dog_big_brown_happy_0",
+    "dog_big_brown_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_grumpy": {
+   "frames": [
+    "dog_big_brown_grumpy_0",
+    "dog_big_brown_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "dog_big_brown_held": {
+   "frames": [
+    "dog_big_brown_held_0",
+    "dog_big_brown_held_1",
+    "dog_big_brown_held_2",
+    "dog_big_brown_held_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "dog_big_brown_land": {
+   "frames": [
+    "dog_big_brown_land_0",
+    "dog_big_brown_land_1"
+   ],
+   "fps": 6,
+   "loop": false
+  },
+  "dog_big_brown_beg": {
+   "frames": [
+    "dog_big_brown_beg_0",
+    "dog_big_brown_beg_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "dog_big_brown_tailchase": {
+   "frames": [
+    "dog_big_brown_tailchase_0",
+    "dog_big_brown_tailchase_1",
+    "dog_big_brown_tailchase_2",
+    "dog_big_brown_tailchase_3"
+   ],
+   "fps": 10,
+   "loop": true
+  },
+  "dog_big_brown_zoom": {
+   "frames": [
+    "dog_big_brown_zoom_0",
+    "dog_big_brown_zoom_1",
+    "dog_big_brown_zoom_2",
+    "dog_big_brown_zoom_3"
+   ],
+   "fps": 12,
+   "loop": true
+  },
+  "bear_idle": {
+   "frames": [
+    "bear_idle_0",
+    "bear_idle_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bear_sit": {
+   "frames": [
+    "bear_sit_0",
+    "bear_sit_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bear_sleep": {
+   "frames": [
+    "bear_sleep_0",
+    "bear_sleep_1"
+   ],
+   "fps": 1,
+   "loop": true
+  },
+  "bear_walk_right": {
+   "frames": [
+    "bear_walk_right_0",
+    "bear_walk_right_1",
+    "bear_walk_right_2",
+    "bear_walk_right_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bear_walk_left": {
+   "frames": [
+    "bear_walk_left_0",
+    "bear_walk_left_1",
+    "bear_walk_left_2",
+    "bear_walk_left_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bear_walk_up": {
+   "frames": [
+    "bear_walk_up_0",
+    "bear_walk_up_1",
+    "bear_walk_up_2",
+    "bear_walk_up_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bear_walk_down": {
+   "frames": [
+    "bear_walk_down_0",
+    "bear_walk_down_1",
+    "bear_walk_down_2",
+    "bear_walk_down_3"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bear_eat": {
+   "frames": [
+    "bear_eat_0",
+    "bear_eat_1"
+   ],
+   "fps": 4,
+   "loop": true
+  },
+  "bear_happy": {
+   "frames": [
+    "bear_happy_0",
+    "bear_happy_1"
+   ],
+   "fps": 6,
+   "loop": true
+  },
+  "bear_grumpy": {
+   "frames": [
+    "bear_grumpy_0",
+    "bear_grumpy_1"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "bear_lean": {
+   "frames": [
+    "bear_lean_0",
+    "bear_lean_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bear_back_turned": {
+   "frames": [
+    "bear_back_turned_0",
+    "bear_back_turned_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bear_block": {
+   "frames": [
+    "bear_block_0",
+    "bear_block_1"
+   ],
+   "fps": 2,
+   "loop": true
+  },
+  "bear_boof": {
+   "frames": [
+    "bear_boof_0",
+    "bear_boof_1",
+    "bear_boof_2"
+   ],
+   "fps": 5,
+   "loop": true
+  },
+  "bear_wiggle": {
+   "frames": [
+    "bear_wiggle_0",
+    "bear_wiggle_1",
+    "bear_wiggle_2",
+    "bear_wiggle_3"
+   ],
+   "fps": 8,
+   "loop": true
+  }
+ },
+ "notes": [
+  [
+   "walk_left",
+   "mirror copies of walk_right, already flipped for you"
+  ],
+  [
+   "side views",
+   "idle, sit, eat, happy, grumpy, wash, knock, beg, zoom, boof, lean and wiggle face RIGHT; draw them mirrored when the animal faces left"
+  ],
+  [
+   "held",
+   "front view, held up under the front legs (the front paws are where the hands go). Cats go long and limp; small and middle dogs paddle. Bear has no held or land."
+  ],
+  [
+   "land",
+   "frame 0 squash, frame 1 back to standing; plays once"
+  ],
+  [
+   "happy",
+   "a little heart floats over the head; the frames hop 1 px"
+  ],
+  [
+   "grumpy",
+   "a dark scribble over the head"
+  ],
+  [
+   "sleep",
+   "curled up; frame 1 has a little z"
+  ],
+  [
+   "stretch / knock",
+   "play once, then go back to idle or sit"
+  ],
+  [
+   "tailchase",
+   "one spin: right, front, left, back. Loop it 2-4 times"
+  ],
+  [
+   "zoom",
+   "a fast run to the right with dust behind; move the dog quickly while it plays"
+  ],
+  [
+   "bear_lean",
+   "Bear leans his weight to the right into his person (stand him just left of them)"
+  ],
+  [
+   "bear_block",
+   "square in the doorway, front view, feet planted, a look"
+  ],
+  [
+   "bear_back_turned",
+   "sitting with his back to you"
+  ],
+  [
+   "bear_boof",
+   "one big boof: frame 2 has the puff in front of his mouth. Plays and holds"
+  ],
+  [
+   "bear_wiggle",
+   "his whole back half swings, tail going: for Hannah (and the Baileys coming home)"
+  ],
+  [
+   "hannah_cat",
+   "Nibbler, a girl: a small calico tabby, Hannah Bailey's cat"
+  ]
+ ]
+}

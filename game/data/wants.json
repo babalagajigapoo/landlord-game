@@ -1,0 +1,6333 @@
+[
+ {
+  "id": "want_shop",
+  "name": "Open a shop on Main Street",
+  "book": "Wants to open a little shop on Main Street.",
+  "leans": {
+   "job:shop": 3,
+   "job:hands": 2,
+   "pack:getrich": 3,
+   "pack:hype": 1,
+   "age:middle": 1
+  },
+  "steps": [
+   {
+    "id": "want_shop_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "There's an empty shop on Main, next to the shoe repair, where the lamp place used to be. I've walked past it four times this week and I don't even need anything on Main. If I had a shop, would you ever come in it?"
+    ],
+    "replies": [
+     {
+      "label": "What would you sell?",
+      "then": [
+       "I haven't settled on it yet, but it'd be something I wouldn't mind standing next to all day. I've got a list going on the back of my electric bill."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SHOP_YES"
+       ]
+      }
+     },
+     {
+      "label": "I'd come in",
+      "then": [
+       "That makes one customer, which is one more than I had this morning. I'm going to call about the rent, just to hear the number out loud."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SHOP_YES"
+       ]
+      }
+     },
+     {
+      "label": "Shops are hard",
+      "then": [
+       "My uncle found that out. He had one for a year, and most of what was in it is still down in his basement in the original boxes."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_shop_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": [
+      "WANT_SHOP_YES"
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I called about the shop on Main. The man wants first and last month and a deposit, and he asked me twice if I was sure.",
+     "I've saved about half of it. Would you lend me the rest if I paid you back out of what the shop makes?"
+    ],
+    "replies": [
+     {
+      "label": "Lend $500",
+      "then": [
+       "I'm writing that down right now on the back of the electric bill, with today's date, so you know I mean it. You'll have it back by spring."
+      ],
+      "does": {
+       "cash": -500,
+       "hearts": 4,
+       "flags": [
+        "WANT_SHOP_LOAN"
+       ]
+      }
+     },
+     {
+      "label": "Save up a bit longer",
+      "then": [
+       "My mother said the same thing, so I'll pick up some extra shifts. That place has been empty two years, and it can wait a couple more months for me."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SHOP_SLOW"
+       ]
+      }
+     },
+     {
+      "label": "Is it a good idea?",
+      "then": [
+       "I was up half the night asking myself that. Then I got dressed and went and looked in the window again, so I guess that's my answer."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_SHOP_SLOW"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_shop_3",
+    "after": 22,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": [
+      "WANT_SHOP_LOAN",
+      "WANT_SHOP_SLOW"
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "The shop's been open three weeks now. Some days are good, and yesterday I sold one thing, and it was to my cousin.",
+     "Should I keep going? Tell me the truth. I'll know if you don't."
+    ],
+    "replies": [
+     {
+      "label": "Keep going",
+      "then": [
+       "Then I'm putting a chair out front tomorrow. People will stop and look in a window if there's somewhere to sit while they do it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SHOP_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Open weekends only",
+      "then": [
+       "I could keep my job and do weekends, and I never thought of that once. I was too busy dusting the same six shelves."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SHOP_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Maybe close it",
+      "then": [
+       "I'd been thinking the same thing, but I wanted to hear somebody else say it before I did."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_SHOP_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_SHOP_GOOD"
+    },
+    "say": [
+     "The shop's doing all right. I'm in there so much that I'm moving into the room in the back, so this is me giving you notice.",
+     "Come by sometime and the first thing you pick up is free. The second thing you pick up is full price."
+    ],
+    "replies": [
+     {
+      "label": "I'll miss you",
+      "then": [
+       "I'm only four blocks away, so you'll see me at the bank every week whether you like it or not."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Congratulations",
+      "then": [
+       "I still go in some mornings before I open and just stand there looking at it with the lights off."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ],
+    "leaves": "soon"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_SHOP_BAD"
+    },
+    "say": [
+     "I closed the shop, and everything that was in it is in my living room now with the price tags still on. Do you want anything?"
+    ],
+    "replies": [
+     {
+      "label": "I'll take something",
+      "then": [
+       "Take the blue one on the end. It never sold, and it was always my favorite thing in there."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "You tried, though",
+      "then": [
+       "I'm going to keep saying that to myself for a while, and some days I'll believe it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I walked past that empty shop on Main today, and somebody's opened a tanning place in it. Good for them, I suppose."
+    ],
+    "replies": [
+     {
+      "label": "There'll be another",
+      "then": [
+       "There's always something empty on Main, I'll give it that."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Tanning?",
+      "then": [
+       "In this town, with this weather, and there was a line out the door."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ],
+  "never": [
+   "job:retired"
+  ],
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_gig",
+  "name": "Play a real show",
+  "book": "Wants to play a real show, with a stage and people who paid.",
+  "leans": {
+   "job:music": 4,
+   "job:show": 2,
+   "pack:fadedstar": 3,
+   "pack:partylegend": 2,
+   "age:young": 2
+  },
+  "steps": [
+   {
+    "id": "want_gig_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Is it all right if I practice guitar in the house? I'm going to try the open mic at the bowling alley, and I'd like to get the bad part over with at home first."
+    ],
+    "replies": [
+     {
+      "label": "Practice away",
+      "then": [
+       "I'll keep the window shut. If you hear the same four notes for an hour, that's the hard part of the song and I'm working on it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_GIG_YES"
+       ]
+      }
+     },
+     {
+      "label": "Weekends only",
+      "then": [
+       "That works for me. I can practice the quiet parts in my head on the bus during the week."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_GIG_YES"
+       ]
+      }
+     },
+     {
+      "label": "Please don't",
+      "then": [
+       "That's fair enough. I'll go sit in my car and practice there. Nobody ever minds what goes on in a car."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_gig_2",
+    "after": 7,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_GIG_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I did the open mic. There were nine people, two of them were bowling, and a man at the bar asked if I'd play his sister's birthday.",
+     "It's a real party. They'd pay me forty dollars and a plate of food. Should I do it?"
+    ],
+    "replies": [
+     {
+      "label": "Take it",
+      "then": [
+       "I'm going to, but first I have to learn a song she likes. Her brother says she likes a lot of songs, and he couldn't name a single one."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_GIG_PARTY"
+       ]
+      }
+     },
+     {
+      "label": "Hold out for better",
+      "then": [
+       "I'll tell him I'm booked that night. I've never been booked in my whole life, and I'd like to see how it feels to say it."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_GIG_PARTY"
+       ]
+      }
+     },
+     {
+      "label": "Can I come?",
+      "then": [
+       "I'll ask them. I'd play a lot better if I knew somebody there besides the birthday girl."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_GIG_PARTY"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_gig_3",
+    "after": 10,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_GIG_PARTY"
+    },
+    "kind": "visit",
+    "say": [
+     "A man at the birthday runs the music at the county fair, and he wants me on the Saturday stage, right after the pig race.",
+     "My guitar goes out of tune if you breathe on it, though. There's a good one at the music store for two hundred dollars."
+    ],
+    "replies": [
+     {
+      "label": "Here's $200",
+      "then": [
+       "The first song is going to be for you. I won't say so into the microphone, but you'll know which one it is."
+      ],
+      "does": {
+       "cash": -200,
+       "hearts": 4,
+       "flags": [
+        "WANT_GIG_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Tune it twice",
+      "then": [
+       "I'll tune it before the pig race and again right after, and I'll keep a hand on the pegs the whole time."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_GIG_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "The fair? Really?",
+      "then": [
+       "It's a real stage. They put plywood down and everything. I know it doesn't sound like much to you."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_GIG_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_GIG_GOOD"
+    },
+    "say": [
+     "I played the fair, and people stayed for the whole thing. One lady wanted to buy a CD I don't have, so I took down her address.",
+     "A band two towns over wants me to try out with them, and I'd have to move. I wanted you to hear it from me first."
+    ],
+    "replies": [
+     {
+      "label": "Go. Go!",
+      "then": [
+       "I'm going, and I'll send you a picture from the first stage that doesn't have a pig race in front of it."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Proud of you",
+      "then": [
+       "I didn't think I'd ever get past the bowling alley, so it's nice to hear somebody say that."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ],
+    "leaves": "soon"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_GIG_BAD"
+    },
+    "say": [
+     "I didn't play the fair. I got as far as the steps up to the stage and turned around, and they had the pig people do another race."
+    ],
+    "replies": [
+     {
+      "label": "There's next year",
+      "then": [
+       "I've written it on the calendar in pen so I can't pretend I forgot about it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Play for me",
+      "then": [
+       "Sit on the arm of the couch and look at the lamp instead of at me, and I'll play you the first one."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still play some nights, just at home with the window shut. It's nice when nobody's bowling."
+    ],
+    "replies": [
+     {
+      "label": "It sounds good",
+      "then": [
+       "You've been listening through the wall this whole time? I'm going to need to sit down for a minute."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Play louder",
+      "then": [
+       "No, that's the deal I made with myself, and I'm sticking to it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ],
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_house",
+  "name": "Buy a house",
+  "book": "Wants to own a house someday. Maybe one of yours.",
+  "leans": {
+   "job:money": 3,
+   "job:office": 2,
+   "home:couple": 2,
+   "age:middle": 2,
+   "pack:overthinker": 2,
+   "pack:corporate": 2
+  },
+  "steps": [
+   {
+    "id": "want_house_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Can I ask how you bought your first house? I've been saving for a while, and every time I look at the number I need, it's gone up again."
+    ],
+    "replies": [
+     {
+      "label": "Slowly, and scared",
+      "then": [
+       "That's how I'm doing it too. What a relief. I thought there was some trick that everybody knew but me."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HOUSE_YES"
+       ]
+      }
+     },
+     {
+      "label": "With a lot of luck",
+      "then": [
+       "I've never had much luck, but I've got a pickle jar full of quarters that's too heavy to lift."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOUSE_YES"
+       ]
+      }
+     },
+     {
+      "label": "I'll tell you later",
+      "then": [
+       "I'm going to hold you to that, and I'm writing down that you said later."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_HOUSE_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_house_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I've been wondering if you'd ever sell this place to me. I already know which stair creaks and which window sticks in the summer.",
+     "I couldn't pay much up front, but I could pay a bit extra every month toward it, like rent that slowly turns into a house."
+    ],
+    "replies": [
+     {
+      "label": "Let's do that",
+      "then": [
+       "I have to sit down on this step. You're sure? Shake my hand before you change your mind."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_HOUSE_RENTTOOWN"
+       ]
+      }
+     },
+     {
+      "label": "Not this one",
+      "then": [
+       "That's fair, it's your house. I'll keep looking, I just really like the stairs in this one."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOUSE_LOOK"
+       ]
+      }
+     },
+     {
+      "label": "Let me think",
+      "then": [
+       "Take all the time you need. I've been thinking about it for a year, so you can have a week."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOUSE_LOOK"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_house_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_HOUSE_LOOK"
+    },
+    "kind": "visit",
+    "say": [
+     "The bank said yes, sort of. It was a smaller yes than I wanted, but it still counts.",
+     "There's a little place across town with a crooked porch. Should I go for it, or keep saving another year?"
+    ],
+    "replies": [
+     {
+      "label": "Go for it",
+      "then": [
+       "I'm calling them first thing tomorrow before I lose my nerve. A crooked porch has character, I keep telling myself."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HOUSE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Save another year",
+      "then": [
+       "I can do another year. I've already done four, so one more won't kill me."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOUSE_BAD"
+       ]
+      }
+     },
+     {
+      "label": "Stay and rent mine",
+      "then": [
+       "After all this you'd sell me this one? I'm sorry, I'm going to cry a little in your hallway."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_HOUSE_RENTTOOWN",
+        "WANT_HOUSE_GOOD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_HOUSE_GOOD"
+    },
+    "say": [
+     "It's done. I signed a stack of pages this thick and my hand still hurts, and it's mine, or it will be once the bank's finished with me.",
+     "Thank you for not laughing that first time I asked you about it."
+    ],
+    "replies": [
+     {
+      "label": "Welcome home",
+      "then": [
+       "I'm going to go stand in the yard for a while and not do anything else."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "You earned it",
+      "then": [
+       "I did earn it, didn't I? I'm going to say that at work tomorrow."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ],
+    "leaves": "lease"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_HOUSE_BAD"
+    },
+    "say": [
+     "Somebody else got the house with the crooked porch. They paid cash, so I'm back to the pickle jar for a while."
+    ],
+    "replies": [
+     {
+      "label": "It'll come",
+      "then": [
+       "Everybody keeps telling me that, and I'm starting to believe them a little."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Sorry, really",
+      "then": [
+       "I liked that porch. It leaned toward the sun."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still have the pickle jar. I looked at houses on my phone until two last night and then went to bed in this one. It's a good one."
+    ],
+    "replies": [
+     {
+      "label": "It is a good one",
+      "then": [
+       "Don't let it go to your head."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Keep the jar going",
+      "then": [
+       "It's mostly quarters, but I'm keeping it going."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo",
+   "home:couple"
+  ],
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_debt",
+  "name": "Owe nobody anything",
+  "book": "Wants to pay off everything they owe and be square with the world.",
+  "leans": {
+   "pack:getrich": 2,
+   "pack:overthinker": 3,
+   "pack:apologizer": 2,
+   "job:money": 2,
+   "age:middle": 2
+  },
+  "steps": [
+   {
+    "id": "want_debt_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I wrote down everything I owe anybody, and it came to two pages. There's my sister, a credit card, and a man named Orval I owe a lawnmower. Do you think a person could pay all that off in a year?"
+    ],
+    "replies": [
+     {
+      "label": "Yes, start small",
+      "then": [
+       "Then Orval goes first. He's the easiest. All I need is a lawnmower."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEBT_YES"
+       ]
+      }
+     },
+     {
+      "label": "Two pages?",
+      "then": [
+       "Front and back, and the back is mostly Orval. I've owed him for a very long time."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_DEBT_YES"
+       ]
+      }
+     },
+     {
+      "label": "Everybody owes",
+      "then": [
+       "I know they do, but I want to walk into a bank someday without feeling like I did something wrong."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_DEBT_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_debt_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_DEBT_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I paid off the credit card and cut it up on the kitchen table, and I felt like I'd won something.",
+     "My sister's the big one. Would it be all right if the rent came a week late this month, just this once, so I can send her a real check?"
+    ],
+    "replies": [
+     {
+      "label": "That's fine",
+      "then": [
+       "I'll be on time every single week after this. You won't have to ask me once."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_DEBT_SISTER"
+       ]
+      }
+     },
+     {
+      "label": "I'll knock some off",
+      "then": [
+       "I'm putting your name on the list, on the other side of the page where the good things go."
+      ],
+      "does": {
+       "cash": -50,
+       "hearts": 5,
+       "flags": [
+        "WANT_DEBT_SISTER"
+       ]
+      }
+     },
+     {
+      "label": "Rent comes first",
+      "then": [
+       "You're right, and I'll find it somewhere else. I've gotten pretty good at finding money in coats."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_DEBT_SLOW"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_debt_3",
+    "after": 10,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": [
+      "WANT_DEBT_SISTER",
+      "WANT_DEBT_SLOW"
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "It's down to Orval. I found a lawnmower at a yard sale that runs, sort of, except it won't go in reverse.",
+     "Do I give him that one, or the money for a new one? The money would leave me broke again."
+    ],
+    "replies": [
+     {
+      "label": "Give him the mower",
+      "then": [
+       "I'll tell him about the reverse right up front. He'll laugh, because he laughs at everything. That's probably why I never paid him."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEBT_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Give him the money",
+      "then": [
+       "I'll be broke for a month, but I'll be broke and square with everybody, which is better than how I've been."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEBT_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Orval can wait",
+      "then": [
+       "He has been waiting, and maybe he can wait one more summer. He's got grass and he's got time."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_DEBT_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_DEBT_GOOD"
+    },
+    "say": [
+     "I don't owe anybody anything. I sat in my car outside Orval's for ten minutes afterward and didn't know what to do with myself.",
+     "Then I bought a sandwich with cash and ate it sitting on the hood."
+    ],
+    "replies": [
+     {
+      "label": "How'd it taste?",
+      "then": [
+       "It tasted like a sandwich, but a really good one, and I'm thinking about going back for another."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "You did it",
+      "then": [
+       "I keep checking my wallet like something's going to be missing from it."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_DEBT_BAD"
+    },
+    "say": [
+     "Orval called. He wants the mower by Saturday or he's telling my mother, and I have no idea how he got her number."
+    ],
+    "replies": [
+     {
+      "label": "Go now",
+      "then": [
+       "I'm going, and I'll have to back out of his driveway without reverse."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Everybody has it",
+      "then": [
+       "She's in the phone book. I forgot she was still in the phone book."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The list is down to one page, and I keep it on the fridge. Every time I cross something off, I let myself have a cookie."
+    ],
+    "replies": [
+     {
+      "label": "One page is good",
+      "then": [
+       "It's a short page, too, with big handwriting."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Cookies count?",
+      "then": [
+       "Not on the list. I keep those somewhere else."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_degree",
+  "name": "Finish the degree",
+  "book": "Wants to finally finish the degree they started years ago.",
+  "leans": {
+   "job:school": 3,
+   "job:office": 2,
+   "pack:knowitall": 2,
+   "pack:overthinker": 2,
+   "age:middle": 2,
+   "age:older": 1
+  },
+  "steps": [
+   {
+    "id": "want_degree_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'm thinking about going back to school at night. I'm ten classes short of a degree, and I've been ten short ever since I quit at twenty. Would it be strange if I did my homework out on the porch?"
+    ],
+    "replies": [
+     {
+      "label": "Not weird at all",
+      "then": [
+       "I'll run a lamp out there. I want people walking by to see somebody doing homework and wonder what happened."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEGREE_YES"
+       ]
+      }
+     },
+     {
+      "label": "What's the degree?",
+      "then": [
+       "Business, and I don't even want to be in business. I just want it finished before I'm finished."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_DEGREE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Ten is a lot",
+      "then": [
+       "It is, and that's why I want to start now, before it somehow turns into more."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_DEGREE_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_degree_2",
+    "after": 9,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_DEGREE_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I've got a math test on {day}. I sit in a room with people half my age, and all of them have calculators that can do things I've never heard of.",
+     "Would you quiz me for twenty minutes? I'll bring the good cookies, the ones in the blue tin."
+    ],
+    "replies": [
+     {
+      "label": "Quiz you now",
+      "then": [
+       "Ask me anything off this page except the bottom half. I haven't gotten that far yet."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_DEGREE_STUDY"
+       ]
+      }
+     },
+     {
+      "label": "You'll do fine",
+      "then": [
+       "My teacher said that too, and then she looked at my homework and stopped saying it."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_DEGREE_STUDY"
+       ]
+      }
+     },
+     {
+      "label": "I'm bad at math",
+      "then": [
+       "So am I. We can be bad at it together, and that beats being bad at it alone at the kitchen table."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEGREE_STUDY"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_degree_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_DEGREE_STUDY"
+    },
+    "kind": "visit",
+    "say": [
+     "I'm down to the very last class, but they moved it to the other campus, and that's two buses each way.",
+     "I could drop it and take it in the fall, or I could ride the two buses. What would you do?"
+    ],
+    "replies": [
+     {
+      "label": "Do the two buses",
+      "then": [
+       "I'll bring a book for the second bus, since that's the long one that goes around the hospital."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DEGREE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "I'll drive you",
+      "then": [
+       "Every {day}? I'll pay for the gas, and I promise to sit quietly with my flash cards."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_DEGREE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Take it in the fall",
+      "then": [
+       "What's a few more months after all these years? I'll sign up for the fall."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_DEGREE_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_DEGREE_GOOD"
+    },
+    "say": [
+     "I'm done. They mailed the diploma in a cardboard tube, and I haven't taken it out yet, I just keep holding the tube.",
+     "My mother wants me to frame it, and I'm thinking about framing the tube."
+    ],
+    "replies": [
+     {
+      "label": "Open the tube",
+      "then": [
+       "I want somebody watching when I do it. Are you busy right now?"
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Congratulations",
+      "then": [
+       "All those years for a cardboard tube, and it was worth every one."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_DEGREE_BAD"
+    },
+    "say": [
+     "I meant to sign up in the fall, and then all of a sudden the fall was half over. I'm going to try for spring."
+    ],
+    "replies": [
+     {
+      "label": "Spring, then",
+      "then": [
+       "Write it down somewhere for me. I'll forget if you don't."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Nine isn't bad",
+      "then": [
+       "It's still ten, but thank you for rounding down."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still have all the books. I read the business one on the porch last night for fun, which I never thought I'd hear myself say."
+    ],
+    "replies": [
+     {
+      "label": "Which one?",
+      "then": [
+       "The business one. It isn't good, and I read the whole thing."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "That's something",
+      "then": [
+       "I'm going to count it as something."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "want_fair",
+  "name": "Win a ribbon at the county fair",
+  "book": "Wants a blue ribbon from the county fair, for anything at all.",
+  "leans": {
+   "job:food": 3,
+   "job:outdoors": 2,
+   "pack:competitive": 4,
+   "pack:plantparent": 3,
+   "age:older": 2
+  },
+  "steps": [
+   {
+    "id": "want_fair_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'm entering the county fair this year, but I haven't decided on what. My aunt won for a tomato in 1979 and still brings it up every Thanksgiving. What would you enter?"
+    ],
+    "replies": [
+     {
+      "label": "A pie",
+      "then": [
+       "Then I'll have to bake about twenty to find the right one, and you'll have to eat some of them."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_FAIR_PIE"
+       ]
+      }
+     },
+     {
+      "label": "A tomato",
+      "then": [
+       "That means beating my aunt, which might be the real reason I've been putting this off."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_FAIR_TOMATO"
+       ]
+      }
+     },
+     {
+      "label": "Something weird",
+      "then": [
+       "There's a category for best homemade hat, and I've had my eye on it for years. I didn't want to be the one to say it."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_FAIR_HAT"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_fair_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": [
+      "WANT_FAIR_PIE",
+      "WANT_FAIR_TOMATO",
+      "WANT_FAIR_HAT"
+     ]
+    },
+    "kind": "visit",
+    "say": [
+     "I need somebody to try it and tell me the truth. My cousin said it was good with his mouth full, and I don't count that.",
+     "Would you be honest with me? I can take it, I think."
+    ],
+    "replies": [
+     {
+      "label": "It's perfect",
+      "then": [
+       "You're being nice to me. Your eyebrows went up when you said it."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_FAIR_TRIED"
+       ]
+      }
+     },
+     {
+      "label": "It needs work",
+      "then": [
+       "I knew something was off, and now I can go back and fix it. Thank you for not being polite about it."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_FAIR_TRIED"
+       ]
+      }
+     },
+     {
+      "label": "Can I have more?",
+      "then": [
+       "Nobody has ever asked me for more before. Sit down and I'll get you a real plate."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_FAIR_TRIED"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_fair_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_FAIR_TRIED"
+    },
+    "kind": "visit",
+    "say": [
+     "The fair's this weekend, and the entry fee is thirty dollars, cash, in an envelope, by Friday.",
+     "I spent it all on supplies. Would you cover it? I'll give you half the ribbon, or at least let you hold it."
+    ],
+    "replies": [
+     {
+      "label": "Here's $30",
+      "then": [
+       "If I win, I'm saying your name to the judge, and if I lose, I'm not saying anything to anybody."
+      ],
+      "does": {
+       "cash": -30,
+       "hearts": 4,
+       "flags": [
+        "WANT_FAIR_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Come with me",
+      "then": [
+       "You'd come and stand next to my table? I'll find the thirty somewhere, even if I have to sell the hat."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_FAIR_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Skip a year",
+      "then": [
+       "My aunt said that in 1980 and never entered again, so I'd better be careful with it."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_FAIR_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_FAIR_GOOD"
+    },
+    "say": [
+     "I got second place and a red ribbon, and the judge said she went back and forth over it, which I've decided to believe.",
+     "I called my aunt. She asked what the blue one went to and hung up to go find out."
+    ],
+    "replies": [
+     {
+      "label": "Red's great",
+      "then": [
+       "It's on the fridge, and the fridge has never looked better."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Next year, blue",
+      "then": [
+       "I've already started on next year, but don't tell anybody yet."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_FAIR_BAD"
+    },
+    "say": [
+     "I didn't enter, but I went to the fair anyway and looked at the one that won. I'm not trying to be mean, but mine was better."
+    ],
+    "replies": [
+     {
+      "label": "I believe you",
+      "then": [
+       "You're the only one who does, because you're the only one who tasted it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Enter next year",
+      "then": [
+       "I already know which one I'm bringing."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The fair came and went, and I had a corn dog. I'll think about entering next year."
+    ],
+    "replies": [
+     {
+      "label": "Next year",
+      "then": [
+       "If I remember, which I might."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Corn dog is good",
+      "then": [
+       "It was a very good corn dog, and I had a second one."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_love",
+  "name": "Find somebody",
+  "book": "Wants to meet somebody nice. They've been trying.",
+  "leans": {
+   "home:solo": 5,
+   "pack:romantic": 4,
+   "pack:overthinker": 1,
+   "pack:apologizer": 1
+  },
+  "steps": [
+   {
+    "id": "want_love_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "My sister signed me up for a dating thing on my phone, and I have a date with a man whose whole profile says he likes walks. Everybody likes walks. Is that a good sign or does it mean nothing?"
+    ],
+    "replies": [
+     {
+      "label": "It means nothing",
+      "then": [
+       "I'll ask him where he walks, then. That will tell me a lot more than the profile did."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LOVE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Good sign",
+      "then": [
+       "Then I'll wear the comfortable shoes in case we actually end up walking somewhere."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_LOVE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Have fun",
+      "then": [
+       "I'll try. The last time I went on a date, phones still had cords on them."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_LOVE_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_love_2",
+    "after": 7,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_LOVE_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "The man who likes walks brought his mother along. She was very nice and had a lot of questions about my teeth.",
+     "There's somebody else who does the crossword in pen. Should I call, or is it too soon after the walks man?"
+    ],
+    "replies": [
+     {
+      "label": "Call her",
+      "then": [
+       "Anybody who does the crossword in pen is sure of things, and I could use some of that. I'm calling tonight."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LOVE_CALL"
+       ]
+      }
+     },
+     {
+      "label": "Take a week off",
+      "then": [
+       "I'll give it a week and let the questions about my teeth wear off first."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_LOVE_CALL"
+       ]
+      }
+     },
+     {
+      "label": "Forget dating",
+      "then": [
+       "I've tried forgetting about it, but I get lonesome right around supper every night."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_LOVE_CALL"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_love_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_LOVE_CALL"
+    },
+    "kind": "visit",
+    "say": [
+     "We've been out four times now, the crossword one and me. She laughs at the right parts of my stories, and some of the wrong parts, which I like even better.",
+     "Now she wants me to meet her family, and they're loud. Should I go?"
+    ],
+    "replies": [
+     {
+      "label": "Go",
+      "then": [
+       "I'll bring a pie. In my experience, loud people are always happy to see a pie."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LOVE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Bring a pie",
+      "then": [
+       "That's exactly what I was going to do, and somehow that makes me feel like it's right."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LOVE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Isn't it fast?",
+      "then": [
+       "Maybe it is fast. I'll tell her I already have something that night."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_LOVE_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_LOVE_GOOD"
+    },
+    "say": [
+     "Her family is loud and I loved it. Her uncle showed me his bowling trophies before the potatoes came out. We're getting a place together in the spring.",
+     "I'd honestly stopped thinking this would happen for me."
+    ],
+    "replies": [
+     {
+      "label": "I'm happy for you",
+      "then": [
+       "I'm happy for me too. I keep saying it out loud in the car to see if it still sounds true."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Bring her by",
+      "then": [
+       "She wants to meet you. I told her you're the one who fixes everything."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ],
+    "leaves": "lease"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_LOVE_BAD"
+    },
+    "say": [
+     "She told me she wants somebody who doesn't have plans every time she asks. That's a fair thing to say, and I've been thinking about it all week."
+    ],
+    "replies": [
+     {
+      "label": "Call her back",
+      "then": [
+       "I might, once I work up to it. I'll do it in pen this time."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "I'm sorry",
+      "then": [
+       "I'm sorry too. I liked how she laughed at the wrong parts."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I deleted the dating thing off my phone, and I'm going to try it the old way, at the grocery store, over by the melons."
+    ],
+    "replies": [
+     {
+      "label": "By the melons?",
+      "then": [
+       "That's where my parents met, and they stayed married their whole lives, so it's got a good record."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Good luck",
+      "then": [
+       "They put the fresh melons out early in the morning, so that's when I'll be there."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ],
+  "not_with": [
+   "secret_crush"
+  ]
+ },
+ {
+  "id": "want_online",
+  "name": "Get people to watch their videos",
+  "book": "Wants their little videos to catch on. Films everything now.",
+  "leans": {
+   "age:young": 4,
+   "pack:hype": 3,
+   "pack:fadedstar": 2,
+   "pack:oversharer": 3,
+   "job:show": 2
+  },
+  "steps": [
+   {
+    "id": "want_online_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Would it be all right if I filmed in the house sometimes? I make little videos, mostly cooking and some of me fixing things wrong. About a dozen people watch, and most of them are my aunts."
+    ],
+    "replies": [
+     {
+      "label": "Sure, film away",
+      "then": [
+       "I'll do one in the kitchen first, which will make you a little famous with my aunts."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_ONLINE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Don't film the leak",
+      "then": [
+       "I'll keep the leak out of the shot and film around it like it isn't there."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_ONLINE_YES"
+       ]
+      }
+     },
+     {
+      "label": "What's the point?",
+      "then": [
+       "I'm not sure there is one. I just like knowing somebody watched a thing I made."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_ONLINE_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_online_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_ONLINE_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "One of my videos got two thousand people. It's the one where I drop a whole cake on the floor, and I didn't do it on purpose.",
+     "Everybody wants another one now. Would it be lying if I dropped a cake on purpose?"
+    ],
+    "replies": [
+     {
+      "label": "Drop another cake",
+      "then": [
+       "I'll buy a cheap cake from the grocery store and practice my surprised face in the mirror first."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_ONLINE_PUSH"
+       ]
+      }
+     },
+     {
+      "label": "Make what you like",
+      "then": [
+       "Then I'll do the soup one I've been planning. Nobody drops soup, but somebody might."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_ONLINE_PUSH"
+       ]
+      }
+     },
+     {
+      "label": "Can I be in one?",
+      "then": [
+       "You can stand behind me and look busy. People seem to like that most."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_ONLINE_PUSH"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_online_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_ONLINE_PUSH"
+    },
+    "kind": "visit",
+    "say": [
+     "A company that makes pans wants me to say their pans are good. They'll send me free pans, and they'll send me money too.",
+     "I tried one, and they aren't good pans. Should I do it anyway?"
+    ],
+    "replies": [
+     {
+      "label": "Say no",
+      "then": [
+       "I'd have to look at those pans every day, so I'll tell them they aren't good, as nicely as I can."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_ONLINE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Take the money",
+      "then": [
+       "I'll say they're good for some things, like eggs. They really are fine for eggs."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_ONLINE_BAD"
+       ]
+      }
+     },
+     {
+      "label": "Ask for better pans",
+      "then": [
+       "I'm going to write back and ask if they make any better pans. That's a fair question to ask them."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_ONLINE_GOOD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_ONLINE_GOOD"
+    },
+    "say": [
+     "The video where I told the pan people no got seen by more people than live in this town, and a lady stopped me at the store to ask about my soup.",
+     "I think I'm going to try this for real, and I'll need a bigger kitchen to do it. Yours is great, it's just small."
+    ],
+    "replies": [
+     {
+      "label": "Go get it",
+      "then": [
+       "You'll be in the last video I make here, standing in the back looking busy."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Proud of you",
+      "then": [
+       "My aunts are calling each other about it every night."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ],
+    "leaves": "lease"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_ONLINE_BAD"
+    },
+    "say": [
+     "Everybody said the pans looked bad, and they were right. I took the video down, and the pans are still sitting in my cupboard."
+    ],
+    "replies": [
+     {
+      "label": "Make a new one",
+      "then": [
+       "Something honest next time, maybe just soup."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Eggs, though",
+      "then": [
+       "They're fine for eggs, and that's all I've got to say for them."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still make videos, and fifteen people watch now since my aunts got a friend to join. I like the fifteen."
+    ],
+    "replies": [
+     {
+      "label": "Fifteen is good",
+      "then": [
+       "It's a good fifteen, and I know most of them by name."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Keep going",
+      "then": [
+       "The next one's about the sink."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ]
+ },
+ {
+  "id": "want_book",
+  "name": "Write the book",
+  "book": "Is writing a book. Says you're in it, a little.",
+  "leans": {
+   "job:words": 4,
+   "job:quiet": 2,
+   "pack:overthinker": 2,
+   "pack:talltales": 3,
+   "pack:critic": 2,
+   "age:older": 1
+  },
+  "steps": [
+   {
+    "id": "want_book_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I've been writing a book for six years, but I'm really writing it now. It's about a town like this one, and there's a landlord in it, and I haven't decided yet if they're nice. Is that all right with you?"
+    ],
+    "replies": [
+     {
+      "label": "Make me nice",
+      "then": [
+       "I'll see what I can do, but you'll have to earn it a little. It's a book."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_BOOK_YES"
+       ]
+      }
+     },
+     {
+      "label": "Make me tall",
+      "then": [
+       "You're very tall now. That part was easy to fix."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_BOOK_YES"
+       ]
+      }
+     },
+     {
+      "label": "Leave me out",
+      "then": [
+       "It's too late for that. You're already in chapter two, fixing a sink."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_BOOK_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_book_2",
+    "after": 9,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_BOOK_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I finished the middle of the book. Nobody warns you that the middle is the worst part, where everybody just walks around for a hundred pages.",
+     "Would you read one chapter? I'll stand out on the porch while you do it so I don't have to watch your face."
+    ],
+    "replies": [
+     {
+      "label": "I'll read it",
+      "then": [
+       "It's chapter nine, the one with the flood. You're in it, carrying buckets."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_BOOK_READ"
+       ]
+      }
+     },
+     {
+      "label": "Read it to me",
+      "then": [
+       "Reading it out loud is worse, but sit down and don't say anything until I'm done."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_BOOK_READ"
+       ]
+      }
+     },
+     {
+      "label": "Not my thing",
+      "then": [
+       "My brother says he read one book in 1990 and that was plenty for him, so you're in good company."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_BOOK_READ"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_book_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_BOOK_READ"
+    },
+    "kind": "visit",
+    "say": [
+     "I finished the whole book. There's a contest at the library where the prize is they print a hundred copies.",
+     "It costs forty dollars to enter. Or I could put it in a drawer and just know I did it. Which one is braver?"
+    ],
+    "replies": [
+     {
+      "label": "Enter it ($40)",
+      "then": [
+       "I'm doing it, and if I lose, I'm going to blame chapter nine."
+      ],
+      "does": {
+       "cash": -40,
+       "hearts": 4,
+       "flags": [
+        "WANT_BOOK_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Enter it yourself",
+      "then": [
+       "I should pay for it myself. I'll pack my lunch for a week, and the book is worth a week of sandwiches."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_BOOK_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "The drawer",
+      "then": [
+       "Maybe it does belong in the drawer. It's a good sturdy drawer, at least."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_BOOK_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_BOOK_GOOD"
+    },
+    "say": [
+     "I won, and they printed a hundred. I've given a few away, and I keep one in my coat pocket.",
+     "This one's yours. You're in chapter two, and I made you tall."
+    ],
+    "replies": [
+     {
+      "label": "Sign it",
+      "then": [
+       "I've never signed one before, so hold the book still, because my hand is shaking."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Am I nice in it?",
+      "then": [
+       "You'll have to read it to find out. You're mostly nice, and you're late once."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_BOOK_BAD"
+    },
+    "say": [
+     "It's in the drawer. Some nights I open the drawer and look at it, and that's almost enough."
+    ],
+    "replies": [
+     {
+      "label": "Let me read it",
+      "then": [
+       "Some day, when I'm a little braver than I am right now."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "It's still done",
+      "then": [
+       "It is still done, and thank you for saying that."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I'm still stuck in the middle, but I'll get to the end eventually."
+    ],
+    "replies": [
+     {
+      "label": "Keep walking",
+      "then": [
+       "A hundred more pages of everybody walking around, then."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Am I still in it?",
+      "then": [
+       "You're still in chapter two, still fixing that sink."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_warm",
+  "name": "Retire somewhere warm",
+  "book": "Wants to move somewhere warm and sit by the water.",
+  "leans": {
+   "age:older": 5,
+   "job:retired": 4,
+   "pack:talltales": 1
+  },
+  "never": [
+   "age:young"
+  ],
+  "steps": [
+   {
+    "id": "want_warm_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I've been looking at pictures of a place by the ocean where it's warm all year. There's a man on one postcard in a straw hat, sitting in a chair doing nothing, and I'd like to be him. How long do you think a person has to save for that?"
+    ],
+    "replies": [
+     {
+      "label": "Longer than you think",
+      "then": [
+       "That's what I was afraid of, so I'm starting today. The postcard is going on the fridge."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_WARM_YES"
+       ]
+      }
+     },
+     {
+      "label": "Not that long",
+      "then": [
+       "Don't say that unless you mean it. I'll start packing tonight."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_WARM_YES"
+       ]
+      }
+     },
+     {
+      "label": "It's nice here too",
+      "then": [
+       "In the summer, sure, but not in the winter, and I've done a lot of winters."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_WARM_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_warm_2",
+    "after": 10,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_WARM_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I sold my snowblower to the man next door, so I can still borrow it if I have to.",
+     "If I go, it would be in the spring. Would you let me out of the lease early? I'd give you plenty of warning and a postcard."
+    ],
+    "replies": [
+     {
+      "label": "Of course",
+      "then": [
+       "I'll miss these stairs, though. I've got them down to a science after all these years."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_WARM_PLAN"
+       ]
+      }
+     },
+     {
+      "label": "I'd miss you",
+      "then": [
+       "Well, that's going on the fridge next to the postcard."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_WARM_PLAN"
+       ]
+      }
+     },
+     {
+      "label": "Stay one more year",
+      "then": [
+       "I could do one more winter, but I'd need the snowblower back from next door."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_WARM_PLAN"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_warm_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_WARM_PLAN"
+    },
+    "kind": "visit",
+    "say": [
+     "There's a little place down there with two rooms and a porch that already has a chair on it. They want an answer by the end of the month.",
+     "My nephew says I'm too old to move. Am I?"
+    ],
+    "replies": [
+     {
+      "label": "Go",
+      "then": [
+       "I'm calling them today, and I'm keeping that chair."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_WARM_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "You're not too old",
+      "then": [
+       "That's what I told him. He's a grown man and still lives in his mother's den."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_WARM_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Maybe he's right",
+      "then": [
+       "It is a long way to go, and I don't know a single person down there."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_WARM_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_WARM_GOOD"
+    },
+    "say": [
+     "The truck comes at the end of the week. I gave away every coat I own and kept one scarf in case.",
+     "I'll send you a postcard of me in the chair."
+    ],
+    "replies": [
+     {
+      "label": "Send two",
+      "then": [
+       "I'll send one every month until you're sick of me."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Enjoy the chair",
+      "then": [
+       "I'm going to sit in that chair harder than anybody has ever sat in a chair."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ],
+    "leaves": "soon"
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_WARM_BAD"
+    },
+    "say": [
+     "I'm not going. It's far, and I'd be on my own down there. Here, at least, I know whose dog is barking."
+    ],
+    "replies": [
+     {
+      "label": "We're glad you stayed",
+      "then": [
+       "I'm about half glad, but ask me again when it snows."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Visit, at least",
+      "then": [
+       "A week's visit is a good idea, so I'll get the postcard back out."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The postcard's still on the fridge. Some mornings I sit in the kitchen chair with my hat on, and it's close enough."
+    ],
+    "replies": [
+     {
+      "label": "It's a good hat",
+      "then": [
+       "It was my father's, and it's been to the ocean before."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "One day",
+      "then": [
+       "I'm still saving, a little at a time."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ]
+ },
+ {
+  "id": "want_sibling",
+  "name": "Make up with their brother",
+  "book": "Hasn't talked to their brother in years. Wants to fix it.",
+  "leans": {
+   "age:middle": 2,
+   "age:older": 2,
+   "pack:softgrump": 3,
+   "pack:overthinker": 2,
+   "home:solo": 2
+  },
+  "steps": [
+   {
+    "id": "want_sibling_1",
+    "after": 5,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "My brother's birthday is coming up, and we haven't spoken in about nine years. It started over a boat trailer, which sounds stupid now. I bought him a card two weeks ago and it's still sitting on my table. Do I send it?"
+    ],
+    "replies": [
+     {
+      "label": "Send it",
+      "then": [
+       "I'll send it, but I'm only putting my name in it. I can't think of anything else to write yet."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SIBLING_YES"
+       ]
+      }
+     },
+     {
+      "label": "Write something in it",
+      "then": [
+       "I'm not sorry about the trailer, but I'm sorry about the nine years, so maybe that's what I write."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_SIBLING_YES"
+       ]
+      }
+     },
+     {
+      "label": "What about the trailer?",
+      "then": [
+       "He borrowed it and brought it back with a flat tire, and I said something, and then he said something back. It was mostly about the tire."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SIBLING_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_sibling_2",
+    "after": 10,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_SIBLING_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "He wrote back on the back of my own card. It says, 'Thanks. The tire was already low.' Then there's his phone number underneath.",
+     "Should I call it? I don't know what to say first, and I've been practicing on the cat."
+    ],
+    "replies": [
+     {
+      "label": "Say hi, it's me",
+      "then": [
+       "Saying hello is the easy part. It's what comes after that I keep getting stuck on with the cat."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SIBLING_CALL"
+       ]
+      }
+     },
+     {
+      "label": "Ask about the tire",
+      "then": [
+       "That would get him going. He could talk about that tire for an hour, and I'd let him."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SIBLING_CALL"
+       ]
+      }
+     },
+     {
+      "label": "Want me to dial?",
+      "then": [
+       "If you dial it and hand me the phone, I think I can manage the rest. It's the buttons I can't do."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_SIBLING_CALL"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_sibling_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_SIBLING_CALL"
+    },
+    "kind": "visit",
+    "say": [
+     "We've talked three times now. He has grandkids, which I didn't even know, and he wants to drive up and see me.",
+     "He'd stay a couple of nights. Would it be all right if he slept on my couch? He snores, and I'd forgotten that until right now."
+    ],
+    "replies": [
+     {
+      "label": "Of course he can",
+      "then": [
+       "Then I have a lot of cleaning to do. He always said I was the messy one."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_SIBLING_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "He can have a bed",
+      "then": [
+       "A real bed would make him think I've done well for myself, and I'd like him to think that."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_SIBLING_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Meet him halfway",
+      "then": [
+       "There's a diner about halfway between us. That might be easier, with less couch involved."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SIBLING_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_SIBLING_GOOD"
+    },
+    "say": [
+     "He came and stayed three nights. He fixed the drip under my sink without asking, and I let him.",
+     "We're going to do it every summer now. He says he's bringing the trailer next time, and I think he's joking."
+    ],
+    "replies": [
+     {
+      "label": "That's wonderful",
+      "then": [
+       "I'm still a little shaky about the whole thing, but it's the good kind of shaky."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Bring the trailer?",
+      "then": [
+       "It still has the same tire on it. He kept it all these years."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_SIBLING_BAD"
+    },
+    "say": [
+     "We met at the diner. He ordered for me the way he always used to, and we said we'd do it again sometime."
+    ],
+    "replies": [
+     {
+      "label": "It's a start",
+      "then": [
+       "Compared to nine years of nothing, that's a lot."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Call him again",
+      "then": [
+       "I'll call before I have time to talk myself out of it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still have the birthday card. I keep meaning to send it, and he'll still be there next year."
+    ],
+    "replies": [
+     {
+      "label": "Send it now",
+      "then": [
+       "Maybe tomorrow, when I've got a stamp."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "He'd want it",
+      "then": [
+       "You might be right about that."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ],
+  "not_with": [
+   "secret_roommate"
+  ]
+ },
+ {
+  "id": "want_haunted",
+  "name": "Prove the house is haunted",
+  "book": "Is sure there's a ghost in the house and wants to prove it.",
+  "leans": {
+   "pack:conspiracy": 4,
+   "pack:detective": 4,
+   "pack:spacecadet": 2,
+   "job:night": 2
+  },
+  "steps": [
+   {
+    "id": "want_haunted_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Does this house have any history? Somebody keeps turning my bathroom light on in the middle of the night, and I live alone. I've started saying goodnight to the hallway just in case."
+    ],
+    "replies": [
+     {
+      "label": "It's a ghost",
+      "then": [
+       "I knew it. I'm buying a notebook tomorrow so I can write down everything it does."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HAUNTED_YES"
+       ]
+      }
+     },
+     {
+      "label": "It's the wiring",
+      "then": [
+       "That's exactly what a ghost would want you to think. Could you look at the switch anyway?"
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HAUNTED_YES"
+       ]
+      }
+     },
+     {
+      "label": "You're tired",
+      "then": [
+       "I'm tired because somebody keeps turning on my bathroom light at three in the morning."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_HAUNTED_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_haunted_2",
+    "after": 6,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_HAUNTED_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I left a tape recorder running in the hall all night. There's three hours of nothing, and then something that might be a voice or might be my stomach.",
+     "Would you listen to it and tell me what you hear before I tell you what I hear?"
+    ],
+    "replies": [
+     {
+      "label": "It's your stomach",
+      "then": [
+       "Listen to it one more time. It's either saying somebody's name or the word pancakes, and both of those are bad."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HAUNTED_TAPE"
+       ]
+      }
+     },
+     {
+      "label": "It's a voice",
+      "then": [
+       "You're the first person who would even play it. My mother hung up on me halfway through."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_HAUNTED_TAPE"
+       ]
+      }
+     },
+     {
+      "label": "Let's stay up",
+      "then": [
+       "Both of us, tonight? I'll make a whole pot of coffee and get the good flashlight."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_HAUNTED_TAPE"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_haunted_3",
+    "after": 10,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_HAUNTED_TAPE"
+    },
+    "kind": "visit",
+    "say": [
+     "There's a lady who checks houses with a little meter and tells you if there's anything there. She charges eighty dollars.",
+     "I'd split it with you, since it's your house, and technically your ghost."
+    ],
+    "replies": [
+     {
+      "label": "Split it ($40)",
+      "then": [
+       "She brings her cat with her, and she says the cat does most of the real work."
+      ],
+      "does": {
+       "cash": -40,
+       "hearts": 4,
+       "flags": [
+        "WANT_HAUNTED_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Pay all of it ($80)",
+      "then": [
+       "You actually believe me. I'm going to tell the ghost you paid for this."
+      ],
+      "does": {
+       "cash": -80,
+       "hearts": 5,
+       "flags": [
+        "WANT_HAUNTED_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "It's the wiring",
+      "then": [
+       "Fine, but when something writes on the bathroom mirror, you'll be the first one I call."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_HAUNTED_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_HAUNTED_GOOD"
+    },
+    "say": [
+     "The lady came, and the cat sat in the hall for an hour and wouldn't budge. She says it's an old man named Rudolph who doesn't like the dark.",
+     "That's all it was. He's been turning on the light, so I'm going to leave it on for him."
+    ],
+    "replies": [
+     {
+      "label": "Night, Rudolph",
+      "then": [
+       "Say it a little louder. She says he's hard of hearing."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "And the voice?",
+      "then": [
+       "She thinks he was saying pancakes, and that he must have liked them."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_HAUNTED_BAD"
+    },
+    "say": [
+     "You were right, it was the switch. An electrician fixed it, and now the light stays off, and I miss it a little because it was company."
+    ],
+    "replies": [
+     {
+      "label": "Leave it on, then",
+      "then": [
+       "I might, and I'll pretend it's the ghost doing it, since I'd already given him a name."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Sorry, really",
+      "then": [
+       "I've still got the tape, and I still say it's saying pancakes."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The light still comes on some nights. I've stopped writing it down, and I just say goodnight to it."
+    ],
+    "replies": [
+     {
+      "label": "Goodnight to who?",
+      "then": [
+       "To whoever's listening. It's only polite."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "That's nice, really",
+      "then": [
+       "I sleep better since I started doing it."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "home:solo"
+  ],
+  "not_with": [
+   "secret_roommate"
+  ]
+ },
+ {
+  "id": "want_gameshow",
+  "name": "Get on a TV game show",
+  "book": "Has watched every game show there is and wants to be on one.",
+  "leans": {
+   "pack:knowitall": 4,
+   "pack:competitive": 3,
+   "pack:indoors": 2,
+   "age:older": 2,
+   "job:words": 2
+  },
+  "steps": [
+   {
+    "id": "want_gameshow_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'm trying out for a quiz show, the kind with buzzers. You have to send in a video of yourself being lively, and I'm not lively. Could you help me be lively for about a minute?"
+    ],
+    "replies": [
+     {
+      "label": "I'll film it",
+      "then": [
+       "Tell me when to smile, because I always do it a second too early and then it goes away."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_GAMESHOW_YES"
+       ]
+      }
+     },
+     {
+      "label": "Just be yourself",
+      "then": [
+       "Myself watches the show in a bathrobe with a pencil and a notepad, and that isn't lively."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_GAMESHOW_YES"
+       ]
+      }
+     },
+     {
+      "label": "Jump around a bit",
+      "then": [
+       "I can jump a little and say my name at the same time, and maybe that counts as lively."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_GAMESHOW_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_gameshow_2",
+    "after": 10,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_GAMESHOW_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "They called me back. The tryout is in the city, three hours by bus, and you have to be there at seven in the morning.",
+     "Would you quiz me on the walk to the bus stop? I know the answers, I just forget them when people are looking at me."
+    ],
+    "replies": [
+     {
+      "label": "Quiz you now",
+      "then": [
+       "Ask me something from the capitals pile. That's my strongest pile."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_GAMESHOW_TRYOUT"
+       ]
+      }
+     },
+     {
+      "label": "I'll drive you",
+      "then": [
+       "At four in the morning? I'll pack egg salad sandwiches, if egg salad is all right in a car."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_GAMESHOW_TRYOUT"
+       ]
+      }
+     },
+     {
+      "label": "You'll be great",
+      "then": [
+       "I'll be fine as long as nobody looks at me, and somebody always looks at me."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_GAMESHOW_TRYOUT"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_gameshow_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_GAMESHOW_TRYOUT"
+    },
+    "kind": "visit",
+    "say": [
+     "I got on the show, and they tape it next month. They want three shirts that aren't white and don't have stripes.",
+     "I don't own a single shirt like that. Would you come help me pick some out?"
+    ],
+    "replies": [
+     {
+      "label": "Let's go shopping",
+      "then": [
+       "You'll have to tell me if one is too much, because I've never owned a shirt that was too much."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_GAMESHOW_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Borrow mine",
+      "then": [
+       "I've always liked your blue one, if you really don't mind lending it."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_GAMESHOW_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Wear stripes anyway",
+      "then": [
+       "They'll send me home, and I'll be the person who got sent home over stripes."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_GAMESHOW_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_GAMESHOW_GOOD"
+    },
+    "say": [
+     "I won a car, and I don't even drive. I won a toaster too, and I'm keeping the toaster.",
+     "It's on next month in the blue shirt. Will you watch?"
+    ],
+    "replies": [
+     {
+      "label": "I'll watch",
+      "then": [
+       "Skip the part where I spin the thing. I spin it very badly."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Sell the car",
+      "then": [
+       "That's the plan, and I'm going to get my teeth fixed on both sides."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_GAMESHOW_BAD"
+    },
+    "say": [
+     "They sent me home for wearing stripes. I sat in the lobby and watched the taping on a little TV, and I knew every answer."
+    ],
+    "replies": [
+     {
+      "label": "Try again next year",
+      "then": [
+       "I've already bought four plain shirts for next time."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "You knew them all?",
+      "then": [
+       "I said them out loud in the lobby, and a man by the door started clapping."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still watch every night and yell the answers. The neighbors know which nights it's on."
+    ],
+    "replies": [
+     {
+      "label": "Yell softer",
+      "then": [
+       "I can't help it, they just come out."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You'd win",
+      "then": [
+       "I would win. I know I would."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_run",
+  "name": "Run a real race",
+  "book": "Wants to run a whole race without stopping. Any race.",
+  "leans": {
+   "pack:gymsage": 4,
+   "pack:competitive": 2,
+   "pack:hype": 2,
+   "job:outdoors": 2,
+   "job:sport": 3,
+   "age:middle": 1
+  },
+  "steps": [
+   {
+    "id": "want_run_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I signed up for the five-mile run for the library this fall. I've never run one mile, let alone five, and the last time I ran for a bus I missed it. Would it bother anybody if I ran around the block in the mornings?"
+    ],
+    "replies": [
+     {
+      "label": "Run all you want",
+      "then": [
+       "I'll go quietly down the stairs. The block is the loud part, with all the breathing."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_RUN_YES"
+       ]
+      }
+     },
+     {
+      "label": "I'll run with you",
+      "then": [
+       "You'd really come running with me? I'll knock early, but not too early."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_RUN_YES"
+       ]
+      }
+     },
+     {
+      "label": "Start with walking",
+      "then": [
+       "The man at the shoe store said the same thing right after he sold me the running shoes."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_RUN_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_run_2",
+    "after": 9,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_RUN_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I can do two miles now. My knees make a noise, but they make it all the way around the block twice.",
+     "My shoes have a hole in them, though, and the good ones cost ninety dollars. Is that crazy for shoes?"
+    ],
+    "replies": [
+     {
+      "label": "Get good shoes",
+      "then": [
+       "I'll run a lap around the store in them first to make sure they're worth it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_RUN_SHOES"
+       ]
+      }
+     },
+     {
+      "label": "Here's $45",
+      "then": [
+       "Then I'll run past your house every morning so you get your money's worth."
+      ],
+      "does": {
+       "cash": -45,
+       "hearts": 5,
+       "flags": [
+        "WANT_RUN_SHOES"
+       ]
+      }
+     },
+     {
+      "label": "Tape the hole",
+      "then": [
+       "I already taped it, and now the tape is in the hole along with my toe."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_RUN_SHOES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_run_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_RUN_SHOES"
+    },
+    "kind": "visit",
+    "say": [
+     "The race is this weekend. I've done four miles but never five, so the plan is to do four and get through the last one on nerves.",
+     "Would you stand at the finish line? I'd just like to see somebody I know at the end."
+    ],
+    "replies": [
+     {
+      "label": "I'll be there",
+      "then": [
+       "Stand at the end and not the start, or I'll see you and stop right there."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_RUN_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "I'll bring a sign",
+      "then": [
+       "A sign with my name on it? Keep it medium-sized, please, not big."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_RUN_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "I can't, sorry",
+      "then": [
+       "I'll pretend you're the man handing out water cups at the end."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_RUN_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_RUN_GOOD"
+    },
+    "say": [
+     "I ran all five miles. I came in right behind a man dressed as a hot dog, and I didn't mind at all.",
+     "They gave me a ribbon for taking part, and I took part as hard as I could."
+    ],
+    "replies": [
+     {
+      "label": "You did it!",
+      "then": [
+       "I'm going to lie down on this floor for a while now."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Next year, ten?",
+      "then": [
+       "Please don't say ten to me yet. Ask me again in a month."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_RUN_BAD"
+    },
+    "say": [
+     "I made it four miles and walked the last one. An eighty-year-old lady walked it with me, and she still beat me."
+    ],
+    "replies": [
+     {
+      "label": "Four is great",
+      "then": [
+       "It's good, it just isn't five, so next year it's five."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "She sounds fast",
+      "then": [
+       "She's very fast, and she gave me her card. She coaches."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still go around the block every morning. I don't time it anymore, I just go."
+    ],
+    "replies": [
+     {
+      "label": "Good for you",
+      "then": [
+       "I say hello to the same dog every day, and I think he expects me now."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Want company?",
+      "then": [
+       "Some mornings I would, so I'll knock."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_car",
+  "name": "Take the old car somewhere that matters",
+  "book": "Keeps {car} running for one last long drive.",
+  "leans": {
+   "job:road": 4,
+   "job:hands": 2,
+   "pack:talltales": 2,
+   "pack:softgrump": 2,
+   "age:older": 2
+  },
+  "steps": [
+   {
+    "id": "want_car_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Would you mind if I worked on my car in the driveway this month? It's {car}, and it's older than most of my shirts. I want to get it running right, and then drive it up to the lake I went to as a kid."
+    ],
+    "replies": [
+     {
+      "label": "Go ahead",
+      "then": [
+       "I'll put cardboard down first, because it drips a little, and some days it drips a lot."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_CAR_YES"
+       ]
+      }
+     },
+     {
+      "label": "What lake?",
+      "then": [
+       "Just a lake up north. My dad took us every summer, and I've never been back."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_CAR_YES"
+       ]
+      }
+     },
+     {
+      "label": "Buy a new car",
+      "then": [
+       "I could, but I don't want to go in a new car. I want to go in this one."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_CAR_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_car_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_CAR_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "It needs a part. The man at the junkyard has one, but he wants a hundred and twenty for it and won't come down, even though he says he likes me.",
+     "I could keep looking for a cheaper one, or I could stop looking and just pay him."
+    ],
+    "replies": [
+     {
+      "label": "Here's $120",
+      "then": [
+       "I'll pay you back from the lake. Or I'll bring you a rock from the lake. That's the best I can do."
+      ],
+      "does": {
+       "cash": -120,
+       "hearts": 5,
+       "flags": [
+        "WANT_CAR_PART"
+       ]
+      }
+     },
+     {
+      "label": "Haggle again",
+      "then": [
+       "I'll go back with a coffee for him, which works on him about half the time."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_CAR_PART"
+       ]
+      }
+     },
+     {
+      "label": "Can it be fixed?",
+      "then": [
+       "My dad used to say everything can be fixed. He also said it about a canoe that sank."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_CAR_PART"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_car_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_CAR_PART"
+    },
+    "kind": "visit",
+    "say": [
+     "It runs better than it has in years. I drove it around the block four times this morning in my bathrobe.",
+     "The lake's six hours away. Would it be all right if I missed a couple of days? I'll have the rent to you before I go."
+    ],
+    "replies": [
+     {
+      "label": "Go to the lake",
+      "then": [
+       "I've already packed a sandwich for the drive, and I'm not even leaving until tomorrow."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_CAR_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Want company?",
+      "then": [
+       "It's six hours, and you'd have to listen to the radio station I like the whole way."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_CAR_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "It won't make it",
+      "then": [
+       "Maybe I'll just drive it to the edge of town first and see how it does."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_CAR_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_CAR_GOOD"
+    },
+    "say": [
+     "We made it, the car and me. The lake is smaller than I remember and the dock is new, but the water's exactly the same.",
+     "I brought you a rock from the shore. It's a good flat one."
+    ],
+    "replies": [
+     {
+      "label": "Thank you",
+      "then": [
+       "Skip it on something sometime. My dad could get eight skips out of one like that."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "How'd it run?",
+      "then": [
+       "It ran the whole way there and back and made one noise, and I'm not worried about the noise."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_CAR_BAD"
+    },
+    "say": [
+     "It broke down two towns over and I got towed home. I spent the whole ride telling the tow truck driver about the lake."
+    ],
+    "replies": [
+     {
+      "label": "Try again",
+      "then": [
+       "It's in the driveway with the hood up, and we're both thinking about it."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Take the bus",
+      "then": [
+       "It has to be this car, or there's no point in going."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I start it every morning and let it run for ten minutes without going anywhere. It's good to hear it."
+    ],
+    "replies": [
+     {
+      "label": "Sounds good",
+      "then": [
+       "It sounds better than it did last year, doesn't it?"
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "The lake, though",
+      "then": [
+       "Neither is the car, at this rate, but one of these mornings."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_promotion",
+  "name": "Get the promotion",
+  "book": "Wants the promotion at work, the one {boss} keeps hinting at.",
+  "leans": {
+   "job:office": 4,
+   "job:money": 2,
+   "pack:corporate": 4,
+   "pack:competitive": 2,
+   "pack:getrich": 2,
+   "age:middle": 2
+  },
+  "never": [
+   "job:retired"
+  ],
+  "steps": [
+   {
+    "id": "want_promotion_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "There's a manager job opening up at work, and {boss} keeps saying 'we'll see' to me in the hallway. I don't know what we're going to see. Should I ask straight out, or wait for {boss} to bring it up?"
+    ],
+    "replies": [
+     {
+      "label": "Ask straight out",
+      "then": [
+       "I'll ask on payday. Everybody's in a better mood on payday."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_PROMOTION_YES"
+       ]
+      }
+     },
+     {
+      "label": "Wait and see",
+      "then": [
+       "I've been waiting and seeing for two years now, and it's a very long hallway."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_PROMOTION_YES"
+       ]
+      }
+     },
+     {
+      "label": "Do you want it?",
+      "then": [
+       "It's more money and more meetings, and I think I can live with the meetings."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_PROMOTION_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_promotion_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_PROMOTION_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I asked, and I have to present an idea to the whole office for ten minutes, with a chart.",
+     "I've never made a chart in my life. Could I practice on you? You don't have to understand it, just look interested."
+    ],
+    "replies": [
+     {
+      "label": "Practice on me",
+      "then": [
+       "Sit right there, and I'll stand by the fridge and pretend it's the screen."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PROMOTION_PITCH"
+       ]
+      }
+     },
+     {
+      "label": "I love charts",
+      "then": [
+       "Nobody loves charts, but I appreciate you saying it, and I'll use your favorite color."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_PROMOTION_PITCH"
+       ]
+      }
+     },
+     {
+      "label": "Keep it short",
+      "then": [
+       "Five minutes and then I sit down is a much better plan than mine was."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_PROMOTION_PITCH"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_promotion_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_PROMOTION_PITCH"
+    },
+    "kind": "visit",
+    "say": [
+     "It's between me and {coworker} now, and {coworker} brought donuts to the presentation. I never even thought of donuts.",
+     "Is it too late to bring some in now, or is it never too late for donuts?"
+    ],
+    "replies": [
+     {
+      "label": "Bring better donuts",
+      "then": [
+       "I'll get the filled ones from the bakery on the corner, the kind that come in a box with a string."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_PROMOTION_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Your work's better",
+      "then": [
+       "Then I'll trust my work and walk in there with nothing in my hands."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PROMOTION_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Let them have it",
+      "then": [
+       "Maybe I don't want it as much as {coworker} does. They did bring donuts."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_PROMOTION_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_PROMOTION_GOOD"
+    },
+    "say": [
+     "I got it, and I have an office with a door now. I shut the door and sat there doing nothing for about ten minutes.",
+     "The new pay starts next month, so the rent will never be late again, not that it was very late before."
+    ],
+    "replies": [
+     {
+      "label": "Congratulations",
+      "then": [
+       "Now I have to give a little speech at the staff meeting. Would you listen to it?"
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "Enjoy the door",
+      "then": [
+       "I'm going to shut that door as often as they'll let me."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_PROMOTION_BAD"
+    },
+    "say": [
+     "{coworker} got the job. They were nice about it and gave me a donut, and it was a good donut."
+    ],
+    "replies": [
+     {
+      "label": "Your turn's coming",
+      "then": [
+       "There's always another hallway, I suppose."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Sorry, honestly",
+      "then": [
+       "I'm going to eat my lunch in their new office whenever they're out."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "{boss} still says 'we'll see' in the hallway, and now I say it back to see who blinks first."
+    ],
+    "replies": [
+     {
+      "label": "Ask again",
+      "then": [
+       "I'll try again next payday."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "We'll see",
+      "then": [
+       "Please don't you start too."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "needs": [
+   "job:office",
+   "job:money",
+   "job:words",
+   "job:school"
+  ]
+ },
+ {
+  "id": "want_restart",
+  "name": "Start over after the divorce",
+  "book": "Moved in after a divorce. Wants a life that's their own.",
+  "leans": {
+   "home:solo": 5,
+   "age:middle": 3,
+   "age:older": 2,
+   "pack:romantic": 1,
+   "pack:partylegend": 2
+  },
+  "never": [
+   "home:couple",
+   "age:young"
+  ],
+  "steps": [
+   {
+    "id": "want_restart_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'm still unpacking, and I don't know where anything goes, because for twenty years somebody else decided. I put the forks in the bathroom just to see how it felt. Would it be strange if I painted the kitchen yellow?"
+    ],
+    "replies": [
+     {
+      "label": "Paint it yellow",
+      "then": [
+       "I want real yellow, the bright kind, not the butter yellow I had to live with before."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_RESTART_YES"
+       ]
+      }
+     },
+     {
+      "label": "Forks in the bathroom?",
+      "then": [
+       "They're back in the kitchen. It was a bad idea. But it was my own bad idea, and that felt good."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_RESTART_YES"
+       ]
+      }
+     },
+     {
+      "label": "Take your time",
+      "then": [
+       "I've got nothing but time now, so I'll unpack one box a day and see where I end up."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_RESTART_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_restart_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_RESTART_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I signed up for a pottery class and made a bowl. It's more of a plate that wants to be a bowl.",
+     "The class is taking a weekend trip to the lake, and I've never gone anywhere on my own. Should I go?"
+    ],
+    "replies": [
+     {
+      "label": "Go",
+      "then": [
+       "I'm going, and I'm bringing the plate that wants to be a bowl so it can see the lake."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_RESTART_TRIP"
+       ]
+      }
+     },
+     {
+      "label": "Can I have the bowl?",
+      "then": [
+       "It's crooked, but it's yours if you want it. Put some small fruit in it."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_RESTART_TRIP"
+       ]
+      }
+     },
+     {
+      "label": "Is it safe?",
+      "then": [
+       "It's a pottery class, so the worst thing that can happen is clay on my good shirt."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_RESTART_TRIP"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_restart_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_RESTART_TRIP"
+    },
+    "kind": "visit",
+    "say": [
+     "My ex called and wants to have dinner. He says he's changed, and he said it twice, which is how I know he hasn't.",
+     "Part of me wants to go just to see for myself. What would you do?"
+    ],
+    "replies": [
+     {
+      "label": "Don't go",
+      "then": [
+       "I'll tell him I have pottery that night. It's even true."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_RESTART_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Go, but drive yourself",
+      "then": [
+       "Then I can leave whenever I want, so I'll park facing out toward the street."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_RESTART_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Maybe he has changed",
+      "then": [
+       "I'll go, but just for dinner, and just to see for myself."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_RESTART_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_RESTART_GOOD"
+    },
+    "say": [
+     "The kitchen is yellow, and I've got four bowls now that are almost bowls. I go dancing on {day}s with the pottery ladies.",
+     "I didn't know I liked any of this. I never had the chance to find out."
+    ],
+    "replies": [
+     {
+      "label": "You seem happy",
+      "then": [
+       "I am happy, but I'm still practicing saying it out loud."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Can I come dancing?",
+      "then": [
+       "You'd have to dance, though. The pottery ladies will make sure of it."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_RESTART_BAD"
+    },
+    "say": [
+     "I went to dinner, and he hasn't changed. He ordered for me, and I ate it, and then I came home and had cereal."
+    ],
+    "replies": [
+     {
+      "label": "Good for you",
+      "then": [
+       "I ate the cereal standing up in my yellow kitchen, and it was the best part of the night."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     },
+     {
+      "label": "At least you know",
+      "then": [
+       "Now I know for sure, and that was worth one dinner."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I've unpacked almost everything, except one box of photos. I'm leaving that one in the closet for a while."
+    ],
+    "replies": [
+     {
+      "label": "That's OK",
+      "then": [
+       "It's not going anywhere, so it can wait in the closet."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Want help?",
+      "then": [
+       "Not yet, but ask me again in the spring."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_letter",
+  "name": "Deliver an old letter",
+  "book": "Has a letter they never sent, to a friend they lost track of.",
+  "leans": {
+   "age:older": 3,
+   "pack:romantic": 2,
+   "pack:overthinker": 2,
+   "pack:softgrump": 2,
+   "job:words": 1
+  },
+  "steps": [
+   {
+    "id": "want_letter_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "While I was unpacking I found a letter I wrote in high school to my best friend, Corliss, and never sent. She moved away the summer after. I'm a little embarrassed by how much I want to find her now."
+    ],
+    "replies": [
+     {
+      "label": "Let's find her",
+      "then": [
+       "I've only got her old address and her mother's first name, but that's more than nothing."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_LETTER_YES"
+       ]
+      }
+     },
+     {
+      "label": "What's in it?",
+      "then": [
+       "It's mostly about a boy, but at the very end I wrote that she's my best friend, and that's the part I want her to have."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LETTER_YES"
+       ]
+      }
+     },
+     {
+      "label": "That was long ago",
+      "then": [
+       "That's exactly why I want to do it now, before it gets any longer."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_LETTER_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_letter_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_LETTER_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I called her old number, and it's a dentist's office now. The dentist knew the family, and he said her sister still lives in {hometown}.",
+     "Should I write to the sister first, or just drive up and knock on the door?"
+    ],
+    "replies": [
+     {
+      "label": "Write first",
+      "then": [
+       "That gives her time to decide whether she wants me showing up on her porch."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LETTER_FOUND"
+       ]
+      }
+     },
+     {
+      "label": "Just knock",
+      "then": [
+       "I'll bring cookies. People will open a door for cookies."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LETTER_FOUND"
+       ]
+      }
+     },
+     {
+      "label": "I'll drive you",
+      "then": [
+       "To {hometown}? That's a whole day, so lunch is on me, and it'll be a big lunch."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_LETTER_FOUND"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_letter_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_LETTER_FOUND"
+    },
+    "kind": "visit",
+    "say": [
+     "Her sister wrote back. Corliss lives out west with two dogs, and the sister says she still talks about me.",
+     "Now I have her address. Should I send the old letter, or write a new one?"
+    ],
+    "replies": [
+     {
+      "label": "Send the old one",
+      "then": [
+       "The boy and everything. She'll laugh at it, and I want her to laugh."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_LETTER_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Send both",
+      "then": [
+       "The old one and a new one that says sorry it took me so long. That's the right answer."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_LETTER_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Maybe leave it",
+      "then": [
+       "You might be right that it's better as something I remember than something I mail."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_LETTER_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_LETTER_GOOD"
+    },
+    "say": [
+     "Corliss called me, and we talked for two hours. She remembered the boy and still can't believe I liked him.",
+     "She's coming to visit this summer, so I'm going to clean the whole house."
+    ],
+    "replies": [
+     {
+      "label": "That's wonderful",
+      "then": [
+       "I'm going to cry a little more and then start on the kitchen."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Who was the boy?",
+      "then": [
+       "His name was Lamar, and he went on to sell insurance. It was nothing."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_LETTER_BAD"
+    },
+    "say": [
+     "I didn't send it. I put the letter back in its box, and at least now I know where it is."
+    ],
+    "replies": [
+     {
+      "label": "You could still",
+      "then": [
+       "The address isn't going anywhere, so I still could."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "It's your call",
+      "then": [
+       "Thank you for helping me find her anyway."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The letter is on my nightstand, and I read it some nights. I was a funny kid, and I never knew it."
+    ],
+    "replies": [
+     {
+      "label": "You still are",
+      "then": [
+       "Nobody's told me that in a long time."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Send it someday",
+      "then": [
+       "When it feels right, I will."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "never": [
+   "age:young"
+  ]
+ },
+ {
+  "id": "want_dinner",
+  "name": "Cook a big dinner for everybody",
+  "book": "Wants to cook one big dinner for the whole street, once.",
+  "leans": {
+   "job:food": 4,
+   "pack:partylegend": 2,
+   "pack:romantic": 1,
+   "home:siblings": 2,
+   "home:friends": 2
+  },
+  "steps": [
+   {
+    "id": "want_dinner_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'd like to cook a big dinner for the whole street, out in the yard on long tables. My grandmother did it every summer, and nobody has since she passed. Would you let me use the yard?"
+    ],
+    "replies": [
+     {
+      "label": "Use the yard",
+      "then": [
+       "I'll need about four tables, and right now I've got one."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_DINNER_YES"
+       ]
+      }
+     },
+     {
+      "label": "What would you make?",
+      "then": [
+       "Her chicken. I have the recipe, sort of. It says 'enough salt' and 'cook it till it's right.'"
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DINNER_YES"
+       ]
+      }
+     },
+     {
+      "label": "That's a lot of work",
+      "then": [
+       "It's a ton of work, and that's the point. She'd want it to be a ton of work."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_DINNER_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_dinner_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_DINNER_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I made just the chicken as a test for my neighbor, and he called it 'interesting,' which can't be good.",
+     "Would you taste it and tell me what's missing? You can be as honest as he was."
+    ],
+    "replies": [
+     {
+      "label": "More salt",
+      "then": [
+       "Her 'enough salt' must have meant a lot more than I've been using."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DINNER_TEST"
+       ]
+      }
+     },
+     {
+      "label": "It's really good",
+      "then": [
+       "Then I'm writing 'good' at the top of the recipe card, right next to her handwriting."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_DINNER_TEST"
+       ]
+      }
+     },
+     {
+      "label": "Call your aunt",
+      "then": [
+       "My aunt ate more of that chicken than anybody alive. I can't believe I didn't think of her."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_DINNER_TEST"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_dinner_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_DINNER_TEST"
+    },
+    "kind": "visit",
+    "say": [
+     "It's set for the end of the month, and thirty people said yes. I need folding chairs, and the church rents them for forty dollars.",
+     "Would you go in on the chairs with me? You'd get the first plate, and the drumstick."
+    ],
+    "replies": [
+     {
+      "label": "Here's $40",
+      "then": [
+       "Your chair is getting a sign with your name on it."
+      ],
+      "does": {
+       "cash": -40,
+       "hearts": 4,
+       "flags": [
+        "WANT_DINNER_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Borrow chairs instead",
+      "then": [
+       "Everybody brings their own chair. That's even better than renting them."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_DINNER_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Make it smaller",
+      "then": [
+       "Ten people would still be a dinner. Thirty is more like a wedding."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_DINNER_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_DINNER_GOOD"
+    },
+    "say": [
+     "Everybody came. A man I'd never met got emotional over the potatoes, and my aunt said the chicken tasted the way it used to.",
+     "I'm doing it again next year, and I'm going to need more tables."
+    ],
+    "replies": [
+     {
+      "label": "Count me in",
+      "then": [
+       "You're at the top of the list for next year."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "It was perfect",
+      "then": [
+       "The rolls were burnt, so it wasn't perfect, but it was close."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_DINNER_BAD"
+    },
+    "say": [
+     "I had ten people, and it was nice and small. My aunt asked me when the real one was going to be."
+    ],
+    "replies": [
+     {
+      "label": "Next year",
+      "then": [
+       "The real one, with thirty chairs and her chicken, the way it should be."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Ten is good",
+      "then": [
+       "It was nice, it just wasn't her dinner."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I still make the chicken on {day}s, just for me. It's almost right now."
+    ],
+    "replies": [
+     {
+      "label": "Save me some",
+      "then": [
+       "I always make too much, so come by anytime."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Enough salt?",
+      "then": [
+       "There's never enough salt, and I think that was her whole secret."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_swim",
+  "name": "Learn to swim",
+  "book": "Never learned to swim. Wants to before next summer.",
+  "leans": {
+   "pack:overthinker": 2,
+   "pack:indoors": 3,
+   "pack:apologizer": 2,
+   "job:office": 1
+  },
+  "never": [
+   "job:water"
+  ],
+  "steps": [
+   {
+    "id": "want_swim_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I've never told anybody this, but I can't swim. I just stand in the shallow end and look busy. The pool downtown has lessons for grown-ups at night when nobody's around. Is that silly?"
+    ],
+    "replies": [
+     {
+      "label": "Not silly at all",
+      "then": [
+       "I signed up this morning and bought goggles. I've been wearing them around the house to get used to them."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_SWIM_YES"
+       ]
+      }
+     },
+     {
+      "label": "I'll keep it quiet",
+      "then": [
+       "My family thinks I'm allergic to chlorine. I told them that in 1994 and never took it back."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SWIM_YES"
+       ]
+      }
+     },
+     {
+      "label": "Why not before?",
+      "then": [
+       "Nobody taught me when I was young, and then it got too late to admit it, and then much too late."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SWIM_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_swim_2",
+    "after": 9,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_SWIM_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I put my whole face in the water for a second, and the teacher clapped. There's a man in my class who's seventy, and he's further along than I am.",
+     "They want us in the deep end next week. Should I go? I keep thinking about how far down the bottom is."
+    ],
+    "replies": [
+     {
+      "label": "Do it",
+      "then": [
+       "If I skip it, I'll just spend the whole week thinking about it anyway."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SWIM_DEEP"
+       ]
+      }
+     },
+     {
+      "label": "Hold the edge",
+      "then": [
+       "Holding the edge the whole time still counts as being in the deep end, right?"
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_SWIM_DEEP"
+       ]
+      }
+     },
+     {
+      "label": "Go at your speed",
+      "then": [
+       "My speed is very slow, and the seventy-year-old's speed is a lot faster."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_SWIM_DEEP"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_swim_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_SWIM_DEEP"
+    },
+    "kind": "visit",
+    "say": [
+     "The last lesson is a test where you swim one whole length of the pool. The teacher says any stroke is fine as long as you keep moving.",
+     "Would you come and watch? I'll swim better if somebody's there, or worse, one of the two."
+    ],
+    "replies": [
+     {
+      "label": "I'll be there",
+      "then": [
+       "Sit where I can see you, but don't wave, or I'll wave back and sink."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_SWIM_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "I'll cheer loud",
+      "then": [
+       "Medium loud, please. The seventy-year-old gets nervous."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_SWIM_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "You don't need me",
+      "then": [
+       "I'll picture you sitting on the bench anyway."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_SWIM_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_SWIM_GOOD"
+    },
+    "say": [
+     "I swam one whole length. I swallowed some of the pool on the way, but I did it, and the seventy-year-old shook my hand.",
+     "This summer I'm going into the lake past my knees."
+    ],
+    "replies": [
+     {
+      "label": "You swam!",
+      "then": [
+       "I'm going to tell my family, but I'm leaving the chlorine part out."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Past the knees!",
+      "then": [
+       "Maybe even up to my waist, if the weather's warm."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_SWIM_BAD"
+    },
+    "say": [
+     "I got halfway and grabbed the rope. They're letting me finish next week, and I think I'm going to go back."
+    ],
+    "replies": [
+     {
+      "label": "You'll get it",
+      "then": [
+       "The seventy-year-old says so too, and he's never been wrong yet."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Halfway is good",
+      "then": [
+       "I'll get the other half next week."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "My goggles are on the hook by the door, and I look at them every morning. Maybe next year."
+    ],
+    "replies": [
+     {
+      "label": "Next year",
+      "then": [
+       "Please don't tell anybody I said that."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Want to go?",
+      "then": [
+       "With you, maybe, in the shallow end."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_reunion",
+  "name": "Go home to {hometown} for the reunion",
+  "book": "Wants to go back to {hometown} for the reunion and hold their head up.",
+  "leans": {
+   "age:middle": 3,
+   "pack:fadedstar": 3,
+   "pack:oneupper": 3,
+   "pack:talltales": 2,
+   "pack:overthinker": 1
+  },
+  "never": [
+   "age:young"
+  ],
+  "steps": [
+   {
+    "id": "want_reunion_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I got invited to the reunion back in {hometown}. Everybody's going to go around saying what they do now, and somebody's always a dentist. What do I say I do?"
+    ],
+    "replies": [
+     {
+      "label": "Say what you do",
+      "then": [
+       "It's not dentist, but it's not bad either. I'll just say it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_REUNION_YES"
+       ]
+      }
+     },
+     {
+      "label": "Say you're a landlord",
+      "then": [
+       "I'd have to borrow one of your houses for the weekend to make it believable."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_REUNION_YES"
+       ]
+      }
+     },
+     {
+      "label": "Skip it",
+      "then": [
+       "I skipped the last two, and I don't want to be the one everybody wonders about."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_REUNION_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_reunion_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_REUNION_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I need something to wear, and everything I own is either for work or for the couch.",
+     "There's a jacket at the secondhand store that makes me look like I've got it together. It's sixty dollars. Is that too much for something I'll wear once?"
+    ],
+    "replies": [
+     {
+      "label": "Buy the jacket",
+      "then": [
+       "I'll wear it to the bank too, so I get my money's worth out of it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_REUNION_JACKET"
+       ]
+      }
+     },
+     {
+      "label": "Here's $30",
+      "then": [
+       "I'm going to tell everybody at the reunion that my landlord bought me this jacket."
+      ],
+      "does": {
+       "cash": -30,
+       "hearts": 5,
+       "flags": [
+        "WANT_REUNION_JACKET"
+       ]
+      }
+     },
+     {
+      "label": "Wear what you have",
+      "then": [
+       "Not my couch clothes, then, but my work clothes will have to do."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_REUNION_JACKET"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_reunion_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_REUNION_JACKET"
+    },
+    "kind": "visit",
+    "say": [
+     "It's this weekend. I have the jacket and a ride, and a stomachache that I'm pretty sure is just the reunion.",
+     "Should I go? I'd like you to tell me to go."
+    ],
+    "replies": [
+     {
+      "label": "Go",
+      "then": [
+       "I'll say hello to the dentist first and get it over with."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_REUNION_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Go, and have fun",
+      "then": [
+       "I forgot that having fun was the other thing people do at those."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_REUNION_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Stay home",
+      "then": [
+       "I wanted somebody to say that too. The jacket can go back in the bag."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_REUNION_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_REUNION_GOOD"
+    },
+    "say": [
+     "I went. The dentist got divorced and moved back in with his mother, and everybody liked my jacket.",
+     "Nobody cared what I do for a living. They were glad I came, and I should have gone to the last two."
+    ],
+    "replies": [
+     {
+      "label": "Glad you went",
+      "then": [
+       "I came home with a pocket full of phone numbers."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "And the dentist?",
+      "then": [
+       "He was very nice and looked at my teeth anyway, out of habit."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_REUNION_BAD"
+    },
+    "say": [
+     "I didn't go. They put pictures up online afterward, and it looked like fun. The dentist looked tired."
+    ],
+    "replies": [
+     {
+      "label": "Next one, then",
+      "then": [
+       "That's five years from now, and I'll still have the jacket."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "Call somebody",
+      "then": [
+       "I could call one of them this week. That's a really good idea."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The reunion was last weekend. I checked the weather in {hometown} all weekend, and it was nice there."
+    ],
+    "replies": [
+     {
+      "label": "Next time",
+      "then": [
+       "Maybe next time."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "You'd have had fun",
+      "then": [
+       "I probably would have."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true,
+  "not_with": [
+   "secret_rich"
+  ]
+ },
+ {
+  "id": "want_pumpkin",
+  "name": "Grow the biggest pumpkin on the street",
+  "book": "Wants to grow the biggest pumpkin anybody around here has seen.",
+  "leans": {
+   "pack:plantparent": 5,
+   "pack:competitive": 3,
+   "job:outdoors": 3,
+   "age:older": 2
+  },
+  "steps": [
+   {
+    "id": "want_pumpkin_1",
+    "after": 3,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "Would you mind if I dug up a corner of the yard? I want to grow one really big pumpkin. The man three streets over grew one last year he couldn't lift, and he hasn't stopped talking about it since."
+    ],
+    "replies": [
+     {
+      "label": "Dig away",
+      "then": [
+       "I'll dig it tonight. I already bought the seed, and it was very expensive for one seed."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PUMPKIN_YES"
+       ]
+      }
+     },
+     {
+      "label": "Just one corner",
+      "then": [
+       "The sunny corner, then, and I'll put a little fence around it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_PUMPKIN_YES"
+       ]
+      }
+     },
+     {
+      "label": "Why so big?",
+      "then": [
+       "He brought pictures of his to church and passed them down the pew."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_PUMPKIN_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_pumpkin_2",
+    "after": 10,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_PUMPKIN_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "It's already bigger than a basketball. I've started talking to it, just encouraging it along.",
+     "It needs more water than I can carry. Could I run a hose from your spigot? I'll pay for the water."
+    ],
+    "replies": [
+     {
+      "label": "Use the spigot",
+      "then": [
+       "I'll keep track of every gallon in a little notebook by the back door."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PUMPKIN_GROW"
+       ]
+      }
+     },
+     {
+      "label": "No charge",
+      "then": [
+       "You're sure? It's a very thirsty pumpkin."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_PUMPKIN_GROW"
+       ]
+      }
+     },
+     {
+      "label": "Carry it",
+      "then": [
+       "Then I'll haul buckets, and the pumpkin and I will both get stronger."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_PUMPKIN_GROW"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_pumpkin_3",
+    "after": 14,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_PUMPKIN_GROW"
+    },
+    "kind": "visit",
+    "say": [
+     "It's enormous. I need to get it onto a wagon for the weigh-in at the feed store this weekend, and the man three streets over is bringing his too.",
+     "Would you help me lift it? Bring somebody strong if you know somebody strong."
+    ],
+    "replies": [
+     {
+      "label": "I'll help lift",
+      "then": [
+       "Lift with your legs. I read that somewhere and I've been telling everyone."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PUMPKIN_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "I'll bring a dolly",
+      "then": [
+       "A dolly is a much better idea than my idea, which was mostly grunting."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_PUMPKIN_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Leave it in the yard",
+      "then": [
+       "If nobody weighs it, how is he ever going to know?"
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_PUMPKIN_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_PUMPKIN_GOOD"
+    },
+    "say": [
+     "Mine beat his by eleven pounds. He shook my hand, and he wasn't happy about it, but he did it.",
+     "I'm making a lot of pie, and the first one is yours."
+    ],
+    "replies": [
+     {
+      "label": "Eleven pounds!",
+      "then": [
+       "I'm going to mention it at church, and I may bring pictures."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "I'll take that pie",
+      "then": [
+       "You'll be taking six. It's a very big pumpkin."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_PUMPKIN_BAD"
+    },
+    "say": [
+     "The night before the weigh-in it split right down the side from all the rain. I sat out there with it for a while."
+    ],
+    "replies": [
+     {
+      "label": "Next year",
+      "then": [
+       "I'm saving the seeds, and they're good seeds."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "I'm sorry",
+      "then": [
+       "It was the best pumpkin I ever grew."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "The pumpkin's sitting on the porch, and nobody ever weighed it, but people slow down when they drive past."
+    ],
+    "replies": [
+     {
+      "label": "It's huge",
+      "then": [
+       "It is huge, isn't it? Thank you for noticing."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Weigh it now",
+      "then": [
+       "The feed store already put the scale away for the year."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_license",
+  "name": "Pass the driving test",
+  "book": "Never got a driver's license. Wants it now, finally.",
+  "leans": {
+   "age:young": 2,
+   "age:older": 1,
+   "pack:apologizer": 2,
+   "pack:overthinker": 2,
+   "pack:scatterbrain": 2
+  },
+  "never": [
+   "job:road"
+  ],
+  "steps": [
+   {
+    "id": "want_license_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I'm learning to drive, as a grown person. My cousin is teaching me in her car in the church parking lot on Sunday mornings. Would it be all right if I practiced parking in front of the house?"
+    ],
+    "replies": [
+     {
+      "label": "Park away",
+      "then": [
+       "I'll go very slowly. You might want to tell the neighbors to move their bikes."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_LICENSE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Watch the mailbox",
+      "then": [
+       "My cousin has already warned me about the mailbox, and she drew me a picture of it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LICENSE_YES"
+       ]
+      }
+     },
+     {
+      "label": "Why now?",
+      "then": [
+       "I'm tired of taking the bus to the store and carrying cat litter home in my arms."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_LICENSE_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_license_2",
+    "after": 8,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_LICENSE_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I parked twice! The second time I bumped the curb, but gently. Now my cousin says she can't do Sundays anymore, and she won't say why.",
+     "Would you take me out once, just around the block? I'll pay for the gas."
+    ],
+    "replies": [
+     {
+      "label": "Around the block",
+      "then": [
+       "I'm putting my seat belt on now, before we even go outside."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_LICENSE_PRACTICE"
+       ]
+      }
+     },
+     {
+      "label": "Take lessons",
+      "then": [
+       "Real lessons in the car with two brakes is probably smarter. My cousin said the same thing."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_LICENSE_PRACTICE"
+       ]
+      }
+     },
+     {
+      "label": "Not my car",
+      "then": [
+       "That's very fair. I wouldn't let me in your car either."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_LICENSE_PRACTICE"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_license_3",
+    "after": 12,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_LICENSE_PRACTICE"
+    },
+    "kind": "visit",
+    "say": [
+     "The test is next week. You have to back up in a straight line, which I can do, and parallel park, which I can do sometimes.",
+     "Could I practice with your trash cans? I'll put them back where they were, or better."
+    ],
+    "replies": [
+     {
+      "label": "Use the trash cans",
+      "then": [
+       "If I hit one, I'll buy you a new one. I'll buy you two."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_LICENSE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Use cones instead",
+      "then": [
+       "The driving school lends out cones, and I never even thought to ask them."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_LICENSE_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "Maybe wait",
+      "then": [
+       "One more month of practice won't hurt me."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_LICENSE_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_LICENSE_GOOD"
+    },
+    "say": [
+     "I passed. The man said 'barely' out loud, and I don't care, because I have a card with my face on it.",
+     "I'm going to drive to the store and buy cat litter and put it in the trunk like a normal person."
+    ],
+    "replies": [
+     {
+      "label": "Congratulations!",
+      "then": [
+       "Give it a month before you ride with me, though."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Barely counts",
+      "then": [
+       "That's exactly what I told him."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_LICENSE_BAD"
+    },
+    "say": [
+     "I didn't pass. I hit the very last cone, and the man looked sorry for me."
+    ],
+    "replies": [
+     {
+      "label": "Try again",
+      "then": [
+       "They let you take it again in two weeks, so I'm going back."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "That cone, though",
+      "then": [
+       "Everybody agrees that cone was too close to the others."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "I'm still on the bus, and it's fine. The driver knows my name now and waits for me at the corner."
+    ],
+    "replies": [
+     {
+      "label": "That's nice",
+      "then": [
+       "He has a very good hat."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "Try again sometime",
+      "then": [
+       "Maybe in the spring, when the roads are dry."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ },
+ {
+  "id": "want_hobby",
+  "name": "Finally finish {hobby}",
+  "book": "Has been {hobby} for years and never finished. Wants to.",
+  "leans": {
+   "pack:scatterbrain": 3,
+   "pack:spacecadet": 2,
+   "pack:overthinker": 2,
+   "job:hands": 2,
+   "job:quiet": 2
+  },
+  "steps": [
+   {
+    "id": "want_hobby_1",
+    "after": 4,
+    "when": {
+     "hearts": [
+      0,
+      5
+     ]
+    },
+    "kind": "text",
+    "say": [
+     "I've been {hobby} for about six years. I start, then something comes up, and suddenly it's been eight months. I want to finish this year. Would you ask me how it's going every now and then?"
+    ],
+    "replies": [
+     {
+      "label": "I'll ask",
+      "then": [
+       "Ask me in a week, and use your mean voice."
+      ],
+      "does": {
+       "hearts": 4,
+       "flags": [
+        "WANT_HOBBY_YES"
+       ]
+      }
+     },
+     {
+      "label": "How's it going?",
+      "then": [
+       "Not great, but now that you've asked, I have to work on it tonight."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HOBBY_YES"
+       ]
+      }
+     },
+     {
+      "label": "Six years?",
+      "then": [
+       "Maybe seven. I don't want to look it up."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOBBY_YES"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_hobby_2",
+    "after": 9,
+    "when": {
+     "hearts": [
+      1,
+      5
+     ],
+     "flag": "WANT_HOBBY_YES"
+    },
+    "kind": "visit",
+    "say": [
+     "I got further this week than in the last two years. I set a kitchen timer for twenty minutes a night, and it sounds like a duck, and it works.",
+     "I need one more thing for it, and it's forty dollars. Should I buy it or try to make do?"
+    ],
+    "replies": [
+     {
+      "label": "Buy it",
+      "then": [
+       "I'll buy it before I have time to talk myself out of it."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HOBBY_GOING"
+       ]
+      }
+     },
+     {
+      "label": "Here's $20",
+      "then": [
+       "Now that you've put money into it, I really have to finish."
+      ],
+      "does": {
+       "cash": -20,
+       "hearts": 5,
+       "flags": [
+        "WANT_HOBBY_GOING"
+       ]
+      }
+     },
+     {
+      "label": "Make do",
+      "then": [
+       "I'm good at making do, and that's half the reason it's taken six years."
+      ],
+      "does": {
+       "hearts": 2,
+       "flags": [
+        "WANT_HOBBY_GOING"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "want_hobby_3",
+    "after": 20,
+    "when": {
+     "hearts": [
+      2,
+      5
+     ],
+     "flag": "WANT_HOBBY_GOING"
+    },
+    "kind": "visit",
+    "say": [
+     "I'm almost done, but the last part is the hard part. I've been avoiding it for three weeks by cleaning the whole house instead.",
+     "Would you sit with me while I do it? You don't have to help, just sit there so I can't get up."
+    ],
+    "replies": [
+     {
+      "label": "I'll sit with you",
+      "then": [
+       "Your chair goes right in the doorway, so I can't get out without climbing over you."
+      ],
+      "does": {
+       "hearts": 5,
+       "flags": [
+        "WANT_HOBBY_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "You can do it",
+      "then": [
+       "Say it to me once more and I'll start right now."
+      ],
+      "does": {
+       "hearts": 3,
+       "flags": [
+        "WANT_HOBBY_GOOD"
+       ]
+      }
+     },
+     {
+      "label": "The house looks nice",
+      "then": [
+       "That's the problem. I might start something new instead."
+      ],
+      "does": {
+       "hearts": 1,
+       "flags": [
+        "WANT_HOBBY_BAD"
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "endings": {
+   "good": {
+    "when": {
+     "flag": "WANT_HOBBY_GOOD"
+    },
+    "say": [
+     "I finished it. It isn't perfect, and I rushed a bit at the end, but it's done and it's mine.",
+     "I don't know what to do with my evenings now, so I might start another one."
+    ],
+    "replies": [
+     {
+      "label": "Show me",
+      "then": [
+       "Look at the beginning, which is good, and skip the end part."
+      ],
+      "does": {
+       "hearts": 4
+      }
+     },
+     {
+      "label": "Start another one",
+      "then": [
+       "Don't encourage me. Well, encourage me a little."
+      ],
+      "does": {
+       "hearts": 3
+      }
+     }
+    ]
+   },
+   "bad": {
+    "when": {
+     "flag": "WANT_HOBBY_BAD"
+    },
+    "say": [
+     "I started something new, pottery. The old one's in the closet waiting for me."
+    ],
+    "replies": [
+     {
+      "label": "Finish it first",
+      "then": [
+       "Ask me again in a mean voice and I might."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     },
+     {
+      "label": "How's pottery?",
+      "then": [
+       "I've made half of a bowl so far."
+      ],
+      "does": {
+       "hearts": 2
+      }
+     }
+    ]
+   },
+   "mid": {
+    "say": [
+     "It's still not done, but it's closer. I give it twenty minutes most nights before bed, and ten on the bad ones."
+    ],
+    "replies": [
+     {
+      "label": "Ten counts",
+      "then": [
+       "I'll take ten, then."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     },
+     {
+      "label": "How's it going?",
+      "then": [
+       "Better than last year, thanks for asking."
+      ],
+      "does": {
+       "hearts": 1
+      }
+     }
+    ]
+   }
+  },
+  "kids_ok": true
+ }
+]

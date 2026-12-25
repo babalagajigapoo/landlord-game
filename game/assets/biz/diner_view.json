@@ -1,0 +1,4806 @@
+{
+ "image": "diner_view.png",
+ "about": "Hal's Diner side view, fall. Same pixel size as the houses. Pieces: 'at' = top-left in the room (world px; the room picture spans x 0..384, y -84..166, so bg_*.png is drawn at (0, -84)). People frames (hal_*, mags_*, lay_*) are 24 x 24 like the people sheet: put pixel (12, 23) on the floor spot.",
+ "frames": {
+  "sign_open": [
+   280,
+   563,
+   92,
+   20
+  ],
+  "sign_closed": [
+   187,
+   563,
+   92,
+   20
+  ],
+  "vent": [
+   487,
+   621,
+   10,
+   9
+  ],
+  "steam_0": [
+   239,
+   621,
+   6,
+   10
+  ],
+  "steam_1": [
+   458,
+   621,
+   7,
+   9
+  ],
+  "steam_2": [
+   38,
+   634,
+   6,
+   8
+  ],
+  "clock": [
+   0,
+   634,
+   8,
+   8
+  ],
+  "menu_board": [
+   132,
+   588,
+   54,
+   17
+  ],
+  "shelf_cups": [
+   146,
+   634,
+   28,
+   7
+  ],
+  "light_on": [
+   299,
+   621,
+   9,
+   9
+  ],
+  "light_low": [
+   28,
+   634,
+   9,
+   8
+  ],
+  "light_off": [
+   128,
+   634,
+   9,
+   7
+  ],
+  "glow_on": [
+   45,
+   0,
+   29,
+   46
+  ],
+  "glow_low": [
+   17,
+   0,
+   27,
+   46
+  ],
+  "bench_wait": [
+   279,
+   588,
+   32,
+   15
+  ],
+  "back_bar": [
+   0,
+   606,
+   107,
+   14
+  ],
+  "counter": [
+   108,
+   606,
+   107,
+   14
+  ],
+  "register_shut": [
+   372,
+   621,
+   11,
+   9
+  ],
+  "register_open": [
+   217,
+   621,
+   13,
+   10
+  ],
+  "stool_down": [
+   246,
+   621,
+   9,
+   10
+  ],
+  "stool_up": [
+   256,
+   621,
+   9,
+   10
+  ],
+  "coffee_ok": [
+   139,
+   563,
+   16,
+   20
+  ],
+  "coffee_broken": [
+   122,
+   563,
+   16,
+   20
+  ],
+  "pot_full": [
+   329,
+   621,
+   10,
+   9
+  ],
+  "pot_half": [
+   340,
+   621,
+   10,
+   9
+  ],
+  "pot_low": [
+   351,
+   621,
+   10,
+   9
+  ],
+  "pot_empty": [
+   318,
+   621,
+   10,
+   9
+  ],
+  "soda_ok": [
+   251,
+   588,
+   13,
+   16
+  ],
+  "soda_pour": [
+   265,
+   588,
+   13,
+   16
+  ],
+  "soda_broken": [
+   237,
+   588,
+   13,
+   16
+  ],
+  "pie_case_full": [
+   291,
+   606,
+   23,
+   14
+  ],
+  "pie_case_half": [
+   315,
+   606,
+   23,
+   14
+  ],
+  "pie_case_empty": [
+   267,
+   606,
+   23,
+   14
+  ],
+  "divider_top": [
+   9,
+   0,
+   7,
+   55
+  ],
+  "divider": [
+   20,
+   634,
+   7,
+   8
+  ],
+  "pass_shelf": [
+   432,
+   634,
+   38,
+   4
+  ],
+  "ticket_rail": [
+   43,
+   643,
+   38,
+   4
+  ],
+  "heat_lamp_off": [
+   309,
+   634,
+   32,
+   5
+  ],
+  "heat_lamp_on": [
+   266,
+   621,
+   32,
+   9
+  ],
+  "bell_still": [
+   207,
+   634,
+   7,
+   6
+  ],
+  "bell_hit": [
+   199,
+   634,
+   7,
+   6
+  ],
+  "hood": [
+   216,
+   606,
+   50,
+   14
+  ],
+  "line_counter": [
+   45,
+   621,
+   98,
+   12
+  ],
+  "toaster_off": [
+   466,
+   621,
+   12,
+   9
+  ],
+  "toaster_on": [
+   66,
+   634,
+   12,
+   8
+  ],
+  "griddle_off": [
+   29,
+   588,
+   28,
+   17
+  ],
+  "griddle_hot": [
+   0,
+   588,
+   28,
+   17
+  ],
+  "griddle_cooking": [
+   476,
+   563,
+   28,
+   17
+  ],
+  "griddle_smoking": [
+   58,
+   588,
+   28,
+   17
+  ],
+  "griddle_broken": [
+   447,
+   563,
+   28,
+   17
+  ],
+  "grill_off": [
+   117,
+   588,
+   14,
+   17
+  ],
+  "grill_hot": [
+   102,
+   588,
+   14,
+   17
+  ],
+  "grill_broken": [
+   87,
+   588,
+   14,
+   17
+  ],
+  "fryer_off": [
+   399,
+   563,
+   12,
+   19
+  ],
+  "fryer_bubbling": [
+   386,
+   563,
+   12,
+   19
+  ],
+  "fryer_broken": [
+   373,
+   563,
+   12,
+   19
+  ],
+  "sink_empty": [
+   352,
+   606,
+   12,
+   14
+  ],
+  "sink_dishes": [
+   339,
+   606,
+   12,
+   14
+  ],
+  "shelf_kitchen": [
+   202,
+   588,
+   34,
+   16
+  ],
+  "prep_table": [
+   412,
+   563,
+   34,
+   18
+  ],
+  "booth_bench_l": [
+   100,
+   563,
+   10,
+   20
+  ],
+  "booth_bench_r": [
+   111,
+   563,
+   10,
+   20
+  ],
+  "booth_table_clean": [
+   473,
+   606,
+   16,
+   12
+  ],
+  "booth_table_dirty": [
+   490,
+   606,
+   16,
+   12
+  ],
+  "shadow": [
+   93,
+   643,
+   12,
+   3
+  ],
+  "door_closed": [
+   75,
+   0,
+   22,
+   33
+  ],
+  "door_open": [
+   98,
+   0,
+   22,
+   33
+  ],
+  "ladder": [
+   0,
+   0,
+   8,
+   87
+  ],
+  "hatch": [
+   178,
+   621,
+   14,
+   10
+  ],
+  "desk": [
+   156,
+   563,
+   30,
+   20
+  ],
+  "safe": [
+   187,
+   588,
+   14,
+   17
+  ],
+  "calendar": [
+   373,
+   606,
+   11,
+   13
+  ],
+  "shelves_stock": [
+   148,
+   0,
+   94,
+   32
+  ],
+  "sacks": [
+   403,
+   588,
+   28,
+   15
+  ],
+  "freezer": [
+   150,
+   138,
+   26,
+   24
+  ],
+  "lockers": [
+   121,
+   0,
+   26,
+   32
+  ],
+  "cot": [
+   0,
+   621,
+   34,
+   12
+  ],
+  "crate": [
+   385,
+   606,
+   12,
+   13
+  ],
+  "bench_street": [
+   434,
+   606,
+   28,
+   12
+  ],
+  "menu_stand": [
+   389,
+   588,
+   13,
+   15
+  ],
+  "bin": [
+   463,
+   606,
+   9,
+   12
+  ],
+  "hydrant": [
+   193,
+   621,
+   9,
+   10
+  ],
+  "paper_box": [
+   423,
+   606,
+   10,
+   13
+  ],
+  "car_1": [
+   312,
+   588,
+   37,
+   15
+  ],
+  "car_2": [
+   350,
+   588,
+   38,
+   15
+  ],
+  "plate_egg": [
+   231,
+   634,
+   11,
+   6
+  ],
+  "raw_egg": [
+   491,
+   634,
+   5,
+   4
+  ],
+  "cooking_egg": [
+   388,
+   634,
+   5,
+   4
+  ],
+  "plate_hash": [
+   243,
+   634,
+   11,
+   6
+  ],
+  "raw_hash": [
+   497,
+   634,
+   5,
+   4
+  ],
+  "cooking_hash": [
+   394,
+   634,
+   5,
+   4
+  ],
+  "plate_toast": [
+   291,
+   634,
+   11,
+   6
+  ],
+  "raw_toast": [
+   16,
+   643,
+   5,
+   4
+  ],
+  "cooking_toast": [
+   423,
+   634,
+   5,
+   4
+  ],
+  "plate_bacon": [
+   219,
+   634,
+   11,
+   6
+  ],
+  "raw_bacon": [
+   483,
+   634,
+   7,
+   4
+  ],
+  "cooking_bacon": [
+   380,
+   634,
+   7,
+   4
+  ],
+  "plate_pancake": [
+   267,
+   634,
+   11,
+   6
+  ],
+  "raw_pancake": [
+   0,
+   643,
+   7,
+   4
+  ],
+  "cooking_pancake": [
+   407,
+   634,
+   7,
+   4
+  ],
+  "plate_patty": [
+   279,
+   634,
+   11,
+   6
+  ],
+  "raw_patty": [
+   8,
+   643,
+   7,
+   4
+  ],
+  "cooking_patty": [
+   415,
+   634,
+   7,
+   4
+  ],
+  "plate_omelette": [
+   255,
+   634,
+   11,
+   6
+  ],
+  "raw_omelette": [
+   503,
+   634,
+   6,
+   4
+  ],
+  "cooking_omelette": [
+   400,
+   634,
+   6,
+   4
+  ],
+  "plate": [
+   471,
+   634,
+   11,
+   4
+  ],
+  "plate_dirty": [
+   356,
+   634,
+   11,
+   5
+  ],
+  "mug": [
+   342,
+   634,
+   6,
+   5
+  ],
+  "mug_empty": [
+   349,
+   634,
+   6,
+   5
+  ],
+  "mug_steam": [
+   429,
+   634,
+   2,
+   4
+  ],
+  "ticket_new": [
+   52,
+   634,
+   6,
+   8
+  ],
+  "ticket_up": [
+   59,
+   634,
+   6,
+   8
+  ],
+  "ticket_done": [
+   45,
+   634,
+   6,
+   8
+  ],
+  "ticket_hand": [
+   303,
+   634,
+   5,
+   6
+  ],
+  "togo_bag": [
+   479,
+   621,
+   7,
+   9
+  ],
+  "fork": [
+   215,
+   634,
+   3,
+   6
+  ],
+  "tray": [
+   377,
+   643,
+   15,
+   3
+  ],
+  "tray_dirty": [
+   183,
+   634,
+   15,
+   7
+  ],
+  "dish_stack": [
+   9,
+   634,
+   10,
+   8
+  ],
+  "puff_0": [
+   89,
+   643,
+   3,
+   3
+  ],
+  "puff_1": [
+   368,
+   634,
+   5,
+   5
+  ],
+  "puff_2": [
+   138,
+   634,
+   7,
+   7
+  ],
+  "puff_3": [
+   362,
+   621,
+   9,
+   9
+  ],
+  "spark_0": [
+   175,
+   634,
+   7,
+   7
+  ],
+  "spark_1": [
+   374,
+   634,
+   5,
+   5
+  ],
+  "sizzle_0": [
+   106,
+   643,
+   7,
+   3
+  ],
+  "sizzle_1": [
+   114,
+   643,
+   5,
+   3
+  ],
+  "sizzle_2": [
+   120,
+   643,
+   5,
+   3
+  ],
+  "box": [
+   498,
+   621,
+   10,
+   8
+  ],
+  "cloth": [
+   82,
+   643,
+   6,
+   3
+  ],
+  "fork_floor": [
+   393,
+   643,
+   6,
+   2
+  ],
+  "spill": [
+   366,
+   643,
+   10,
+   3
+  ],
+  "kitchen_mat": [
+   79,
+   634,
+   48,
+   7
+  ],
+  "kitchen_bin": [
+   35,
+   621,
+   9,
+   12
+  ],
+  "apron_hook": [
+   365,
+   606,
+   7,
+   13
+  ],
+  "pan_rail": [
+   409,
+   606,
+   13,
+   13
+  ],
+  "potato_crate": [
+   203,
+   621,
+   13,
+   10
+  ],
+  "onion_sack": [
+   309,
+   621,
+   8,
+   9
+  ],
+  "office_chair": [
+   398,
+   606,
+   10,
+   13
+  ],
+  "spatula_trophy": [
+   231,
+   621,
+   7,
+   10
+  ],
+  "fish_plaque": [
+   155,
+   621,
+   22,
+   10
+  ],
+  "pancake_photo": [
+   144,
+   621,
+   10,
+   11
+  ],
+  "snow_car_1": [
+   384,
+   621,
+   36,
+   9
+  ],
+  "snow_car_2": [
+   421,
+   621,
+   36,
+   9
+  ],
+  "snow_bench_street": [
+   126,
+   643,
+   28,
+   3
+  ],
+  "snow_bin": [
+   22,
+   643,
+   9,
+   4
+  ],
+  "snow_menu_stand": [
+   161,
+   643,
+   7,
+   3
+  ],
+  "snow_hydrant": [
+   155,
+   643,
+   5,
+   3
+  ],
+  "snow_paper_box": [
+   169,
+   643,
+   10,
+   3
+  ],
+  "snow_sign_open": [
+   273,
+   643,
+   92,
+   3
+  ],
+  "snow_sign_closed": [
+   180,
+   643,
+   92,
+   3
+  ],
+  "snow_vent": [
+   32,
+   643,
+   10,
+   4
+  ],
+  "hal_idle_0": [
+   125,
+   263,
+   24,
+   24
+  ],
+  "hal_idle_1": [
+   150,
+   263,
+   24,
+   24
+  ],
+  "hal_blink_0": [
+   100,
+   213,
+   24,
+   24
+  ],
+  "hal_talk_0": [
+   425,
+   263,
+   24,
+   24
+  ],
+  "hal_talk_1": [
+   450,
+   263,
+   24,
+   24
+  ],
+  "hal_walk_down_0": [
+   25,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_down_1": [
+   50,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_down_2": [
+   75,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_down_3": [
+   100,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_up_0": [
+   325,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_up_1": [
+   350,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_up_2": [
+   375,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_up_3": [
+   400,
+   288,
+   24,
+   24
+  ],
+  "hal_idle_back_0": [
+   175,
+   263,
+   24,
+   24
+  ],
+  "hal_walk_right_0": [
+   225,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_right_1": [
+   250,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_right_2": [
+   275,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_right_3": [
+   300,
+   288,
+   24,
+   24
+  ],
+  "hal_idle_right_0": [
+   225,
+   263,
+   24,
+   24
+  ],
+  "hal_talk_right_1": [
+   0,
+   288,
+   24,
+   24
+  ],
+  "hal_blink_right_0": [
+   150,
+   213,
+   24,
+   24
+  ],
+  "hal_walk_left_0": [
+   125,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_left_1": [
+   150,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_left_2": [
+   175,
+   288,
+   24,
+   24
+  ],
+  "hal_walk_left_3": [
+   200,
+   288,
+   24,
+   24
+  ],
+  "hal_idle_left_0": [
+   200,
+   263,
+   24,
+   24
+  ],
+  "hal_talk_left_1": [
+   475,
+   263,
+   24,
+   24
+  ],
+  "hal_blink_left_0": [
+   125,
+   213,
+   24,
+   24
+  ],
+  "hal_cook_0": [
+   25,
+   263,
+   24,
+   24
+  ],
+  "hal_cook_1": [
+   50,
+   263,
+   24,
+   24
+  ],
+  "mags_idle_0": [
+   50,
+   463,
+   24,
+   24
+  ],
+  "mags_idle_1": [
+   75,
+   463,
+   24,
+   24
+  ],
+  "mags_blink_0": [
+   25,
+   413,
+   24,
+   24
+  ],
+  "mags_talk_0": [
+   200,
+   463,
+   24,
+   24
+  ],
+  "mags_talk_1": [
+   225,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_down_0": [
+   300,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_down_1": [
+   325,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_down_2": [
+   350,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_down_3": [
+   375,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_up_0": [
+   100,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_up_1": [
+   125,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_up_2": [
+   150,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_up_3": [
+   175,
+   488,
+   24,
+   24
+  ],
+  "mags_idle_back_0": [
+   100,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_right_0": [
+   0,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_right_1": [
+   25,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_right_2": [
+   50,
+   488,
+   24,
+   24
+  ],
+  "mags_walk_right_3": [
+   75,
+   488,
+   24,
+   24
+  ],
+  "mags_idle_right_0": [
+   150,
+   463,
+   24,
+   24
+  ],
+  "mags_talk_right_1": [
+   275,
+   463,
+   24,
+   24
+  ],
+  "mags_blink_right_0": [
+   75,
+   413,
+   24,
+   24
+  ],
+  "mags_walk_left_0": [
+   400,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_left_1": [
+   425,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_left_2": [
+   450,
+   463,
+   24,
+   24
+  ],
+  "mags_walk_left_3": [
+   475,
+   463,
+   24,
+   24
+  ],
+  "mags_idle_left_0": [
+   125,
+   463,
+   24,
+   24
+  ],
+  "mags_talk_left_1": [
+   250,
+   463,
+   24,
+   24
+  ],
+  "mags_blink_left_0": [
+   50,
+   413,
+   24,
+   24
+  ],
+  "mags_cook_0": [
+   450,
+   438,
+   24,
+   24
+  ],
+  "mags_cook_1": [
+   475,
+   438,
+   24,
+   24
+  ],
+  "lay_carry_tray_r": [
+   250,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_tray_l": [
+   225,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_tray_down": [
+   200,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_plate_r": [
+   125,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_plate_l": [
+   100,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_bag_r": [
+   75,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_bag_l": [
+   50,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_bag_down": [
+   25,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_pot_r": [
+   175,
+   313,
+   24,
+   24
+  ],
+  "lay_carry_pot_l": [
+   150,
+   313,
+   24,
+   24
+  ],
+  "lay_sit_stool": [
+   75,
+   338,
+   24,
+   24
+  ],
+  "lay_sit_booth_r": [
+   50,
+   338,
+   24,
+   24
+  ],
+  "lay_sit_booth_l": [
+   25,
+   338,
+   24,
+   24
+  ],
+  "lay_eat_r_0": [
+   325,
+   313,
+   24,
+   24
+  ],
+  "lay_eat_r_1": [
+   350,
+   313,
+   24,
+   24
+  ],
+  "lay_eat_l_0": [
+   275,
+   313,
+   24,
+   24
+  ],
+  "lay_eat_l_1": [
+   300,
+   313,
+   24,
+   24
+  ],
+  "lay_eat_stool_0": [
+   375,
+   313,
+   24,
+   24
+  ],
+  "lay_eat_stool_1": [
+   400,
+   313,
+   24,
+   24
+  ],
+  "lay_apron_down": [
+   425,
+   288,
+   24,
+   24
+  ],
+  "lay_apron_up": [
+   0,
+   313,
+   24,
+   24
+  ],
+  "lay_apron_r": [
+   475,
+   288,
+   24,
+   24
+  ],
+  "lay_apron_l": [
+   450,
+   288,
+   24,
+   24
+  ],
+  "lay_hat": [
+   425,
+   313,
+   24,
+   24
+  ],
+  "lay_hat_r": [
+   475,
+   313,
+   24,
+   24
+  ],
+  "lay_hat_l": [
+   450,
+   313,
+   24,
+   24
+  ],
+  "lay_mad": [
+   0,
+   338,
+   24,
+   24
+  ],
+  "hal_happy": [
+   100,
+   263,
+   24,
+   24
+  ],
+  "mags_happy": [
+   25,
+   463,
+   24,
+   24
+  ],
+  "hal_angry": [
+   75,
+   213,
+   24,
+   24
+  ],
+  "mags_angry": [
+   0,
+   413,
+   24,
+   24
+  ],
+  "hal_shock": [
+   300,
+   263,
+   24,
+   24
+  ],
+  "mags_shock": [
+   175,
+   463,
+   24,
+   24
+  ],
+  "hal_nod_0": [
+   250,
+   263,
+   24,
+   24
+  ],
+  "hal_nod_1": [
+   275,
+   263,
+   24,
+   24
+  ],
+  "hal_eat": [
+   75,
+   263,
+   24,
+   24
+  ],
+  "mags_eat": [
+   0,
+   463,
+   24,
+   24
+  ],
+  "hal_carry_tray_right_0": [
+   425,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_left_0": [
+   325,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_right_0": [
+   0,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_left_0": [
+   400,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_left_0": [
+   200,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_right_0": [
+   300,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_pot_left_0": [
+   100,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_pot_right_0": [
+   200,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_right_1": [
+   450,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_left_1": [
+   350,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_right_1": [
+   25,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_left_1": [
+   425,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_left_1": [
+   225,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_right_1": [
+   325,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_pot_left_1": [
+   125,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_pot_right_1": [
+   225,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_right_2": [
+   475,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_left_2": [
+   375,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_right_2": [
+   50,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_left_2": [
+   450,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_left_2": [
+   250,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_right_2": [
+   350,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_pot_left_2": [
+   150,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_pot_right_2": [
+   250,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_right_3": [
+   0,
+   263,
+   24,
+   24
+  ],
+  "hal_carry_tray_left_3": [
+   400,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_right_3": [
+   75,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_plate_left_3": [
+   475,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_left_3": [
+   275,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_bag_right_3": [
+   375,
+   213,
+   24,
+   24
+  ],
+  "hal_carry_pot_left_3": [
+   175,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_pot_right_3": [
+   275,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_tray_down_0": [
+   300,
+   238,
+   24,
+   24
+  ],
+  "hal_carry_bag_down_0": [
+   175,
+   213,
+   24,
+   24
+  ],
+  "mags_carry_tray_right_0": [
+   350,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_left_0": [
+   250,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_plate_right_0": [
+   425,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_plate_left_0": [
+   325,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_left_0": [
+   125,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_right_0": [
+   225,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_pot_left_0": [
+   25,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_pot_right_0": [
+   125,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_right_1": [
+   375,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_left_1": [
+   275,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_plate_right_1": [
+   450,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_plate_left_1": [
+   350,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_left_1": [
+   150,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_right_1": [
+   250,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_pot_left_1": [
+   50,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_pot_right_1": [
+   150,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_right_2": [
+   400,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_left_2": [
+   300,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_plate_right_2": [
+   475,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_plate_left_2": [
+   375,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_left_2": [
+   175,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_right_2": [
+   275,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_pot_left_2": [
+   75,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_pot_right_2": [
+   175,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_right_3": [
+   425,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_left_3": [
+   325,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_plate_right_3": [
+   0,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_plate_left_3": [
+   400,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_left_3": [
+   200,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_bag_right_3": [
+   300,
+   413,
+   24,
+   24
+  ],
+  "mags_carry_pot_left_3": [
+   100,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_pot_right_3": [
+   200,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_tray_down_0": [
+   225,
+   438,
+   24,
+   24
+  ],
+  "mags_carry_bag_down_0": [
+   100,
+   413,
+   24,
+   24
+  ],
+  "hal_sit_right_0": [
+   375,
+   263,
+   24,
+   24
+  ],
+  "hal_sit_left_0": [
+   325,
+   263,
+   24,
+   24
+  ],
+  "hal_sit_right_1": [
+   400,
+   263,
+   24,
+   24
+  ],
+  "hal_sit_left_1": [
+   350,
+   263,
+   24,
+   24
+  ],
+  "roni_apron_idle_0": [
+   75,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_idle_1": [
+   100,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_blink_0": [
+   200,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_talk_1": [
+   175,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_down_0": [
+   200,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_down_1": [
+   225,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_down_2": [
+   250,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_down_3": [
+   275,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_up_0": [
+   0,
+   563,
+   24,
+   24
+  ],
+  "roni_apron_walk_up_1": [
+   25,
+   563,
+   24,
+   24
+  ],
+  "roni_apron_walk_up_2": [
+   50,
+   563,
+   24,
+   24
+  ],
+  "roni_apron_walk_up_3": [
+   75,
+   563,
+   24,
+   24
+  ],
+  "roni_apron_walk_right_0": [
+   400,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_right_1": [
+   425,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_right_2": [
+   450,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_right_3": [
+   475,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_left_0": [
+   300,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_left_1": [
+   325,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_left_2": [
+   350,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_walk_left_3": [
+   375,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_idle_right_0": [
+   150,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_idle_left_0": [
+   125,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_right_0": [
+   25,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_right_1": [
+   50,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_right_2": [
+   75,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_right_3": [
+   100,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_left_0": [
+   425,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_left_1": [
+   450,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_left_2": [
+   475,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_plate_left_3": [
+   0,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_right_0": [
+   225,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_right_1": [
+   250,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_right_2": [
+   275,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_right_3": [
+   300,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_left_0": [
+   125,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_left_1": [
+   150,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_left_2": [
+   175,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_pot_left_3": [
+   200,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_right_0": [
+   325,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_right_1": [
+   350,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_right_2": [
+   375,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_right_3": [
+   400,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_left_0": [
+   225,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_left_1": [
+   250,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_left_2": [
+   275,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_bag_left_3": [
+   300,
+   488,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_right_0": [
+   425,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_right_1": [
+   450,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_right_2": [
+   475,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_right_3": [
+   0,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_left_0": [
+   325,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_left_1": [
+   350,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_left_2": [
+   375,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_carry_tray_left_3": [
+   400,
+   513,
+   24,
+   24
+  ],
+  "roni_apron_cook_0": [
+   25,
+   538,
+   24,
+   24
+  ],
+  "roni_apron_cook_1": [
+   50,
+   538,
+   24,
+   24
+  ],
+  "gerald_apron_idle_0": [
+   50,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_idle_1": [
+   75,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_blink_0": [
+   177,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_talk_1": [
+   150,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_down_0": [
+   175,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_down_1": [
+   200,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_down_2": [
+   225,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_down_3": [
+   250,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_up_0": [
+   475,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_up_1": [
+   0,
+   213,
+   24,
+   24
+  ],
+  "gerald_apron_walk_up_2": [
+   25,
+   213,
+   24,
+   24
+  ],
+  "gerald_apron_walk_up_3": [
+   50,
+   213,
+   24,
+   24
+  ],
+  "gerald_apron_walk_right_0": [
+   375,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_right_1": [
+   400,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_right_2": [
+   425,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_right_3": [
+   450,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_left_0": [
+   275,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_left_1": [
+   300,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_left_2": [
+   325,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_walk_left_3": [
+   350,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_idle_right_0": [
+   125,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_idle_left_0": [
+   100,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_right_0": [
+   0,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_right_1": [
+   25,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_right_2": [
+   50,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_right_3": [
+   75,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_left_0": [
+   402,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_left_1": [
+   427,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_left_2": [
+   452,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_plate_left_3": [
+   477,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_right_0": [
+   200,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_right_1": [
+   225,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_right_2": [
+   250,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_right_3": [
+   275,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_left_0": [
+   100,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_left_1": [
+   125,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_left_2": [
+   150,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_pot_left_3": [
+   175,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_right_0": [
+   302,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_right_1": [
+   327,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_right_2": [
+   352,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_right_3": [
+   377,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_left_0": [
+   202,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_left_1": [
+   227,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_left_2": [
+   252,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_bag_left_3": [
+   277,
+   138,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_right_0": [
+   400,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_right_1": [
+   425,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_right_2": [
+   450,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_right_3": [
+   475,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_left_0": [
+   300,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_left_1": [
+   325,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_left_2": [
+   350,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_carry_tray_left_3": [
+   375,
+   163,
+   24,
+   24
+  ],
+  "gerald_apron_cook_0": [
+   0,
+   188,
+   24,
+   24
+  ],
+  "gerald_apron_cook_1": [
+   25,
+   188,
+   24,
+   24
+  ],
+  "feather_apron_idle_0": [
+   125,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_idle_1": [
+   150,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_blink_0": [
+   243,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_talk_1": [
+   225,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_down_0": [
+   250,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_down_1": [
+   275,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_down_2": [
+   300,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_down_3": [
+   325,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_up_0": [
+   50,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_up_1": [
+   75,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_up_2": [
+   100,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_up_3": [
+   125,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_right_0": [
+   450,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_right_1": [
+   475,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_right_2": [
+   0,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_right_3": [
+   25,
+   138,
+   24,
+   24
+  ],
+  "feather_apron_walk_left_0": [
+   350,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_left_1": [
+   375,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_left_2": [
+   400,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_walk_left_3": [
+   425,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_idle_right_0": [
+   200,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_idle_left_0": [
+   175,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_right_0": [
+   75,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_right_1": [
+   100,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_right_2": [
+   125,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_right_3": [
+   150,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_left_0": [
+   468,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_left_1": [
+   0,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_left_2": [
+   25,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_plate_left_3": [
+   50,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_right_0": [
+   275,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_right_1": [
+   300,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_right_2": [
+   325,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_right_3": [
+   350,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_left_0": [
+   175,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_left_1": [
+   200,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_left_2": [
+   225,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_pot_left_3": [
+   250,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_right_0": [
+   368,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_right_1": [
+   393,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_right_2": [
+   418,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_right_3": [
+   443,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_left_0": [
+   268,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_left_1": [
+   293,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_left_2": [
+   318,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_bag_left_3": [
+   343,
+   0,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_right_0": [
+   475,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_right_1": [
+   0,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_right_2": [
+   25,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_right_3": [
+   50,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_left_0": [
+   375,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_left_1": [
+   400,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_left_2": [
+   425,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_carry_tray_left_3": [
+   450,
+   88,
+   24,
+   24
+  ],
+  "feather_apron_cook_0": [
+   75,
+   113,
+   24,
+   24
+  ],
+  "feather_apron_cook_1": [
+   100,
+   113,
+   24,
+   24
+  ],
+  "lonnie_apron_idle_0": [
+   475,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_idle_1": [
+   0,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_blink_0": [
+   100,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_talk_1": [
+   75,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_down_0": [
+   100,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_down_1": [
+   125,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_down_2": [
+   150,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_down_3": [
+   175,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_up_0": [
+   400,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_up_1": [
+   425,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_up_2": [
+   450,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_up_3": [
+   475,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_right_0": [
+   300,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_right_1": [
+   325,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_right_2": [
+   350,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_right_3": [
+   375,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_left_0": [
+   200,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_left_1": [
+   225,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_left_2": [
+   250,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_walk_left_3": [
+   275,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_idle_right_0": [
+   50,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_idle_left_0": [
+   25,
+   388,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_right_0": [
+   425,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_right_1": [
+   450,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_right_2": [
+   475,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_right_3": [
+   0,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_left_0": [
+   325,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_left_1": [
+   350,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_left_2": [
+   375,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_plate_left_3": [
+   400,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_right_0": [
+   125,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_right_1": [
+   150,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_right_2": [
+   175,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_right_3": [
+   200,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_left_0": [
+   25,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_left_1": [
+   50,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_left_2": [
+   75,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_pot_left_3": [
+   100,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_right_0": [
+   225,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_right_1": [
+   250,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_right_2": [
+   275,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_right_3": [
+   300,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_left_0": [
+   125,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_left_1": [
+   150,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_left_2": [
+   175,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_bag_left_3": [
+   200,
+   338,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_right_0": [
+   325,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_right_1": [
+   350,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_right_2": [
+   375,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_right_3": [
+   400,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_left_0": [
+   225,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_left_1": [
+   250,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_left_2": [
+   275,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_carry_tray_left_3": [
+   300,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_cook_0": [
+   425,
+   363,
+   24,
+   24
+  ],
+  "lonnie_apron_cook_1": [
+   450,
+   363,
+   24,
+   24
+  ]
+ },
+ "at": {
+  "sign_open": [
+   146,
+   -66
+  ],
+  "sign_closed": [
+   146,
+   -66
+  ],
+  "vent": [
+   318,
+   -55
+  ],
+  "steam_0": [
+   2,
+   0
+  ],
+  "steam_1": [
+   1,
+   0
+  ],
+  "steam_2": [
+   1,
+   0
+  ],
+  "clock": [
+   38,
+   27
+  ],
+  "menu_board": [
+   200,
+   23
+  ],
+  "shelf_cups": [
+   170,
+   29
+  ],
+  "light_on": [
+   0,
+   0
+  ],
+  "light_low": [
+   0,
+   0
+  ],
+  "light_off": [
+   0,
+   0
+  ],
+  "glow_on": [
+   1,
+   0
+  ],
+  "glow_low": [
+   2,
+   0
+  ],
+  "bench_wait": [
+   25,
+   58
+  ],
+  "back_bar": [
+   168,
+   52
+  ],
+  "counter": [
+   168,
+   71
+  ],
+  "register_shut": [
+   187,
+   63
+  ],
+  "register_open": [
+   186,
+   63
+  ],
+  "stool_down": [
+   0,
+   0
+  ],
+  "stool_up": [
+   0,
+   0
+  ],
+  "coffee_ok": [
+   182,
+   33
+  ],
+  "coffee_broken": [
+   182,
+   33
+  ],
+  "pot_full": [
+   183,
+   41
+  ],
+  "pot_half": [
+   183,
+   41
+  ],
+  "pot_low": [
+   183,
+   41
+  ],
+  "pot_empty": [
+   183,
+   41
+  ],
+  "soda_ok": [
+   168,
+   37
+  ],
+  "soda_pour": [
+   168,
+   37
+  ],
+  "soda_broken": [
+   168,
+   37
+  ],
+  "pie_case_full": [
+   216,
+   39
+  ],
+  "pie_case_half": [
+   216,
+   39
+  ],
+  "pie_case_empty": [
+   216,
+   39
+  ],
+  "divider_top": [
+   276,
+   22
+  ],
+  "divider": [
+   276,
+   77
+  ],
+  "pass_shelf": [
+   260,
+   55
+  ],
+  "ticket_rail": [
+   260,
+   41
+  ],
+  "heat_lamp_off": [
+   263,
+   46
+  ],
+  "heat_lamp_on": [
+   263,
+   46
+  ],
+  "bell_still": [
+   289,
+   50
+  ],
+  "bell_hit": [
+   289,
+   50
+  ],
+  "hood": [
+   306,
+   24
+  ],
+  "line_counter": [
+   282,
+   59
+  ],
+  "toaster_off": [
+   296,
+   51
+  ],
+  "toaster_on": [
+   296,
+   52
+  ],
+  "griddle_off": [
+   308,
+   54
+  ],
+  "griddle_hot": [
+   308,
+   54
+  ],
+  "griddle_cooking": [
+   308,
+   54
+  ],
+  "griddle_smoking": [
+   308,
+   54
+  ],
+  "griddle_broken": [
+   308,
+   54
+  ],
+  "grill_off": [
+   336,
+   54
+  ],
+  "grill_hot": [
+   336,
+   54
+  ],
+  "grill_broken": [
+   336,
+   54
+  ],
+  "fryer_off": [
+   350,
+   52
+  ],
+  "fryer_bubbling": [
+   350,
+   52
+  ],
+  "fryer_broken": [
+   350,
+   52
+  ],
+  "sink_empty": [
+   362,
+   57
+  ],
+  "sink_dishes": [
+   362,
+   57
+  ],
+  "shelf_kitchen": [
+   336,
+   32
+  ],
+  "prep_table": [
+   294,
+   71
+  ],
+  "booth_bench_l": [
+   0,
+   0
+  ],
+  "booth_bench_r": [
+   0,
+   0
+  ],
+  "booth_table_clean": [
+   0,
+   0
+  ],
+  "booth_table_dirty": [
+   0,
+   0
+  ],
+  "shadow": [
+   0,
+   0
+  ],
+  "door_closed": [
+   4,
+   66
+  ],
+  "door_open": [
+   4,
+   66
+  ],
+  "ladder": [
+   372,
+   6
+  ],
+  "hatch": [
+   368,
+   3
+  ],
+  "desk": [
+   32,
+   -8
+  ],
+  "safe": [
+   10,
+   -12
+  ],
+  "calendar": [
+   70,
+   -26
+  ],
+  "shelves_stock": [
+   146,
+   -31
+  ],
+  "sacks": [
+   206,
+   -4
+  ],
+  "freezer": [
+   244,
+   -14
+  ],
+  "lockers": [
+   290,
+   -24
+  ],
+  "cot": [
+   316,
+   -3
+  ],
+  "crate": [
+   354,
+   -4
+  ],
+  "bench_street": [
+   148,
+   100
+  ],
+  "menu_stand": [
+   98,
+   98
+  ],
+  "bin": [
+   234,
+   100
+  ],
+  "hydrant": [
+   300,
+   102
+  ],
+  "paper_box": [
+   330,
+   99
+  ],
+  "car_1": [
+   26,
+   135
+  ],
+  "car_2": [
+   229,
+   135
+  ],
+  "plate_egg": [
+   0,
+   0
+  ],
+  "raw_egg": [
+   1,
+   0
+  ],
+  "cooking_egg": [
+   1,
+   0
+  ],
+  "plate_hash": [
+   0,
+   0
+  ],
+  "raw_hash": [
+   1,
+   0
+  ],
+  "cooking_hash": [
+   1,
+   0
+  ],
+  "plate_toast": [
+   0,
+   0
+  ],
+  "raw_toast": [
+   1,
+   0
+  ],
+  "cooking_toast": [
+   1,
+   0
+  ],
+  "plate_bacon": [
+   0,
+   0
+  ],
+  "raw_bacon": [
+   0,
+   0
+  ],
+  "cooking_bacon": [
+   0,
+   0
+  ],
+  "plate_pancake": [
+   0,
+   0
+  ],
+  "raw_pancake": [
+   0,
+   0
+  ],
+  "cooking_pancake": [
+   0,
+   0
+  ],
+  "plate_patty": [
+   0,
+   0
+  ],
+  "raw_patty": [
+   0,
+   0
+  ],
+  "cooking_patty": [
+   0,
+   0
+  ],
+  "plate_omelette": [
+   0,
+   0
+  ],
+  "raw_omelette": [
+   0,
+   0
+  ],
+  "cooking_omelette": [
+   0,
+   0
+  ],
+  "plate": [
+   0,
+   2
+  ],
+  "plate_dirty": [
+   0,
+   1
+  ],
+  "mug": [
+   0,
+   0
+  ],
+  "mug_empty": [
+   0,
+   0
+  ],
+  "mug_steam": [
+   1,
+   1
+  ],
+  "ticket_new": [
+   0,
+   0
+  ],
+  "ticket_up": [
+   0,
+   0
+  ],
+  "ticket_done": [
+   0,
+   0
+  ],
+  "ticket_hand": [
+   0,
+   0
+  ],
+  "togo_bag": [
+   0,
+   0
+  ],
+  "fork": [
+   0,
+   0
+  ],
+  "tray": [
+   0,
+   0
+  ],
+  "tray_dirty": [
+   0,
+   0
+  ],
+  "dish_stack": [
+   0,
+   1
+  ],
+  "puff_0": [
+   3,
+   3
+  ],
+  "puff_1": [
+   2,
+   2
+  ],
+  "puff_2": [
+   1,
+   1
+  ],
+  "puff_3": [
+   0,
+   0
+  ],
+  "spark_0": [
+   0,
+   0
+  ],
+  "spark_1": [
+   1,
+   1
+  ],
+  "sizzle_0": [
+   0,
+   0
+  ],
+  "sizzle_1": [
+   0,
+   0
+  ],
+  "sizzle_2": [
+   1,
+   0
+  ],
+  "box": [
+   0,
+   0
+  ],
+  "cloth": [
+   0,
+   0
+  ],
+  "fork_floor": [
+   0,
+   0
+  ],
+  "spill": [
+   0,
+   0
+  ],
+  "kitchen_mat": [
+   310,
+   73
+  ],
+  "kitchen_bin": [
+   284,
+   61
+  ],
+  "apron_hook": [
+   298,
+   25
+  ],
+  "pan_rail": [
+   284,
+   24
+  ],
+  "potato_crate": [
+   282,
+   88
+  ],
+  "onion_sack": [
+   295,
+   89
+  ],
+  "office_chair": [
+   61,
+   -1
+  ],
+  "spatula_trophy": [
+   14,
+   -22
+  ],
+  "fish_plaque": [
+   30,
+   -27
+  ],
+  "pancake_photo": [
+   56,
+   -29
+  ],
+  "snow_car_1": [
+   26,
+   132
+  ],
+  "snow_car_2": [
+   229,
+   132
+  ],
+  "snow_bench_street": [
+   148,
+   97
+  ],
+  "snow_bin": [
+   234,
+   97
+  ],
+  "snow_menu_stand": [
+   101,
+   95
+  ],
+  "snow_hydrant": [
+   302,
+   99
+  ],
+  "snow_paper_box": [
+   330,
+   96
+  ],
+  "snow_sign_open": [
+   146,
+   -69
+  ],
+  "snow_sign_closed": [
+   146,
+   -69
+  ],
+  "snow_vent": [
+   318,
+   -58
+  ]
+ },
+ "anims": {
+  "hal_walk_down": {
+   "frames": [
+    "hal_walk_down_0",
+    "hal_walk_down_1",
+    "hal_walk_down_2",
+    "hal_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "hal_walk_up": {
+   "frames": [
+    "hal_walk_up_0",
+    "hal_walk_up_1",
+    "hal_walk_up_2",
+    "hal_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "hal_walk_left": {
+   "frames": [
+    "hal_walk_left_0",
+    "hal_walk_left_1",
+    "hal_walk_left_2",
+    "hal_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_tray_left": {
+   "frames": [
+    "hal_carry_tray_left_0",
+    "hal_carry_tray_left_1",
+    "hal_carry_tray_left_2",
+    "hal_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_plate_left": {
+   "frames": [
+    "hal_carry_plate_left_0",
+    "hal_carry_plate_left_1",
+    "hal_carry_plate_left_2",
+    "hal_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_bag_left": {
+   "frames": [
+    "hal_carry_bag_left_0",
+    "hal_carry_bag_left_1",
+    "hal_carry_bag_left_2",
+    "hal_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_pot_left": {
+   "frames": [
+    "hal_carry_pot_left_0",
+    "hal_carry_pot_left_1",
+    "hal_carry_pot_left_2",
+    "hal_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "hal_walk_right": {
+   "frames": [
+    "hal_walk_right_0",
+    "hal_walk_right_1",
+    "hal_walk_right_2",
+    "hal_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_tray_right": {
+   "frames": [
+    "hal_carry_tray_right_0",
+    "hal_carry_tray_right_1",
+    "hal_carry_tray_right_2",
+    "hal_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_plate_right": {
+   "frames": [
+    "hal_carry_plate_right_0",
+    "hal_carry_plate_right_1",
+    "hal_carry_plate_right_2",
+    "hal_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_bag_right": {
+   "frames": [
+    "hal_carry_bag_right_0",
+    "hal_carry_bag_right_1",
+    "hal_carry_bag_right_2",
+    "hal_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "hal_carry_pot_right": {
+   "frames": [
+    "hal_carry_pot_right_0",
+    "hal_carry_pot_right_1",
+    "hal_carry_pot_right_2",
+    "hal_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "hal_idle": {
+   "frames": [
+    "hal_idle_0",
+    "hal_idle_0",
+    "hal_idle_1",
+    "hal_blink_0"
+   ],
+   "fps": 2
+  },
+  "hal_talk": {
+   "frames": [
+    "hal_talk_0",
+    "hal_talk_1"
+   ],
+   "fps": 6
+  },
+  "hal_talk_right": {
+   "frames": [
+    "hal_idle_right_0",
+    "hal_talk_right_1"
+   ],
+   "fps": 6
+  },
+  "hal_talk_left": {
+   "frames": [
+    "hal_idle_left_0",
+    "hal_talk_left_1"
+   ],
+   "fps": 6
+  },
+  "hal_cook": {
+   "frames": [
+    "hal_cook_0",
+    "hal_cook_1"
+   ],
+   "fps": 5
+  },
+  "mags_walk_down": {
+   "frames": [
+    "mags_walk_down_0",
+    "mags_walk_down_1",
+    "mags_walk_down_2",
+    "mags_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "mags_walk_up": {
+   "frames": [
+    "mags_walk_up_0",
+    "mags_walk_up_1",
+    "mags_walk_up_2",
+    "mags_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "mags_walk_left": {
+   "frames": [
+    "mags_walk_left_0",
+    "mags_walk_left_1",
+    "mags_walk_left_2",
+    "mags_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_tray_left": {
+   "frames": [
+    "mags_carry_tray_left_0",
+    "mags_carry_tray_left_1",
+    "mags_carry_tray_left_2",
+    "mags_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_plate_left": {
+   "frames": [
+    "mags_carry_plate_left_0",
+    "mags_carry_plate_left_1",
+    "mags_carry_plate_left_2",
+    "mags_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_bag_left": {
+   "frames": [
+    "mags_carry_bag_left_0",
+    "mags_carry_bag_left_1",
+    "mags_carry_bag_left_2",
+    "mags_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_pot_left": {
+   "frames": [
+    "mags_carry_pot_left_0",
+    "mags_carry_pot_left_1",
+    "mags_carry_pot_left_2",
+    "mags_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "mags_walk_right": {
+   "frames": [
+    "mags_walk_right_0",
+    "mags_walk_right_1",
+    "mags_walk_right_2",
+    "mags_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_tray_right": {
+   "frames": [
+    "mags_carry_tray_right_0",
+    "mags_carry_tray_right_1",
+    "mags_carry_tray_right_2",
+    "mags_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_plate_right": {
+   "frames": [
+    "mags_carry_plate_right_0",
+    "mags_carry_plate_right_1",
+    "mags_carry_plate_right_2",
+    "mags_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_bag_right": {
+   "frames": [
+    "mags_carry_bag_right_0",
+    "mags_carry_bag_right_1",
+    "mags_carry_bag_right_2",
+    "mags_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "mags_carry_pot_right": {
+   "frames": [
+    "mags_carry_pot_right_0",
+    "mags_carry_pot_right_1",
+    "mags_carry_pot_right_2",
+    "mags_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "mags_idle": {
+   "frames": [
+    "mags_idle_0",
+    "mags_idle_0",
+    "mags_idle_1",
+    "mags_blink_0"
+   ],
+   "fps": 2
+  },
+  "mags_talk": {
+   "frames": [
+    "mags_talk_0",
+    "mags_talk_1"
+   ],
+   "fps": 6
+  },
+  "mags_talk_right": {
+   "frames": [
+    "mags_idle_right_0",
+    "mags_talk_right_1"
+   ],
+   "fps": 6
+  },
+  "mags_talk_left": {
+   "frames": [
+    "mags_idle_left_0",
+    "mags_talk_left_1"
+   ],
+   "fps": 6
+  },
+  "mags_cook": {
+   "frames": [
+    "mags_cook_0",
+    "mags_cook_1"
+   ],
+   "fps": 5
+  },
+  "roni_apron_walk_down": {
+   "frames": [
+    "roni_apron_walk_down_0",
+    "roni_apron_walk_down_1",
+    "roni_apron_walk_down_2",
+    "roni_apron_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_walk_up": {
+   "frames": [
+    "roni_apron_walk_up_0",
+    "roni_apron_walk_up_1",
+    "roni_apron_walk_up_2",
+    "roni_apron_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_walk_left": {
+   "frames": [
+    "roni_apron_walk_left_0",
+    "roni_apron_walk_left_1",
+    "roni_apron_walk_left_2",
+    "roni_apron_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_walk_right": {
+   "frames": [
+    "roni_apron_walk_right_0",
+    "roni_apron_walk_right_1",
+    "roni_apron_walk_right_2",
+    "roni_apron_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_plate_left": {
+   "frames": [
+    "roni_apron_carry_plate_left_0",
+    "roni_apron_carry_plate_left_1",
+    "roni_apron_carry_plate_left_2",
+    "roni_apron_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_plate_right": {
+   "frames": [
+    "roni_apron_carry_plate_right_0",
+    "roni_apron_carry_plate_right_1",
+    "roni_apron_carry_plate_right_2",
+    "roni_apron_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_pot_left": {
+   "frames": [
+    "roni_apron_carry_pot_left_0",
+    "roni_apron_carry_pot_left_1",
+    "roni_apron_carry_pot_left_2",
+    "roni_apron_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_pot_right": {
+   "frames": [
+    "roni_apron_carry_pot_right_0",
+    "roni_apron_carry_pot_right_1",
+    "roni_apron_carry_pot_right_2",
+    "roni_apron_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_bag_left": {
+   "frames": [
+    "roni_apron_carry_bag_left_0",
+    "roni_apron_carry_bag_left_1",
+    "roni_apron_carry_bag_left_2",
+    "roni_apron_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_bag_right": {
+   "frames": [
+    "roni_apron_carry_bag_right_0",
+    "roni_apron_carry_bag_right_1",
+    "roni_apron_carry_bag_right_2",
+    "roni_apron_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_tray_left": {
+   "frames": [
+    "roni_apron_carry_tray_left_0",
+    "roni_apron_carry_tray_left_1",
+    "roni_apron_carry_tray_left_2",
+    "roni_apron_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_carry_tray_right": {
+   "frames": [
+    "roni_apron_carry_tray_right_0",
+    "roni_apron_carry_tray_right_1",
+    "roni_apron_carry_tray_right_2",
+    "roni_apron_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "roni_apron_idle": {
+   "frames": [
+    "roni_apron_idle_0",
+    "roni_apron_idle_0",
+    "roni_apron_idle_1",
+    "roni_apron_blink_0"
+   ],
+   "fps": 2
+  },
+  "roni_apron_cook": {
+   "frames": [
+    "roni_apron_cook_0",
+    "roni_apron_cook_1"
+   ],
+   "fps": 5
+  },
+  "gerald_apron_walk_down": {
+   "frames": [
+    "gerald_apron_walk_down_0",
+    "gerald_apron_walk_down_1",
+    "gerald_apron_walk_down_2",
+    "gerald_apron_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_walk_up": {
+   "frames": [
+    "gerald_apron_walk_up_0",
+    "gerald_apron_walk_up_1",
+    "gerald_apron_walk_up_2",
+    "gerald_apron_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_walk_left": {
+   "frames": [
+    "gerald_apron_walk_left_0",
+    "gerald_apron_walk_left_1",
+    "gerald_apron_walk_left_2",
+    "gerald_apron_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_walk_right": {
+   "frames": [
+    "gerald_apron_walk_right_0",
+    "gerald_apron_walk_right_1",
+    "gerald_apron_walk_right_2",
+    "gerald_apron_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_plate_left": {
+   "frames": [
+    "gerald_apron_carry_plate_left_0",
+    "gerald_apron_carry_plate_left_1",
+    "gerald_apron_carry_plate_left_2",
+    "gerald_apron_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_plate_right": {
+   "frames": [
+    "gerald_apron_carry_plate_right_0",
+    "gerald_apron_carry_plate_right_1",
+    "gerald_apron_carry_plate_right_2",
+    "gerald_apron_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_pot_left": {
+   "frames": [
+    "gerald_apron_carry_pot_left_0",
+    "gerald_apron_carry_pot_left_1",
+    "gerald_apron_carry_pot_left_2",
+    "gerald_apron_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_pot_right": {
+   "frames": [
+    "gerald_apron_carry_pot_right_0",
+    "gerald_apron_carry_pot_right_1",
+    "gerald_apron_carry_pot_right_2",
+    "gerald_apron_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_bag_left": {
+   "frames": [
+    "gerald_apron_carry_bag_left_0",
+    "gerald_apron_carry_bag_left_1",
+    "gerald_apron_carry_bag_left_2",
+    "gerald_apron_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_bag_right": {
+   "frames": [
+    "gerald_apron_carry_bag_right_0",
+    "gerald_apron_carry_bag_right_1",
+    "gerald_apron_carry_bag_right_2",
+    "gerald_apron_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_tray_left": {
+   "frames": [
+    "gerald_apron_carry_tray_left_0",
+    "gerald_apron_carry_tray_left_1",
+    "gerald_apron_carry_tray_left_2",
+    "gerald_apron_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_carry_tray_right": {
+   "frames": [
+    "gerald_apron_carry_tray_right_0",
+    "gerald_apron_carry_tray_right_1",
+    "gerald_apron_carry_tray_right_2",
+    "gerald_apron_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "gerald_apron_idle": {
+   "frames": [
+    "gerald_apron_idle_0",
+    "gerald_apron_idle_0",
+    "gerald_apron_idle_1",
+    "gerald_apron_blink_0"
+   ],
+   "fps": 2
+  },
+  "gerald_apron_cook": {
+   "frames": [
+    "gerald_apron_cook_0",
+    "gerald_apron_cook_1"
+   ],
+   "fps": 5
+  },
+  "feather_apron_walk_down": {
+   "frames": [
+    "feather_apron_walk_down_0",
+    "feather_apron_walk_down_1",
+    "feather_apron_walk_down_2",
+    "feather_apron_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_walk_up": {
+   "frames": [
+    "feather_apron_walk_up_0",
+    "feather_apron_walk_up_1",
+    "feather_apron_walk_up_2",
+    "feather_apron_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_walk_left": {
+   "frames": [
+    "feather_apron_walk_left_0",
+    "feather_apron_walk_left_1",
+    "feather_apron_walk_left_2",
+    "feather_apron_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_walk_right": {
+   "frames": [
+    "feather_apron_walk_right_0",
+    "feather_apron_walk_right_1",
+    "feather_apron_walk_right_2",
+    "feather_apron_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_plate_left": {
+   "frames": [
+    "feather_apron_carry_plate_left_0",
+    "feather_apron_carry_plate_left_1",
+    "feather_apron_carry_plate_left_2",
+    "feather_apron_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_plate_right": {
+   "frames": [
+    "feather_apron_carry_plate_right_0",
+    "feather_apron_carry_plate_right_1",
+    "feather_apron_carry_plate_right_2",
+    "feather_apron_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_pot_left": {
+   "frames": [
+    "feather_apron_carry_pot_left_0",
+    "feather_apron_carry_pot_left_1",
+    "feather_apron_carry_pot_left_2",
+    "feather_apron_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_pot_right": {
+   "frames": [
+    "feather_apron_carry_pot_right_0",
+    "feather_apron_carry_pot_right_1",
+    "feather_apron_carry_pot_right_2",
+    "feather_apron_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_bag_left": {
+   "frames": [
+    "feather_apron_carry_bag_left_0",
+    "feather_apron_carry_bag_left_1",
+    "feather_apron_carry_bag_left_2",
+    "feather_apron_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_bag_right": {
+   "frames": [
+    "feather_apron_carry_bag_right_0",
+    "feather_apron_carry_bag_right_1",
+    "feather_apron_carry_bag_right_2",
+    "feather_apron_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_tray_left": {
+   "frames": [
+    "feather_apron_carry_tray_left_0",
+    "feather_apron_carry_tray_left_1",
+    "feather_apron_carry_tray_left_2",
+    "feather_apron_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_carry_tray_right": {
+   "frames": [
+    "feather_apron_carry_tray_right_0",
+    "feather_apron_carry_tray_right_1",
+    "feather_apron_carry_tray_right_2",
+    "feather_apron_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "feather_apron_idle": {
+   "frames": [
+    "feather_apron_idle_0",
+    "feather_apron_idle_0",
+    "feather_apron_idle_1",
+    "feather_apron_blink_0"
+   ],
+   "fps": 2
+  },
+  "feather_apron_cook": {
+   "frames": [
+    "feather_apron_cook_0",
+    "feather_apron_cook_1"
+   ],
+   "fps": 5
+  },
+  "lonnie_apron_walk_down": {
+   "frames": [
+    "lonnie_apron_walk_down_0",
+    "lonnie_apron_walk_down_1",
+    "lonnie_apron_walk_down_2",
+    "lonnie_apron_walk_down_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_walk_up": {
+   "frames": [
+    "lonnie_apron_walk_up_0",
+    "lonnie_apron_walk_up_1",
+    "lonnie_apron_walk_up_2",
+    "lonnie_apron_walk_up_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_walk_left": {
+   "frames": [
+    "lonnie_apron_walk_left_0",
+    "lonnie_apron_walk_left_1",
+    "lonnie_apron_walk_left_2",
+    "lonnie_apron_walk_left_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_walk_right": {
+   "frames": [
+    "lonnie_apron_walk_right_0",
+    "lonnie_apron_walk_right_1",
+    "lonnie_apron_walk_right_2",
+    "lonnie_apron_walk_right_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_plate_left": {
+   "frames": [
+    "lonnie_apron_carry_plate_left_0",
+    "lonnie_apron_carry_plate_left_1",
+    "lonnie_apron_carry_plate_left_2",
+    "lonnie_apron_carry_plate_left_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_plate_right": {
+   "frames": [
+    "lonnie_apron_carry_plate_right_0",
+    "lonnie_apron_carry_plate_right_1",
+    "lonnie_apron_carry_plate_right_2",
+    "lonnie_apron_carry_plate_right_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_pot_left": {
+   "frames": [
+    "lonnie_apron_carry_pot_left_0",
+    "lonnie_apron_carry_pot_left_1",
+    "lonnie_apron_carry_pot_left_2",
+    "lonnie_apron_carry_pot_left_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_pot_right": {
+   "frames": [
+    "lonnie_apron_carry_pot_right_0",
+    "lonnie_apron_carry_pot_right_1",
+    "lonnie_apron_carry_pot_right_2",
+    "lonnie_apron_carry_pot_right_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_bag_left": {
+   "frames": [
+    "lonnie_apron_carry_bag_left_0",
+    "lonnie_apron_carry_bag_left_1",
+    "lonnie_apron_carry_bag_left_2",
+    "lonnie_apron_carry_bag_left_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_bag_right": {
+   "frames": [
+    "lonnie_apron_carry_bag_right_0",
+    "lonnie_apron_carry_bag_right_1",
+    "lonnie_apron_carry_bag_right_2",
+    "lonnie_apron_carry_bag_right_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_tray_left": {
+   "frames": [
+    "lonnie_apron_carry_tray_left_0",
+    "lonnie_apron_carry_tray_left_1",
+    "lonnie_apron_carry_tray_left_2",
+    "lonnie_apron_carry_tray_left_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_carry_tray_right": {
+   "frames": [
+    "lonnie_apron_carry_tray_right_0",
+    "lonnie_apron_carry_tray_right_1",
+    "lonnie_apron_carry_tray_right_2",
+    "lonnie_apron_carry_tray_right_3"
+   ],
+   "fps": 8
+  },
+  "lonnie_apron_idle": {
+   "frames": [
+    "lonnie_apron_idle_0",
+    "lonnie_apron_idle_0",
+    "lonnie_apron_idle_1",
+    "lonnie_apron_blink_0"
+   ],
+   "fps": 2
+  },
+  "lonnie_apron_cook": {
+   "frames": [
+    "lonnie_apron_cook_0",
+    "lonnie_apron_cook_1"
+   ],
+   "fps": 5
+  },
+  "hal_sit_left": {
+   "frames": [
+    "hal_sit_left_0",
+    "hal_sit_left_0",
+    "hal_sit_left_1",
+    "hal_sit_left_0"
+   ],
+   "fps": 3
+  },
+  "lay_eat_l": {
+   "frames": [
+    "lay_eat_l_0",
+    "lay_eat_l_1"
+   ],
+   "fps": 2
+  },
+  "lay_eat_r": {
+   "frames": [
+    "lay_eat_r_0",
+    "lay_eat_r_1"
+   ],
+   "fps": 2
+  },
+  "lay_eat_stool": {
+   "frames": [
+    "lay_eat_stool_0",
+    "lay_eat_stool_1"
+   ],
+   "fps": 2
+  },
+  "griddle_smoke": {
+   "frames": [
+    "puff_0",
+    "puff_1",
+    "puff_2",
+    "puff_3"
+   ],
+   "fps": 4
+  },
+  "steam": {
+   "frames": [
+    "steam_0",
+    "steam_1",
+    "steam_2"
+   ],
+   "fps": 3
+  },
+  "sizzle": {
+   "frames": [
+    "sizzle_0",
+    "sizzle_1",
+    "sizzle_2"
+   ],
+   "fps": 6
+  },
+  "spark": {
+   "frames": [
+    "spark_0",
+    "spark_1"
+   ],
+   "fps": 6
+  }
+ },
+ "backgrounds": {
+  "spring": {
+   "morning": "bg_spring_morning.png",
+   "day": "bg_spring_day.png",
+   "evening": "bg_spring_evening.png",
+   "night": "bg_spring_night.png"
+  },
+  "summer": {
+   "morning": "bg_summer_morning.png",
+   "day": "bg_summer_day.png",
+   "evening": "bg_summer_evening.png",
+   "night": "bg_summer_night.png"
+  },
+  "fall": {
+   "morning": "bg_fall_morning.png",
+   "day": "bg_fall_day.png",
+   "evening": "bg_fall_evening.png",
+   "night": "bg_fall_night.png"
+  },
+  "winter": {
+   "morning": "bg_winter_morning.png",
+   "day": "bg_winter_day.png",
+   "evening": "bg_winter_evening.png",
+   "night": "bg_winter_night.png"
+  },
+  "at": [
+   0,
+   -84
+  ],
+  "note": "one at a time. Outside (roof, sidewalk, street, the back lot in the windows) carries the season and the hour; inside keeps its lamps."
+ },
+ "winter": "in winter draw snow_<name> straight after <name>, same layer and 'at' as listed: car_1, car_2, bench_street, bin, menu_stand, hydrant, paper_box, sign_open, sign_closed, vent. Other seasons need no extra pieces.",
+ "outdoor_light": "the backgrounds already carry the hour outside; tint the outdoor pieces (cars, bench_street, bin, menu_stand, hydrant, paper_box, their snow_ caps, and people out on the sidewalk) the same way: blend toward (255,214,180) by .10 in the morning, (120,70,120) by .25 in the evening, (22,26,70) by .55 at night. Inside stays as drawn.",
+ "markers": {
+  "skin": [
+   255,
+   0,
+   255
+  ],
+  "legs": [
+   0,
+   255,
+   255
+  ],
+  "legs_dark": [
+   0,
+   200,
+   200
+  ],
+  "note": "lay_* pieces: swap these colours for the person's own skin and legs (read off their idle_0 frame: skin = most common colour rows 11-15, legs = rows 20-21, columns 9-14; Phil's 48-wide frames: add 12 to the columns). legs_dark = legs a step darker."
+ },
+ "sitting": {
+  "stool": "back view: take the person's walk_up_0, keep rows 0-18, add lay_sit_stool (tinted). Feet spot y 89, the stool piece goes at (x-4, 82) and is drawn just before the person. lay_eat_stool_0/1 over that = elbow out, fork up.",
+  "booth": "side-on: take walk_right_1 (booth_*a, facing right) or walk_left_1 (booth_*b), keep rows 0-18, move them down 2 px, then add lay_sit_booth_r / _l (not moved). lay_eat_r_0/1 or lay_eat_l_0/1 go on moved down 2 as well. Sort the person at 81.5 so the table (83) covers the lap.",
+  "wide": "Phil's frames are 48 wide (body on column 24): the same rules with every layer moved 12 px right."
+ },
+ "carry": "lay_carry_<tray|plate|bag|pot>_<l|r> (and _down for tray and bag) go straight onto a tenant's walk frame. Hal and Mags are shorter: use their ready-made hal_carry_* / mags_carry_* frames instead (the layer sits 3 px lower on them, the bag 2). A dish on a tray: put plate_<dish> with its bottom row on the row just above the tray's top row.",
+ "tenant_shifts": "Ready made for Roni, Gerald, Feather and Lonnie: <who>_apron_idle_0/1, _apron_blink_0, _apron_talk_1, _apron_idle_left_0/right_0, _apron_walk_<down|up|left|right>_0..3, _apron_carry_<plate|pot|bag|tray>_<left|right>_0..3, _apron_cook_0/1 (at the grill, back to us). Anims <who>_apron_walk_<dir>, _apron_carry_<thing>_<dir>, _apron_idle, _apron_cook. White apron + Hal's paper hat; Lonnie keeps his own cap.",
+ "workers_wear": "lay_apron_down / _up / _l / _r and lay_hat / lay_hat_r / lay_hat_l for anyone working a shift (Lonnie has his own cap: skip the hat). The hat's top row goes on the person's own top row minus 2. lay_mad = waited too long (its bottom row 2 px above the head).",
+ "small_things": "plate_<dish>, plate, plate_dirty, mug, mug_empty, mug_steam, ticket_new/up/done/hand, togo_bag, fork, fork_floor, tray, tray_dirty, dish_stack, box, cloth, spill, raw_<dish>, cooking_<dish>, puff_0..3, spark_0..1, sizzle_0..2: put their bottom-centre pixel on the point."
+}
