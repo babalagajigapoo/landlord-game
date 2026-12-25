@@ -33,7 +33,7 @@ window.__css = Promise.all(['style', 'icons', 'ui', 'shelter', 'fixup', 'screens
   };
 })();
 </script>
-<script>(function(){try{var m=/#notes-([0-9a-f]+)/.exec(location.hash);if(m){localStorage.setItem('slumlord2.tester',m[1]);history.replaceState(null,'',location.pathname)}window.__notesTo=localStorage.getItem('slumlord2.tester')||''}catch(e){}})()</script></head>
+<script>(function(){try{var m=/#notes-([0-9a-f]+)/.exec(location.hash);if(m){localStorage.setItem('slumlord2.tester',m[1]);history.replaceState(null,'',location.pathname)}window.__notesTo=localStorage.getItem('slumlord2.tester')||'open'}catch(e){window.__notesTo='open'}})()</script></head>
 <body>
 <!-- shown until the game has started (main.js removes it); a "Try again" after 15 s, for a phone with bad signal -->
 <div id="boot" style="position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;overflow:hidden;background:#22285a;color:#fff;font:700 21px/1.3 system-ui,sans-serif;text-align:center">

@@ -41,6 +41,7 @@ export function canSell(id, squatted) {
   if (id === (G.D.game.story_lots || {}).grandma) return { ok: false, why: 'home' };
   if (G.tenantsIn(id).length) return { ok: false, why: 'tenants' };
   if (squatted) return { ok: false, why: 'squatter' };
+  if (H().first === id && firstRange()) return { ok: true };      // Grandma's old place, the first sale: always, even with a job half done (putUp drops it), so nobody gets stuck
   const d = ownedDays(id); if (d < R().min_days && H().first !== id) return { ok: false, why: 'early', left: R().min_days - d };   // (the opening's first sale needn't wait)
   const h = FX.rec(id); if (h && (Object.keys(h.booked || {}).length || Object.keys(h.work || {}).length)) return { ok: false, why: 'crew' }; if (G.EXTRA.busy(id)) return { ok: false, why: 'crew' };
   const o = H().sell[id]; if (o && o.again && S().day < o.again) return { ok: false, why: 'again', left: o.again - S().day };
@@ -64,6 +65,7 @@ export function putUp(id) {
   if (!first && S().energy < R().energy) return { ok: false, why: 'energy' };
   if (!first) G.spendEnergy(R().energy);
   if ((S().listed || {})[id]) NC.unlist(id);
+  if (first) { const h = FX.rec(id); if (h) { for (const k in h.work || {}) G.addCash(h.work[k].paid || 0); h.work = {}; h.booked = {}; } }      // whatever was started there goes with it; your materials money comes back
   // the opening's first sale (Grandma's old place, once the squatter's gone): all three offers today, at set prices, no energy
   const offs = buyersFor(id, S().day);
   if (first) { const [lo, hi] = first, band = (hi - lo) / 3; offs.forEach((x, i) => { x.day = S().day; x.fixed = Math.round((hi - band * i - band * x.r) / 50) * 50; }); }

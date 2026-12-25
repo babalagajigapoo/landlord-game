@@ -57,7 +57,7 @@ export class UI {
     uk.installPress();
     this.applyPrefs();
     document.querySelectorAll('#bottombar .tab[data-tab]').forEach(b => b.addEventListener('click', () => { uk.bump(b); this.toggleMenu(b.dataset.tab); }));
-    $('phoneBtn').addEventListener('click', () => this.toggleMenu('messages')); $('noteBtn').classList.toggle('off', !(window.claude || window.__notesTo || /claude|localhost|127\.0\.0\.1/.test(location.hostname)));   /* only where a note has somewhere to go: not on any other site */ $('noteBtn').addEventListener('click', () => { uk.sfx('flip', { vol: .5 }); this.showNotes(); });
+    $('phoneBtn').addEventListener('click', () => this.toggleMenu('messages'));   /* the notebook is on in every version while the game's being tested (Kelly, 2026-12-25): take it out before release */ $('noteBtn').addEventListener('click', () => { uk.sfx('flip', { vol: .5 }); this.showNotes(); });
     $('meBtn').addEventListener('click', () => this.toggleMenu('me'));
     $('btnNextDay').addEventListener('click', () => this.nextDayTap());
     $('btnCollect').addEventListener('click', () => this.collectAll());

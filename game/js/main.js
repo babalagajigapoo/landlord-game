@@ -46,6 +46,7 @@ import * as VOTES from './votes.js'; import * as BEST from './beststreet.js';   
 import * as WEEKLY from './weekly.js';      // weekly rentals (Delia)
 import * as RULES from './rules.js';    // house rules and snooping (Basil)
 import * as HT from './hiretenants.js';   // your tenants working for you (Sutton)
+import * as OP from './fix/opening.js';
 import * as CALM from './calm.js';     // the calmer screens: Detective Tingle and the To do list (Basil)
 import * as CLOT from './biz/clublot.js';  // The BrAss pHole's building on Newbay's big lot, once it's switched on (Kip)
 import * as COURT from './court.js';   // Landlord Court, Level 4 (Judd)
@@ -177,6 +178,7 @@ async function boot() {
   HT.install(UI);                                   // tenants working for you: the hiring list, the business pictures (Sutton)
   WEEKLY.install(UI);                               // the Weekly rental row and its screen (Delia)
   HOMES.install(UI, HouseView, MapView, house);           // your own home: its lot on the map, buying it, moving, Grandma's house (Linden)
+  OP.guideInstall(UI);                              // Grandma's list: it holds back what isn't for the first day, so it goes round everybody else's (Rook)
   CALM.install(UI, MapView);                        // after everybody's map drawing: its cubes go on top (Basil)
   if (TEST || params.get('dbg')) window.__g = { G, ui, map, house, D, SPK };
   // the map in this season's colors, when Wren's season maps are there

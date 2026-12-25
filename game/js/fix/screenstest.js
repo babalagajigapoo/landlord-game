@@ -272,7 +272,12 @@ async function opening(ui, mapv, house, chk, say, params) {
   const o = OP.O(), home = 'elm_2';
   chk(G.S.cash === 1200, `start cash ${G.S.cash}, want $1,200`);
   const q = SQ.active(); chk(q && q.ask === 1200 && q.floor >= 900 && q.floor <= 1050, `Chet asks ${q && q.ask}, takes ${q && q.floor}`);
-  ov._done(); await wait(600);
+  ov._done(); const okb = await until(() => document.getElementById('gdOk'), 6000), rows = () => [...document.querySelectorAll('[data-gd]')];
+  // Grandma's list: six lines, the first one lit; Okay puts it away
+  chk(okb && rows().length === 6 && rows()[0].classList.contains('cur') && rows().filter(b => !b.disabled).length === 1, `Grandma's list: ${rows().length} lines`); if (okb) okb.click(); await wait(300);
+  const tabs = () => [...document.querySelectorAll('#bottombar .gd-off')].map(b => b.dataset.tab || b.id).filter(x => x !== 'business').join(), idle = async () => { await wait(700); await until(() => !ui._gdPop && (document.getElementById('paperGo') || {}).offsetParent == null, 200); const pg = document.getElementById('paperGo'); if (pg && pg.offsetParent) pg.click(); await wait(1200); await until(() => !ui._gdPop, 6000); await wait(700); };
+  chk(tabs() === 'houses,estate,btnNextDay,crew', `gray at the start: ${tabs()}`);
+  for (const t of ['houses', 'estate', 'crew']) { ui.toggleMenu(t); chk(ui.screen === 'map', `${t} opened on the first step`); } ui.nextDayTap(); chk($('ndPick').classList.contains('hidden'), 'Next day worked on the first step');
   // 2. the map: her old place glows, the hint, My Houses quiet
   chk(ui.screen === 'map' && o.beat === 'map', `after Grandma: screen ${ui.screen}, beat ${o.beat}`);
   chk(hintTxt() === "Somebody's in Grandma's old place. Tap it.", `map hint: "${hintTxt()}"`);
@@ -312,7 +317,8 @@ async function opening(ui, mapv, house, chk, say, params) {
   pn.querySelector(`[data-sqpay="${amt}"]`).click(); await wait(600);
   chk(!SQ.active() && o.step === 'buy' && o.beat === 'after' && G.S.cash === 1200 - amt, `after paying ${amt}: squatter ${!!SQ.active()}, step ${o.step}, beat ${o.beat}, cash ${G.S.cash}`);
   chk(!house.people.some(x => x.sq), 'Chet is still in the picture');
-  chk(/Sell it/.test(txt()) && /Rent it out/.test(txt()) && pn.querySelector('#hpFix'), 'after Chet: no Sell it / Rent it out / Fix it up');
+  chk(/Sell it/.test(txt()) && /Rent it out/.test(txt()) && pn.querySelector('#hpFix').disabled && pn.querySelector('.sbig [data-sgo="rent"]').disabled && !pn.querySelector('.sbig [data-sgo="sell"]').disabled, 'after Chet: Sell it should be the only one that works');
+  ui.openFix(home); chk($('overlay').classList.contains('hidden'), 'her old place could be fixed up');
   if (await hold(9)) return 'pic';
   if (way === 'sell') {
     ui.sheetGo('sell'); await wait(300); const up = pn.querySelector('[data-hsell="up"]'); chk(!!up, 'no Put it up on the first sale (it should not wait 3 days)');
@@ -327,19 +333,18 @@ async function opening(ui, mapv, house, chk, say, params) {
     ui.sheetGo('rent'); await wait(300); const f = pn.querySelector('[data-list="fair"]'); chk(!!f, 'no rent picker'); if (f) f.click(); await wait(300);
     $('houseBack').click(); await until(() => ui.screen === 'map', 3000); await wait(400);
   } else { $('houseBack').click(); await until(() => ui.screen === 'map', 3000); await wait(400); }
-  if (way === 'sell') {   // sold: For Sale glows first, then My Houses once you own one
-    chk(/are for sale/.test(hintTxt()) && document.querySelector('#bottombar .tab[data-tab="estate"].glow'), `after selling: hint "${hintTxt()}"`);
-    if (await hold(12)) return 'pic';
-    document.querySelector('#bottombar .tab[data-tab="estate"]').click(); await wait(500); chk(!hintTxt() && !document.querySelector('#bottombar .tab.glow'), 'For Sale open: hint or glow still there');
-    document.querySelector('#bottombar .tab[data-tab="estate"]').click(); await wait(500); chk(!hintTxt(), 'the For Sale hint came back');
-    G.buy('elm_1'); ui.onBeat('test'); await wait(300); chk(G.owned('elm_1'), 'could not buy Roni\'s');
-  }
-  // 12. back on the map: My Houses glows, "Everything you own is in here."
-  chk(hintTxt() === 'Everything you own is in here.' && document.querySelector('#bottombar .tab[data-tab="houses"].glow'), `back on the map: hint "${hintTxt()}", My Houses glow ${!!document.querySelector('#bottombar .tab[data-tab="houses"].glow')}`);
+  await idle();
+  chk(/are for sale/.test(hintTxt()) && document.querySelector('#bottombar .tab[data-tab="estate"].glow') && tabs() === 'houses,btnNextDay,crew', `after selling: hint "${hintTxt()}", gray ${tabs()}`);
   if (await hold(12)) return 'pic';
-  document.querySelector('#bottombar .tab[data-tab="houses"]').click(); await wait(500);
-  chk(o.beat === 'done' && !hintTxt() && !document.querySelector('#bottombar .tab.glow'), `My Houses: beat ${o.beat}, hint "${hintTxt()}"`);
+  document.querySelector('#bottombar .tab[data-tab="estate"]').click(); await wait(500); chk(!hintTxt() && document.querySelectorAll('#listPanel .lrow').length === 2, `For Sale: ${document.querySelectorAll('#listPanel .lrow').length} rows, hint "${hintTxt()}"`);
+  document.querySelector('#bottombar .tab[data-tab="estate"]').click(); await wait(500);
+  const c0 = G.S.cash, need = OP.stillNeed(); G.buy('elm_1'); await idle(); chk(/Dot's place/.test(hintTxt()) && tabs() === 'btnNextDay,crew', `with Roni's: hint "${hintTxt()}", gray ${tabs()}`);
+  G.buy('elm_5'); await idle(); chk(G.S.cash === c0 - need || G.S.cash === 60, `the two cost ${c0 - G.S.cash}, want ${need} (Grandma only covers what you're short)`);
+  chk(/faucet/.test(hintTxt()) && tabs() === 'estate,btnNextDay,crew' && document.querySelector('#bottombar .tab[data-tab="houses"].glow'), `the faucet: hint "${hintTxt()}", gray ${tabs()}`);
   if (await hold(13)) return 'pic';
+  G.S.problems = G.S.problems.filter(p => p.type !== 'drip_faucet'); G.emit('change'); ui.refresh(); await idle();
+  chk(/Go to bed/.test(hintTxt()) && tabs() === 'estate,crew', `bed: hint "${hintTxt()}", gray ${tabs()}`);
+  G.nextDay(); ui.refresh(); await wait(600); chk(!OP.guideOn() && tabs() === '' && /crew/.test(hintTxt()) && OP.weekTodo().length === 3, `day two: gray ${tabs()}, hint "${hintTxt()}", ${OP.weekTodo().length} things to try`);
   say(`opening (${way}): paid Chet ${G.fmtMoney(amt)}, cash now ${G.fmtMoney(G.S.cash)}, Roni's ${G.fmtMoney(G.priceOf('elm_1'))} + Dot's ${G.fmtMoney(G.priceOf('elm_5'))}`);
 }
 

@@ -25,10 +25,10 @@ function sellHtml(id) {
     const offs = SL.offers(id), more = SL.waiting(id);
     // compact, so all three offers fit on a phone without scrolling: name, price and the two buttons on one row, their line under it
     let h = `<div class="card hsell hsellon"><div class="row"><div class="grow"><b>For sale</b> <span class="sub">${offs.length ? 'Offers are in.' : 'Three buyers will come by, starting tomorrow.'}${more && offs.length ? ` ${more} more to come.` : ''}</span></div>
-      <button class="btn small tiny gray" data-hsell="stop">Stop</button></div>`;
+      ${OP.shambles(id) ? '' : '<button class="btn small tiny gray" data-hsell="stop">Stop</button>'}</div>`;
     if (!o.first && SL.crowdLine()) h += `<div class="sub hcrowd">${esc(SL.crowdLine())}</div>`;
     for (const x of offs) h += `<div class="hoffer"><div class="row"><b class="grow">${esc(x.b.name)} <span class="price">${money(x.price)}</span></b>
-      <button class="btn small tiny green" data-hsell="take:${x.buyer}">Sell</button><button class="btn small tiny gray" data-hsell="no:${x.buyer}">No</button></div>
+      <button class="btn small tiny green" data-hsell="take:${x.buyer}">Sell</button>${OP.shambles(id) && offs.length < 2 ? '' : `<button class="btn small tiny gray" data-hsell="no:${x.buyer}">No</button>`}</div>
       <div class="hsay">"${esc(SL.lineOf(x, 'offer'))}"</div></div>`;
     return h + '</div>';
   }

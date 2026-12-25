@@ -6,6 +6,7 @@ from flask import Flask, Response, abort, jsonify, request, send_from_directory
 HERE = os.path.dirname(os.path.abspath(__file__))
 GAME = os.path.join(HERE, 'game')
 NOTES = os.path.join(HERE, 'notes.json')
+OPEN = os.path.join(HERE, 'notes_open.json')      # notes from a phone without the tester key: kept apart, short, and only so many
 KEY = '60dda2b0a0cba261b98f6715ee96c8be7bead3dd5305c8a0c7b45fc5fe8e9848'          # the tester key's fingerprint, not the key
 SQUEEZE = {'.js': 'text/javascript', '.css': 'text/css', '.html': 'text/html', '.json': 'application/json'}
 lock = threading.Lock()
@@ -44,27 +45,39 @@ def game(name='index.html'):
     return r
 
 
-def read_notes():
+def read_notes(path=NOTES):
     try:
-        with open(NOTES, encoding='utf8') as f:
+        with open(path, encoding='utf8') as f:
             return json.load(f)
     except (OSError, ValueError):
         return []
 
 
+def tidy(n):
+    out = {k: str(n.get(k) or '')[:2000 if k == 'text' else 80] for k in ('text', 'where', 'who', 'screen', 'lot')}
+    for k in ('savedAt', 'day'):
+        out[k] = n.get(k) if isinstance(n.get(k), int) else 0
+    return out
+
+
 @app.post('/note')
 def note():
     d = request.get_json(silent=True) or {}
-    if not isinstance(d, dict) or not known(d.get('key')) or not isinstance(d.get('notes'), list):
+    if not isinstance(d, dict) or not isinstance(d.get('notes'), list):
         abort(403)
+    mine = known(d.get('key'))
+    if not mine and d.get('key') != 'open':
+        abort(403)
+    path, most = (NOTES, 2000) if mine else (OPEN, 500)
+    sent = d['notes'] if mine else [tidy(n) for n in d['notes'][-300:] if isinstance(n, dict)]
     with lock:
-        have = read_notes()
+        have = read_notes(path)
         seen = {n.get('savedAt') for n in have}
-        new = [n for n in d['notes'] if isinstance(n, dict) and n.get('savedAt') not in seen]
+        new = [n for n in sent if isinstance(n, dict) and n.get('savedAt') not in seen]
         if new:
-            with open(NOTES + '.tmp', 'w', encoding='utf8') as f:
-                json.dump((have + new)[-2000:], f, ensure_ascii=False)
-            os.replace(NOTES + '.tmp', NOTES)
+            with open(path + '.tmp', 'w', encoding='utf8') as f:
+                json.dump((have + new)[-most:], f, ensure_ascii=False)
+            os.replace(path + '.tmp', path)
     return jsonify(ok=True, new=len(new))
 
 
@@ -72,7 +85,7 @@ def note():
 def notes():
     if not known(request.headers.get('X-Key')):
         abort(404)
-    return jsonify(read_notes())
+    return jsonify(read_notes() + [dict(n, open=True) for n in read_notes(OPEN)])
 
 
 if __name__ == '__main__':

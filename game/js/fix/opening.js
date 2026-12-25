@@ -23,7 +23,7 @@ const R = () => ((FX.rules() || {}).honor || {}).open || null;
 export const O = () => (S() && S().honor && S().honor.open) || null;
 export const on = () => !!O() && O().step !== 'done';
 // the part that's told step by step: till the morning after Chet's gone. After that you're a landlord with everything that comes with it, even if Roni's and Dot's houses are still for sale (Tansy)
-export const early = () => on() && (O().step !== 'buy' || S().day <= ((O().how || {}).day || O().day || 1));
+export const early = () => on() && (O().step !== 'buy' || S().day <= ((O().how || {}).day || O().day || 1)) || guideOn();      // (and all through Grandma's list: below)
 export const toBuy = () => (on() && !early() ? [['roni', 'elm_1'], ['dot', 'elm_5']].filter(([, id]) => !G.owned(id) && S().sale[id] != null) : []);
 const params = () => new URLSearchParams(typeof location !== 'undefined' ? location.search : '');
 const money = n => '$' + Math.round(n).toLocaleString('en-US');
@@ -79,7 +79,7 @@ export function setup() {
   const s = S(), r = R(); if (!s || !r || !SQ.on || !s.honor) return false;
   applyDays();                                       // (keeps the untouched copy first)
   const home = r.house;
-  s.honor.open = { step: 'intro', day: s.day, own: {}, both: null, probs: (s.problems || []).filter(p => p.house !== home), how: null, covered: [] };
+  s.honor.open = { step: 'intro', day: s.day, own: {}, both: null, probs: (s.problems || []).filter(p => p.house !== home), how: null, covered: [], guide: 1 };
   s.problems = (s.problems || []).filter(p => p.house === home);
   s.owned = [home]; s.sale = {}; s.today = {}; s.saleUntil = {};
   for (const id in r.price) s.sale[id] = r.price[id];
@@ -111,6 +111,7 @@ export function ensure() {
   const o = O();
   if (appliedFor !== s) applyDays();
   if (!o || o.step === 'done' && o.both != null) return;
+  adopt(o);
   let changed = false;
   for (const [who, id] of [['roni', 'elm_1'], ['dot', 'elm_5']]) {
     if (o.own[who] != null || !s.owned.includes(id)) continue;
@@ -142,10 +143,10 @@ export function cover(why) {
   // she covers Roni's, once, and Dot's waits till you can pay for it yourself. Kept it and done nothing with it yet: nothing.
   const kept = G.owned(R().house), rented = kept && ((s.listed || {})[R().house] || G.tenantsIn(R().house).length);
   if (kept && (!rented || o.rentCover || G.owned('elm_1'))) return 0;
-  const need = (kept ? G.priceOf('elm_1') : stillNeed()) - s.cash; if (need <= 0 || o.covered.some(c => c.day === s.day)) return 0;
+  const need = (kept ? G.priceOf('elm_1') : stillNeed()) - s.cash; if (need <= 0 || why !== 'guide' && o.covered.some(c => c.day === s.day)) return 0;
   const amt = Math.ceil(need / 50) * 50; G.addCash(amt); o.covered.push({ day: s.day, amt, why }); if (kept) o.rentCover = s.day;
   const L = kept ? (LINES.cover_one || LINES.cover) : LINES.cover;
-  const id = 'open_cover_' + s.day, line = L[(o.covered.length - 1) % L.length].replace('{money}', money(amt));
+  const id = 'open_cover_' + s.day + (o.covered.filter(c => c.day === s.day).length > 1 ? '_' + o.covered.length : ''), line = L[(o.covered.length - 1) % L.length].replace('{money}', money(amt));
   s.msgs.dyn[id] = { id, from: 'grandma', at: 'morning', bubbles: [line], replies: [] };
   s.msgs.queue.push({ id, at: 'morning', day: s.day }); G.save(); setTimeout(() => G.deliver(), 0);
   return amt;
@@ -179,13 +180,14 @@ export function install(UI) {
   P.openingGo = async function () {
     const o = O(); if (!o || o.step === 'done') return;
     await load(); await SPL.done;
-    if (o.step === 'intro') await this.grandmaIntro();
+    if (o.step === 'intro') { await this.grandmaIntro(); if (tourOn()) await this.townTour(); }
     if (O().step === 'chet' && !O().beat) { O().beat = 'map'; G.save(); }
+    if (guideOn() && !O().listed) { O().listed = S().day; G.save(); this.guideShow(); }      // Grandma's list, once
     this.onBeat('go');
   };
   // where the story is, and so which hint shows. Beats: map (tap her old place) > pick (pick Chet up) > arrow (tap the arrow) >
   // menu (his menu is open) > after (he's gone: sell it or rent it out; back on the map, My Houses glows) > done
-  P.glowHeld = function () { const o = O(); return !!(o && ['map', 'pick', 'arrow', 'menu'].includes(o.beat)); };
+  P.glowHeld = function () { const o = O(); return !!(o && ['map', 'pick', 'arrow', 'menu'].includes(o.beat)) || guideOn(); };
   const rentUp = () => S().owned.some(id => G.rentReadyAt(id) > 0), tray = P.renderRentTray; let wasUp = false;
   P.renderRentTray = function () { const r = tray.apply(this, arguments), up = !!(O() && O().beat === 'after') && rentUp(); if (up !== wasUp) { wasUp = up; this.onBeat('rent'); } return r; };
   P.onBeat = function (why) {
@@ -260,8 +262,8 @@ export function install(UI) {
     if (this.house && this.house.people) this.house.people = this.house.people.filter(p => !p.sq);
     this.refresh && this.refresh(); this.renderHousePanel();
     const el = $('housePanel'), nd = el && el.querySelector('.sneeds');
-    if (nd) { const c = document.createElement('div'); c.className = 'card warm opgone'; c.innerHTML = `<div class="opsay">"${esc(r.line)}"</div><div class="opsay">"${esc(r.bye)}"</div><div class="sub">${esc(LINES.after.paid)}</div>`; nd.prepend(c); }
-    this._openPaperOk = true; if (this._paperWaits) { const a = this._paperWaits; this._paperWaits = null; setTimeout(() => this.showPaper(...a), 1200); }
+    if (nd) { const c = document.createElement('div'); c.className = 'card warm opgone'; c.innerHTML = `<div class="opsay">"${esc(r.line)}"</div><div class="opsay">"${esc(r.bye)}"</div><div class="sub">${esc(guideOn() ? GW('paid') : LINES.after.paid)}</div>`; nd.prepend(c); }
+    this._openPaperOk = true; if (this._paperWaits && !guideOn()) { const a = this._paperWaits; this._paperWaits = null; setTimeout(() => this.showPaper(...a), 1200); }
     this.onBeat('gone');
   };
   // Grandma on the basement stairs: one beat at a time, tap to go on; the old "I'm Ready" at the end
@@ -309,7 +311,7 @@ export function install(UI) {
       };
       const done = () => { if (closed) return; closed = true; const o = O(); if (o && o.step === 'intro') { o.step = 'chet'; o.beat = 'map'; G.save(); }
         // clouds roll over her, and part on the map
-        if (this.cloudTo) this.cloudTo(() => { ov.remove(); this.setScreen('map'); const h = R() && R().house; if (h && this.map) this.map.focus(h, 2.6); res(); });
+        if (this.cloudTo) this.cloudTo(() => { ov.remove(); this.setScreen('map'); const h = R() && R().house; if (tourOn()) this.tourSet(); else if (h && this.map) this.map.focus(h, 2.6); res(); });
         else { ov.classList.add('out'); setTimeout(() => { ov.remove(); res(); }, 250); } };
       ov.addEventListener('pointerdown', e => { if (e.target.closest('.opready') || e.target.closest('.opskip')) return; e.stopPropagation(); next(); });
       ready.onclick = e => { e.stopPropagation(); uk.sfx('pop'); done(); };
@@ -450,6 +452,203 @@ function momentDraw(P) {
       ov.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); if (own && !(e.target && e.target.closest && e.target.closest('.opskip'))) return next(); end(true); });
       ov._end = end;
     });
+  };
+}
+// ---------------------------------------------------------------- the camera tour (Kelly, 2026-12-25): the clouds part over the whole town, and
+// the camera shows you round: Midtown from up high, along Main Street, Grandma's house, down Dogwood, and in on her old place.
+// A tap goes to the next stop, Skip ends it. Words: opening.json "tour". Tests only see it with &tour=1.
+// each stop: where it flies to [x, y, zoom], how long that takes, where it drifts to while you read, and for how long
+const mid = id => { const l = G.lot(id); return [l.x + l.w / 2, l.y + l.h / 2]; };
+const tourOn = () => { const q = params(); return !!(LINES && LINES.tour) && (!q.get('test') || !!q.get('tour')) && (!S().hood || S().hood === 'midtown'); };
+function stops() {
+  const [gx, gy] = mid((G.D.game.story_lots || {}).grandma || 'chestnut_1'), [rx, ry] = mid('elm_1'), [dx, dy] = mid('elm_5'), [hx, hy] = mid(R().house), T = LINES.tour;
+  return [
+    { at: [590, 700, .66], ms: 0, to: [560, 610, .86], hold: 4600, text: T.town },
+    { at: [330, 566, 2.3], ms: 2300, to: [690, 566, 2.3], hold: 5200, text: T.main },
+    { at: [gx, gy + 4, 3], ms: 2400, to: [gx, gy, 3.6], hold: 3400, text: T.grandma, hop: .3 },
+    { at: [dx + 6, dy + 8, 3], ms: 2000, to: [rx, ry + 8, 3], hold: 4200, text: T.street, hop: .12 },
+    { at: [hx, hy + 4, 4], ms: 1500, to: [hx, hy + 2, 4.7], hold: 2600, text: T.yours },
+    { at: [hx, hy + 2, 4.7], ms: 0, to: [hx, hy + 2, 5.1], hold: 2600, text: T.man },
+  ];
+}
+function tourInstall(P) {
+  P.tourSet = function () { const v = this.map && this.map.v; if (!v) return; const a = stops()[0].at; v.tw = null; [v.cx, v.cy, v.z] = a; v.clamp(); $('app').classList.add('touring'); };
+  P.townTour = function () {
+    return new Promise(res => {
+      const v = this.map.v, L = stops(), app = $('app'), d = document.createElement('div'), T = !!params().get('test'), still = uk.still(); d.id = 'tour'; d.className = 'opintro tour';
+      d.innerHTML = '<div class="trtop"></div><button class="opskip">Skip</button><div class="trbot"><div class="trtext" role="status"></div><div class="trdots">' + L.map(() => '<i></i>').join('') + '</div></div>';
+      (this.app || document.body).appendChild(d); app.classList.add('touring'); requestAnimationFrame(() => d.classList.add('on'));
+      const txt = d.querySelector('.trtext'), dots = [...d.querySelectorAll('.trdots i')], ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, soft = t => .5 - Math.cos(Math.PI * t) / 2;
+      let i = -1, t0 = 0, from = null, over = false; const m = this.map, talk = [m.chatT, m.townT]; m.chatT = m.townT = 1e6; m.bubs = [];      // nobody talks over the tour
+      // a flight between two places. The zoom goes by steps of the same size, and while it closes in the place stays put on the screen, as a real camera would
+      const fly = (a, b, e, hop) => {
+        const z = a[2] * Math.pow(b[2] / a[2], e), far = Math.abs(Math.log(b[2] / a[2])), k = far > .02 ? (1 / a[2] - 1 / z) / (1 / a[2] - 1 / b[2]) : e, w = Math.min(1, far), f = k * w + e * (1 - w);
+        v.tw = null; v.cx = a[0] + (b[0] - a[0]) * f; v.cy = a[1] + (b[1] - a[1]) * f; v.z = z * (1 - (hop || 0) * Math.sin(Math.PI * e)); v.clamp();
+      };
+      const go = () => { i++; if (i >= L.length) return end(); from = [v.cx, v.cy, v.z]; t0 = performance.now(); const x = L[i]; dots.forEach((q, j) => q.classList.toggle('on', j <= i)); txt.classList.remove('on'); clearTimeout(d._t); d._t = setTimeout(() => { txt.textContent = x.text; txt.classList.add('on'); }, still ? 0 : Math.max(250, x.ms * .6)); if (still) fly(x.to, x.to, 1); };
+      const step = () => {
+        if (over) return; const x = L[i], t = performance.now() - t0;
+        if (!still) { if (t < x.ms) fly(from, x.at, ease(t / x.ms), x.hop); else fly(x.at, x.to, soft(Math.min(1, (t - x.ms) / x.hold))); }
+        if (t > x.ms + x.hold + 250) go(); if (!over) (T ? f => setTimeout(f, 16) : requestAnimationFrame)(step);
+      };
+      const end = () => { if (over) return; over = true; [m.chatT, m.townT] = talk; clearTimeout(d._t); d.classList.remove('on'); app.classList.remove('touring'); this.map.v.flyTo(...mid(R().house), 2.6, still ? 1 : 900); setTimeout(() => { d.remove(); res(); }, still ? 60 : 950); };
+      d.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); if (!e.target.closest('.opskip') && performance.now() - t0 > 350) go(); });
+      d.querySelector('.opskip').onclick = e => { e.stopPropagation(); end(); };
+      d._go = go; d._end = end; go(); step();
+    });
+  };
+  // through Grandma's list: when something's ticked, the camera glides to what's next (never while your finger's on the map)
+  P.guideLook = function () {
+    const k = now(), v = this.map && this.map.v; if (!guideOn() || this.screen !== 'map' || !v || v.ptr.size || (S().hood && S().hood !== 'midtown')) return;
+    const a = mid('elm_1'), b = mid('elm_5'), to = k === 'roni' ? [(a[0] + b[0]) / 2, a[1] + 8, 1.75] : k === 'dot' || k === 'fix' ? [b[0], b[1] + 8, 3] : k === 'bed' ? [(a[0] + b[0]) / 2, a[1] + 60, 1.5] : null;
+    if (to) v.flyTo(...to, uk.still() ? 1 : 1500);
+  };
+}
+
+// ---------------------------------------------------------------- the first day, step by step (Kelly, 2026-12-25): Grandma's list
+// New games: six things to do, one at a time, and every button that isn't needed yet is gray and says why. Her old place is in
+// shambles, so it can't be fixed up or rented out, only sold. The list is done when you go to bed; the rest opens in the morning, with
+// three easy things for the week in the To do list. o.guide: 1 = on, 2 = "I know how this works" (nothing gray but her old place).
+// A save already past Chet with her old place still empty gets it too, so nobody stays stuck with a half-done job.
+const TWO = [['roni', 'elm_1'], ['dot', 'elm_5']];
+const GW = k => ((LINES || {}).guide || {})[k] || '';
+export function guideSteps() {
+  const o = O(), s = S(), r = R(); if (!o || !o.guide || !r) return [];
+  const out = !['intro', 'chet'].includes(o.step), has = i => o.own[TWO[i][0]] != null || G.owned(TWO[i][1]);
+  return [['chet', out], ['sell', out && !G.owned(r.house)], ['roni', has(0)], ['dot', has(1)],
+    ['fix', has(1) && !s.problems.some(p => p.house === 'elm_5' && p.type === 'drip_faucet' && !p.fixAt)], ['bed', o.both != null && s.day > o.both]].map(([k, done]) => ({ k, done: !!done }));
+}
+export const guideOn = () => { const o = O(); return !!(o && o.guide === 1 && LINES && LINES.guide && !(o.both != null && S().day > o.both)); };
+const now = () => { const x = guideSteps().find(q => !q.done); return x ? x.k : null; };
+// her old place, once Chet's out: too far gone to fix or rent, only to sell
+export const shambles = id => { const o = O(); return !!(o && o.guide && o.step === 'buy' && R() && id === R().house && G.owned(id) && !G.tenantsIn(id).length && !(S().listed || {})[id]); };
+function adopt(o) {
+  const s = S(), h = R() && R().house; if (o.guide != null || o.step !== 'buy' || !h) return;
+  o.guide = s.day <= 21 && !G.tenantsIn(h).length && !(s.listed || {})[h] ? 1 : 0; if (o.guide === 1 && o.beat === 'done') o.beat = 'after';
+}
+// the week after: three things to try, in the To do list (js/calm.js), nothing gray
+export function weekTodo() {
+  const o = O(), s = S(); if (!o || o.guide !== 1 || o.both == null || guideOn() || s.day > o.both + 8 || !LINES || !LINES.guide) return [];
+  const did = s.did || {}, out = [], home = G.owned('elm_5') ? 'elm_5' : G.owned('elm_1') ? 'elm_1' : null;
+  if (!o.sawCrew) out.push({ id: 'wk_crew', k: 'crew', rank: 81 });
+  if (home && !['fixed_part_me', 'booked_bob_part', 'booked_steve_part', 'booked_pete_part'].some(k => did[k] != null)) out.push({ id: 'wk_fix', k: 'fixup', lot: home, rank: 82 });
+  if (did.rent_day == null) out.push({ id: 'wk_rent', k: 'rent', rank: 83 });
+  return out.map(x => Object.assign(x, { text: GW('week')[x.k][0], sub: GW('week')[x.k][1] }));
+}
+const crewDue = () => { const o = O(); return !!(o && o.guide === 1 && o.both != null && S().day === o.both + 1 && !o.sawCrew); };
+export function guideRows(ui) {      // the list itself, on paper: ticks for what's done, the one you're on can be tapped
+  const cur = now();
+  return `<div class="cl-paper gdlist">${guideSteps().map(x => `<button class="cl-row gdrow${x.done ? ' done' : x.k === cur ? ' cur' : ''}" data-gd="${x.k}" ${x.k === cur ? '' : 'disabled'}><i class="gdbox">${x.done ? '&#10003;' : ''}</i><span class="t"><span class="name">${esc(GW('list')[x.k])}</span>${x.k === cur ? `<span class="sub">${esc(GW('how')[x.k])}</span>` : ''}</span>${x.k === cur ? '<span class="go">&#9654;</span>' : ''}</button>`).join('')}</div>`;
+}
+// never short on the first day: Grandma covers the two houses, and the faucet's part
+function guideMoney() {
+  const o = O(), s = S(); if (!guideOn()) return; const k = now();
+  if (o.step === 'buy' && !G.owned(R().house) && stillNeed() > s.cash) return cover('guide');
+  if (k !== 'fix' || s.cash >= 20) return; const amt = 60, id = 'open_faucet_' + s.day + '_' + o.covered.length; G.addCash(amt); o.covered.push({ day: s.day, amt, why: 'faucet' });
+  s.msgs.dyn[id] = { id, from: 'grandma', at: 'morning', bubbles: [GW('money').replace('{money}', money(amt))], replies: [] }; s.msgs.queue.push({ id, at: 'morning', day: s.day }); G.save(); setTimeout(() => G.deliver(), 0);
+}
+export const guideCount = () => { const l = guideSteps(); return [l.filter(x => x.done).length, l.length]; };
+
+export function guideInstall(UI) {
+  const P = UI.prototype; if (P._guide) return; P._guide = true; tourInstall(P);
+  const wrap = (k, f) => { const was = P[k]; if (was) P[k] = function (...a) { return f.call(this, (...b) => was.apply(this, b.length ? b : a), ...a); }; };
+  const no = (ui, el) => { uk.sfx('nope'); if (el) uk.bump(el, 'wig'); $('toasts').textContent = ''; ui.toast(GW('first')[now()] || GW('first').bed); };
+  const held = id => guideOn() || shambles(id);
+  const mayTab = t => { const k = now(); return t === 'houses' ? TWO.some(([, id]) => G.owned(id)) : t === 'estate' ? k === 'roni' || k === 'dot' : t !== 'crew' && t !== 'business'; };
+  wrap('toggleMenu', function (was, t) {
+    if (guideOn() && !mayTab(t)) return no(this, document.querySelector(`#bottombar .tab[data-tab="${t}"]`));
+    const o = O(); if (t === 'crew' && o && !o.sawCrew) o.sawCrew = S().day;
+    return was();
+  });
+  wrap('nextDayTap', function (was) { return guideOn() && now() !== 'bed' && S().energy > 0 && !this.sleeping ? no(this, $('btnNextDay')) : was(); });
+  wrap('goHome', function (was) { return guideOn() ? no(this) : was(); });
+  wrap('tapLot', function (was, l) {
+    if (!guideOn() || !l) return was(); const two = TWO.some(([, id]) => id === l.id);
+    return l.id === R().house && G.owned(l.id) || two && (G.owned(l.id) || !G.owned(R().house)) ? was() : no(this);
+  });
+  wrap('onTapRoom', function (was) { return !this.atHome && held(this.houseId) ? undefined : was(); });
+  wrap('openFix', function (was, id) { return held(id) ? this.toast(shambles(id) ? GW('wreck') : GW('first').bed) : was(); });
+  wrap('openReport', function (was, id) {
+    const r = was(); if (!held(id)) return r; const f = $('rpFix'); if (f) f.remove();
+    $('overlay').querySelectorAll('.rprow').forEach(b => { b.onclick = null; b.style.cursor = 'default'; }); return r;
+  });
+  // For Sale on the first day is Roni's and Dot's: a home of your own would eat the money for them
+  wrap('renderEstate', function (was) { const r = was(); if (guideOn()) document.querySelectorAll('#listPanel [data-home], #hmFar').forEach(b => b.remove()); return r; });
+  // the house's menu: what isn't for today is gray, with the reason where its arrow was
+  wrap('sortSheet', function (was) {
+    const r = was(), id = this.houseId, el = $('housePanel'); if (!el || this.atHome || chetHere() || !id || !G.owned(id) || !held(id)) return r;
+    const wreck = shambles(id), off = (b, why) => { if (!b || b.closest('.sneeds')) return; b.disabled = true; b.classList.add('gdoff'); const g = b.querySelector('.go'); if (g) g.textContent = why; };
+    const row = k => el.querySelector(`.sbig [data-sgo="${k}"]`), later = GW('later');
+    off(row('rent'), wreck ? GW('norent') : later); off(el.querySelector('.sbig #hpFix'), wreck ? GW('nofix') : later);
+    if (wreck) { const b = row('sell'); if (b) b.classList.add('gdwant'); } else off(row('sell'), later);
+    el.querySelectorAll('.sbig > button').forEach(b => { if (!b.disabled && !b.classList.contains('gdwant') && b.id !== 'hpReport' && b.dataset.sgo !== 'people') b.remove(); });      // (everything else shows up tomorrow)
+    return r;
+  });
+  // the bar at the bottom, and the tick when something's done
+  wrap('renderTop', function (was) { const r = was(); try { this.guidePaint(); } catch (e) { console.error(e); } return r; });
+  P.guidePaint = function () {
+    const o = O(), g = guideOn(), nd = $('btnNextDay'), k = g ? now() : null;
+    document.querySelectorAll('#bottombar .tab[data-tab]').forEach(b => { const x = g && !mayTab(b.dataset.tab); b.classList.toggle('gd-off', x); b.setAttribute('aria-disabled', x); });
+    if (nd) { nd.classList.toggle('gd-off', g && k !== 'bed' && S().energy > 0); nd.classList.toggle('gd-glow', g && k === 'bed'); }
+    if (o && o.guide === 1 && this._gdDay !== S().day) { const first = this._gdDay == null; this._gdDay = S().day; if (!first) setTimeout(() => this.onBeat('day'), 0); }
+    if (!g || !o) return;
+    if (!this._gdLook) this._gdLook = setInterval(() => { if (guideOn() && !['intro', 'chet'].includes(O().step) && this._gdAt && this._gdAt !== where(this)) this.onBeat('moved'); }, 400);
+    clearTimeout(this._gdC); this._gdC = setTimeout(guideMoney, 400);      // (a moment later: in the middle of buying, the money's gone before the house is yours)
+    if ((k === 'fix' || k === 'bed') && o.beat !== 'done') { o.beat = 'done'; this.glowTab(null); }
+    const n = guideCount()[0]; if (o.ticks == null || n < o.ticks) o.ticks = n;
+    if (n > o.ticks) { o.ticks = n; G.save(); this.guideTick(); }
+  };
+  P.guideTick = function () {      // it waits till no window is up, then shows what got ticked and what's next
+    clearTimeout(this._gdT); const t0 = performance.now();
+    const go = () => {
+      const ov = $('overlay'); if (ov && !ov.classList.contains('hidden') || CL.playing() || this._gdPaper) { if (performance.now() - t0 < 120000) this._gdT = setTimeout(go, 250); return; }
+      if (!guideOn()) return; const l = guideSteps(), i = l.findIndex(x => !x.done), last = l[(i < 0 ? l.length : i) - 1], nx = l[i]; if (!last || !nx) return;
+      let d = $('gdPop'); if (!d) { d = document.createElement('div'); d.id = 'gdPop'; d.setAttribute('role', 'status'); $('stage').appendChild(d); }
+      d.innerHTML = `<div class="gdl done"><i class="gdbox">&#10003;</i><span>${esc(GW('list')[last.k])}</span></div><div class="gdl"><i class="gdbox"></i><span>${esc(GW('list')[nx.k])}</span></div>`;
+      d.className = ''; void d.offsetWidth; d.className = 'on'; this._gdPop = true; uk.sfx('level'); this.hint(null);
+      this._gdT = setTimeout(() => { d.className = ''; this._gdPop = false; this.onBeat('ticked'); this.guideLook(); }, 3200);
+    };
+    this._gdT = setTimeout(go, 350);
+  };
+  // the list on paper, once, when the story starts
+  P.guideShow = function () {
+    this.modal(`<h2>${esc(GW('title'))}</h2><div class="sub">${esc(GW('sub'))}</div>${guideRows(this)}<button class="btn green wide" id="gdOk" style="margin-top:8px">${esc(GW('ok'))}</button><button class="gdskip" id="gdSkip">${esc(GW('skip'))}</button>`);
+    $('gdOk').onclick = () => { uk.sfx('pop'); this.closeModal(); this.onBeat('list'); };
+    $('gdSkip').onclick = () => { uk.sfx('tick'); this.guideSkip(); };
+    this.guideWire($('overlay'));
+  };
+  P.guideSkip = function () { const o = O(); if (o) o.guide = 2; G.save(); this.closeModal(); if (this.screen === 'todo') this.setScreen('map'); this.refresh(); this.glowTab(null); this.onBeat('skip'); };
+  P.guideWire = function (el) { el.querySelectorAll('[data-gd]').forEach(b => b.onclick = () => { uk.bump(b); this.closeModal(); this.guideGo(b.dataset.gd); }); };
+  P.guideGo = function (k) {
+    const inside = (id, f) => { this.openHouse(id); const t0 = performance.now(), w = () => { if (this.screen === 'house' && this.houseId === id && !this.atHome) return setTimeout(f, 300); if (performance.now() - t0 < 9000) setTimeout(w, 80); }; setTimeout(w, 60); };
+    if (k === 'chet') { this.setScreen('map'); this.map.focus(R().house, 3); }
+    else if (k === 'sell') inside(R().house, () => { this.sheetPage = 'main'; this.setSheet(true); this.renderHousePanel(); });
+    else if (k === 'roni' || k === 'dot') { this.estateSel = null; this.tab('estate'); }
+    else if (k === 'fix') inside('elm_5', () => { const p = G.problemsAt('elm_5')[0]; if (p) this.onTapProblem(p); });
+    else this.setScreen('map');
+  };
+  const beat = P.onBeat; P.onBeat = function (why) {
+    if (guideOn() && !['intro', 'chet'].includes(O().step) && this.hint) return this.guideBeat(why);
+    if (crewDue() && this.hint) { const m = this.screen === 'map'; this._opHinted = this._crewHint = true; this.hint(m ? GW('hint').crew : null, 'crew'); this.lotGlow(null); this.glowTab(m ? 'crew' : null); return; }
+    if (this._crewHint) { this._crewHint = false; this.glowTab(null); }
+    return beat.apply(this, arguments);
+  };
+  // the clouds change the screen a moment after they're asked to: look again once it really has
+  const where = ui => ui.screen + '|' + (ui.houseId || '') + '|' + !!ui.sheetOpen;
+  P.guideBeat = function () {
+    this._gdAt = where(this); const k = now(), H = GW('hint'), onMap = this.screen === 'map', inside = this.screen === 'house' && !this.atHome ? this.houseId : null, shut = !this.sheetOpen, home = R().house;
+    this._opHinted = true;
+    // today's paper waited for Chet, and then for the sale
+    if (this._paperWaits && onMap && k !== 'chet' && k !== 'sell') { const a = this._paperWaits; this._paperWaits = null; this._gdPaper = true; setTimeout(() => { this._gdPaper = false; this.showPaper(...a); }, 500); }
+    this.lotGlow(onMap ? { sell: home, fix: 'elm_5' }[k] || null : null);
+    this.glowTab(!onMap ? null : k === 'roni' || k === 'dot' ? 'estate' : k === 'fix' ? 'houses' : null);
+    if (this._gdPop) return this.hint(null);
+    const one = TWO.some(([, id]) => G.owned(id));
+    if (onMap) return k === 'roni' || k === 'dot' ? this.hint(!one ? H.two : k === 'dot' ? H.dot : H.roni, 'sale') : k === 'fix' ? this.hint(H.fix, 'houses') : this.hint(H[k] || null);
+    if (inside === home && k === 'sell' && shut) return this.hint(H.arrow_sell, 'arrow');
+    if (inside === 'elm_5' && k === 'fix' && shut) return this.hint(H.arrow_fix, 'arrow');
+    if (inside && k === 'bed' && shut) return this.hint(H.back);
+    this.hint(null);
   };
 }
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

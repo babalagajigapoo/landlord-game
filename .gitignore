@@ -1,4 +1,5 @@
 notes.json
+notes_open.json
 save.json
 __pycache__/
 *.pyc

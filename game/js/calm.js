@@ -62,7 +62,7 @@ addTodo(function broken() {
 addTodo(function houses() {
   const out = [];
   for (const id of S.owned) {
-    if (!G.lot(id)) continue; const q = SQ.at(id);
+    if (!G.lot(id) || OP.shambles(id)) continue; const q = SQ.at(id);      // (Grandma's list tells you what to do with her old place)
     if (!q && N.isEmpty(id) && N.canList(id) && !(S.listed || {})[id] && !SL.selling(id)) out.push({ id: 'empty_' + id, text: 'Empty house', sub: at(id), rank: 40, lot: id, go: ui => menu(ui, id, 'rent') });      // nobody in it and not up for rent (Rook)
     if (q && !q.opening) out.push({ id: 'squat_' + id, text: 'Squatter', sub: at(id), urgent: true, rank: 5, lot: id, go: ui => menu(ui, id) });       // (the opening's own one is told by the opening)
     const lk = FX.lockoutOf(id); if (lk) out.push({ id: 'lock_' + id, text: G.senderName(lk.who) + "'s locked out", sub: at(id), urgent: true, rank: 3, lot: id, go: ui => menu(ui, id) });
@@ -74,9 +74,11 @@ addTodo(function houses() {
 });
 // the opening's two houses, till you have them: one line, at the bottom
 addTodo(function firstTwo() {
-  const L = OP.toBuy(); if (!L.length) return []; const [, id] = L[0], n = L.map(([w]) => G.cast(w).name + "'s place").join(' and ');
+  const L = OP.guideOn() ? [] : OP.toBuy(); if (!L.length) return []; const [, id] = L[0], n = L.map(([w]) => G.cast(w).name + "'s place").join(' and ');
   return [{ id: 'first_two', text: n + (L.length > 1 ? ' are' : ' is') + ' for sale', sub: L.map(([, x]) => G.fmtMoney(G.priceOf(x))).join(' and '), rank: 90, lot: id, go: ui => { ui.estateSel = null; ui.tab('estate'); const r = document.querySelector(`#listPanel [data-lot="${id}"]`); if (r) r.click(); } }];
 });
+// the week after Grandma's list: three things to try
+addTodo(function firstWeek() { return OP.weekTodo().map(x => Object.assign(x, { go: ui => x.k === 'crew' ? ui.toggleMenu('crew') : x.k === 'fixup' ? menu(ui, x.lot) : ui.setScreen('map') })); });
 // somebody waiting for an answer, and new texts. A lease that's running out comes as a text, so that's where it takes you
 const isLease = e => (e.replies || []).some(r => r.effects && r.effects.lease), LETTER = /^dyn_letter_/;
 const PAPER = "There's a story in the paper";      // (it isn't a person)
@@ -195,7 +197,7 @@ function buildButton() {
   b.appendChild(c); w.append(b, l); b.onclick = () => { uk.bump(b); setMode(T.mode + 1); }; paint();
 }
 // the "To do: N" button (it took the place of "N problems", and its id)
-function button(ui) { const b = $('btnNextProblem'); if (!b) return; const n = S && ui.screen === 'map' ? todoList().length : 0; b.classList.toggle('hidden', !n); if (n) { const t = 'To do: ' + n; if (b.textContent !== t) b.textContent = t; } }
+function button(ui) { const b = $('btnNextProblem'); if (!b) return; const g = S && ui.screen === 'map' && OP.guideOn() && OP.guideCount(), n = S && ui.screen === 'map' ? todoList().length : 0; b.classList.toggle('hidden', !n && !g); if (n || g) { const t = g ? `Grandma's list: ${g[0]} of ${g[1]}` : 'To do: ' + n; if (b.textContent !== t) b.textContent = t; } }
 
 export function install(UI, MapView) {
   const P = UI.prototype, M = MapView.prototype; if (P.__calm) return; P.__calm = true;
@@ -207,10 +209,11 @@ export function install(UI, MapView) {
   const renderTop = P.renderTop; P.renderTop = function () { const r = renderTop.apply(this, arguments); try { button(this); } catch (e) { console.error(e); } return r; };
   P.openTodo = function () { if (!this.enterKind) this.enterKind = 'up'; this.setScreen('todo'); this.renderTodo(); };
   P.renderTodo = function () {
-    const list = todoList();
-    this.putObj(`<div class="obj desk todo"><div class="scroll"><div class="pghead"><h2 class="grow">To do</h2><button class="xclose" id="tdClose" aria-label="Close"><img src="assets/ui/r7/red_x.png" alt=""><span>Close</span></button></div>
-      ${list.length ? `<div class="cl-paper">${list.map((x, i) => `<button class="cl-row" data-todo="${i}" data-tid="${esc(x.id)}"><i class="cl-dot ${x.urgent ? 'red' : 'yellow'}"></i><span class="t"><span class="name">${esc(x.text)}</span>${x.sub ? `<span class="sub">${esc(x.sub)}</span>` : ''}</span><span class="go">&#9654;</span></button>`).join('')}</div>` : ''}
-      <div class="sub tdend">That's everything for today.</div></div></div>`);
+    const gd = OP.guideOn(), list = gd ? todoList().filter(x => !/^prob_/.test(x.id)) : todoList();
+    this.putObj(`<div class="obj desk todo"><div class="scroll"><div class="pghead"><h2 class="grow">${gd ? "Grandma's list" : 'To do'}</h2><button class="xclose" id="tdClose" aria-label="Close"><img src="assets/ui/r7/red_x.png" alt=""><span>Close</span></button></div>
+      ${gd ? OP.guideRows(this) : ''}${list.length ? `<div class="cl-paper">${list.map((x, i) => `<button class="cl-row" data-todo="${i}" data-tid="${esc(x.id)}"><i class="cl-dot ${x.urgent ? 'red' : 'yellow'}"></i><span class="t"><span class="name">${esc(x.text)}</span>${x.sub ? `<span class="sub">${esc(x.sub)}</span>` : ''}</span><span class="go">&#9654;</span></button>`).join('')}</div>` : ''}
+      ${gd ? '<button class="gdskip" id="gdSkip">I know how this works</button>' : '<div class="sub tdend">That\'s everything for today.</div>'}</div></div>`);
+    if (gd) { this.guideWire($('listPanel')); $('gdSkip').onclick = () => this.guideSkip(); }
     $('tdClose').onclick = () => this.closeMenu();
     $('listPanel').querySelectorAll('[data-todo]').forEach(b => b.onclick = () => { const x = list[+b.dataset.todo]; uk.bump(b); try { x.go(this); } catch (e) { console.error(e); } });
   };
